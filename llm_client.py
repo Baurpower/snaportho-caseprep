@@ -69,21 +69,47 @@ def make_llm_client(timeout: Optional[float] = None) -> Optional["ClaudeCompatCl
 # ── helpers ──────────────────────────────────────────────────────────────
 
 
+# JSON Schema keywords Claude structured outputs reject with a 400 (numeric and
+# string bounds, and array constraints other than minItems 0/1). Callers that
+# rely on them validate the parsed output themselves.
+_UNSUPPORTED_SCHEMA_KEYWORDS = frozenset({
+    "minimum", "maximum", "exclusiveMinimum", "exclusiveMaximum", "multipleOf",
+    "minLength", "maxLength", "maxItems", "uniqueItems", "minContains", "maxContains",
+})
+
+
 def _strict_schema(schema: Dict[str, Any]) -> Dict[str, Any]:
-    """Structured outputs require additionalProperties=false on every object."""
+    """Make a JSON schema acceptable to Claude structured outputs.
+
+    Every object gets additionalProperties=false, and constraint keywords the
+    API rejects are dropped (one unsupported keyword fails the whole request,
+    which used to push every call onto the slower prompt-only JSON path).
+    """
     schema = copy.deepcopy(schema)
 
-    def walk(node: Any) -> None:
-        if isinstance(node, dict):
-            if node.get("type") == "object" or "properties" in node:
-                node.setdefault("additionalProperties", False)
-            for value in node.values():
-                walk(value)
-        elif isinstance(node, list):
+    def walk_schema(node: Any) -> None:
+        if isinstance(node, list):
             for value in node:
-                walk(value)
+                walk_schema(value)
+            return
+        if not isinstance(node, dict):
+            return
+        for keyword in _UNSUPPORTED_SCHEMA_KEYWORDS & node.keys():
+            del node[keyword]
+        min_items = node.get("minItems")
+        if isinstance(min_items, int) and min_items > 1:
+            node["minItems"] = 1
+        if node.get("type") == "object" or "properties" in node:
+            node.setdefault("additionalProperties", False)
+        for key, value in node.items():
+            if key in ("properties", "$defs", "definitions") and isinstance(value, dict):
+                # Keys here are property / definition names, not keywords.
+                for subschema in value.values():
+                    walk_schema(subschema)
+            else:
+                walk_schema(value)
 
-    walk(schema)
+    walk_schema(schema)
     return schema
 
 

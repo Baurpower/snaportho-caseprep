@@ -571,12 +571,25 @@ def _v1_2_relevance(candidate: Dict[str, Any], query: Dict[str, Any]) -> str:
 
 
 def apply_v1_2_relevance_gate(
-    candidates: Sequence[Dict[str, Any]], query: Dict[str, Any], limit: int = MAX_FINAL_QAS
+    candidates: Sequence[Dict[str, Any]],
+    query: Dict[str, Any],
+    limit: int = MAX_FINAL_QAS,
+    max_regional: Optional[int] = None,
 ) -> Tuple[List[Dict[str, Any]], Dict[str, int]]:
-    """Admit procedure-specific evidence first; regional rows are bounded backfill."""
+    """Admit procedure-specific evidence first; regional rows are bounded backfill.
+
+    ``max_regional`` replaces the default regional cap (a fraction of
+    ``limit``). Bundled regional backfill still keeps its floor of
+    ``V1_2_MIN_QUESTION_TARGET`` rows: in an outage, cases outside the registry
+    have only regional rows, and a tighter cap would leave them with almost no
+    questions.
+    """
     accepted: List[Dict[str, Any]] = []
     rejected = Counter()
-    regional_limit = max(1, int(limit * V1_2_MAX_REGIONAL_FRACTION))
+    if max_regional is not None:
+        regional_limit = max(0, int(max_regional))
+    else:
+        regional_limit = max(1, int(limit * V1_2_MAX_REGIONAL_FRACTION))
     if any(candidate.get("retrieval_branch") == "bundled_regional" for candidate in candidates):
         regional_limit = max(regional_limit, V1_2_MIN_QUESTION_TARGET)
     regional_count = 0

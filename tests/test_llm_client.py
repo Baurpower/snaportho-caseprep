@@ -112,5 +112,37 @@ class LlmClientTests(unittest.TestCase):
         assert "thinking" not in msgs.calls[0]
 
 
+
+class StrictSchemaTests(unittest.TestCase):
+    def test_strips_unsupported_keywords_but_not_property_names(self):
+        schema = {
+            "type": "object",
+            "properties": {
+                "maximum": {"type": "integer", "minimum": 0, "maximum": 5},
+                "tags": {"type": "array", "items": {"type": "string", "maxLength": 9},
+                         "minItems": 2, "maxItems": 3, "uniqueItems": True},
+                "cites": {"type": "array", "items": {"type": "string"}, "minItems": 1},
+            },
+            "required": ["maximum", "tags", "cites"],
+        }
+        strict = llm_client._strict_schema(schema)
+        self.assertEqual(strict["additionalProperties"], False)
+        self.assertIn("maximum", strict["properties"])
+        self.assertEqual(strict["properties"]["maximum"], {"type": "integer"})
+        self.assertEqual(
+            strict["properties"]["tags"],
+            {"type": "array", "items": {"type": "string"}, "minItems": 1},
+        )
+        self.assertEqual(strict["properties"]["cites"]["minItems"], 1)
+        # The caller's schema is untouched (prompt-only fallback still shows it).
+        self.assertEqual(schema["properties"]["tags"]["maxItems"], 3)
+
+    def test_query_refiner_schema_has_no_unsupported_keywords(self):
+        import query_refiner
+
+        text = json.dumps(llm_client._strict_schema(query_refiner._response_schema()))
+        for keyword in ("maxItems", "maxLength", "minLength", "maximum", "minimum"):
+            self.assertNotIn(f'"{keyword}"', text)
+
 if __name__ == "__main__":
     unittest.main()

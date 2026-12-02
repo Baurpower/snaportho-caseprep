@@ -1,10 +1,11 @@
 from __future__ import annotations
 
+import dataclasses
 import json
 import unittest
-from types import SimpleNamespace
 from unittest.mock import patch
 
+from caseprep.config import CasePrepConfig
 from caseprep.engines.v1_3_web_stream import stream_caseprep_packet_v1_3
 
 
@@ -130,6 +131,50 @@ class WebStreamV13Tests(unittest.IsolatedAsyncioTestCase):
         self.assertTrue(questions["items"])
         self.assertTrue(all(item["provenance"] == "rag" for item in questions["items"]))
 
+    async def test_off_registry_case_uses_bundled_bank_when_online_retrieval_fails(self) -> None:
+        # Regression (2026-12-01): the v1.3 outage fallback raised TypeError, so
+        # cases outside the registry streamed a packet with no sections at all.
+        unresolved = {
+            "procedure_slug": None,
+            "canonical_display_name": "",
+            "match_method": "none",
+            "confidence": 0.0,
+            "requires_clarification": False,
+        }
+        with patch(
+            "caseprep.engines.v1_1_web_stream.procedure_resolver.resolve_procedure_safe",
+            return_value=unresolved,
+        ), patch(
+            "caseprep.engines.v1_1_web_stream.ai_fallback.refine_prompt",
+            return_value={
+                "search_text": "endoscopic lumbar laminectomy",
+                "region": "spine",
+                "subregion": "lumbar_spine",
+                "specialties": ["spine"],
+                "diagnoses": [],
+                "procedures": [],
+            },
+        ), patch(
+            "caseprep.engines.v1_1_web_stream.retrieve_case_qas",
+            side_effect=RuntimeError("vector search down"),
+        ):
+            events = [
+                decode(frame)
+                async for frame in stream_caseprep_packet_v1_3(
+                    "endoscopic lumbar laminectomy", openai_client=None, config=None
+                )
+            ]
+
+        errors = [data for name, data in events if name == "section_error"]
+        self.assertNotIn("pimp_questions", [data.get("section_id") for data in errors])
+        questions = next(
+            data for name, data in events
+            if name == "section" and data.get("section_id") == "pimp_questions"
+        )
+        self.assertGreaterEqual(len(questions["items"]), 8)
+        done = next(data for name, data in events if name == "done")
+        self.assertFalse(any("Pocket Pimped retrieval failed" in w for w in done.get("warnings") or []))
+
     async def test_rag_policy_does_not_run_ai_enrichment(self) -> None:
         resolved = {
             "procedure_slug": "tka",
@@ -138,7 +183,8 @@ class WebStreamV13Tests(unittest.IsolatedAsyncioTestCase):
             "confidence": 1.0,
             "requires_clarification": False,
         }
-        config = SimpleNamespace(
+        config = dataclasses.replace(
+            CasePrepConfig.from_env(),
             enable_v1_1_dedup=False,
             enable_v1_1_enrichment=True,
             v1_1_model="unused",
