@@ -62,20 +62,18 @@ class AnkiOrthoContextRequest(BaseModel):
     mode: str = "fast"
 
 
-_OPENAI_CLIENT: Optional[OpenAI] = None
+_OPENAI_CLIENT: Optional[Any] = None  # Claude adapter (llm_client)
 _PINECONE_INDEX = None
 
 
-def _get_openai_client() -> OpenAI:
+def _get_openai_client() -> Any:
     global _OPENAI_CLIENT
     if _OPENAI_CLIENT is None:
-        if not OPENAI_API_KEY:
-            raise ValueError("Missing OPENAI_API_KEY.")
-        _OPENAI_CLIENT = OpenAI(
-            api_key=OPENAI_API_KEY,
-            project=OPENAI_PROJECT_ID,
-            timeout=30.0,
-        )
+        from llm_client import make_llm_client
+
+        _OPENAI_CLIENT = make_llm_client(timeout=30.0)
+        if _OPENAI_CLIENT is None:
+            raise ValueError("Missing ANTHROPIC_API_KEY.")
     return _OPENAI_CLIENT
 
 
@@ -527,8 +525,18 @@ def _primary_key_phrases(key_phrases: Set[str]) -> Set[str]:
     return {phrase for phrase in key_phrases if phrase not in generic}
 
 
+_EMBED_CLIENT: Optional[OpenAI] = None
+
+
 def _embed_text(text: str) -> List[float]:
-    client = _get_openai_client()
+    # Embeddings stay on OpenAI: the Pinecone index holds text-embedding-3-small
+    # vectors and Anthropic has no embeddings endpoint.
+    global _EMBED_CLIENT
+    if _EMBED_CLIENT is None:
+        if not OPENAI_API_KEY:
+            raise ValueError("Missing OPENAI_API_KEY.")
+        _EMBED_CLIENT = OpenAI(api_key=OPENAI_API_KEY, project=OPENAI_PROJECT_ID, timeout=30.0)
+    client = _EMBED_CLIENT
     return client.embeddings.create(model=EMBED_MODEL, input=text).data[0].embedding
 
 

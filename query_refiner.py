@@ -2,10 +2,10 @@ import os
 import json
 from pathlib import Path
 from dotenv import load_dotenv
-from openai import OpenAI
+from llm_client import make_llm_client
 
 load_dotenv()
-client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
+client = make_llm_client(timeout=60.0)  # Claude; None without ANTHROPIC_API_KEY
 
 # --- Load controlled vocab ---
 DICT_PATH = Path("metadata_dictionary.json")

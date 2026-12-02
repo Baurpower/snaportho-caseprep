@@ -1,0 +1,90 @@
+"""Offline tests for the Claude adapter (no network, no spend)."""
+
+import json
+from types import SimpleNamespace
+
+import anthropic
+import pytest
+
+import llm_client
+
+
+class FakeMessages:
+    def __init__(self, replies, reject_structured=False):
+        self.replies = list(replies)
+        self.calls = []
+        self.reject_structured = reject_structured
+
+    def create(self, **kwargs):
+        self.calls.append(kwargs)
+        if self.reject_structured and "format" in kwargs.get("output_config", {}):
+            request = SimpleNamespace(method="POST", url="https://api.anthropic.com/v1/messages", headers={})
+            response = SimpleNamespace(status_code=400, headers={}, request=request)
+            raise anthropic.BadRequestError("bad schema", response=response, body=None)
+        text = self.replies.pop(0)
+        return SimpleNamespace(stop_reason="end_turn", content=[
+            SimpleNamespace(type="thinking", thinking=""),
+            SimpleNamespace(type="text", text=text),
+        ])
+
+
+def make(replies, **kw):
+    fake = SimpleNamespace(messages=FakeMessages(replies, **kw))
+    return llm_client.ClaudeCompatClient(fake), fake.messages
+
+
+def test_chat_json_mode_maps_system_and_ignores_openai_params():
+    client, msgs = make(['```json\n{"a": 1}\n```'])
+    resp = client.chat.completions.create(
+        model="gpt-4o-mini", temperature=0.2, max_tokens=80,
+        response_format={"type": "json_object"},
+        messages=[{"role": "system", "content": "SYS"}, {"role": "user", "content": "hi"}],
+    )
+    assert json.loads(resp.choices[0].message.content) == {"a": 1}
+    call = msgs.calls[0]
+    assert call["model"] == llm_client.claude_model()
+    assert call["max_tokens"] >= llm_client.MIN_MAX_TOKENS
+    assert "temperature" not in call
+    assert call["system"].startswith("SYS")
+    assert call["messages"] == [{"role": "user", "content": "hi"}]
+
+
+def test_forced_function_tool_returns_tool_call_shape():
+    client, msgs = make(['{"keepMask": [true, false]}'])
+    tools = [{"type": "function", "function": {
+        "name": "filter_snippets", "description": "d",
+        "parameters": {"type": "object", "properties": {"keepMask": {"type": "array", "items": {"type": "boolean"}}}},
+    }}]
+    resp = client.chat.completions.create(
+        model="gpt-4o-mini", messages=[{"role": "user", "content": "x"}], tools=tools,
+        tool_choice={"type": "function", "function": {"name": "filter_snippets"}},
+    )
+    tc = resp.choices[0].message.tool_calls[0]
+    assert tc.function.name == "filter_snippets"
+    assert json.loads(tc.function.arguments) == {"keepMask": [True, False]}
+    schema = msgs.calls[0]["output_config"]["format"]["schema"]
+    assert schema["additionalProperties"] is False
+    assert "tools" not in msgs.calls[0]  # no forced tool_choice on current models
+
+
+def test_structured_output_rejection_falls_back_to_prompt_json():
+    client, msgs = make(['Here you go: {"ok": true}'], reject_structured=True)
+    resp = client.responses.create(
+        model="gpt-4.1-mini", instructions="INS", input=[{"role": "user", "content": "q"}],
+        text={"format": {"type": "json_schema", "name": "o", "schema": {"type": "object"}, "strict": True}},
+    )
+    assert json.loads(resp.output_text) == {"ok": True}
+    assert len(msgs.calls) == 2 and "JSON schema" in msgs.calls[1]["system"]
+
+
+def test_refusal_raises():
+    fake = SimpleNamespace(messages=SimpleNamespace(create=lambda **k: SimpleNamespace(stop_reason="refusal", content=[])))
+    client = llm_client.ClaudeCompatClient(fake)
+    with pytest.raises(RuntimeError):
+        client.chat.completions.create(messages=[{"role": "user", "content": "x"}])
+
+
+def test_make_llm_client_none_without_key(monkeypatch):
+    monkeypatch.delenv("ANTHROPIC_API_KEY", raising=False)
+    monkeypatch.delenv("ANTHROPIC_AUTH_TOKEN", raising=False)
+    assert llm_client.make_llm_client() is None

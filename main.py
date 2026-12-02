@@ -11,7 +11,7 @@ from anki_ortho_context import (
     AnkiOrthoContextRequest,
     build_anki_ortho_context_response,
 )
-from openai import OpenAI
+from llm_client import make_llm_client
 
 from caseprep.api.routes.registry import router as registry_router
 from caseprep.api.routes.factory import router as factory_router
@@ -61,7 +61,7 @@ app.add_middleware(
 )
 
 CATALOG: List[Dict[str, Any]] = []
-OPENAI_CLIENT: Optional[OpenAI] = None
+OPENAI_CLIENT: Optional[Any] = None  # Claude adapter (llm_client)
 
 
 @app.on_event("startup")
@@ -76,13 +76,10 @@ def _startup():
     for p in APPROACH_CATALOG_PATHS:
         print(f"   - {p}")
 
-    api_key = os.getenv("OPENAI_API_KEY")
-    OPENAI_CLIENT = (
-        OpenAI(api_key=api_key, project=os.getenv("OPENAI_PROJECT_ID"))
-        if api_key
-        else None
-    )
-    print("✅ OpenAI client initialized" if OPENAI_CLIENT else "ℹ️ Curated-only startup: OpenAI disabled")
+    # Text generation runs on Claude (llm_client); OpenAI is only used for
+    # Pinecone query embeddings in vector_search.py.
+    OPENAI_CLIENT = make_llm_client()
+    print("✅ Claude client initialized" if OPENAI_CLIENT else "ℹ️ Curated-only startup: ANTHROPIC_API_KEY not set")
 
     # Warm curated store for /health (non-fatal if missing)
     curated_content_store.store_status()

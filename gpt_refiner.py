@@ -3,14 +3,14 @@ import os
 import re
 from typing import List, Dict, Any
 from dotenv import load_dotenv
-from openai import OpenAI
+from llm_client import make_llm_client
 
 # ── Setup ─────────────────────────────────────────────────────
 load_dotenv()
 OPENAI_API_KEY = os.getenv("OPENAI_API_KEY")
 OPENAI_PROJECT_ID = os.getenv("OPENAI_API_PROJECT_ID") or os.getenv("OPENAI_PROJECT_ID")
 
-client = OpenAI(api_key=OPENAI_API_KEY, project=OPENAI_PROJECT_ID, timeout=60.0)
+client = make_llm_client(timeout=60.0)  # Claude; None without ANTHROPIC_API_KEY
 
 # Tunables
 SNIP_CHAR_BUDGET = 8000

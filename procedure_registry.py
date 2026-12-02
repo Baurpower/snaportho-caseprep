@@ -605,9 +605,9 @@ def resolve_procedure(prompt: str, openai_client: Optional[Any] = None) -> Dict[
     gpt_conf: float = 0.0
     if openai_client is None:
         try:
-            from openai import OpenAI
+            from llm_client import make_llm_client
 
-            openai_client = OpenAI()
+            openai_client = make_llm_client()
         except Exception:
             openai_client = None
 
