@@ -2,10 +2,10 @@ import os
 import json
 from pathlib import Path
 from dotenv import load_dotenv
-from openai import OpenAI
+from llm_client import make_llm_client
 
 load_dotenv()
-client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
+client = make_llm_client(timeout=60.0)  # Claude; None without ANTHROPIC_API_KEY
 
 # --- Load controlled vocab ---
 DICT_PATH = Path("metadata_dictionary.json")
@@ -125,10 +125,10 @@ DIAGNOSIS AND PROCEDURE RULES:
 CANONICAL TOKENS:
 - region: exactly one of: {", ".join(REGIONS)}
 - subregion: optional, but if used must be exactly one of: {", ".join(SUBREGIONS)}
-- diagnoses: 0–3 slugs from diagnoses vocabulary (snake_case). Examples: {diag_sample}
-- procedures: 0–3 slugs from procedures vocabulary (snake_case). Examples: {proc_sample}
+- diagnoses: 0–3 slugs, each exactly one of: {diag_sample}
+- procedures: 0–3 slugs, each exactly one of: {proc_sample}
 
-Return STRICT JSON ONLY (no markdown, no commentary) matching this schema:
+Return JSON matching this shape:
 {{
   "specialties": ["trauma"],
   "region": "thigh",
@@ -137,6 +137,24 @@ Return STRICT JSON ONLY (no markdown, no commentary) matching this schema:
   "procedures": ["femoral_shaft_orif"]
 }}
 """.strip()
+
+def _response_schema() -> dict:
+    def slugs(vocab, max_items):
+        return {"type": "array", "items": {"type": "string", "enum": list(vocab)}, "maxItems": max_items}
+
+    return {
+        "type": "object",
+        "properties": {
+            "specialties": dict(slugs(SPECIALTIES, 2), minItems=1),
+            "region": {"type": "string", "enum": list(REGIONS)},
+            "subregion": {"type": "string", "enum": [""] + list(SUBREGIONS)},
+            "diagnoses": slugs(DIAGNOSES, 3),
+            "procedures": slugs(PROCEDURES, 3),
+        },
+        "required": ["specialties", "region", "subregion", "diagnoses", "procedures"],
+        "additionalProperties": False,
+    }
+
 
 def _empty_payload_for(prompt: str, search_text: str) -> dict:
     # safest possible payload that won't nuke your filters
@@ -245,10 +263,10 @@ def refine_query(user_prompt: str):
 
     search_text = build_search_text(user_prompt)
 
-    # Reduce prompt bloat: 120 is unnecessary and increases formatting failures
-    diag_sample = ", ".join(DIAGNOSES[:30])
-    proc_sample = ", ".join(PROCEDURES[:30])
-    system_prompt = _build_system_prompt(diag_sample, proc_sample)
+    # Claude sees the full controlled vocabulary (the system prompt is static,
+    # so it is prompt-cached), and the response schema constrains every token
+    # to it: an out-of-vocabulary slug used to invalidate the whole payload.
+    system_prompt = _build_system_prompt(", ".join(DIAGNOSES), ", ".join(PROCEDURES))
 
     resp = client.chat.completions.create(
         model="gpt-4o-mini",
@@ -258,6 +276,9 @@ def refine_query(user_prompt: str):
         ],
         temperature=0.0,
         max_tokens=220,
+        response_format={"type": "json_schema", "json_schema": {
+            "name": "query_metadata", "strict": True, "schema": _response_schema()}},
+        reasoning_effort="none",  # vocabulary lookup; latency matters more than deliberation
     )
 
     raw = resp.choices[0].message.content.strip()

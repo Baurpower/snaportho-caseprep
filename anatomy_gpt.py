@@ -304,7 +304,12 @@ def run_pipeline_fast(
       2) anatomy quiz
     (Stage 3 removed.)
     """
-    client = client or OpenAI()
+    if client is None:
+        from llm_client import make_llm_client
+
+        client = make_llm_client()
+    if client is None:
+        raise RuntimeError("No Anthropic credential configured (ANTHROPIC_API_KEY).")
 
     selector = OpenAIJson(client, model_selector)
     quizzer = OpenAIJson(client, model_quiz)
