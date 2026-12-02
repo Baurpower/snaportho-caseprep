@@ -1,0 +1,119 @@
+name: Deploy API server
+
+# Every push to main that touches service code deploys it to the nginx/Ubuntu
+# server over SSH. It can also be run by hand from the Actions tab.
+#
+# Setup (repository Settings -> Secrets and variables -> Actions):
+#   Secrets:   DEPLOY_SSH_KEY      private key whose public half is in the server user's authorized_keys
+#              DEPLOY_HOST         server address (api.snap-ortho.com's EC2 host)
+#              DEPLOY_USER         SSH user (e.g. ubuntu)
+#              DEPLOY_KNOWN_HOSTS  output of `ssh-keyscan <host>` (pins the host key)
+#   Variables: DEPLOY_PATH         git checkout on the server
+#              DEPLOY_RESTART_CMD  e.g. "sudo systemctl restart caseprep"
+#              DEPLOY_HEALTH_URL   optional; defaults to http://127.0.0.1:8000/health
+#              DEPLOY_VENV         optional; defaults to .venv
+# Until the secrets exist, the deploy job is skipped with a notice.
+
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - "**.md"
+      - "docs/**"
+      - "reports/**"
+      - "archive/**"
+      - "tests/**"
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-api-server
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      # The full suite in caseprep-checks.yml needs live OpenAI/Pinecone keys
+      # and currently fails on main; this gate only blocks code that can't load
+      # or that breaks the CasePrep stream/LLM paths.
+      - name: Byte-compile
+        run: python -m compileall -q caseprep llm_client.py query_refiner.py procedure_registry.py main.py
+      - name: Core tests
+        run: >
+          python -m unittest
+          tests.test_web_stream_v1_3
+          tests.test_llm_client
+          tests.test_essentials_v1_3
+          tests.test_essentials_repair
+          tests.test_web_stream_v1_2
+
+  deploy:
+    needs: smoke
+    runs-on: ubuntu-latest
+    environment: production
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check deploy settings
+        id: settings
+        env:
+          HAS_KEY: ${{ secrets.DEPLOY_SSH_KEY != '' }}
+          HAS_HOST: ${{ secrets.DEPLOY_HOST != '' }}
+          HAS_PATH: ${{ vars.DEPLOY_PATH != '' }}
+          HAS_RESTART: ${{ vars.DEPLOY_RESTART_CMD != '' }}
+        run: |
+          if [ "$HAS_KEY" = "true" ] && [ "$HAS_HOST" = "true" ] && [ "$HAS_PATH" = "true" ] && [ "$HAS_RESTART" = "true" ]; then
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::notice::Deploy skipped: set DEPLOY_SSH_KEY, DEPLOY_HOST, DEPLOY_USER, DEPLOY_KNOWN_HOSTS secrets and DEPLOY_PATH, DEPLOY_RESTART_CMD variables."
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Configure SSH
+        if: steps.settings.outputs.ready == 'true'
+        env:
+          SSH_KEY: ${{ secrets.DEPLOY_SSH_KEY }}
+          KNOWN_HOSTS: ${{ secrets.DEPLOY_KNOWN_HOSTS }}
+        run: |
+          install -m 700 -d ~/.ssh
+          printf '%s\n' "$SSH_KEY" > ~/.ssh/deploy_key
+          chmod 600 ~/.ssh/deploy_key
+          printf '%s\n' "$KNOWN_HOSTS" > ~/.ssh/known_hosts
+          chmod 644 ~/.ssh/known_hosts
+
+      - name: Deploy
+        if: steps.settings.outputs.ready == 'true'
+        env:
+          HOST: ${{ secrets.DEPLOY_HOST }}
+          USER: ${{ secrets.DEPLOY_USER }}
+          DEPLOY_PATH: ${{ vars.DEPLOY_PATH }}
+          DEPLOY_RESTART_CMD: ${{ vars.DEPLOY_RESTART_CMD }}
+          DEPLOY_HEALTH_URL: ${{ vars.DEPLOY_HEALTH_URL }}
+          DEPLOY_VENV: ${{ vars.DEPLOY_VENV }}
+        run: |
+          remote_env="$(printf 'DEPLOY_PATH=%q DEPLOY_SHA=%q DEPLOY_RESTART_CMD=%q' \
+            "$DEPLOY_PATH" "$GITHUB_SHA" "$DEPLOY_RESTART_CMD")"
+          if [ -n "$DEPLOY_HEALTH_URL" ]; then
+            remote_env="$remote_env $(printf 'DEPLOY_HEALTH_URL=%q' "$DEPLOY_HEALTH_URL")"
+          fi
+          if [ -n "$DEPLOY_VENV" ]; then
+            remote_env="$remote_env $(printf 'DEPLOY_VENV=%q' "$DEPLOY_VENV")"
+          fi
+          ssh -i ~/.ssh/deploy_key -o StrictHostKeyChecking=yes -o BatchMode=yes \
+            "$USER@$HOST" "env $remote_env bash -s" < scripts/deploy/remote_deploy.sh
+
+      - name: Public smoke check
+        if: steps.settings.outputs.ready == 'true'
+        run: |
+          code="$(curl -s -o /dev/null -w '%{http_code}' --max-time 10 https://api.snap-ortho.com/)"
+          echo "api.snap-ortho.com/ -> $code"
+          test "$code" = "200"
