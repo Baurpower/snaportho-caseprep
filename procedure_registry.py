@@ -416,6 +416,26 @@ def resolve_procedure(prompt: str, openai_client: Optional[Any] = None) -> Dict[
         # Preserve the explicit shaft noun before the broader distal-femur
         # nailing routes below get a chance to consume the prompt.
         (r"\b(distal femur shaft|distal femoral shaft)\b.*\bnailing\b", "femoral_shaft_fracture_orif"),
+        # Forearm/elbow implant shorthand. _normalize maps "plate" ->
+        # "plating", so "volar plate ORIF distal radius" used to hit the
+        # generic radius/ulna -> both-bone route further down and serve a
+        # both-bone forearm packet. An explicit "both bone"/"forearm" keeps
+        # both-bone; a named site (distal radius, radial head, shaft, ...)
+        # routes to that site's procedure.
+        (r"\b(both bone|forearm)\b.*\b(plating|nailing)\b", "both_bone_forearm_fracture_orif"),
+        (r"\b(plating|nailing)\b.*\b(both bone|forearm)\b", "both_bone_forearm_fracture_orif"),
+        (r"\b(distal radius|distal radial)\b.*\b(plating|nailing|fixation)\b", "distal_radius_fracture_orif"),
+        (r"\b(plating|nailing|fixation)\b.*\b(distal radius|distal radial)\b", "distal_radius_fracture_orif"),
+        (r"\b(radial head|radial neck)\b.*\b(plating|fixation)\b", "radial_head_fracture_orif"),
+        (r"\b(plating|fixation)\b.*\b(radial head|radial neck)\b", "radial_head_fracture_orif"),
+        (r"\bolecranon\b.*\b(plating|fixation|tension band)\b", "olecranon_fracture_orif"),
+        (r"\b(plating|fixation|tension band)\b.*\bolecranon\b", "olecranon_fracture_orif"),
+        (r"\b(distal humerus|distal humeral)\b.*\b(plating|fixation)\b", "distal_humerus_fracture_orif"),
+        (r"\b(plating|fixation)\b.*\b(distal humerus|distal humeral)\b", "distal_humerus_fracture_orif"),
+        (r"\b(radius|radial) shaft\b.*\b(plating|nailing)\b", "radial_shaft_fracture_orif"),
+        (r"\b(plating|nailing)\b.*\b(radius|radial) shaft\b", "radial_shaft_fracture_orif"),
+        (r"\b(ulna|ulnar) shaft\b.*\b(plating|nailing)\b", "ulnar_shaft_fracture_orif"),
+        (r"\b(plating|nailing)\b.*\b(ulna|ulnar) shaft\b", "ulnar_shaft_fracture_orif"),
         (r"\b(direct anterior|anterior)\b.*\b(total hip|hip arthroplasty|hip replacement|tha)\b", "tha_anterior"),
         (r"\b(total hip|hip arthroplasty|hip replacement|tha)\b.*\b(direct anterior|anterior)\b", "tha_anterior"),
         (r"\b(infected|infection|pji|cement spacer|antibiotic spacer|explant)\b.*\b(tka|total knee|knee arthroplasty)\b", "revision_tka"),
@@ -431,8 +451,8 @@ def resolve_procedure(prompt: str, openai_client: Optional[Any] = None) -> Dict[
         (r"\bnailing\b.*\b(humerus|humeral) shaft\b", "humeral_shaft_fracture_orif"),
         (r"\bclavicle\b.*\bnailing\b", "clavicle_fracture_orif"),
         (r"\bnailing\b.*\bclavicle\b", "clavicle_fracture_orif"),
-        (r"\b(forearm|radius|radial|ulna|ulnar)\b.*\bnailing\b", "both_bone_forearm_fracture_orif"),
-        (r"\bnailing\b.*\b(forearm|radius|radial|ulna|ulnar)\b", "both_bone_forearm_fracture_orif"),
+        (r"^(?!.*\b(?:distal (?:radius|radial|ulna|ulnar)|radial (?:head|neck)|olecranon)\b).*\b(forearm|radius|radial|ulna|ulnar)\b.*\bnailing\b", "both_bone_forearm_fracture_orif"),
+        (r"^(?!.*\b(?:distal (?:radius|radial|ulna|ulnar)|radial (?:head|neck)|olecranon)\b).*\bnailing\b.*\b(forearm|radius|radial|ulna|ulnar)\b", "both_bone_forearm_fracture_orif"),
         (r"\b(femoral neck|femur neck)\b.*\b(pinning|percutaneous screws?)\b", "femoral_neck_fracture_orif_young"),
         (r"\b(pinning|percutaneous screws?)\b.*\b(femoral neck|femur neck)\b", "femoral_neck_fracture_orif_young"),
         (r"\b(distal radius|wrist)\b.*\bpinning\b", "distal_radius_fracture_orif"),
@@ -455,8 +475,8 @@ def resolve_procedure(prompt: str, openai_client: Optional[Any] = None) -> Dict[
         (r"\bplating\b.*\b(humerus|humeral) shaft\b", "humeral_shaft_fracture_orif"),
         (r"\b(tibia|tibial) shaft\b.*\bplating\b", "tibial_shaft_fracture_orif"),
         (r"\bplating\b.*\b(tibia|tibial) shaft\b", "tibial_shaft_fracture_orif"),
-        (r"\b(forearm|radius|radial|ulna|ulnar)\b.*\bplating\b", "both_bone_forearm_fracture_orif"),
-        (r"\bplating\b.*\b(forearm|radius|radial|ulna|ulnar)\b", "both_bone_forearm_fracture_orif"),
+        (r"^(?!.*\b(?:distal (?:radius|radial|ulna|ulnar)|radial (?:head|neck)|olecranon)\b).*\b(forearm|radius|radial|ulna|ulnar)\b.*\bplating\b", "both_bone_forearm_fracture_orif"),
+        (r"^(?!.*\b(?:distal (?:radius|radial|ulna|ulnar)|radial (?:head|neck)|olecranon)\b).*\bplating\b.*\b(forearm|radius|radial|ulna|ulnar)\b", "both_bone_forearm_fracture_orif"),
         (r"\b(?:external fixation|ex fix|external_fixation)\b.*\b(femur|femoral) shaft\b", "femoral_shaft_fracture_orif"),
         (r"\b(femur|femoral) shaft\b.*\b(?:external fixation|ex fix|external_fixation)\b", "femoral_shaft_fracture_orif"),
         (r"\b(?:external fixation|ex fix|external_fixation)\b.*\b(humerus|humeral) shaft\b", "humeral_shaft_fracture_orif"),
