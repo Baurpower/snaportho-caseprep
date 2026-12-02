@@ -45,7 +45,8 @@ def test_chat_json_mode_maps_system_and_ignores_openai_params():
     assert call["model"] == llm_client.claude_model()
     assert call["max_tokens"] >= llm_client.MIN_MAX_TOKENS
     assert "temperature" not in call
-    assert call["system"].startswith("SYS")
+    assert call["system"][0]["text"].startswith("SYS")
+    assert call["system"][0]["cache_control"] == {"type": "ephemeral"}
     assert call["messages"] == [{"role": "user", "content": "hi"}]
 
 
@@ -74,7 +75,7 @@ def test_structured_output_rejection_falls_back_to_prompt_json():
         text={"format": {"type": "json_schema", "name": "o", "schema": {"type": "object"}, "strict": True}},
     )
     assert json.loads(resp.output_text) == {"ok": True}
-    assert len(msgs.calls) == 2 and "JSON schema" in msgs.calls[1]["system"]
+    assert len(msgs.calls) == 2 and "JSON schema" in msgs.calls[1]["system"][0]["text"]
 
 
 def test_refusal_raises():
@@ -88,3 +89,19 @@ def test_make_llm_client_none_without_key(monkeypatch):
     monkeypatch.delenv("ANTHROPIC_API_KEY", raising=False)
     monkeypatch.delenv("ANTHROPIC_AUTH_TOKEN", raising=False)
     assert llm_client.make_llm_client() is None
+
+
+def test_reasoning_effort_none_disables_thinking():
+    client, msgs = make(['{"a": 1}'])
+    client.chat.completions.create(messages=[{"role": "user", "content": "x"}],
+                                   response_format={"type": "json_object"}, reasoning_effort="none")
+    assert msgs.calls[0]["thinking"] == {"type": "disabled"}
+
+
+def test_reasoning_effort_sets_claude_effort_and_default_model_is_haiku(monkeypatch):
+    monkeypatch.delenv("CASEPREP_CLAUDE_MODEL", raising=False)
+    client, msgs = make(["ok"])
+    client.chat.completions.create(messages=[{"role": "user", "content": "x"}], reasoning_effort="medium")
+    assert msgs.calls[0]["output_config"] == {"effort": "medium"}
+    assert msgs.calls[0]["model"] == "claude-haiku-5-5"
+    assert "thinking" not in msgs.calls[0]

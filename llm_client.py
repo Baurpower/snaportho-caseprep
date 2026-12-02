@@ -11,7 +11,13 @@ Anthropic SDK:
 * ``client.with_options(timeout=...)``
 
 The OpenAI model name a caller passes (``gpt-4o-mini`` etc.) is ignored; the
-Claude model comes from ``CASEPREP_CLAUDE_MODEL``. Embeddings are NOT covered:
+Claude model comes from ``CASEPREP_CLAUDE_MODEL`` (default Claude Haiku 5.5).
+Callers tune a call with OpenAI-native parameters so MagicMock-based tests keep
+working: ``reasoning_effort`` ("none" turns thinking off for fast
+classification; "low"/"medium"/"high" set Claude effort) and
+``response_format={"type": "json_schema", ...}``, which becomes a strict
+structured output (constrained decoding: the reply always parses and enum
+fields can only hold allowed values). Embeddings are NOT covered:
 Anthropic has no embeddings endpoint, and the Pinecone index is built on
 OpenAI ``text-embedding-3-small`` vectors (see ``vector_search.py``).
 """
@@ -30,7 +36,7 @@ import anthropic
 
 logger = logging.getLogger(__name__)
 
-DEFAULT_MODEL = "claude-opus-5-5"
+DEFAULT_MODEL = "claude-haiku-5-5"
 DEFAULT_EFFORT = "low"
 # Thinking is always on for current Claude models and its tokens count toward
 # max_tokens, so OpenAI-era limits (80, 220, ...) would truncate the answer.
@@ -95,6 +101,16 @@ def extract_json_text(text: str) -> str:
     return text
 
 
+_EFFORTS = {"low", "medium", "high", "xhigh", "max"}
+
+
+def _system_blocks(system: str) -> List[Dict[str, Any]]:
+    """System prompts here are static per task (instructions + vocabularies), so
+    cache them: repeat calls within five minutes reuse the prefix. Prompts below
+    the model's minimum cacheable length are simply not cached."""
+    return [{"type": "text", "text": system, "cache_control": {"type": "ephemeral"}}]
+
+
 def _split_messages(messages: List[Dict[str, Any]]) -> Tuple[str, List[Dict[str, Any]]]:
     system_parts: List[str] = []
     turns: List[Dict[str, Any]] = []
@@ -147,17 +163,24 @@ class ClaudeCompatClient:
         max_tokens: Optional[int],
         schema: Optional[Dict[str, Any]],
         json_mode: bool,
+        reasoning_effort: Optional[str] = None,
     ) -> str:
+        effort = (reasoning_effort or claude_effort()).strip().lower()
         request: Dict[str, Any] = {
             "model": claude_model(),
             "max_tokens": max(int(max_tokens or 0), MIN_MAX_TOKENS),
             "messages": turns,
-            "output_config": {"effort": claude_effort()},
         }
-        if system:
-            request["system"] = system
+        if effort in ("none", "minimal"):
+            # Fast classification: no thinking pass. Accepted at effort high or below.
+            request["thinking"] = {"type": "disabled"}
+            request["output_config"] = {"effort": "low"}
+        else:
+            request["output_config"] = {"effort": effort if effort in _EFFORTS else DEFAULT_EFFORT}
 
         if schema is not None:
+            if system:
+                request["system"] = _system_blocks(system)
             structured = copy.deepcopy(request)
             structured["output_config"]["format"] = {
                 "type": "json_schema",
@@ -168,15 +191,17 @@ class ClaudeCompatClient:
             except anthropic.BadRequestError as exc:
                 # Schema features structured outputs can't express: ask in the prompt instead.
                 logger.warning("Structured output rejected, using prompt-only JSON: %s", exc)
-            request["system"] = "\n\n".join(
+            request["system"] = _system_blocks("\n\n".join(
                 p for p in (system, f"{_JSON_ONLY}\nJSON schema:\n{json.dumps(schema)}") if p
-            )
+            ))
             return extract_json_text(self._text(self._client.messages.create(**request)))
 
         if json_mode:
-            request["system"] = "\n\n".join(p for p in (system, _JSON_ONLY) if p)
+            request["system"] = _system_blocks("\n\n".join(p for p in (system, _JSON_ONLY) if p))
             return extract_json_text(self._text(self._client.messages.create(**request)))
 
+        if system:
+            request["system"] = _system_blocks(system)
         return self._text(self._client.messages.create(**request))
 
     @staticmethod
@@ -195,6 +220,7 @@ class ClaudeCompatClient:
         response_format: Optional[Dict[str, Any]] = None,
         tools: Any = None,
         tool_choice: Any = None,
+        reasoning_effort: Optional[str] = None,
         **_ignored: Any,  # temperature, parallel_tool_calls, ...
     ) -> Any:
         system, turns = _split_messages(messages)
@@ -211,6 +237,7 @@ class ClaudeCompatClient:
                 max_tokens=limit,
                 schema=forced.get("parameters") or {"type": "object"},
                 json_mode=True,
+                reasoning_effort=reasoning_effort,
             )
             tool_call = SimpleNamespace(
                 id="call_claude",
@@ -228,7 +255,8 @@ class ClaudeCompatClient:
             json_mode = response_format.get("type") in ("json_object", "json_schema")
 
         content = self._generate(
-            system=system, turns=turns, max_tokens=limit, schema=schema, json_mode=json_mode
+            system=system, turns=turns, max_tokens=limit, schema=schema,
+            json_mode=json_mode, reasoning_effort=reasoning_effort,
         )
         message = SimpleNamespace(role="assistant", content=content, tool_calls=None)
         return SimpleNamespace(choices=[SimpleNamespace(message=message, finish_reason="stop")])
@@ -241,6 +269,7 @@ class ClaudeCompatClient:
         instructions: Optional[str] = None,
         text: Optional[Dict[str, Any]] = None,
         max_output_tokens: Optional[int] = None,
+        reasoning: Optional[Dict[str, Any]] = None,
         **_ignored: Any,
     ) -> Any:
         if isinstance(input, str):
@@ -255,5 +284,6 @@ class ClaudeCompatClient:
             max_tokens=max_output_tokens,
             schema=schema,
             json_mode=fmt.get("type") in ("json_schema", "json_object"),
+            reasoning_effort=(reasoning or {}).get("effort"),
         )
         return SimpleNamespace(output_text=output)

@@ -35,6 +35,7 @@ from caseprep.services.rag_retrieval import retrieve_case_qas
 # header and pimp questions still stream at ~3s, so the extra budget only
 # delays below-the-fold content. Both values are overridable.
 ENRICHMENT_TIMEOUT_SECONDS = float(os.getenv("CASEPREP_V1_1_ENRICHMENT_TIMEOUT", "8"))
+ESSENTIALS_TIMEOUT_SECONDS = float(os.getenv("CASEPREP_ESSENTIALS_TIMEOUT", "12"))
 ENRICHMENT_GAP_FILL_TIMEOUT_SECONDS = float(
     os.getenv("CASEPREP_V1_1_ENRICHMENT_GAP_FILL_TIMEOUT", "30")
 )
@@ -733,7 +734,7 @@ async def stream_caseprep_packet(
     # ── v1.3 focused Essentials synthesis ───────────────────────────────────
     if essentials_task is not None:
         try:
-            essentials = await asyncio.wait_for(essentials_task, timeout=12.0)
+            essentials = await asyncio.wait_for(essentials_task, timeout=ESSENTIALS_TIMEOUT_SECONDS)
         except (asyncio.TimeoutError, Exception):
             essentials = None
         if essentials:

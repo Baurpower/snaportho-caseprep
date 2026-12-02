@@ -3,38 +3,12 @@
 from __future__ import annotations
 
 import json
+import os
 import time
 from typing import Any, Dict, Iterable, List, Optional, Tuple
 
 from caseprep.pipelines.shared import clean
 
-
-SYSTEM_PROMPT = """\
-You are an orthopaedic attending preparing a trainee for tomorrow's operation.
-Create a concise, procedure-specific Case Essentials brief using ONLY the
-numbered evidence claims supplied by the user. Do not use memory or outside
-medical knowledge.
-
-Cover only the indications, the single most critical operative portion, and
-the expected postoperative protocol.
-
-Hard rules:
-- Write declarative teaching content, never quiz questions or Q/A.
-- Every factual output field must be supported by one or more evidence IDs.
-- Put those IDs in `citations`, keyed by the exact JSON field path. Cite list
-  fields at their list path (for example `critical_portion.execution_points`).
-- Prefer concrete anatomy, reduction, imaging, and construct facts from the
-  selected approach over generic surgical advice.
-- Do not write empty phrases such as "proper technique," "adequate
-  stabilization," "appropriate size," "ensure alignment," or "monitor for
-  complications." State the evidenced action, landmark, check, or failure.
-- When evidence is absent, say that the detail is case-, construct-, or
-  surgeon-specific. Never fill an evidence gap from memory.
-- Never mix antegrade and retrograde entry anatomy.
-- Do not invent implant brands, unsupported measurements, or false precision.
-- Keep the complete brief scannable in about one minute.
-- Return only valid JSON matching the requested schema.
-"""
 
 RESPONSE_SCHEMA = {
     "indications": {"summary": "string", "key_points": ["string"], "case_specific_note": "string or null"},
@@ -74,6 +48,136 @@ GENERIC_ESSENTIALS_PHRASES = (
     "optimal alignment", "monitor for any signs", "appropriate rehabilitation",
     "proper technique",
 )
+
+ESSENTIALS_EFFORT = (os.getenv("CASEPREP_ESSENTIALS_EFFORT") or "low").strip()
+# Seconds generate_essentials may spend before giving up on a repair attempt.
+# Keep below the stream's Essentials wait (CASEPREP_ESSENTIALS_TIMEOUT, 12 s).
+ESSENTIALS_BUDGET_SECONDS = float(os.getenv("CASEPREP_ESSENTIALS_BUDGET_S", "11"))
+ESSENTIALS_REPAIR_ENABLED = (os.getenv("CASEPREP_ESSENTIALS_REPAIR", "true").strip().lower()
+                             not in ("0", "false", "no", "off"))
+
+SYSTEM_PROMPT = f"""\
+You are an orthopaedic attending preparing a resident for tomorrow's operation.
+Write a Case Essentials brief they can read in about one minute, built only
+from the numbered evidence claims in the user message. An automatic checker
+compares the brief against those claims and discards anything it cannot trace
+to a cited claim, so do not add facts from memory, even true ones.
+
+The brief has three parts:
+1. indications: why this operation is done, as the evidence states it. If the
+   evidence contains no indications, say so plainly and use case_specific_note
+   to send the resident to the chart and imaging.
+2. critical_portion: the single step where an error does the most harm in this
+   procedure, usually the structure at risk during exposure, the reduction, or
+   the implant entry point. Name it, describe how it is done with concrete
+   landmarks, explain why it matters, and state how it goes wrong.
+3. postop_protocol: immediate priorities and red flags, plus immobilization,
+   weight bearing, motion, and follow-up when the evidence states them. When
+   the evidence does not state one of those four, set it to null rather than
+   writing a generic plan. variability_note says what the operating surgeon
+   must confirm.
+
+Citations: for every field path in the `citations` object, list the evidence
+IDs whose text supports that field. Cite a list field once, at its list path
+(for example `critical_portion.execution_points`). If you fill
+immobilization, weight_bearing, motion, or follow_up, cite it; if the claims
+only imply it, phrase it as case-, construct-, or surgeon-specific instead.
+
+Writing rules:
+- Declarative teaching statements, never quiz questions or Q/A.
+- Prefer the concrete anatomy, landmarks, imaging checks, and construct facts
+  of the selected approach. Filler is rejected; never use these phrases:
+  {", ".join(repr(p) for p in GENERIC_ESSENTIALS_PHRASES)}.
+- Stay in the case's corridor: never mix antegrade and retrograde entry
+  anatomy, and never describe a different approach than the case identity.
+- No implant brands and no measurements or numbers that are not in a claim.
+- At most four items in any list.
+"""
+
+
+GRAPH_SECTION_TOPICS = {
+    "indications": {"surgical_indication"},
+    "critical_portion": {"exposure", "hazards", "checks", "construct"},
+    "postop_protocol": {"postoperative"},
+}
+
+GRAPH_MODE_PROMPT = """
+This case uses approved approach-library evidence, which is checked more
+strictly: every non-empty field value must be copied word for word from one
+claim you cite for that field, and the cited claim's topic must fit the
+section (indications: surgical_indication; critical_portion: exposure,
+hazards, checks, construct; postop_protocol: postoperative). Pick the best
+claims and copy them exactly; do not paraphrase, merge, or shorten them. Use
+null or an empty list for any field no claim of the right topic covers.
+"""
+
+
+def is_graph_evidence(evidence: List[Dict[str, Any]]) -> bool:
+    return any(row.get("packet_hash") for row in evidence)
+
+
+def format_evidence(evidence: List[Dict[str, Any]]) -> str:
+    """One compact line per claim; the model never needs source ids."""
+    return "\n".join(
+        f"[{row['evidence_id']}] ({row.get('semantic_topic') or row.get('kind') or 'evidence'}) {row['text']}"
+        for row in evidence)
+
+
+OPTIONAL_CITATION_PATHS = (
+    "indications.case_specific_note", "postop_protocol.immobilization",
+    "postop_protocol.weight_bearing", "postop_protocol.motion", "postop_protocol.follow_up",
+    "postop_protocol.variability_note",
+)
+
+
+def essentials_json_schema(evidence: List[Dict[str, Any]]) -> Dict[str, Any]:
+    """Strict output schema built per request: every core field must carry at
+    least one citation, and citations can only name evidence IDs that exist.
+    For approach-library (graph) evidence, each section may only cite claims
+    whose topic the verifier accepts for that section."""
+    text = {"type": "string"}
+    nullable = {"anyOf": [{"type": "string"}, {"type": "null"}]}
+    texts = {"type": "array", "items": text}
+    all_ids = [row["evidence_id"] for row in evidence]
+    graph = is_graph_evidence(evidence)
+
+    def ids_for(path: str) -> List[str]:
+        if not graph:
+            return all_ids
+        topics = GRAPH_SECTION_TOPICS.get(path.split(".", 1)[0], set())
+        scoped = [row["evidence_id"] for row in evidence if row.get("semantic_topic") in topics]
+        return scoped or all_ids
+
+    def cite(path: str, required: bool) -> Dict[str, Any]:
+        schema = {"type": "array", "items": {"type": "string", "enum": ids_for(path)}}
+        return dict(schema, minItems=1) if required else schema
+
+    def obj(props: Dict[str, Any], required: Optional[List[str]] = None) -> Dict[str, Any]:
+        return {"type": "object", "properties": props,
+                "required": list(props) if required is None else required,
+                "additionalProperties": False}
+
+    citation_props = {path: cite(path, True) for path in CORE_CITATION_PATHS}
+    citation_props.update({path: cite(path, False) for path in OPTIONAL_CITATION_PATHS})
+    return obj({
+        "indications": obj({"summary": text, "key_points": texts, "case_specific_note": nullable}),
+        "critical_portion": obj({"name": text, "summary": text, "why_it_matters": text,
+                                 "execution_points": texts, "failure_mode": text}),
+        "postop_protocol": obj({"summary": text, "immediate_priorities": texts,
+                                "immobilization": nullable, "weight_bearing": nullable,
+                                "motion": nullable, "follow_up": nullable,
+                                "red_flags": texts, "variability_note": text}),
+        "citations": obj(citation_props, required=list(CORE_CITATION_PATHS)),
+    })
+
+
+def repair_instructions(errors: List[str]) -> str:
+    listed = "\n".join(f"- {error}" for error in errors[:12])
+    return ("The automatic checker rejected that brief:\n"
+            f"{listed}\n\n"
+            "Return the complete corrected brief. Fix each problem by citing the evidence ID "
+            "that supports the field, rewording to the specific evidenced fact, or setting an "
+            "unsupported optional postop field to null. Keep everything that was already correct.")
 
 
 def _texts(value: Any, limit: int) -> List[str]:
@@ -336,7 +440,8 @@ def grounded_essentials_fallback(
 
 
 def generate_essentials(*, identity: Dict[str, Any], payload: Optional[Dict[str, Any]],
-                        approach_prep: Dict[str, Any], openai_client: Any, model: str) -> Optional[Dict[str, Any]]:
+                        approach_prep: Dict[str, Any], openai_client: Any, model: str,
+                        budget_seconds: Optional[float] = None) -> Optional[Dict[str, Any]]:
     started = time.monotonic()
     evidence = build_evidence(payload, approach_prep)
     if approach_prep.get("graph_mode"):
@@ -363,14 +468,29 @@ def generate_essentials(*, identity: Dict[str, Any], payload: Optional[Dict[str,
              "patient_age", "specialty", "region", "modifiers")
             if identity.get(key) not in (None, "", [])}
     prompt = (f"Case identity:\n{json.dumps(case, ensure_ascii=False)}\n\n"
-              f"Numbered evidence claims:\n{json.dumps(evidence, ensure_ascii=False)}\n\n"
-              f"Return JSON with this schema:\n{json.dumps(RESPONSE_SCHEMA)}")
-    try:
+              f"Numbered evidence claims (cite by ID):\n{format_evidence(evidence)}\n\n"
+              f"Write the Case Essentials brief as JSON.")
+    system_prompt = SYSTEM_PROMPT + (GRAPH_MODE_PROMPT if is_graph_evidence(evidence) else "")
+    messages = [{"role": "system", "content": system_prompt}, {"role": "user", "content": prompt}]
+    response_format = {"type": "json_schema",
+                       "json_schema": {"name": "case_essentials", "strict": True,
+                                       "schema": essentials_json_schema(evidence)}}
+    budget = budget_seconds if budget_seconds is not None else ESSENTIALS_BUDGET_SECONDS
+
+    def call(turns: List[Dict[str, Any]]) -> Tuple[Optional[Dict[str, Any]], str]:
         response = openai_client.chat.completions.create(
-            model=model, temperature=0.1, response_format={"type": "json_object"},
-            messages=[{"role": "system", "content": SYSTEM_PROMPT}, {"role": "user", "content": prompt}],
+            model=model, temperature=0.1, response_format=response_format,
+            reasoning_effort=ESSENTIALS_EFFORT, messages=turns,
         )
-        result = _sanitize(json.loads(response.choices[0].message.content or "{}"))
+        content = response.choices[0].message.content or "{}"
+        return _sanitize(json.loads(content)), content
+
+    attempts = 0
+    try:
+        call_started = time.monotonic()
+        result, raw_content = call(messages)
+        last_call_s = time.monotonic() - call_started
+        attempts = 1
     except Exception:
         return grounded_essentials_fallback(
             evidence, identity, duration_ms=int((time.monotonic() - started) * 1000), reason="model_or_json_error"
@@ -380,11 +500,37 @@ def generate_essentials(*, identity: Dict[str, Any], payload: Optional[Dict[str,
             evidence, identity, duration_ms=int((time.monotonic() - started) * 1000), reason="invalid_response"
         )
     verification = verify_essentials(result, evidence, identity)
+
+    # One targeted repair: show the model the verifier's exact errors and ask
+    # for a corrected brief, but only when it can still finish inside the
+    # stream's wait budget (a repair is about as slow as the first call).
+    elapsed = time.monotonic() - started
+    if (not verification["passed"] and ESSENTIALS_REPAIR_ENABLED
+            and elapsed + last_call_s * 1.15 < budget):
+        repair_turns = messages + [
+            {"role": "assistant", "content": raw_content},
+            {"role": "user", "content": repair_instructions(verification["errors"])},
+        ]
+        try:
+            repaired, _ = call(repair_turns)
+            attempts = 2
+        except Exception:
+            repaired = None
+        if repaired is not None:
+            repaired_verification = verify_essentials(repaired, evidence, identity)
+            if repaired_verification["passed"] or (
+                len(repaired_verification["errors"]) < len(verification["errors"])
+            ):
+                result, verification = repaired, repaired_verification
     if not verification["passed"]:
-        return grounded_essentials_fallback(
+        fallback = grounded_essentials_fallback(
             evidence, identity, duration_ms=int((time.monotonic() - started) * 1000), reason="verification_failed"
         )
+        if fallback is not None:
+            fallback["attempts"] = attempts
+            fallback["verification_errors"] = verification["errors"][:8]
+        return fallback
     result["verification"] = verification
     return {"payload": result, "confidence": verification["confidence"],
-            "source_ids": verification["source_ids"],
+            "source_ids": verification["source_ids"], "attempts": attempts,
             "duration_ms": int((time.monotonic() - started) * 1000)}

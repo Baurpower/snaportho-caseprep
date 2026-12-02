@@ -637,7 +637,22 @@ def resolve_procedure(prompt: str, openai_client: Optional[Any] = None) -> Dict[
                     {"role": "system", "content": sys_prompt},
                     {"role": "user", "content": user_msg},
                 ],
-                response_format={"type": "json_object"},
+                # The schema limits the answer to a registry slug or "none", so a
+                # malformed or invented slug can no longer reach the packet.
+                response_format={"type": "json_schema", "json_schema": {
+                    "name": "procedure_classification", "strict": True,
+                    "schema": {
+                        "type": "object",
+                        "properties": {
+                            "procedure_slug": {"type": "string",
+                                               "enum": [p.slug for p in REGISTRY] + ["none"]},
+                            "confidence": {"type": "number"},
+                        },
+                        "required": ["procedure_slug", "confidence"],
+                        "additionalProperties": False,
+                    },
+                }},
+                reasoning_effort="low",
                 max_tokens=80,
                 temperature=0.0,
             )
