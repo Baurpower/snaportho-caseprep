@@ -18,22 +18,9 @@ permissions:
 
 jobs:
   smoke:
-    # The full unittest suite has been red on main (pre-existing failures), so it
-    # can't gate deploys yet. This catches syntax/import breakage; the server's
-    # /health check + automatic rollback is the real safety net.
-    # Once caseprep-checks.yml is green, swap this job for:
-    #   uses: ./.github/workflows/caseprep-checks.yml
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-          cache: pip
-      - run: pip install -r requirements.txt
-      - run: python -m compileall -q main.py llm_client.py procedure_registry.py query_refiner.py vector_search.py caseprep
-      - run: python scripts/caseprep/validate_registry.py
-      - run: bash -n deploy/remote-deploy.sh && bash -n deploy/ssh-entrypoint.sh
+    # Full test suite + registry checks; deploy only runs if they pass. The
+    # server's /health check + automatic rollback is the second safety net.
+    uses: ./.github/workflows/caseprep-checks.yml
 
   deploy:
     needs: smoke

@@ -3,14 +3,19 @@ import hashlib
 import json
 from copy import deepcopy
 
+import unittest
+
 import httpx
-import pytest
 
 from caseprep.services.approach_graph_provider import ApproachGraphProvider, GraphResponse
 from caseprep.services.approach_graph_selection import select_graph_approach
 from caseprep.services.approach_graph_evidence import packet_evidence, support_errors
 from caseprep.pipelines.approach_prep import build_approach_prep
 from caseprep.services.essentials_v1_3 import generate_essentials
+
+
+# Plain asserts kept as written; assertRaises borrowed from a bare TestCase.
+_CASE = unittest.TestCase()
 
 
 def fixture():
@@ -33,7 +38,7 @@ def test_contract_hash_and_approval():
                    lambda r:r['candidates'][0]['approval'].update(revoked=True),
                    lambda r:r.update(status='no_mapping')):
         r=fixture(); mutate(r)
-        with pytest.raises(ValueError): GraphResponse.model_validate(r)
+        with _CASE.assertRaises(ValueError): GraphResponse.model_validate(r)
 
 
 def test_explicit_selection_pins_evidence():
@@ -73,8 +78,7 @@ def test_no_unrelated_numbers_contradictions_or_partial_lists():
     assert support_errors({'indications':{'summary':'Protect the nerve.'},'citations':{'indications.summary':['E1']}},evidence)
 
 
-@pytest.mark.parametrize('kind', ['ok','scope','auth','timeout','malformed','cancel'])
-def test_provider(kind):
+def _check_provider(kind):
     async def run():
         calls=[]
         async def handler(request):
@@ -88,10 +92,36 @@ def test_provider(kind):
         async with httpx.AsyncClient(transport=httpx.MockTransport(handler)) as client:
             p=ApproachGraphProvider('https://example.org','secret',client=client)
             if kind=='cancel':
-                with pytest.raises(asyncio.CancelledError): await p.fetch('distal_radius')
+                with _CASE.assertRaises(asyncio.CancelledError): await p.fetch('distal_radius')
                 return
             result=await p.fetch('distal_radius')
             assert len(calls)==1
             assert result['status']==('available' if kind=='ok' else 'unavailable')
             assert 'secret' not in json.dumps(result)
     asyncio.run(run())
+
+
+class ApproachGraphTests(unittest.TestCase):
+    def test_contract_hash_and_approval(self):
+        test_contract_hash_and_approval()
+
+    def test_explicit_selection_pins_evidence(self):
+        test_explicit_selection_pins_evidence()
+
+    def test_no_arbitrary_selection_or_local_fallback(self):
+        test_no_arbitrary_selection_or_local_fallback()
+
+    def test_ambiguous_explicit_choices(self):
+        test_ambiguous_explicit_choices()
+
+    def test_no_unrelated_numbers_contradictions_or_partial_lists(self):
+        test_no_unrelated_numbers_contradictions_or_partial_lists()
+
+    def test_provider(self):
+        for kind in ('ok', 'scope', 'auth', 'timeout', 'malformed', 'cancel'):
+            with self.subTest(kind=kind):
+                _check_provider(kind)
+
+
+if __name__ == "__main__":
+    unittest.main()

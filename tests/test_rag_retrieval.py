@@ -100,9 +100,10 @@ class RagRetrievalTests(unittest.TestCase):
         self.assertEqual(diagnostics["failed_branches"], ["vector_setup"])
         self.assertEqual(diagnostics["bundled_fallback_count"], len(results))
 
-    def test_pocket_pimped_branch_is_source_filtered(self):
-        branches = build_query_branches(normalize_query(self.refined))
-        pocket_filter = dict(branches)["pocket_pimped"]
+    def test_strict_exact_scope_branch_is_source_filtered(self):
+        with patch.dict("os.environ", {"CASEPREP_POCKET_PIMP_METADATA_READY": "true"}):
+            branches = build_query_branches(normalize_query(self.refined))
+        pocket_filter = dict(branches)["exact_scope"]
         self.assertIn("source_collection", repr(pocket_filter))
         self.assertIn("content_type", repr(pocket_filter))
 

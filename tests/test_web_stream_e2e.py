@@ -37,6 +37,10 @@ PAYLOAD = {
     "night_before_review_checklist": ["Trace the median nerve course."],
 }
 ROOT = Path(__file__).resolve().parents[1]
+# The web routes sit behind require_internal_api_key, which fails closed (503)
+# when no key is configured outside local/dev/test. Run as the test env so the
+# route logic, not the auth guard, is what these tests exercise.
+TEST_AUTH_ENV = {"CASEPREP_ENV": "test", "CASEPREP_INTERNAL_API_KEY": ""}
 
 
 def parse_sse(raw: bytes) -> List[Tuple[str, Dict]]:
@@ -58,7 +62,8 @@ class WebStreamE2ETests(unittest.TestCase):
     def setUp(self) -> None:
         invalidate_resolution_caches()
         self._env = mock.patch.dict(
-            os.environ, {"ENABLE_CASEPREP_WEB_V1_1_STREAM": "true"}
+            os.environ,
+            {"ENABLE_CASEPREP_WEB_V1_1_STREAM": "true", **TEST_AUTH_ENV},
         )
         self._env.start()
         import main
@@ -380,6 +385,11 @@ class WebStreamE2ETests(unittest.TestCase):
 
 class NonStreamRegressionTests(unittest.TestCase):
     """Regression lock for the existing non-stream preview consumed by the web."""
+
+    def setUp(self) -> None:
+        self._env = mock.patch.dict(os.environ, TEST_AUTH_ENV)
+        self._env.start()
+        self.addCleanup(self._env.stop)
 
     def test_non_stream_route_flag_off_404(self) -> None:
         import main
