@@ -75,3 +75,21 @@ Use `--check` to enforce the default release gates (90% required-term recall,
 The gold set lives at
 `data/caseprep/evaluation/pocket_pimp_retrieval_gold_v1.jsonl` and should be
 expanded through clinical review before rollout decisions are made.
+
+## Deploying (EC2)
+
+Pushes to `main` deploy automatically via `.github/workflows/deploy-ec2.yml`:
+SSH (dedicated, forced-command key) → `deploy/remote-deploy.sh` checks out the
+commit, merges any API keys set as `production` environment secrets into the
+server `.env`, restarts `caseprep.service`, waits for `/health` `ready: true`,
+and rolls code + `.env` back automatically if it doesn't come up.
+
+- **Rotate a key:** update the secret in GitHub → Settings → Environments →
+  `production`, then Actions → "Deploy to EC2" → Run workflow (on `main`).
+  Unset secrets leave the server value untouched. `CASEPREP_INTERNAL_API_KEY`
+  must match snaportho-web's value — rotate both together.
+- **Status:** `ssh -i <deploy key> ubuntu@<host> status`.
+- **One-time server setup:** install `deploy/ssh-entrypoint.sh` as
+  `/home/ubuntu/bin/caseprep-deploy` and add the deploy public key to
+  `~/.ssh/authorized_keys` as
+  `command="/home/ubuntu/bin/caseprep-deploy",restrict ssh-ed25519 AAAA… caseprep-gha-deploy`.
