@@ -1,0 +1,66 @@
+name: Deploy to EC2
+
+# Every push to main deploys that commit to the CasePrep EC2 box.
+# Run it by hand ("Run workflow") to push rotated API keys without a code change:
+# update the secret in the `production` environment, then run this on main.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: caseprep-production-deploy
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  smoke:
+    # Full test suite + registry checks; deploy only runs if they pass. The
+    # server's /health check + automatic rollback is the second safety net.
+    uses: ./.github/workflows/caseprep-checks.yml
+
+  deploy:
+    needs: smoke
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment: production
+    timeout-minutes: 15
+    steps:
+      - name: Configure SSH
+        env:
+          EC2_SSH_KEY: ${{ secrets.EC2_SSH_KEY }}
+          EC2_HOST_KEY: ${{ vars.EC2_HOST_KEY }}
+        run: |
+          test -n "$EC2_SSH_KEY" || { echo "::error::secret EC2_SSH_KEY is not set in the production environment"; exit 1; }
+          test -n "$EC2_HOST_KEY" || { echo "::error::variable EC2_HOST_KEY is not set in the production environment"; exit 1; }
+          mkdir -p ~/.ssh && chmod 700 ~/.ssh
+          printf '%s\n' "$EC2_SSH_KEY" > ~/.ssh/deploy_key
+          chmod 600 ~/.ssh/deploy_key
+          printf '%s\n' "$EC2_HOST_KEY" > ~/.ssh/known_hosts
+
+      - name: Deploy ${{ github.sha }}
+        env:
+          EC2_HOST: ${{ vars.EC2_HOST }}
+          EC2_USER: ${{ vars.EC2_USER || 'ubuntu' }}
+          # Optional: only the keys set as secrets in the `production`
+          # environment are pushed; anything unset stays as-is in the server .env.
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_PROJECT_ID: ${{ secrets.OPENAI_PROJECT_ID }}
+          PINECONE_API_KEY: ${{ secrets.PINECONE_API_KEY }}
+          CASEPREP_GRAPH_SERVICE_KEY: ${{ secrets.CASEPREP_GRAPH_SERVICE_KEY }}
+          # Must match the value snaportho-web sends; rotate both together.
+          CASEPREP_INTERNAL_API_KEY: ${{ secrets.CASEPREP_INTERNAL_API_KEY }}
+        run: |
+          for name in ANTHROPIC_API_KEY OPENAI_API_KEY OPENAI_PROJECT_ID PINECONE_API_KEY CASEPREP_GRAPH_SERVICE_KEY CASEPREP_INTERNAL_API_KEY; do
+            if [ -n "${!name}" ]; then printf '%s=%s\n' "$name" "${!name}"; fi
+          done | ssh -i ~/.ssh/deploy_key \
+              -o StrictHostKeyChecking=yes -o BatchMode=yes -o ConnectTimeout=20 \
+              "$EC2_USER@$EC2_HOST" "deploy $GITHUB_SHA"
+
+      - name: Clean up key
+        if: always()
+        run: rm -f ~/.ssh/deploy_key
