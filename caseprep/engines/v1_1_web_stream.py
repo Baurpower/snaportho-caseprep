@@ -296,6 +296,11 @@ async def stream_caseprep_packet(
         yield protocol.done_event(pipeline_status,
             {"preflight_ms": preflight_ms, "total_ms": int((time.monotonic()-started)*1000)}, warnings)
         return
+    # A certified payload written for one corridor must not ride along with another.
+    from caseprep.services.approach_payload_gate import gate_payload_to_approach
+    payload = gate_payload_to_approach(payload, approach_prep)
+    if (payload or {}).get("approach_gate"):
+        warnings.append("certified_payload_withheld_for_other_approach")
     payload = packet_sections.payload_from_approach_prep(payload, approach_prep) or payload
     approach_decision = approach_prep["decision"]
     if identity["canonical_slug"] == "tha_posterior" and not approach_decision.get("selected_approach_id"):

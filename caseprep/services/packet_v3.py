@@ -460,6 +460,11 @@ def detect_requested_approach(prompt: str, packet: Optional[Dict[str, Any]]) -> 
         "shaft", "fracture", "orif", "nailing", "nail", "entry",
         "arthroplasty", "replacement", "reconstruction", "repair",
         "release", "fusion", "carpal", "tunnel", "total", "midline",
+        # Implant and fixation words describe what goes in, not the corridor:
+        # "volar plate" must not pick the dorsal bridge *plate* approach.
+        "plate", "plates", "plating", "screw", "screws", "pin", "pins",
+        "pinning", "wire", "wires", "fixation", "fixator", "internal",
+        "external", "open", "reduction", "locking",
     }
     option_words: Dict[str, List[str]] = {}
     word_owners: Dict[str, set[str]] = {}

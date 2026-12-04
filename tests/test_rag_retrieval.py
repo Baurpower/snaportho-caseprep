@@ -100,6 +100,29 @@ class RagRetrievalTests(unittest.TestCase):
         self.assertEqual(diagnostics["failed_branches"], ["vector_setup"])
         self.assertEqual(diagnostics["bundled_fallback_count"], len(results))
 
+    def test_cmc_packet_rejects_unrelated_scaphoid_and_finger_questions(self):
+        query = normalize_query({"search_text": "Thumb CMC arthroplasty", "procedures": ["cmc_arthroplasty"], "region": "hand"})
+        candidates = []
+        for record_id, question, procedure in [
+            ("scaphoid", "What approach is used for proximal pole scaphoid fractures?", None),
+            ("pulley", "Which pulleys are located over the finger joints?", None),
+            ("cmc", "What is removed during thumb CMC arthroplasty?", "cmc_arthroplasty"),
+        ]:
+            item = normalize_match(match(record_id, 0.9, question, "Synthetic answer", procedure=procedure), "semantic_fallback")
+            item["retrieval_score"] = 0.9
+            candidates.append(item)
+        accepted, rejected = apply_v1_2_relevance_gate(candidates, query, max_regional=2)
+        self.assertEqual([item["record_id"] for item in accepted], ["cmc"])
+        self.assertEqual(rejected["unrelated"], 2)
+        self.assertEqual(accepted[0]["procedure_relevance"], "direct")
+
+    def test_v13_runs_relevance_gate_with_regional_cap(self):
+        with patch("caseprep.services.rag_retrieval.apply_v1_2_relevance_gate", return_value=([], {})) as gate:
+            retrieve_case_qas(self.refined, embed_fn=lambda _: [0.1],
+                index_obj=FakeIndex([[]] * 20), policy_version="v1.3", use_cache=False)
+        self.assertTrue(gate.called)
+        self.assertEqual(gate.call_args.kwargs.get("max_regional"), 2)
+
     def test_strict_exact_scope_branch_is_source_filtered(self):
         with patch.dict("os.environ", {"CASEPREP_POCKET_PIMP_METADATA_READY": "true"}):
             branches = build_query_branches(normalize_query(self.refined))

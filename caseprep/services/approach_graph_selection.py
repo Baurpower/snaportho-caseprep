@@ -1,4 +1,17 @@
-"""Conservative choice construction using only this request's approved candidates."""
+"""Conservative choice construction using only this request's approved candidates.
+
+Selection rules, in order:
+
+1. Eligibility: only serving mappings, and never an option that contradicts the
+   request (pediatric vs adult, open vs closed/percutaneous, periprosthetic,
+   external-fixator pin zones nobody asked for, a bone/site the case does not
+   involve, or an opposite side such as dorsal when the user said volar).
+2. Named approach: when the prompt names approach terms (volar, Kocher-
+   Langenbeck, direct anterior, cephalomedullary nail, ...), the options that
+   match the most terms win; the mapping's applicability condition breaks ties.
+   A unique winner is selected; a tie narrows the choice list to the tied rows.
+3. Otherwise no implicit default: the user chooses, even with one option.
+"""
 from copy import deepcopy
 import re
 
@@ -7,58 +20,230 @@ def normalized(value):
     return ' '.join(re.findall(r'[a-z0-9]+', str(value).lower()))
 
 
+# Multi-word phrases first: they rewrite to canonical tokens before splitting.
+_PHRASES = (
+    (r'\bcrpp\b', 'closed percutaneous pinning'),
+    (r'\bperc\b', 'percutaneous'),
+    (r'\b(?:peds|paeds|paediatric|pediatrics|child|children|kid|kids|infant|toddler)\b', 'pediatric'),
+    (r'\b(?:ex fix|exfix|external fixation|external fixator)\b', 'exfix'),
+    (r'\b(?:cmn|phn|pfn|pfna|gamma nail|tfn)\b', 'cephalomedullary nail'),
+    (r'\b(?:im nail|imn|intramedullary nail|intramedullary nailing|im nailing)\b', 'nail'),
+    (r'\bdirect anterior\b', 'anterior'),
+    (r'\bdaa\b', 'anterior'),
+    (r'\bsmith petersen\b', 'smithpetersen anterior'),
+    (r'\bwatson jones\b', 'watsonjones anterolateral'),
+    (r'\bkocher langenbeck\b', 'kocherlangenbeck posterior'),
+    (r'\bmoore southern\b|\bsouthern moore\b', 'moore posterior'),
+    (r'\bsafe zones?\b', 'safezone'),
+    (r'\bpin (?:locations?|sites?)\b', 'safezone'),
+)
+
+_STEMS = {
+    'palmar': 'volar', 'nailing': 'nail', 'approaches': 'approach', 'femoral': 'femur',
+    'humeral': 'humerus', 'tibial': 'tibia', 'fibular': 'fibula', 'ulnar': 'ulna',
+    'acetabular': 'acetabulum', 'pelvic': 'pelvis', 'calcaneal': 'calcaneus',
+    'metacarpals': 'metacarpal', 'metatarsals': 'metatarsal', 'phalanges': 'phalanx',
+    'cuneiforms': 'cuneiform', 'paediatric': 'pediatric', 'southern': 'moore',
+}
+
+# Terms that name a corridor or technique (not a site and not a diagnosis).
+APPROACH_TERMS = {
+    'volar', 'dorsal', 'anterior', 'posterior', 'lateral', 'medial', 'anterolateral',
+    'posterolateral', 'anteromedial', 'posteromedial', 'dorsoradial', 'dorsoulnar',
+    'deltopectoral', 'henry', 'fcr', 'thompson', 'kaplan', 'boyd', 'hardinge', 'transgluteal',
+    'smithpetersen', 'hueter', 'watsonjones', 'moore', 'gibson', 'kocherlangenbeck', 'stoppa',
+    'ilioinguinal', 'iliofemoral', 'piriformis', 'trochanteric', 'cephalomedullary', 'nail',
+    'antegrade', 'retrograde', 'mipo', 'submuscular', 'arthroscopic', 'parapatellar',
+    'subvastus', 'midvastus', 'spanning', 'bridge', 'percutaneous', 'flip', 'triceps',
+}
+_DIRECTIONS = {
+    'volar': {'volar'}, 'dorsal': {'dorsal'}, 'anterior': {'anterior'}, 'posterior': {'posterior'},
+    'lateral': {'lateral'}, 'medial': {'medial'},
+    'anterolateral': {'anterior', 'lateral'}, 'posterolateral': {'posterior', 'lateral'},
+    'anteromedial': {'anterior', 'medial'}, 'posteromedial': {'posterior', 'medial'},
+    'dorsoradial': {'dorsal'}, 'dorsoulnar': {'dorsal'},
+}
+_OPPOSITE = {'volar': 'dorsal', 'dorsal': 'volar', 'anterior': 'posterior', 'posterior': 'anterior',
+             'medial': 'lateral', 'lateral': 'medial'}
+
+SITES = {
+    'fibula', 'ulna', 'radius', 'humerus', 'femur', 'tibia', 'patella', 'scaphoid', 'cuboid',
+    'navicular', 'cuneiform', 'calcaneus', 'talus', 'metacarpal', 'metatarsal', 'olecranon',
+    'coronoid', 'clavicle', 'scapula', 'glenoid', 'acetabulum', 'pelvis', 'sacrum', 'phalanx',
+}
+# Case words -> the bones/sites that case legitimately involves.
+_SITE_CONTEXT = {
+    'hip': {'femur', 'acetabulum', 'pelvis'}, 'intertrochanteric': {'femur'},
+    'subtrochanteric': {'femur'}, 'thigh': {'femur'}, 'knee': {'femur', 'tibia', 'patella'},
+    'plateau': {'tibia'}, 'pilon': {'tibia', 'fibula'}, 'plafond': {'tibia'},
+    'ankle': {'tibia', 'fibula', 'talus'}, 'malleolar': {'tibia', 'fibula'},
+    'bimalleolar': {'tibia', 'fibula'}, 'trimalleolar': {'tibia', 'fibula'},
+    'leg': {'tibia', 'fibula'}, 'elbow': {'humerus', 'ulna', 'radius', 'olecranon', 'coronoid'},
+    'supracondylar': {'humerus'}, 'condyle': {'humerus'}, 'capitellum': {'humerus'},
+    'forearm': {'radius', 'ulna'}, 'galeazzi': {'radius', 'ulna'}, 'monteggia': {'radius', 'ulna'},
+    'wrist': {'radius', 'ulna', 'scaphoid'}, 'druj': {'radius', 'ulna'},
+    'shoulder': {'humerus', 'glenoid', 'scapula', 'clavicle'}, 'lisfranc': {'metatarsal', 'cuneiform'},
+    'tarsometatarsal': {'metatarsal', 'cuneiform'}, 'midfoot': {'cuneiform', 'navicular', 'cuboid'},
+    'hindfoot': {'calcaneus', 'talus'}, 'hand': {'metacarpal', 'phalanx'},
+    'finger': {'phalanx', 'metacarpal'}, 'thumb': {'metacarpal', 'phalanx'},
+    'boxer': {'metacarpal'}, 'bennett': {'metacarpal'}, 'jones': {'metatarsal'},
+    'acetabulum': {'acetabulum', 'pelvis'}, 'pelvis': {'pelvis', 'acetabulum', 'sacrum'},
+    # Sub-sites belong to their parent bone.
+    'olecranon': {'olecranon', 'ulna'}, 'coronoid': {'coronoid', 'ulna'},
+    'glenoid': {'glenoid', 'scapula'},
+}
+_NEGATIONS = (' without ', ' avoid ', ' not ', ' versus ', ' vs ', ' instead of ', ' rather than ')
+_CONDITION_STOPWORDS = {
+    'the', 'a', 'an', 'and', 'or', 'of', 'for', 'to', 'in', 'with', 'is', 'are', 'when', 'most',
+    'fracture', 'fractures', 'approach', 'using', 'require', 'requires', 'needs', 'indicated',
+}
+
+
+def canonical_tokens(value):
+    text = f' {normalized(value)} '
+    for pattern, replacement in _PHRASES:
+        text = re.sub(pattern, replacement, text)
+    tokens = set()
+    for token in text.split():
+        tokens.add(_STEMS.get(token, token))
+    return tokens
+
+
+def _directions(tokens):
+    out = set()
+    for token in tokens:
+        out |= _DIRECTIONS.get(token, set())
+    return out
+
+
+def _case_sites(query_tokens, procedure_tokens):
+    tokens = query_tokens | procedure_tokens
+    sites = tokens & SITES
+    for token in tokens:
+        sites |= _SITE_CONTEXT.get(token, set())
+    return sites
+
+
+def _exclusion_reason(row, query, query_tokens, procedure_tokens, procedure_slug):
+    packet, mappings = row['packet'], row['mappings']
+    # Old aliases explicitly identified as needing review are not serving permissions.
+    if not mappings or not any(m.get('mapping_status') in {'authored_packet', 'procedure_id_alias', 'authored_v3_agent_review_pending'} for m in mappings):
+        return 'not_serving'
+    raw_label = normalized(' '.join([packet.get('name', ''), row['approach_id']]))
+    label = canonical_tokens(' '.join([packet.get('name', ''), row['approach_id'], *packet.get('aliases', [])]))
+    pediatric_case = 'pediatric' in query_tokens or 'pediatric' in procedure_tokens
+    if 'pediatric' in label and not pediatric_case:
+        return 'pediatric_option_for_adult_case'
+    if 'adult' in query_tokens and 'pediatric' in label:
+        return 'pediatric_option_for_adult_case'
+    if 'antegrade' in query_tokens and 'retrograde' in label and 'antegrade' not in label:
+        return 'opposite_nail_direction'
+    if 'retrograde' in query_tokens and 'antegrade' in label and 'retrograde' not in label:
+        return 'opposite_nail_direction'
+    closed_case = bool({'closed', 'percutaneous'} & query_tokens)
+    if closed_case and not ({'percutaneous', 'closed', 'pinning', 'pin', 'nail', 'entry'} & label):
+        return 'open_approach_for_closed_case'
+    if 'open' in query_tokens and 'percutaneous' in label and 'open' not in label:
+        return 'percutaneous_option_for_open_case'
+    if 'periprosthetic' in raw_label and 'periprosthetic' not in query and 'periprosthetic' not in procedure_slug:
+        return 'periprosthetic_mismatch'
+    if ({'exfix', 'safezone'} & label) and not ({'exfix', 'safezone', 'pin', 'pins', 'schanz'} & query_tokens):
+        return 'pin_safe_zone_not_requested'
+    label_sites = label & SITES
+    case_sites = _case_sites(query_tokens, procedure_tokens)
+    if label_sites and case_sites and not (label_sites & case_sites):
+        return 'different_site'
+    # "...proximal fibula" for a tibial plateau: the corridor targets a region of
+    # a bone the case does not involve, even if another site in the label matches.
+    regional = {
+        _STEMS.get(m, m)
+        for m in re.findall(r'\b(?:proximal|distal) ([a-z]+)', ' '.join([raw_label, *map(normalized, packet.get('aliases', []))]))
+    }
+    if case_sites and ((regional & SITES) - case_sites - query_tokens):
+        return 'different_region'
+    query_dirs = _directions(query_tokens & APPROACH_TERMS)
+    label_dirs = _directions(label & APPROACH_TERMS)
+    if query_dirs and label_dirs and not (query_dirs & label_dirs) and any(
+        _OPPOSITE.get(d) in label_dirs for d in query_dirs
+    ):
+        return 'opposite_side'
+    return None
+
+
+def _named_score(row, query_tokens):
+    packet = row['packet']
+    label = canonical_tokens(' '.join([packet.get('name', ''), row['approach_id'], *packet.get('aliases', [])]))
+    primary = len(query_tokens & APPROACH_TERMS & label)
+    condition_tokens = set()
+    for mapping in row['mappings']:
+        condition_tokens |= canonical_tokens(mapping.get('condition') or '')
+    secondary = len((query_tokens - _CONDITION_STOPWORDS) & (condition_tokens - _CONDITION_STOPWORDS))
+    return primary, secondary
+
+
 def select_graph_approach(prompt, response):
     query = f' {normalized(prompt)} '
-    candidates = []
-    excluded = []
+    procedure_slug = response.get('procedure_slug', '') or ''
+    query_tokens = canonical_tokens(prompt)
+    procedure_tokens = canonical_tokens(procedure_slug.replace('_', ' '))
+    candidates, excluded, exclusion_reasons = [], [], {}
     for row in response.get('candidates', []):
-        packet = row['packet']
-        mappings = row['mappings']
-        # Old aliases explicitly identified as needing review are not serving permissions.
-        if not mappings or not any(m.get('mapping_status') in {'authored_packet','procedure_id_alias','authored_v3_agent_review_pending'} for m in mappings):
+        reason = _exclusion_reason(row, query, query_tokens, procedure_tokens, procedure_slug)
+        if reason:
             excluded.append(row['approach_id'])
-            continue
-        label = normalized(' '.join([packet.get('name', ''), row['approach_id']]))
-        incompatible = any(a in query and b in label and a not in label for a,b in (
-            ('retrograde','antegrade'),('antegrade','retrograde'),
-            ('adult','pediatric'),('pediatric','adult'),
-            ('closed','open'),('percutaneous','open'),
-        ))
-        if 'periprosthetic' in label and 'periprosthetic' not in query and 'periprosthetic' not in response.get('procedure_slug', ''):
-            incompatible = True
-        if incompatible:
-            excluded.append(row['approach_id'])
+            exclusion_reasons[row['approach_id']] = reason
             continue
         candidates.append(row)
+
+    # An explicit approach id (the clarification card's "using <id>") wins, unless the
+    # same words also name another option (a shared name/alias is still ambiguous).
+    def _phrase_hits(r):
+        phrases = [r['approach_id'], r['packet'].get('name', ''), *r['packet'].get('aliases', [])]
+        return any(normalized(s) and f' {normalized(s)} ' in query for s in phrases)
+
+    explicit = [r for r in candidates if f' {normalized(r["approach_id"])} ' in query]
+    if len(explicit) == 1 and any(_phrase_hits(r) for r in candidates if r is not explicit[0]):
+        explicit = []
+    negated = any(word in query for word in _NEGATIONS)
+    if negated:
+        matches = []
+    elif len(explicit) == 1:
+        matches = explicit
+    else:
+        scored = [(_named_score(r, query_tokens), r) for r in candidates]
+        best_primary = max((s[0] for s, _ in scored), default=0)
+        matches = []
+        if best_primary > 0:
+            top = [(s, r) for s, r in scored if s[0] == best_primary]
+            best_secondary = max(s[1] for s, _ in top)
+            matches = [r for s, r in top if s[1] == best_secondary]
+    if 1 < len(matches) < len(candidates):
+        candidates = matches  # Narrow the choice to the options the prompt actually named.
+    # No implicit first-row/default selection, even when only one option exists.
+    selected = matches[0] if len(matches) == 1 else None
     options = [{
         'approach_id': r['approach_id'], 'name': r['packet'].get('name', r['approach_id']),
         'aliases': r['packet'].get('aliases', []), 'role': 'applicable',
-        'selection_indications': [m.get('condition','') for m in r['mappings'] if m.get('condition')],
+        'selection_indications': [m.get('condition', '') for m in r['mappings'] if m.get('condition')],
         'selection_limitations': [], 'content_status': r['packet'].get('content_status'),
         'review_status': 'approved', 'content_hash': r['content_hash'],
     } for r in candidates]
-    matches = []
-    for r in candidates:
-        p = r['packet']
-        phrases = [r['approach_id'], p.get('name', ''), *p.get('aliases', [])]
-        if any(normalized(s) and f' {normalized(s)} ' in query for s in phrases):
-            matches.append(r)
-    # A unique approach id must not discard another packet that matches the same named phrase.
-    if any(word in query for word in (" without ", " avoid ", " not ", " versus ", " vs ")):
-        matches = []
-    # No implicit first-row/default selection, even when only one option exists.
-    selected = matches[0] if len(matches) == 1 else None
+    if selected:
+        reason = 'explicit_exact_match' if selected in explicit else 'named_approach_match'
+    else:
+        reason = 'ambiguous_or_unspecified' if options else 'no_eligible_mapping'
     decision = {
         'approaches': options, 'selected_approach_id': selected['approach_id'] if selected else None,
         'selected_approach_ids': [selected['approach_id']] if selected else [],
         'status': 'selected' if selected else ('choice_required' if options else 'unavailable'),
-        'message': 'Confirm the approach and its listed applicability conditions.' if not selected else 'Explicit approach selected.',
-        'selection_reason': 'explicit_exact_match' if selected else ('ambiguous_or_unspecified' if options else 'no_eligible_mapping'),
+        'message': 'Explicit approach selected.' if selected else 'Confirm the approach and its listed applicability conditions.',
+        'selection_reason': reason,
         'excluded_approach_ids': excluded,
+        'exclusion_reasons': exclusion_reasons,
     }
     packets = []
     if selected:
         packet = deepcopy(selected['packet'])
-        packet['_graph'] = {k: deepcopy(v) for k,v in selected.items() if k != 'packet'}
+        packet['_graph'] = {k: deepcopy(v) for k, v in selected.items() if k != 'packet'}
         packets.append(packet)
     return decision, packets

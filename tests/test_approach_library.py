@@ -210,6 +210,16 @@ class ApproachLibraryTests(unittest.TestCase):
             "approach_lower_ext_hip_posterior_moore_southern",
         )
 
+    def test_implant_words_do_not_pick_an_approach(self):
+        payload = self._certified_payload("distal_radius_fracture_orif")
+        for prompt in ("distal radius volar plate", "distal radius ORIF locking plate"):
+            decision = approach_decision_payload(prompt, payload)
+            self.assertNotEqual(
+                decision["selected_approach_id"], "distal_radius_dorsal_spanning_plate", prompt
+            )
+        spanning = approach_decision_payload("dorsal spanning plate distal radius", payload)
+        self.assertEqual(spanning["selected_approach_id"], "distal_radius_dorsal_spanning_plate")
+
     def test_local_curated_definitions_compile_without_api(self):
         paths = sorted(Path(CURATED_DIR).glob("*.json"))
         packets = [compile_definition(row) for row in _definitions(paths)]
