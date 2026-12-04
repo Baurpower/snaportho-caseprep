@@ -593,7 +593,9 @@ def apply_v1_2_relevance_gate(
     if any(candidate.get("retrieval_branch") == "bundled_regional" for candidate in candidates):
         regional_limit = max(regional_limit, V1_2_MIN_QUESTION_TARGET)
     regional_count = 0
-    for candidate in candidates:
+    # Direct procedure matches first, so regional rows can never crowd them out.
+    ordered = sorted(candidates, key=lambda row: _v1_2_relevance(row, query) != "direct")
+    for candidate in ordered:
         relevance = _v1_2_relevance(candidate, query)
         score = float(candidate.get("retrieval_score") or 0)
         threshold = 0.58 if candidate.get("retrieval_branch") == "bundled_regional" else (
@@ -720,26 +722,33 @@ def retrieve_case_qas(
     # v1.2 gates after reranking, so retain a wider candidate pool here. If we
     # truncated first, high-vector regional matches could crowd exact-procedure
     # evidence out before the relevance policy ever saw it.
-    rerank_limit = min(len(raw), max(limit * 3, limit)) if policy_version == "v1.2" else limit
+    gated = policy_version in {"v1.2", "v1.3"}
+    # v1.3 caps regional (non-procedure) rows at 2 so packets stay on-procedure.
+    max_regional = 2 if policy_version == "v1.3" else None
+    rerank_limit = min(len(raw), max(limit * 3, limit)) if gated else limit
     selected = rerank_and_dedupe(raw, query, limit=rerank_limit)
     rejected_reasons: Dict[str, int] = {}
-    if policy_version == "v1.2":
-        selected, rejected_reasons = apply_v1_2_relevance_gate(selected, query, limit=limit)
+    if gated:
+        selected, rejected_reasons = apply_v1_2_relevance_gate(
+            selected, query, limit=limit, max_regional=max_regional
+        )
     bundled_count = 0
     needs_bundled_backfill = (
         (
             bool(query.get("explicit_question"))
             or len(selected) < min(limit, V1_2_MIN_QUESTION_TARGET)
         )
-        if policy_version == "v1.2"
+        if gated
         else not selected
     )
     if needs_bundled_backfill:
         bundled = bundled_semantic_qas(query, limit=limit * 2)
         bundled_count = len(bundled)
         combined = rerank_and_dedupe([*selected, *bundled], query, limit=max(limit * 2, limit))
-        if policy_version == "v1.2":
-            selected, extra_rejected = apply_v1_2_relevance_gate(combined, query, limit=limit)
+        if gated:
+            selected, extra_rejected = apply_v1_2_relevance_gate(
+                combined, query, limit=limit, max_regional=max_regional
+            )
             rejected_reasons.update(extra_rejected)
         else:
             selected = combined[:limit]
