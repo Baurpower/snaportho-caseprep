@@ -1,0 +1,937 @@
+{
+ "format_version": 1,
+ "slug": "pilon_ankle_fracture_orif",
+ "status": "ai_draft",
+ "review_label": "AI draft — not reviewed",
+ "model": "claude-opus-5-5",
+ "generated_batch": "msgbatch_01RxDStG4hwZF6UNib1pjUYr",
+ "exported_at": "2026-12-05T17:11:07Z",
+ "sections": {
+  "indications": [
+   {
+    "text": "Closed treatment of comminuted, impacted pilon fractures is generally not acceptable because of high rates of post-traumatic arthritis and malunion; displaced intra-articular fractures are treated operatively.",
+    "citations": [
+     "O15",
+     "M4"
+    ]
+   },
+   {
+    "text": "Posterior pilon fractures with significant impaction and intra-articular destruction require ORIF to restore articular congruity.",
+    "citations": [
+     "O4"
+    ]
+   },
+   {
+    "text": "Isolated closed pilon regimen: (1) closed reduction and splinting in the trauma bay, (2) ankle-spanning external fixation, (3) CT, (4) delayed ORIF.",
+    "citations": [
+     "O15",
+     "O34"
+    ]
+   },
+   {
+    "text": "For severe pilon fractures with significant swelling, two-stage treatment (acute closed reduction and external fixation, then delayed definitive ORIF) is the current literature-supported strategy.",
+    "citations": [
+     "O14",
+     "O9"
+    ]
+   },
+   {
+    "text": "Definitive ORIF is typically performed about 10-14 days after injury, once soft-tissue swelling has subsided and there is no evidence of infection.",
+    "citations": [
+     "O27"
+    ]
+   },
+   {
+    "text": "Open pilon fractures with significant soft-tissue injury are initially managed with irrigation and debridement plus spanning external fixation rather than immediate ORIF.",
+    "citations": [
+     "O2"
+    ]
+   },
+   {
+    "text": "Definitive ORIF of some high-energy fractures at 1-3 days post-injury has been reported, but only in appropriate patients with an optimal soft-tissue envelope.",
+    "citations": [
+     "R5"
+    ]
+   }
+  ],
+  "setup_positioning": [
+   {
+    "text": "Obtain the planning CT after the spanning fixator restores length. Distraction and indirect reduction improve fragment characterization, and CT may change the operative plan.",
+    "citations": [
+     "O29",
+     "O11",
+     "M1"
+    ]
+   },
+   {
+    "text": "Before incision, map fragments on CT, confirm soft-tissue recovery, coordinate any fibular incision, preserve skin bridges, and plan plate and distractor trajectories.",
+    "citations": [
+     "A2",
+     "A17"
+    ]
+   },
+   {
+    "text": "Position supine on a radiolucent table with a bump as needed and the ankle free. Allow access for AP, lateral, mortise and traction imaging.",
+    "citations": [
+     "A1",
+     "A16"
+    ]
+   },
+   {
+    "text": "Use general anesthesia, with or without a regional block, per surgeon and anesthesia preference. Give preoperative antibiotics.",
+    "citations": [
+     "K"
+    ]
+   },
+   {
+    "text": "Place a thigh tourniquet and use it per surgeon preference.",
+    "citations": [
+     "K"
+    ]
+   },
+   {
+    "text": "Bring the C-arm in from the contralateral side. Elevate the operative leg on a ramp or bolster so a true lateral is obtainable.",
+    "citations": [
+     "K"
+    ]
+   },
+   {
+    "text": "Prep the external fixator into the field or remove it, per surgeon preference. A retained frame or a femoral distractor can provide intraoperative joint distraction.",
+    "citations": [
+     "K"
+    ]
+   }
+  ],
+  "approach": [
+   {
+    "text": "Choose the approach from the CT. Center it over the primary fracture line to give direct access to central impaction, and respect ligament attachments to the fragments.",
+    "citations": [
+     "O16"
+    ]
+   },
+   {
+    "text": "Anterolateral incision: centered on the ankle joint, in line with the 4th metatarsal distally and midway between tibia and fibula proximally. Limit proximal extension because anterior-compartment muscles arise from the fibula.",
+    "citations": [
+     "A4",
+     "A3"
+    ]
+   },
+   {
+    "text": "The anterolateral approach uses the internervous plane between the deep and superficial peroneal nerves.",
+    "citations": [
+     "O10"
+    ]
+   },
+   {
+    "text": "Anterolateral superficial layer: raise full-thickness flaps and open the fascia beneath the mobilized superficial peroneal nerve.",
+    "citations": [
+     "A5"
+    ]
+   },
+   {
+    "text": "Anterolateral deep layer: incise the extensor retinaculum and retract the anterior-compartment tendons, including peroneus tertius, medially as a unit. This exposes the syndesmosis, distal-tibial periosteum and capsule.",
+    "citations": [
+     "A6",
+     "A11"
+    ]
+   },
+   {
+    "text": "The anterolateral approach gives broad anterior and anterolateral plafond exposure, and central dome comminution does not preclude it. Direct medial-joint access is limited.",
+    "citations": [
+     "A12",
+     "O16",
+     "A13"
+    ]
+   },
+   {
+    "text": "Extend the anterolateral approach distally toward the talonavicular joint, or elevate the EDB for talar-neck distractor placement. Avoid unnecessary proximal dissection.",
+    "citations": [
+     "A14"
+    ]
+   },
+   {
+    "text": "Anteromedial approach: start 5-8 cm proximal to the joint just lateral to the tibial crest and run straight toward the navicular base along the medial border of tibialis anterior. Incise periosteum medial to the intact tendon sheath.",
+    "citations": [
+     "A19",
+     "A21"
+    ]
+   },
+   {
+    "text": "Use the anteromedial approach for medial/central plafond injuries, medial malleolar involvement and varus patterns with medial comminution. The far anterolateral Chaput fragment may need a separate small anterolateral window.",
+    "citations": [
+     "A30",
+     "A28"
+    ]
+   },
+   {
+    "text": "The direct anterior approach has no true internervous plane and is therefore less extensile.",
+    "citations": [
+     "O31"
+    ]
+   },
+   {
+    "text": "The posterolateral approach uses the FHL-peroneal interval. It exposes the posterior malleolus, posterior joint, fibula and peroneal tendons, and is a workhorse for posterior malleolus and pilon fractures.",
+    "citations": [
+     "O42",
+     "O45",
+     "O16"
+    ]
+   },
+   {
+    "text": "Posterior pilon is most commonly addressed through a posterolateral approach, with or without a posteromedial approach. Staged posterior ORIF followed by anterior ORIF has been described.",
+    "citations": [
+     "M3",
+     "R3"
+    ]
+   },
+   {
+    "text": "A lateral approach centered over the anterior fibula may allow fixation of some plafond and fibular fractures through one incision.",
+    "citations": [
+     "R3"
+    ]
+   }
+  ],
+  "key_steps": [
+   {
+    "text": "Restore fibular length if a fibular fracture is to be fixed; it is often plated at the first stage alongside the spanning fixator. Fibular length and the lateral column support ankle alignment.",
+    "citations": [
+     "O32",
+     "O7"
+    ]
+   },
+   {
+    "text": "Make a sagittal arthrotomy along the fracture interval. Avoid a broad transverse capsular release or stripping, which devascularize anterior fragments.",
+    "citations": [
+     "A21",
+     "A26"
+    ]
+   },
+   {
+    "text": "Distract the joint with the fixator or a distractor (talar-neck pin via EDB elevation) to see the articular surface.",
+    "citations": [
+     "A14",
+     "A2"
+    ]
+   },
+   {
+    "text": "Hinge the anterior fragments open on their soft-tissue attachments. Disimpact and elevate the central articular segments, using the talar dome as a template.",
+    "citations": [
+     "K"
+    ]
+   },
+   {
+    "text": "Typically build the articular surface from the posterolateral (Volkmann) fragment, which is held by the PITFL. Then reduce the medial and central pieces, and reduce the anterolateral (Chaput) fragment last.",
+    "citations": [
+     "K"
+    ]
+   },
+   {
+    "text": "Hold the articular reduction with pointed reduction clamps, K-wires, lag screws or a combination of these.",
+    "citations": [
+     "O26"
+    ]
+   },
+   {
+    "text": "Reduce and stabilize the articular surface first, before plating the metaphyseal segment.",
+    "citations": [
+     "O32"
+    ]
+   },
+   {
+    "text": "Bone graft any metaphyseal void at this definitive ORIF stage if needed.",
+    "citations": [
+     "O27"
+    ]
+   },
+   {
+    "text": "Plate the articular block to the diaphysis, correcting length, alignment and rotation of the distal tibia while respecting the soft-tissue envelope.",
+    "citations": [
+     "R1"
+    ]
+   },
+   {
+    "text": "Close in layers without tension, repairing the retinaculum where possible. Apply a well-padded splint with the ankle in neutral.",
+    "citations": [
+     "K"
+    ]
+   }
+  ],
+  "structures_at_risk": [
+   {
+    "text": "Superficial peroneal nerve predictably crosses the proximal anterolateral incision. Identify it before opening fascia and protect it through retraction and closure. Neurapraxia causing dorsal foot numbness is the most common neurologic complication.",
+    "citations": [
+     "O5",
+     "A10"
+    ]
+   },
+   {
+    "text": "Deep peroneal nerve and anterior tibial vessels run medial to the anterolateral dissection, coursing from posterior proximally to anterior distally. Avoid excessive retractor pressure on this bundle.",
+    "citations": [
+     "O44",
+     "O5",
+     "A11"
+    ]
+   },
+   {
+    "text": "Anteromedial approach: do not violate the tibialis anterior sheath, and repair any opening immediately. Protect the saphenous nerve and vein medially and the anteromedial skin flap.",
+    "citations": [
+     "A25",
+     "A24"
+    ]
+   },
+   {
+    "text": "Do not undermine flaps or skin bridges; raise full-thickness flaps only.",
+    "citations": [
+     "A20",
+     "A26"
+    ]
+   },
+   {
+    "text": "Posterior tibial tendon can become entrapped in posteromedial fracture lines.",
+    "citations": [
+     "O1"
+    ]
+   },
+   {
+    "text": "Ligament attachments to fragments (AITFL on Chaput, PITFL on Volkmann) usually remain intact. Preserve them because they guide reduction and carry blood supply.",
+    "citations": [
+     "O33",
+     "O16"
+    ]
+   },
+   {
+    "text": "Posterolateral approach: protect the sural nerve and small saphenous vein superficially. The posterior tibial neurovascular bundle lies medial to FHL, so keep FHL as the medial buffer.",
+    "citations": [
+     "K"
+    ]
+   }
+  ],
+  "implants_and_fixation": [
+   {
+    "text": "Spanning external fixation restores length and alignment, disimpacts the articular surface and rests the soft tissues before definitive surgery.",
+    "citations": [
+     "O13"
+    ]
+   },
+   {
+    "text": "A uniplanar fixator is difficult to use for distal tibia fractures with articular extension; circular or multiplanar fixators are alternatives.",
+    "citations": [
+     "O3"
+    ]
+   },
+   {
+    "text": "Fibular fixation is not always necessary. Compared with no fibular fixation, it showed no significant difference in arthrosis, alignment, reduction or satisfaction.",
+    "citations": [
+     "O7"
+    ]
+   },
+   {
+    "text": "Fibular fixation may increase complication and hardware-removal rates (evidence controversial). It may aid reduction but may raise nonunion risk through construct stiffness.",
+    "citations": [
+     "O19",
+     "R7"
+    ]
+   },
+   {
+    "text": "Soft-tissue injury severity dictates both fixation timing and implant choice.",
+    "citations": [
+     "O27"
+    ]
+   },
+   {
+    "text": "Two-stage treatment with definitive ORIF or fine-wire fixation can achieve low complication rates. In open fractures with complete articular dissociation, one comparison found more complications with fine-wire fixation than with ORIF.",
+    "citations": [
+     "O14",
+     "O17"
+    ]
+   },
+   {
+    "text": "For simple intra-articular distal tibia fractures, immediate IM nailing plus percutaneous articular fixation can restore length, rotation and alignment while minimizing wound risk.",
+    "citations": [
+     "O35"
+    ]
+   }
+  ],
+  "checkpoints": [
+   {
+    "text": "Confirm articular reduction and restoration of length, alignment and rotation on AP, mortise and lateral fluoroscopy.",
+    "citations": [
+     "R1",
+     "A1"
+    ]
+   },
+   {
+    "text": "Persistent posteromedial gapping after fixation suggests posterior tibial tendon interposition. Mobilize the tendon and anatomically reduce the posteromedial fragment.",
+    "citations": [
+     "O1"
+    ]
+   },
+   {
+    "text": "Confirm no screw penetrates the joint using multiple oblique views and by ranging the ankle under fluoroscopy.",
+    "citations": [
+     "K"
+    ]
+   }
+  ],
+  "pitfalls": [
+   {
+    "text": "Immediate ORIF through swollen, ecchymotic tissue carries historically high wound complication and infection rates. Stage the treatment and wait for the soft tissues.",
+    "citations": [
+     "O9"
+    ]
+   },
+   {
+    "text": "Smoking and diabetes increase infection and wound-healing problems after distal tibia ORIF.",
+    "citations": [
+     "O21"
+    ]
+   },
+   {
+    "text": "Posterior pilon fractures may mimic benign rotational ankle fractures. A double-density sign on AP/oblique views can indicate posteromedial comminution.",
+    "citations": [
+     "O4",
+     "O22"
+    ]
+   },
+   {
+    "text": "Open fracture, failure to manage the medial column, locking plates and tobacco use are notable risk factors for plafond nonunion.",
+    "citations": [
+     "R7"
+    ]
+   },
+   {
+    "text": "Significant distal tibial malunion worsens outcome through pain, gait changes and cosmesis.",
+    "citations": [
+     "O30"
+    ]
+   },
+   {
+    "text": "Concomitant syndesmotic injury signals higher energy. It is associated with higher amputation, deep infection and unplanned reoperation rates, but not with a difference in union.",
+    "citations": [
+     "O83"
+    ]
+   },
+   {
+    "text": "Posterolateral bone grafting has high union rates for distal tibial nonunion and carries lower soft-tissue risk than alternate approaches.",
+    "citations": [
+     "O39",
+     "O38"
+    ]
+   }
+  ],
+  "postop": [
+   {
+    "text": "Keep the limb splinted in neutral and elevated until the wound is sealed.",
+    "citations": [
+     "K"
+    ]
+   },
+   {
+    "text": "Start early ankle and subtalar motion once the wound allows, per surgeon preference.",
+    "citations": [
+     "K"
+    ]
+   },
+   {
+    "text": "Keep the patient non-weight-bearing, commonly about 10-12 weeks or until radiographic healing, then progress, per surgeon preference.",
+    "citations": [
+     "K"
+    ]
+   },
+   {
+    "text": "Remove sutures around 2-3 weeks and take serial radiographs to monitor reduction and union.",
+    "citations": [
+     "K"
+    ]
+   },
+   {
+    "text": "Loss of ankle motion is common and may need stretching, therapy or surgical release. Dorsiflexion is the arc most often limited after posterior malleolus fixation in posterior pilon variants.",
+    "citations": [
+     "O12",
+     "O37"
+    ]
+   },
+   {
+    "text": "Infection, nonunion and post-traumatic arthritis may drastically affect recovery, and patients rarely return to pre-injury activity.",
+    "citations": [
+     "R1",
+     "O25"
+    ]
+   },
+   {
+    "text": "Poor return-to-work and outcome are associated with lower education, lower income, ≥2 comorbidities, male sex and work-related injury.",
+    "citations": [
+     "O12",
+     "O8"
+    ]
+   }
+  ]
+ },
+ "pimp_questions": [
+  {
+   "question": "What are the three main articular fragments of a pilon fracture?",
+   "answer": "Chaput (anterolateral), Volkmann (posterolateral) and medial (malleolar) fragments.",
+   "citations": [
+    "O23",
+    "Q1",
+    "Q4"
+   ]
+  },
+  {
+   "question": "Which ligaments attach to the Chaput and Volkmann fragments?",
+   "answer": "The AITFL attaches to Chaput and the PITFL attaches to Volkmann. These ligaments often remain intact.",
+   "citations": [
+    "O33",
+    "Q3",
+    "Q5"
+   ]
+  },
+  {
+   "question": "When do you get the CT in a high-energy pilon, and why?",
+   "answer": "After external fixation. Restored length and distraction give better fragment characterization for definitive planning.",
+   "citations": [
+    "O29",
+    "Q7",
+    "M1"
+   ]
+  },
+  {
+   "question": "What can CT show that plain films miss?",
+   "answer": "Anterolateral and posterolateral fragments and fracture-line orientation, which may alter the operative plan.",
+   "citations": [
+    "O11"
+   ]
+  },
+  {
+   "question": "Why stage this fracture rather than fix it on day one?",
+   "answer": "Immediate ORIF through injured soft tissue has high wound complication and infection rates. Staged spanning external fixation then delayed ORIF decreases them.",
+   "citations": [
+    "O9",
+    "O14"
+   ]
+  },
+  {
+   "question": "When is definitive ORIF typically done?",
+   "answer": "About 10-14 days after injury, once swelling has subsided and there is no infection. In Sirkin et al. the average was 14 days (range 4-31).",
+   "citations": [
+    "O27"
+   ]
+  },
+  {
+   "question": "What does the spanning fixator accomplish?",
+   "answer": "It restores length and alignment, disimpacts the articular surface and rests the soft tissues.",
+   "citations": [
+    "O13"
+   ]
+  },
+  {
+   "question": "What is the internervous plane of the anterolateral approach?",
+   "answer": "Between the deep and superficial peroneal nerves.",
+   "citations": [
+    "O10"
+   ]
+  },
+  {
+   "question": "Most common neurologic complication of the anterolateral approach?",
+   "answer": "Superficial peroneal nerve neurapraxia, causing dorsal foot numbness. The deep peroneal nerve and anterior tibial vessels are also at risk.",
+   "citations": [
+    "O5",
+    "O44"
+   ]
+  },
+  {
+   "question": "Do you have to fix the fibula?",
+   "answer": "Not always. No significant differences in arthrosis, alignment, reduction or satisfaction have been shown, and fixation may increase hardware removal. Fibular length does support alignment.",
+   "citations": [
+    "O7",
+    "O19"
+   ]
+  },
+  {
+   "question": "Which comes first, articular reduction or metaphyseal plating?",
+   "answer": "The articular surface is reduced and stabilized first, then the metaphysis is plated.",
+   "citations": [
+    "O32"
+   ]
+  },
+  {
+   "question": "After fixation there is persistent posteromedial gapping. What do you suspect?",
+   "answer": "Posterior tibial tendon interposition. Mobilize the tendon and anatomically reduce the posteromedial fragment. Soft-tissue-window CT is the preferred preoperative test.",
+   "citations": [
+    "O1"
+   ]
+  },
+  {
+   "question": "What is the interval for the posterolateral approach?",
+   "answer": "Between FHL and the peroneals. It exposes the posterior malleolus and fibula through one incision.",
+   "citations": [
+    "O42",
+    "O45"
+   ]
+  },
+  {
+   "question": "What classification do you use?",
+   "answer": "Ruedi-Allgöwer: I minimally displaced, II incongruous, III comminuted.",
+   "citations": [
+    "O18",
+    "M4"
+   ]
+  },
+  {
+   "question": "What external fixator configuration suits a distal tibia fracture with articular extension?",
+   "answer": "A uniplanar frame is difficult; circular or multiplanar frames are alternatives.",
+   "citations": [
+    "O3"
+   ]
+  }
+ ],
+ "must_know": [
+  {
+   "text": "High-energy pilon fractures with significant swelling are generally managed in stages: spanning external fixation first, then delayed definitive ORIF to reduce wound complications.",
+   "citations": [
+    "O14",
+    "O9"
+   ]
+  },
+  {
+   "text": "Definitive ORIF is typically performed about 10-14 days after injury, once swelling has subsided and there is no infection.",
+   "citations": [
+    "O27"
+   ]
+  },
+  {
+   "text": "The planning CT is obtained after external fixation because restored length improves fragment characterization.",
+   "citations": [
+    "O29",
+    "O11"
+   ]
+  },
+  {
+   "text": "The three classic fragments are Chaput (anterolateral, AITFL), Volkmann (posterolateral, PITFL) and medial.",
+   "citations": [
+    "O23",
+    "O33"
+   ]
+  },
+  {
+   "text": "In the anterolateral approach the superficial peroneal nerve is most commonly injured, while the deep peroneal nerve and anterior tibial vessels are at risk medially.",
+   "citations": [
+    "O5",
+    "O44"
+   ]
+  },
+  {
+   "text": "The articular surface is reduced and fixed first, then the metaphysis is plated to the shaft.",
+   "citations": [
+    "O32"
+   ]
+  },
+  {
+   "text": "Persistent posteromedial gapping after fixation suggests posterior tibial tendon entrapment.",
+   "citations": [
+    "O1"
+   ]
+  },
+  {
+   "text": "Fibular fixation is not always necessary and may increase hardware removal, though fibular length supports alignment.",
+   "citations": [
+    "O7",
+    "O19"
+   ]
+  }
+ ],
+ "gaps": [
+  "O44 (deep peroneal nerve at greatest risk) versus O5 (superficial peroneal nerve most commonly injured): conflicting emphasis.",
+  "Acceptable articular step-off threshold for the plafond.",
+  "Minimum safe skin-bridge width between incisions.",
+  "Evidence-based weight-bearing timeline and rehab milestones.",
+  "Whether and how to stress-test the syndesmosis intraoperatively in pilon fractures specifically.",
+  "VTE prophylaxis and postoperative antibiotic duration."
+ ],
+ "sources": {
+  "A1": {
+   "title": "AO Surgery Reference approach notes (unreviewed paraphrase): Anterolateral approach to the distal tibia",
+   "url": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/distal-tibia/approach/anterolateral-approach-to-the-distal-tibia"
+  },
+  "A10": {
+   "title": "AO Surgery Reference approach notes (unreviewed paraphrase): Anterolateral approach to the distal tibia",
+   "url": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/distal-tibia/approach/anterolateral-approach-to-the-distal-tibia"
+  },
+  "A11": {
+   "title": "AO Surgery Reference approach notes (unreviewed paraphrase): Anterolateral approach to the distal tibia",
+   "url": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/distal-tibia/approach/anterolateral-approach-to-the-distal-tibia"
+  },
+  "A12": {
+   "title": "AO Surgery Reference approach notes (unreviewed paraphrase): Anterolateral approach to the distal tibia",
+   "url": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/distal-tibia/approach/anterolateral-approach-to-the-distal-tibia"
+  },
+  "A13": {
+   "title": "AO Surgery Reference approach notes (unreviewed paraphrase): Anterolateral approach to the distal tibia",
+   "url": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/distal-tibia/approach/anterolateral-approach-to-the-distal-tibia"
+  },
+  "A14": {
+   "title": "AO Surgery Reference approach notes (unreviewed paraphrase): Anterolateral approach to the distal tibia",
+   "url": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/distal-tibia/approach/anterolateral-approach-to-the-distal-tibia"
+  },
+  "A16": {
+   "title": "AO Surgery Reference approach notes (unreviewed paraphrase): Anteromedial approach to the distal tibia",
+   "url": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/distal-tibia/approach/anteromedial-approach-to-the-distal-tibia"
+  },
+  "A17": {
+   "title": "AO Surgery Reference approach notes (unreviewed paraphrase): Anteromedial approach to the distal tibia",
+   "url": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/distal-tibia/approach/anteromedial-approach-to-the-distal-tibia"
+  },
+  "A19": {
+   "title": "AO Surgery Reference approach notes (unreviewed paraphrase): Anteromedial approach to the distal tibia",
+   "url": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/distal-tibia/approach/anteromedial-approach-to-the-distal-tibia"
+  },
+  "A2": {
+   "title": "AO Surgery Reference approach notes (unreviewed paraphrase): Anterolateral approach to the distal tibia",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25072286/"
+  },
+  "A20": {
+   "title": "AO Surgery Reference approach notes (unreviewed paraphrase): Anteromedial approach to the distal tibia",
+   "url": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/distal-tibia/approach/anteromedial-approach-to-the-distal-tibia"
+  },
+  "A21": {
+   "title": "AO Surgery Reference approach notes (unreviewed paraphrase): Anteromedial approach to the distal tibia",
+   "url": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/distal-tibia/approach/anteromedial-approach-to-the-distal-tibia"
+  },
+  "A24": {
+   "title": "AO Surgery Reference approach notes (unreviewed paraphrase): Anteromedial approach to the distal tibia",
+   "url": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/distal-tibia/approach/anteromedial-approach-to-the-distal-tibia"
+  },
+  "A25": {
+   "title": "AO Surgery Reference approach notes (unreviewed paraphrase): Anteromedial approach to the distal tibia",
+   "url": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/distal-tibia/approach/anteromedial-approach-to-the-distal-tibia"
+  },
+  "A26": {
+   "title": "AO Surgery Reference approach notes (unreviewed paraphrase): Anteromedial approach to the distal tibia",
+   "url": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/distal-tibia/approach/anteromedial-approach-to-the-distal-tibia"
+  },
+  "A28": {
+   "title": "AO Surgery Reference approach notes (unreviewed paraphrase): Anteromedial approach to the distal tibia",
+   "url": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/distal-tibia/approach/anteromedial-approach-to-the-distal-tibia"
+  },
+  "A3": {
+   "title": "AO Surgery Reference approach notes (unreviewed paraphrase): Anterolateral approach to the distal tibia",
+   "url": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/distal-tibia/approach/anterolateral-approach-to-the-distal-tibia"
+  },
+  "A30": {
+   "title": "AO Surgery Reference approach notes (unreviewed paraphrase): Anteromedial approach to the distal tibia",
+   "url": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/distal-tibia/approach/anteromedial-approach-to-the-distal-tibia"
+  },
+  "A4": {
+   "title": "AO Surgery Reference approach notes (unreviewed paraphrase): Anterolateral approach to the distal tibia",
+   "url": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/distal-tibia/approach/anterolateral-approach-to-the-distal-tibia"
+  },
+  "A5": {
+   "title": "AO Surgery Reference approach notes (unreviewed paraphrase): Anterolateral approach to the distal tibia",
+   "url": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/distal-tibia/approach/anterolateral-approach-to-the-distal-tibia"
+  },
+  "A6": {
+   "title": "AO Surgery Reference approach notes (unreviewed paraphrase): Anterolateral approach to the distal tibia",
+   "url": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/distal-tibia/approach/anterolateral-approach-to-the-distal-tibia"
+  },
+  "M1": {
+   "title": "Miller's Review of Orthopaedics, 8th ed. (printed p.527)",
+   "url": ""
+  },
+  "M3": {
+   "title": "Miller's Review of Orthopaedics, 8th ed. (printed p.522)",
+   "url": ""
+  },
+  "M4": {
+   "title": "Miller's Review of Orthopaedics, 8th ed. (printed p.763)",
+   "url": ""
+  },
+  "O1": {
+   "title": "Orthobullets: tibial-plafond-fractures — Posterior tibial tendon entrapment in pilon fractures",
+   "url": ""
+  },
+  "O10": {
+   "title": "Orthobullets: tibial-plafond-fractures — Anterolateral versus anteromedial approach to the distal tibia",
+   "url": ""
+  },
+  "O11": {
+   "title": "Orthobullets: tibial-plafond-fractures — Preoperative CT value in pilon fracture planning",
+   "url": ""
+  },
+  "O12": {
+   "title": "Orthobullets: tibial-plafond-fractures — Pilon fracture outcome prognosis and complications",
+   "url": ""
+  },
+  "O13": {
+   "title": "Orthobullets: tibial-plafond-fractures — Pilon fracture spanning external fixation: temporizing purpose",
+   "url": ""
+  },
+  "O14": {
+   "title": "Orthobullets: tibial-plafond-fractures — Severe pilon fracture staged strategy (external fixation then delayed ORIF)",
+   "url": ""
+  },
+  "O15": {
+   "title": "Orthobullets: tibial-plafond-fractures — Closed isolated pilon fracture regimen and limits of closed treatment",
+   "url": ""
+  },
+  "O16": {
+   "title": "Orthobullets: tibial-plafond-fractures — Pilon fracture surgical approach selection and ligament constraints",
+   "url": ""
+  },
+  "O17": {
+   "title": "Orthobullets: tibial-plafond-fractures — Open tibial plafond fractures with complete articular dissociation: fine wire fixation vs ORIF",
+   "url": ""
+  },
+  "O18": {
+   "title": "Orthobullets: tibial-plafond-fractures — Pilon fracture classification system",
+   "url": ""
+  },
+  "O19": {
+   "title": "Orthobullets: tibial-plafond-fractures — Fibular fixation and complication or hardware removal rates in plafond fractures",
+   "url": ""
+  },
+  "O2": {
+   "title": "Orthobullets: tibial-plafond-fractures — Open pilon fracture initial management (debridement and external fixation)",
+   "url": ""
+  },
+  "O21": {
+   "title": "Orthobullets: tibial-plafond-fractures — Smoking and diabetes as risk factors for distal tibia ORIF complications",
+   "url": ""
+  },
+  "O22": {
+   "title": "Orthobullets: tibial-plafond-fractures — Posteromedial comminution sign on ankle radiographs in posterior pilon fractures",
+   "url": ""
+  },
+  "O23": {
+   "title": "Orthobullets: tibial-plafond-fractures — Pilon fracture three-fragment pattern (named fragments)",
+   "url": ""
+  },
+  "O25": {
+   "title": "Orthobullets: tibial-plafond-fractures — High-energy axial loading and complication rates in tibial plafond fractures",
+   "url": ""
+  },
+  "O26": {
+   "title": "Orthobullets: tibial-plafond-fractures — Pilon fracture articular reduction tools",
+   "url": ""
+  },
+  "O27": {
+   "title": "Orthobullets: tibial-plafond-fractures — Timing of definitive tibial ORIF after temporizing external fixation",
+   "url": ""
+  },
+  "O29": {
+   "title": "Orthobullets: tibial-plafond-fractures — Timing and purpose of CT after external fixation in staged pilon management",
+   "url": ""
+  },
+  "O3": {
+   "title": "Orthobullets: tibial-plafond-fractures — Uniplanar versus circular or multiplanar external fixation for distal tibia fractures",
+   "url": ""
+  },
+  "O30": {
+   "title": "Orthobullets: tibial-plafond-fractures — Significant distal tibial malunion and patient outcome",
+   "url": ""
+  },
+  "O31": {
+   "title": "Orthobullets: tibial-plafond-fractures — Direct anterior approach to the distal tibia: internervous plane and extensile limits",
+   "url": ""
+  },
+  "O32": {
+   "title": "Orthobullets: tibial-plafond-fractures — Staged pilon sequencing: fibula first, then tibial articular reduction",
+   "url": ""
+  },
+  "O33": {
+   "title": "Orthobullets: tibial-plafond-fractures — Ankle ligament attachments to pilon fragments",
+   "url": ""
+  },
+  "O34": {
+   "title": "Orthobullets: tibial-plafond-fractures — High-energy pilon fracture acute stabilization sequence",
+   "url": ""
+  },
+  "O35": {
+   "title": "Orthobullets: tibial-plafond-fractures — Intramedullary nailing with percutaneous articular fixation in simple intra-articular distal tibia fractures",
+   "url": ""
+  },
+  "O37": {
+   "title": "Orthobullets: tibia-posterolateral-approach — Ankle dorsiflexion loss after posterior malleolus fixation",
+   "url": ""
+  },
+  "O38": {
+   "title": "Orthobullets: tibia-posterolateral-approach — Soft-tissue risk of posterolateral distal tibial bone grafting",
+   "url": ""
+  },
+  "O39": {
+   "title": "Orthobullets: tibia-posterolateral-approach — Posterolateral bone grafting for distal tibial nonunion",
+   "url": ""
+  },
+  "O4": {
+   "title": "Orthobullets: tibial-plafond-fractures — Posterior pilon fracture pattern and ORIF indication",
+   "url": ""
+  },
+  "O42": {
+   "title": "Orthobullets: tibia-posterolateral-approach — Posterolateral ankle approach exposure and interval",
+   "url": ""
+  },
+  "O44": {
+   "title": "Orthobullets: ankle-anterolateral-approach — Anterolateral approach to distal tibia: deep peroneal nerve risk",
+   "url": ""
+  },
+  "O45": {
+   "title": "Orthobullets: ankle-anterolateral-approach — Posterolateral ankle approach: structures exposed",
+   "url": ""
+  },
+  "O5": {
+   "title": "Orthobullets: tibial-plafond-fractures — Neurovascular risks of the anterolateral approach to the distal tibia",
+   "url": ""
+  },
+  "O7": {
+   "title": "Orthobullets: tibial-plafond-fractures — Fibular fixation effect on radiographic and patient outcomes in plafond fractures",
+   "url": ""
+  },
+  "O8": {
+   "title": "Orthobullets: tibial-plafond-fractures — Patient factors associated with inferior outcomes after tibial plafond fractures",
+   "url": ""
+  },
+  "O83": {
+   "title": "Orthobullets: high-ankle-sprain-and-syndesmosis-injury — Syndesmotic injury with tibial pilon or shaft fracture",
+   "url": ""
+  },
+  "O9": {
+   "title": "Orthobullets: tibial-plafond-fractures — Immediate ORIF avoidance and staged management for wound complications in pilon fractures",
+   "url": ""
+  },
+  "Q1": {
+   "title": "Pocket Pimped",
+   "url": ""
+  },
+  "Q3": {
+   "title": "Pocket Pimped",
+   "url": ""
+  },
+  "Q4": {
+   "title": "Pocket Pimped",
+   "url": ""
+  },
+  "Q5": {
+   "title": "Pocket Pimped",
+   "url": ""
+  },
+  "Q7": {
+   "title": "Pocket Pimped",
+   "url": ""
+  },
+  "R1": {
+   "title": "AAOS ROCK: Tibial Plafond (Pilon) Fractures (p.2)",
+   "url": "https://rock.aaos.org/coursecontent.aspx?id=510000643"
+  },
+  "R3": {
+   "title": "AAOS ROCK: Tibial Plafond (Pilon) Fractures (p.58)",
+   "url": "https://rock.aaos.org/coursecontent.aspx?id=510000643"
+  },
+  "R5": {
+   "title": "AAOS ROCK: Tibial Plafond (Pilon) Fractures (p.36)",
+   "url": "https://rock.aaos.org/coursecontent.aspx?id=510000643"
+  },
+  "R7": {
+   "title": "AAOS ROCK: Nonunions (p.62)",
+   "url": "https://rock.aaos.org/coursecontent.aspx?id=510000593"
+  }
+ }
+}

@@ -383,7 +383,16 @@ async def stream_caseprep_packet(
     )
 
     essentials_task: Optional[asyncio.Task[Any]] = None
-    if policy_version == "v1.3":
+    # An uncertified procedure with an AI draft gets its Essentials from the
+    # draft (added by the v1.2 layer), so skip the live synthesis call.
+    from caseprep.services.ai_draft_packets import has_draft
+
+    uses_ai_draft = (
+        policy_version == "v1.3"
+        and not header.get("certified")
+        and has_draft(identity.get("canonical_slug"))
+    )
+    if policy_version == "v1.3" and not uses_ai_draft:
         from caseprep.services.essentials_v1_3 import generate_essentials
 
         essentials_task = asyncio.create_task(

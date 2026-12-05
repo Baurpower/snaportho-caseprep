@@ -1,0 +1,835 @@
+{
+ "format_version": 1,
+ "slug": "radial_shaft_fracture_orif",
+ "status": "ai_draft",
+ "review_label": "AI draft — not reviewed",
+ "model": "claude-opus-5-5",
+ "generated_batch": "msgbatch_01KefQowsXfQmT2krm3eYHdf",
+ "exported_at": "2026-12-05T17:11:07Z",
+ "sections": {
+  "indications": [
+   {
+    "text": "Adult radial diaphyseal fractures warrant ORIF even when non-displaced, because of the risk of displacement, malunion or nonunion.",
+    "citations": [
+     "O15"
+    ]
+   },
+   {
+    "text": "Listed operative indications for forearm fractures that apply here: displaced radius fractures, fractures causing loss of the radial bow, both-bone fractures and open fractures.",
+    "citations": [
+     "O20"
+    ]
+   },
+   {
+    "text": "Closed reduction and casting is generally inappropriate for adult both-bone forearm fractures because it cannot reliably restore radial bow, length and alignment.",
+    "citations": [
+     "O15"
+    ]
+   },
+   {
+    "text": "Galeazzi fracture (distal-third radial shaft fracture with DRUJ injury) is a fracture of necessity in adults; acute fixation gives better outcomes than delayed reconstruction.",
+    "citations": [
+     "O40",
+     "O41",
+     "O42"
+    ]
+   },
+   {
+    "text": "Imaging: orthogonal radiographs including wrist, forearm and elbow. An isolated radial shaft fracture has no DRUJ dislocation and less than 5 mm ulnar positive variance.",
+    "citations": [
+     "R3",
+     "R1"
+    ]
+   },
+   {
+    "text": "Fractures within 7.5 cm of the distal radial articular surface raise the chance of DRUJ instability from about 6% to 55% and are more likely to need DRUJ stabilization.",
+    "citations": [
+     "O38",
+     "O18"
+    ]
+   },
+   {
+    "text": "Proximal-third radial shaft fractures may be associated with PRUJ dislocation, which may not be apparent on initial elbow radiographs.",
+    "citations": [
+     "R3"
+    ]
+   },
+   {
+    "text": "Open diaphyseal radius fractures, including comminuted ones, can be treated with irrigation and debridement plus immediate ORIF; primary wound closure is an acceptable option.",
+    "citations": [
+     "O24"
+    ]
+   },
+   {
+    "text": "External fixation may be a temporizing measure when soft-tissue compromise is significant, but it is not the best definitive choice for comminuted forearm fractures.",
+    "citations": [
+     "O17"
+    ]
+   },
+   {
+    "text": "Clinical suspicion of compartment syndrome warrants fasciotomy; compartment pressure measurement may help in obtunded or intubated patients.",
+    "citations": [
+     "R3"
+    ]
+   }
+  ],
+  "setup_positioning": [
+   {
+    "text": "Position supine with the arm on a radiolucent hand table so the forearm rotates freely through pronation and supination.",
+    "citations": [
+     "A1",
+     "R5"
+    ]
+   },
+   {
+    "text": "Prep the entire limb, confirm the required exposure and plate length, and preserve access for fluoroscopy and forearm rotation.",
+    "citations": [
+     "A2"
+    ]
+   },
+   {
+    "text": "General anesthesia or a regional brachial plexus block, per anesthesia and surgeon preference; give preoperative antibiotics before incision.",
+    "citations": [
+     "K"
+    ]
+   },
+   {
+    "text": "Use a well-padded upper-arm tourniquet. Bring the C-arm in from the end or side of the hand table so true AP and lateral forearm views are possible.",
+    "citations": [
+     "K"
+    ]
+   }
+  ],
+  "approach": [
+   {
+    "text": "The volar (Henry) approach can be used for distal- and middle-third fractures; the dorsal (Thompson) approach can be used for proximal-third fractures.",
+    "citations": [
+     "O31"
+    ]
+   },
+   {
+    "text": "Most surgeons prefer the Henry approach for all diaphyseal radius fractures. Thompson in the proximal forearm carries greater PIN risk, particularly at plate removal.",
+    "citations": [
+     "R1"
+    ]
+   },
+   {
+    "text": "The Henry approach is the one most commonly used to fix Galeazzi fractures.",
+    "citations": [
+     "O34"
+    ]
+   },
+   {
+    "text": "Henry incision: longitudinal, along the line from the biceps tendon to the radial styloid, limited to the radial segment that needs exposure.",
+    "citations": [
+     "A4",
+     "A3"
+    ]
+   },
+   {
+    "text": "Henry superficial interval: brachioradialis (radial nerve) with pronator teres (median nerve) proximally; brachioradialis with FCR distally.",
+    "citations": [
+     "O37",
+     "A5"
+    ]
+   },
+   {
+    "text": "Identify the radial artery and venae comitantes and retract them medially. Proximally the radius lies lateral to the biceps insertion and the artery lies ulnar to the tendon.",
+    "citations": [
+     "O30",
+     "R6"
+    ]
+   },
+   {
+    "text": "Henry, proximal third: fully supinate, release the supinator insertion, elevate it subperiosteally from ulnar to radial and retract it laterally.",
+    "citations": [
+     "R6",
+     "O30"
+    ]
+   },
+   {
+    "text": "Henry, middle third: slight pronation exposes the pronator teres insertion; release it subperiosteally from radial to ulnar.",
+    "citations": [
+     "R6"
+    ]
+   },
+   {
+    "text": "Henry, distal third: release pronator quadratus and FPL from their radial origins and reflect them ulnarly.",
+    "citations": [
+     "R6"
+    ]
+   },
+   {
+    "text": "Thompson: incise from the lateral epicondyle toward Lister's tubercle and develop the ECRB (radial nerve)–EDC (PIN) interval; APL and EPB emerge obliquely between them.",
+    "citations": [
+     "A17",
+     "A18",
+     "A19"
+    ]
+   },
+   {
+    "text": "Thompson deep exposure: in the proximal third, fully supinate and strip the supinator insertion subperiosteally, keeping the PIN within the muscle. In the middle third, retract APL and EPB.",
+    "citations": [
+     "A20"
+    ]
+   }
+  ],
+  "key_steps": [
+   {
+    "text": "Expose the fracture and clear hematoma and interposed soft tissue from the fracture ends, keeping periosteal stripping to the minimum needed for reduction and plate seating.",
+    "citations": [
+     "K"
+    ]
+   },
+   {
+    "text": "Choose the stability strategy by fracture pattern: anatomic reduction and compression for transverse or simple patterns; bridge plating for comminuted patterns.",
+    "citations": [
+     "O28"
+    ]
+   },
+   {
+    "text": "Reduce with pointed reduction clamps, restoring length, rotation and the radial bow before definitive fixation.",
+    "citations": [
+     "K"
+    ]
+   },
+   {
+    "text": "Oblique or spiral patterns: use an interfragmentary lag screw with a neutralization plate. Transverse patterns: compress through the plate with eccentric drilling.",
+    "citations": [
+     "K"
+    ]
+   },
+   {
+    "text": "Galeazzi: fix the radius first, then assess the DRUJ by checking for gross motion of the distal ulna in supination. This assessment is possible only after rigid radial fixation.",
+    "citations": [
+     "O43"
+    ]
+   },
+   {
+    "text": "If the DRUJ is unstable, reduce it closed and supinate. If it is still unstable, pin it with temporary K-wires placed transversely just proximal to the sigmoid notch.",
+    "citations": [
+     "O44"
+    ]
+   },
+   {
+    "text": "If the DRUJ cannot be reduced closed, the most common block is an interposed ECU tendon; open reduction is required.",
+    "citations": [
+     "O44"
+    ]
+   },
+   {
+    "text": "Distal ulna fixation is indicated for displaced ulnar styloid base fractures with instability, sigmoid notch fractures, Galeazzi patterns and TFCC avulsions with an unstable DRUJ.",
+    "citations": [
+     "O39"
+    ]
+   },
+   {
+    "text": "If compartment syndrome is a concern, extend the exposure proximally to release the whole volar compartment and consider carpal tunnel release. Leave wounds open if closure is tight.",
+    "citations": [
+     "R3"
+    ]
+   },
+   {
+    "text": "Deflate the tourniquet and obtain hemostasis. Close subcutaneous tissue and skin; whether to close the volar fascia varies by surgeon preference.",
+    "citations": [
+     "K"
+    ]
+   },
+   {
+    "text": "After a Thompson approach, let the muscles fall back and close in layers; do not plicate tissue over a dorsal plate in a way that tents the PIN.",
+    "citations": [
+     "A28"
+    ]
+   }
+  ],
+  "structures_at_risk": [
+   {
+    "text": "PIN runs within the supinator. Full supination moves it dorsally, away from the volar field; pronation brings it closer to the lateral radial border. Keep supinator elevation subperiosteal.",
+    "citations": [
+     "O36",
+     "A10",
+     "R6"
+    ]
+   },
+   {
+    "text": "The PIN is at risk with the Henry approach to the middle and upper thirds of the radial diaphysis.",
+    "citations": [
+     "M1"
+    ]
+   },
+   {
+    "text": "Thompson approach: PIN injuries mostly come from retraction across the supinator, so avoid forceful retraction. A high dorsal plate can tether the nerve.",
+    "citations": [
+     "A24",
+     "A26"
+    ]
+   },
+   {
+    "text": "Superficial radial nerve lies under brachioradialis and becomes superficial between brachioradialis and ECRL about 9 cm proximal to the radial styloid; retract it laterally.",
+    "citations": [
+     "R6",
+     "A11"
+    ]
+   },
+   {
+    "text": "Radial artery and its branches: retract the artery medially without sustained pressure, and control lateral branches before mobilizing rather than avulsing them.",
+    "citations": [
+     "A11",
+     "O30"
+    ]
+   },
+   {
+    "text": "Palmar cutaneous branch of the median nerve is at risk when dissecting between FCR and palmaris longus distally.",
+    "citations": [
+     "O33"
+    ]
+   },
+   {
+    "text": "Distal Thompson exposure: the superficial radial nerve and cephalic vein are at risk.",
+    "citations": [
+     "A22"
+    ]
+   }
+  ],
+  "implants_and_fixation": [
+   {
+    "text": "Diaphyseal forearm fractures are typically fixed with 3.5 mm plates. A 3.5 mm DCP gives greater bending rigidity than a one-third tubular plate.",
+    "citations": [
+     "O28",
+     "O7"
+    ]
+   },
+   {
+    "text": "The radius needs a contoured plate to restore its bow, unlike the straight ulna.",
+    "citations": [
+     "O2"
+    ]
+   },
+   {
+    "text": "Shorter plates or plates with an anatomic radial bow help avoid losing the bow. A long straight plate that ignores the native bow can cause loss of pronosupination.",
+    "citations": [
+     "O12"
+    ]
+   },
+   {
+    "text": "Engage six cortices on each side of the fracture.",
+    "citations": [
+     "O13"
+    ]
+   },
+   {
+    "text": "Absolute stability (anatomic reduction plus compression plating) gives primary bone healing with low strain at the fracture site.",
+    "citations": [
+     "O21"
+    ]
+   },
+   {
+    "text": "In comminuted fractures, bridge plating (relative stability) minimizes interfragmentary strain and preserves local biology better than compression plating.",
+    "citations": [
+     "O28",
+     "O21"
+    ]
+   },
+   {
+    "text": "Flexible intramedullary nailing does not give adequate stability for definitive adult fixation and is mainly a pediatric technique.",
+    "citations": [
+     "O4"
+    ]
+   }
+  ],
+  "checkpoints": [
+   {
+    "text": "Rotation: the bicipital tuberosity and radial styloid should be 180 degrees apart on the AP view.",
+    "citations": [
+     "O9"
+    ]
+   },
+   {
+    "text": "Restore the normal amount and location of the radial bow; this is associated with a good result (more than 80% of normal forearm rotation).",
+    "citations": [
+     "O1"
+    ]
+   },
+   {
+    "text": "In a cadaveric model, 10 degrees of deviation from anatomic radial contour did not reduce pronosupination, whereas 20 degrees of angulation caused significant loss.",
+    "citations": [
+     "O10"
+    ]
+   },
+   {
+    "text": "In proximal-third fractures, confirm the PRUJ is reduced, because an associated dislocation may not be apparent on initial elbow films.",
+    "citations": [
+     "R3"
+    ]
+   },
+   {
+    "text": "Confirm plate position, reduction and screw lengths on true AP and lateral fluoroscopy, including the wrist and elbow.",
+    "citations": [
+     "K"
+    ]
+   },
+   {
+    "text": "Before closure, take the forearm through full pronation and supination to confirm smooth rotation with no mechanical block.",
+    "citations": [
+     "K"
+    ]
+   }
+  ],
+  "pitfalls": [
+   {
+    "text": "A radial malunion that loses the radial bow diminishes pronation and supination; restoring the bow is also associated with recovery of grip strength.",
+    "citations": [
+     "O1"
+    ]
+   },
+   {
+    "text": "Galeazzi: anatomic rigid radial fixation alone does not guarantee DRUJ stability. Recognize early when the ulnar head or ECU is displaced into the DRUJ.",
+    "citations": [
+     "O38",
+     "O42"
+    ]
+   },
+   {
+    "text": "Synostosis is often associated with bone fragments or hardware in the interosseous space. Risk rises with proximal-third fractures, severe injury, head trauma and polytrauma.",
+    "citations": [
+     "O29"
+    ]
+   },
+   {
+    "text": "Refracture after plate removal: risk factors are removal under 1 year, comminution, 4.5 mm plates and persistent lucency at the fracture site. Diaphyseal fractures carry more risk than metaphyseal ones.",
+    "citations": [
+     "O11"
+    ]
+   },
+   {
+    "text": "After plate removal, a functional forearm brace for 6 weeks and protected activity for 3 months are advised.",
+    "citations": [
+     "M1",
+     "O11"
+    ]
+   },
+   {
+    "text": "Nonunion is typically due to technical error or IM fixation and is treated with ORIF and bone grafting.",
+    "citations": [
+     "M1"
+    ]
+   },
+   {
+    "text": "Reported complications include iatrogenic PIN palsy, superficial radial nerve injury, unappreciated PRUJ or DRUJ dislocation, infection and nonunion.",
+    "citations": [
+     "R1"
+    ]
+   }
+  ],
+  "postop": [
+   {
+    "text": "Begin early active range of motion, within 2 weeks.",
+    "citations": [
+     "R1"
+    ]
+   },
+   {
+    "text": "Shaft fractures fixed with at least 8 cortices on each side of the fracture can safely be managed with immediate weight bearing as tolerated.",
+    "citations": [
+     "O8"
+    ]
+   },
+   {
+    "text": "If the DRUJ was pinned for a Galeazzi injury, immobilize in an above-elbow cast in supination for about 6 weeks.",
+    "citations": [
+     "O44"
+    ]
+   },
+   {
+    "text": "Use a well-padded splint for comfort and soft-tissue rest for a short period per surgeon preference. Elevate the limb and do serial neurovascular and compartment checks.",
+    "citations": [
+     "K"
+    ]
+   },
+   {
+    "text": "Routine follow-up: wound check and suture removal at about 2 weeks, then serial radiographs until union.",
+    "citations": [
+     "K"
+    ]
+   }
+  ]
+ },
+ "pimp_questions": [
+  {
+   "question": "What is the internervous plane of the Henry approach?",
+   "answer": "Brachioradialis (radial nerve) and pronator teres (median nerve) proximally. Distally the interval is brachioradialis and FCR.",
+   "citations": [
+    "O37",
+    "A5"
+   ]
+  },
+  {
+   "question": "How do you protect the PIN when exposing the proximal radius volarly?",
+   "answer": "Fully supinate the forearm, which carries the PIN dorsally away from the field, then elevate the supinator subperiosteally from ulnar to radial. Pronation brings the nerve closer to the lateral border.",
+   "citations": [
+    "O36",
+    "R6"
+   ]
+  },
+  {
+   "question": "Why fix a non-displaced radial shaft fracture in an adult?",
+   "answer": "There is a risk of displacement, malunion or nonunion, and closed treatment cannot reliably keep the radial bow, length and alignment.",
+   "citations": [
+    "O15"
+   ]
+  },
+  {
+   "question": "How do you check rotation on intraoperative imaging?",
+   "answer": "The bicipital tuberosity and radial styloid should be 180 degrees apart on the AP view.",
+   "citations": [
+    "O9"
+   ]
+  },
+  {
+   "question": "How much angulation of the radius is tolerable?",
+   "answer": "In a cadaveric model, 10 degrees did not reduce pronosupination, but 20 degrees caused significant loss.",
+   "citations": [
+    "O10"
+   ]
+  },
+  {
+   "question": "What determines functional outcome after radial shaft fixation?",
+   "answer": "Restoring the normal amount and location of the radial bow. This is associated with more than 80% of normal rotation and with recovery of grip strength.",
+   "citations": [
+    "O1"
+   ]
+  },
+  {
+   "question": "What is a Galeazzi fracture, and how does fracture level matter?",
+   "answer": "A distal-third radial shaft fracture with DRUJ injury. When the fracture is within 7.5 cm of the articular surface, the chance of DRUJ instability rises from about 6% to 55%.",
+   "citations": [
+    "O40",
+    "O38"
+   ]
+  },
+  {
+   "question": "Walk me through the DRUJ in a Galeazzi case.",
+   "answer": "Fix the radius rigidly first, then check for gross distal ulnar motion in supination. If unstable, reduce and supinate; if still unstable, place transverse K-wires proximal to the sigmoid notch and use an above-elbow cast in supination for about 6 weeks.",
+   "citations": [
+    "O43",
+    "O44"
+   ]
+  },
+  {
+   "question": "What blocks closed reduction of the DRUJ?",
+   "answer": "Most commonly an interposed ECU tendon.",
+   "citations": [
+    "O44"
+   ]
+  },
+  {
+   "question": "Which plate would you use, and how many cortices?",
+   "answer": "A contoured 3.5 mm plate (a DCP is stiffer than a one-third tubular plate), with six cortices on each side of the fracture.",
+   "citations": [
+    "O7",
+    "O2",
+    "O13"
+   ]
+  },
+  {
+   "question": "How does fixation change for a comminuted fracture?",
+   "answer": "Use bridge plating for relative stability, because comminution prevents anatomic reduction and compression, and bridging preserves biology.",
+   "citations": [
+    "O28"
+   ]
+  },
+  {
+   "question": "Can you use flexible nails in an adult?",
+   "answer": "No. They do not give adequate stability for definitive adult fixation and are mainly used in children.",
+   "citations": [
+    "O4"
+   ]
+  },
+  {
+   "question": "Which approach would you use for a proximal-third fracture?",
+   "answer": "Thompson can be used, but most surgeons prefer Henry for all diaphyseal fractures. Thompson in the proximal forearm carries greater PIN risk, especially at plate removal.",
+   "citations": [
+    "O31",
+    "R1"
+   ]
+  },
+  {
+   "question": "What are the risk factors for refracture after plate removal?",
+   "answer": "Removal under 1 year, comminution, large 4.5 mm plates and persistent radiographic lucency.",
+   "citations": [
+    "O11"
+   ]
+  },
+  {
+   "question": "Where is the superficial radial nerve in the distal forearm?",
+   "answer": "It lies beneath brachioradialis and becomes superficial between brachioradialis and ECRL about 9 cm proximal to the radial styloid.",
+   "citations": [
+    "R6"
+   ]
+  }
+ ],
+ "must_know": [
+  {
+   "text": "Adult radial diaphyseal fractures warrant ORIF even when non-displaced, because of the risk of displacement, malunion or nonunion.",
+   "citations": [
+    "O15"
+   ]
+  },
+  {
+   "text": "Restoring the amount and location of the radial bow governs pronosupination and grip strength; 20 degrees of angulation causes significant rotation loss in a cadaveric model.",
+   "citations": [
+    "O1",
+    "O10"
+   ]
+  },
+  {
+   "text": "Check rotation by confirming the bicipital tuberosity and radial styloid are 180 degrees apart on the AP view.",
+   "citations": [
+    "O9"
+   ]
+  },
+  {
+   "text": "Full supination moves the PIN away from the field during proximal volar exposure; pronation brings it closer to the lateral radial border.",
+   "citations": [
+    "O36"
+   ]
+  },
+  {
+   "text": "Fractures within 7.5 cm of the distal articular surface have about 55% DRUJ instability, so assess the DRUJ in supination after rigid radial fixation.",
+   "citations": [
+    "O38",
+    "O43"
+   ]
+  },
+  {
+   "text": "Use a contoured 3.5 mm plate with six cortices on each side: compression for simple patterns, bridge plating for comminution.",
+   "citations": [
+    "O28",
+    "O2",
+    "O13"
+   ]
+  },
+  {
+   "text": "Refracture risk after plate removal is highest with removal under 1 year, comminution, 4.5 mm plates and persistent lucency.",
+   "citations": [
+    "O11"
+   ]
+  }
+ ],
+ "gaps": [
+  "Refracture timing threshold is inconsistent (O11: <1 year vs ~15 months; Miller: 12-18 months); <1 year used.",
+  "Weight bearing conflict: O8 (immediate WBAT with ≥8 cortices) vs ROCK (no weight bearing until healed); O8 followed.",
+  "O15 lists IM nailing as recommended for adults while O4 says flexible nails are inadequate; role of adult rigid IM nailing omitted.",
+  "Locking vs non-locking plates and osteoporotic bone not covered.",
+  "Bone graft indications for bone loss or comminution not covered.",
+  "Open fracture antibiotic regimen and timing not covered.",
+  "Recommended plate length or number of holes not specified.",
+  "Distal-third volar plate prominence and FPL risk is only described for distal radius locking plates."
+ ],
+ "sources": {
+  "A1": {
+   "title": "AO Surgery Reference approach notes (unreviewed paraphrase): Anterior approach to the radial shaft (Henry)",
+   "url": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/forearm-shaft/approach/anterior-approach-henry"
+  },
+  "A10": {
+   "title": "AO Surgery Reference approach notes (unreviewed paraphrase): Anterior approach to the radial shaft (Henry)",
+   "url": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/forearm-shaft/approach/anterior-approach-henry"
+  },
+  "A11": {
+   "title": "AO Surgery Reference approach notes (unreviewed paraphrase): Anterior approach to the radial shaft (Henry)",
+   "url": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/forearm-shaft/approach/anterior-approach-henry"
+  },
+  "A17": {
+   "title": "AO Surgery Reference approach notes (unreviewed paraphrase): Dorsal (Thompson) approach to the radial shaft",
+   "url": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/forearm-shaft/approach/posterolateral-approach-thompson"
+  },
+  "A18": {
+   "title": "AO Surgery Reference approach notes (unreviewed paraphrase): Dorsal (Thompson) approach to the radial shaft",
+   "url": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/forearm-shaft/approach/posterolateral-approach-thompson"
+  },
+  "A19": {
+   "title": "AO Surgery Reference approach notes (unreviewed paraphrase): Dorsal (Thompson) approach to the radial shaft",
+   "url": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/forearm-shaft/approach/posterolateral-approach-thompson"
+  },
+  "A2": {
+   "title": "AO Surgery Reference approach notes (unreviewed paraphrase): Anterior approach to the radial shaft (Henry)",
+   "url": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/forearm-shaft/approach/anterior-approach-henry"
+  },
+  "A20": {
+   "title": "AO Surgery Reference approach notes (unreviewed paraphrase): Dorsal (Thompson) approach to the radial shaft",
+   "url": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/forearm-shaft/approach/posterolateral-approach-thompson"
+  },
+  "A22": {
+   "title": "AO Surgery Reference approach notes (unreviewed paraphrase): Dorsal (Thompson) approach to the radial shaft",
+   "url": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/forearm-shaft/approach/posterolateral-approach-thompson"
+  },
+  "A24": {
+   "title": "AO Surgery Reference approach notes (unreviewed paraphrase): Dorsal (Thompson) approach to the radial shaft",
+   "url": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/forearm-shaft/approach/posterolateral-approach-thompson"
+  },
+  "A26": {
+   "title": "AO Surgery Reference approach notes (unreviewed paraphrase): Dorsal (Thompson) approach to the radial shaft",
+   "url": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/forearm-shaft/approach/posterolateral-approach-thompson"
+  },
+  "A28": {
+   "title": "AO Surgery Reference approach notes (unreviewed paraphrase): Dorsal (Thompson) approach to the radial shaft",
+   "url": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/forearm-shaft/approach/posterolateral-approach-thompson"
+  },
+  "A3": {
+   "title": "AO Surgery Reference approach notes (unreviewed paraphrase): Anterior approach to the radial shaft (Henry)",
+   "url": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/forearm-shaft/approach/anterior-approach-henry"
+  },
+  "A4": {
+   "title": "AO Surgery Reference approach notes (unreviewed paraphrase): Anterior approach to the radial shaft (Henry)",
+   "url": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/forearm-shaft/approach/anterior-approach-henry"
+  },
+  "A5": {
+   "title": "AO Surgery Reference approach notes (unreviewed paraphrase): Anterior approach to the radial shaft (Henry)",
+   "url": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/forearm-shaft/approach/anterior-approach-henry"
+  },
+  "M1": {
+   "title": "Miller's Review of Orthopaedics, 8th ed. (printed p.745)",
+   "url": ""
+  },
+  "O1": {
+   "title": "Orthobullets: radius-and-ulnar-shaft-fractures — Radial bow restoration and forearm rotation outcome after forearm fixation",
+   "url": ""
+  },
+  "O10": {
+   "title": "Orthobullets: radius-and-ulnar-shaft-fractures — Radial bow angulation threshold causing rotation loss",
+   "url": ""
+  },
+  "O11": {
+   "title": "Orthobullets: radius-and-ulnar-shaft-fractures — Refracture risk factors after forearm plate removal",
+   "url": ""
+  },
+  "O12": {
+   "title": "Orthobullets: radius-and-ulnar-shaft-fractures — Plate choice and radial bow preservation in forearm plating",
+   "url": ""
+  },
+  "O13": {
+   "title": "Orthobullets: radius-and-ulnar-shaft-fractures — Cortical purchase in ORIF of both bone forearm fractures",
+   "url": ""
+  },
+  "O15": {
+   "title": "Orthobullets: radius-and-ulnar-shaft-fractures — Adult diaphyseal both-bone or radius shaft fracture operative indication",
+   "url": ""
+  },
+  "O17": {
+   "title": "Orthobullets: radius-and-ulnar-shaft-fractures — External fixation role in comminuted forearm shaft fractures",
+   "url": ""
+  },
+  "O18": {
+   "title": "Orthobullets: radius-and-ulnar-shaft-fractures — Radial shaft fracture level and risk of DRUJ stabilization need",
+   "url": ""
+  },
+  "O2": {
+   "title": "Orthobullets: radius-and-ulnar-shaft-fractures — Contoured radius versus straight ulna plating in midshaft both bone fracture",
+   "url": ""
+  },
+  "O20": {
+   "title": "Orthobullets: radius-and-ulnar-shaft-fractures — Operative indications for forearm fractures (list of 6)",
+   "url": ""
+  },
+  "O21": {
+   "title": "Orthobullets: radius-and-ulnar-shaft-fractures — Primary versus secondary healing with absolute and relative stability",
+   "url": ""
+  },
+  "O24": {
+   "title": "Orthobullets: radius-and-ulnar-shaft-fractures — Open diaphyseal forearm fracture initial management",
+   "url": ""
+  },
+  "O28": {
+   "title": "Orthobullets: radius-and-ulnar-shaft-fractures — Stability strategy for forearm shaft fixation by fracture pattern",
+   "url": ""
+  },
+  "O29": {
+   "title": "Orthobullets: radius-and-ulnar-shaft-fractures — Forearm synostosis risk factors after both-bone fracture fixation",
+   "url": ""
+  },
+  "O30": {
+   "title": "Orthobullets: volar-approach-to-radius-henry — Classic Henry proximal radius exposure steps",
+   "url": ""
+  },
+  "O31": {
+   "title": "Orthobullets: volar-approach-to-radius-henry — Volar versus dorsal approach selection by radial fracture level",
+   "url": ""
+  },
+  "O33": {
+   "title": "Orthobullets: volar-approach-to-radius-henry — Palmar cutaneous branch of median nerve risk in volar wrist dissection",
+   "url": ""
+  },
+  "O34": {
+   "title": "Orthobullets: volar-approach-to-radius-henry — Volar Henry approach use in Galeazzi fracture fixation",
+   "url": ""
+  },
+  "O36": {
+   "title": "Orthobullets: volar-approach-to-radius-henry — PIN protection by forearm rotation in the volar Henry proximal radius approach",
+   "url": ""
+  },
+  "O37": {
+   "title": "Orthobullets: volar-approach-to-radius-henry — Henry volar approach internervous plane to the radius",
+   "url": ""
+  },
+  "O38": {
+   "title": "Orthobullets: galeazzi-fractures — Galeazzi DRUJ instability after radial fixation: risk and stability",
+   "url": ""
+  },
+  "O39": {
+   "title": "Orthobullets: galeazzi-fractures — Distal ulna fixation indications including Galeazzi pattern",
+   "url": ""
+  },
+  "O4": {
+   "title": "Orthobullets: radius-and-ulnar-shaft-fractures — Flexible intramedullary nailing in forearm fractures by age",
+   "url": ""
+  },
+  "O40": {
+   "title": "Orthobullets: galeazzi-fractures — Galeazzi fracture definition",
+   "url": ""
+  },
+  "O41": {
+   "title": "Orthobullets: galeazzi-fractures — Galeazzi fracture operative indication in adults",
+   "url": ""
+  },
+  "O42": {
+   "title": "Orthobullets: galeazzi-fractures — Galeazzi timing and outcome: acute versus delayed treatment",
+   "url": ""
+  },
+  "O43": {
+   "title": "Orthobullets: galeazzi-fractures — Galeazzi operative sequence: radial fixation before DRUJ assessment",
+   "url": ""
+  },
+  "O44": {
+   "title": "Orthobullets: galeazzi-fractures — Galeazzi persistent DRUJ instability: escalation of management",
+   "url": ""
+  },
+  "O7": {
+   "title": "Orthobullets: radius-and-ulnar-shaft-fractures — 3.5 mm dynamic compression plate rigidity in adult both bone forearm ORIF",
+   "url": ""
+  },
+  "O8": {
+   "title": "Orthobullets: radius-and-ulnar-shaft-fractures — Weight bearing after forearm shaft fixation with at least 8 cortices",
+   "url": ""
+  },
+  "O9": {
+   "title": "Orthobullets: radius-and-ulnar-shaft-fractures — Rotational malalignment radiographic check of the forearm",
+   "url": ""
+  },
+  "R1": {
+   "title": "AAOS ROCK: Forearm Trauma and Diaphyseal Fractures (p.9)",
+   "url": "https://rock.aaos.org/coursecontent.aspx?id=510000655"
+  },
+  "R3": {
+   "title": "AAOS ROCK: Forearm Trauma and Diaphyseal Fractures (p.9)",
+   "url": "https://rock.aaos.org/coursecontent.aspx?id=510000655"
+  },
+  "R5": {
+   "title": "AAOS ROCK: Diaphyseal Forearm Fractures, Distal Forearm Fractures, and Monteggia Fractures (p.12)",
+   "url": "https://rock.aaos.org/coursecontent.aspx?id=6001057"
+  },
+  "R6": {
+   "title": "AAOS ROCK: Forearm Trauma and Diaphyseal Fractures (p.26)",
+   "url": "https://rock.aaos.org/coursecontent.aspx?id=510000655"
+  }
+ }
+}

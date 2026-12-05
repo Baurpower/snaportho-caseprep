@@ -1,0 +1,940 @@
+{
+ "format_version": 1,
+ "slug": "rotator_cuff_repair",
+ "status": "ai_draft",
+ "review_label": "AI draft — not reviewed",
+ "model": "claude-opus-5-5",
+ "generated_batch": "msgbatch_01RxDStG4hwZF6UNib1pjUYr",
+ "exported_at": "2026-12-05T17:11:07Z",
+ "sections": {
+  "indications": [
+   {
+    "text": "Isolated full-thickness supraspinatus tears with symptomatic pain and weakness that correlate with MRI findings are an indication for rotator cuff repair.",
+    "citations": [
+     "O38"
+    ]
+   },
+   {
+    "text": "Full- and partial-thickness tears that fail nonsurgical treatment (PT, NSAIDs, subacromial corticosteroid injection) are a relative surgical indication; nonoperative care is generally first-line for most tears.",
+    "citations": [
+     "O73",
+     "O37"
+    ]
+   },
+   {
+    "text": "Acute traumatic tears (<3 months from injury) in patients younger than 60 are a relative indication for early repair; younger patients treated conservatively may have more long-term pain and ADL dysfunction.",
+    "citations": [
+     "O21"
+    ]
+   },
+   {
+    "text": "Timing: repair within about 3 weeks of traumatic tear gives the greatest gains; repair after about 4 months gives significantly worse function; repair within 6 months beats delayed repair.",
+    "citations": [
+     "O17",
+     "O27"
+    ]
+   },
+   {
+    "text": "Full-thickness traumatic tears after shoulder dislocation often fail to heal nonoperatively; repair improves pain relief and satisfaction compared with nonoperative care.",
+    "citations": [
+     "O75"
+    ]
+   },
+   {
+    "text": "Best candidates have no end-stage radiographic changes, active lifestyles and minimal fatty infiltration on MRI; choice depends on chronicity, tear severity, fatty atrophy, age and demands.",
+    "citations": [
+     "O34",
+     "O43"
+    ]
+   },
+   {
+    "text": "Partial-thickness: repair is traditionally indicated for bursal-sided tears >25% thickness (or >3 mm deep) and articular-sided tears >50% thickness (completion and repair).",
+    "citations": [
+     "O86",
+     "O88",
+     "O113"
+    ]
+   },
+   {
+    "text": "Low-grade partial articular-sided tears with impingement failing conservative care may be managed with subacromial decompression and debridement alone; this fails more often for grade 2 bursal-sided tears.",
+    "citations": [
+     "O58",
+     "O90",
+     "O172"
+    ]
+   },
+   {
+    "text": "In throwing athletes, full-thickness tears should be repaired rather than debrided.",
+    "citations": [
+     "O99"
+    ]
+   },
+   {
+    "text": "Initial nonoperative care is safe for patients over 70 with chronic tears, small (<1 cm) full-thickness tears at any age, and irreparable tears with irreversible changes.",
+    "citations": [
+     "O21",
+     "O37",
+     "O73"
+    ]
+   },
+   {
+    "text": "Irreparability markers: Goutallier 3-4 fatty infiltration, long tear duration, and acromiohumeral interval under 5-7 mm; chronic retracted posterosuperior tears with fatty infiltration are not amenable to primary repair.",
+    "citations": [
+     "O48",
+     "O34"
+    ]
+   },
+   {
+    "text": "Acute massive tears without significant atrophy should undergo attempted repair before salvage (SCR, tendon transfer) is considered.",
+    "citations": [
+     "O34"
+    ]
+   }
+  ],
+  "setup_positioning": [
+   {
+    "text": "Avoid surgery within 1 month of a shoulder corticosteroid injection: it significantly increases surgical site infection risk after arthroscopic repair.",
+    "citations": [
+     "O7"
+    ]
+   },
+   {
+    "text": "General anesthesia with or without an interscalene block per surgeon/anesthesia preference; regional anesthesia is recommended for beach chair cases.",
+    "citations": [
+     "O122"
+    ]
+   },
+   {
+    "text": "Beach chair: maintain systolic BP >90 mm Hg; beach chair has more cerebral desaturation events than lateral decubitus, though absolute risk is small.",
+    "citations": [
+     "O122"
+    ]
+   },
+   {
+    "text": "Keep the head neutral and secured; neck hyperextension can cause stroke or CN XII palsy.",
+    "citations": [
+     "O120"
+    ]
+   },
+   {
+    "text": "Pad the mastoid region (great auricular nerve), forehead under mask straps (supraorbital nerve), and contralateral elbow (ulnar nerve).",
+    "citations": [
+     "O123",
+     "O131"
+    ]
+   },
+   {
+    "text": "Reduce waist flexion, pad lateral abdomen/proximal thigh, position the belt carefully and consider slight reverse Trendelenburg to protect the LFCN, especially in obese patients.",
+    "citations": [
+     "O129",
+     "O127",
+     "O124"
+    ]
+   },
+   {
+    "text": "Beach chair or lateral decubitus with traction per surgeon preference; no tourniquet; arm free in a positioner; mark acromion, clavicle, AC joint and coracoid before distension.",
+    "citations": [
+     "K"
+    ]
+   },
+   {
+    "text": "Prophylactic IV antibiotics before incision; prepare and drape the whole shoulder girdle to the medial scapula.",
+    "citations": [
+     "K"
+    ]
+   }
+  ],
+  "approach": [
+   {
+    "text": "Posterior portal is the primary viewing portal, typically in the soft spot about 2 cm inferior and 1-2 cm medial to the posterolateral acromial corner.",
+    "citations": [
+     "O125"
+    ]
+   },
+   {
+    "text": "Anterior working portal enters the rotator interval (bounded by coracoid base, anterior supraspinatus and superior subscapularis) under direct visualization with an outside-in needle.",
+    "citations": [
+     "O133"
+    ]
+   },
+   {
+    "text": "Lateral subacromial portal roughly 3-4 cm lateral to the acromial edge, in line with the tear, localized with a spinal needle; accessory anchor portals per tear geometry.",
+    "citations": [
+     "K"
+    ]
+   },
+   {
+    "text": "Mini-open alternative: deltoid split from the anterolateral acromion, staying within about 5 cm of the acromion; arthroscopic and open repair have similar outcomes for small/medium tears.",
+    "citations": [
+     "O100"
+    ]
+   }
+  ],
+  "key_steps": [
+   {
+    "text": "Diagnostic glenohumeral arthroscopy: assess articular cuff surface, biceps, subscapularis (comma sign of CHL/SGHL marks its superolateral margin), labrum and cartilage.",
+    "citations": [
+     "O121"
+    ]
+   },
+   {
+    "text": "Address the biceps when indicated, e.g. tenodesis for a painful dislocated biceps with a subscapularis tear in the absence of significant arthritis.",
+    "citations": [
+     "O25"
+    ]
+   },
+   {
+    "text": "Subacromial bursectomy for visualization; acromioplasty only when indicated, not routinely.",
+    "citations": [
+     "O81"
+    ]
+   },
+   {
+    "text": "Define tear pattern, size and mobility (crescent, U, L, massive contracted); supraspinatus tears often lie about 15 mm posterior to the biceps near the infraspinatus junction.",
+    "citations": [
+     "O36"
+    ]
+   },
+   {
+    "text": "Mobilize the tendon with releases as needed to allow a tension-free repair to the footprint.",
+    "citations": [
+     "O98"
+    ]
+   },
+   {
+    "text": "Prepare the greater tuberosity footprint to a bleeding bed while preserving cortical bone for anchor purchase.",
+    "citations": [
+     "K"
+    ]
+   },
+   {
+    "text": "Place anchors (medial row for double-row), pass sutures through healthy tendon, tie/secure, then add lateral row fixation for double-row or transosseous-equivalent constructs.",
+    "citations": [
+     "O107"
+    ]
+   },
+   {
+    "text": "Close portals with simple sutures and apply a sling, with abduction pillow per surgeon preference.",
+    "citations": [
+     "K"
+    ]
+   }
+  ],
+  "structures_at_risk": [
+   {
+    "text": "Suprascapular nerve and artery: at risk when debriding or releasing too medially in the subacromial space.",
+    "citations": [
+     "O119"
+    ]
+   },
+   {
+    "text": "Axillary nerve: at risk with posterior portals placed low or inferiorly (e.g. 7 o'clock portal); also during inferior deltoid split in mini-open.",
+    "citations": [
+     "O126"
+    ]
+   },
+   {
+    "text": "Acromial branch of the thoracoacromial artery: may bleed during coracoacromial ligament debridement; coagulate as you release.",
+    "citations": [
+     "O180"
+    ]
+   },
+   {
+    "text": "Coracoacromial ligament: resection increases anterior/inferior glenohumeral translation; release cautiously in cuff pain with instability.",
+    "citations": [
+     "O71",
+     "O180"
+    ]
+   },
+   {
+    "text": "Great auricular, supraorbital, ulnar and lateral femoral cutaneous nerves: positioning compression injuries in beach chair.",
+    "citations": [
+     "O123",
+     "O131",
+     "O127"
+    ]
+   },
+   {
+    "text": "Lung: pneumothorax is a rare complication of interscalene/supraclavicular block and of shoulder arthroscopy.",
+    "citations": [
+     "O130"
+    ]
+   }
+  ],
+  "implants_and_fixation": [
+   {
+    "text": "Double-row repair has a lower imaging-proven retear rate (especially partial retears) than single-row, but no difference in ASES, UCLA or Constant scores.",
+    "citations": [
+     "O93",
+     "O83"
+    ]
+   },
+   {
+    "text": "Double-row or transosseous-equivalent repair is recommended for chronic tears, poor tissue quality, or tears >12-15 mm in AP dimension.",
+    "citations": [
+     "O98"
+    ]
+   },
+   {
+    "text": "Transosseous-equivalent constructs have the highest ultimate load, greatest shear/rotational resistance and lowest gap formation; traditional double-row and suture-bridge have comparable retear rates.",
+    "citations": [
+     "O85"
+    ]
+   },
+   {
+    "text": "Double-row uses medial-row mattress sutures and lateral-row fixation, giving more anatomic footprint restoration.",
+    "citations": [
+     "O107",
+     "O98"
+    ]
+   },
+   {
+    "text": "Biocomposite anchors show less fatigue failure and less suture abrasion at the eyelet than metal anchors.",
+    "citations": [
+     "O101"
+    ]
+   },
+   {
+    "text": "Anchor drilling into the humeral head increases the vascular response at the repair.",
+    "citations": [
+     "O92"
+    ]
+   },
+   {
+    "text": "Do not use non-cross-linked porcine small intestine submucosa xenograft patches for full-thickness tears.",
+    "citations": [
+     "O105"
+    ]
+   },
+   {
+    "text": "Biceps tenodesis: subpectoral and suprapectoral show no difference in cuff retear, PROs or ROM with arthroscopic repair (retrospective, 66 patients).",
+    "citations": [
+     "O89"
+    ]
+   },
+   {
+    "text": "Superior capsular reconstruction (fascia lata autograft) is for irreparable tears in younger active patients: Hamada <2 ideal, contraindicated at Hamada ≥3, needs intact/reparable subscapularis and intact deltoid.",
+    "citations": [
+     "O14",
+     "O56",
+     "O42"
+    ]
+   }
+  ],
+  "checkpoints": [
+   {
+    "text": "Footprint coverage: supraspinatus footprint medial-to-lateral width averages 14-16 mm in cadavers; aim to restore it with a tension-free repair.",
+    "citations": [
+     "O36",
+     "O98"
+    ]
+   },
+   {
+    "text": "Assess rotator cable integrity; cable disruption destabilizes the cuff and allows tear propagation.",
+    "citations": [
+     "O108",
+     "O19"
+    ]
+   },
+   {
+    "text": "Look for delamination of infraspinatus/subscapularis, which lowers healing rates in chronic tears; capture both layers.",
+    "citations": [
+     "O77"
+    ]
+   },
+   {
+    "text": "Before leaving, rotate and elevate the arm under direct vision to confirm the tendon stays apposed to the footprint without gapping.",
+    "citations": [
+     "K"
+    ]
+   },
+   {
+    "text": "Inspect the subscapularis and biceps; a missed subscapularis tear impairs axial-plane dynamic stability.",
+    "citations": [
+     "O64",
+     "O20"
+    ]
+   }
+  ],
+  "pitfalls": [
+   {
+    "text": "Most failures occur by tendon tissue pulling through the sutures due to failure to heal (poor tissue, vascularity or bone quality); anchor pullout is less common and linked to poor bone density.",
+    "citations": [
+     "O96",
+     "O101"
+    ]
+   },
+   {
+    "text": "Repair under tension or with an inadequate construct, and overaggressive rehab, are extrinsic causes of failure.",
+    "citations": [
+     "O109"
+    ]
+   },
+   {
+    "text": "Age over 65 is the highest-risk factor for nonhealing; higher Goutallier grade (especially 4) increases retear risk; female sex is not a risk factor.",
+    "citations": [
+     "O13",
+     "O106",
+     "O72"
+    ]
+   },
+   {
+    "text": "Larger tears, smoking, systemic disease and added biceps or AC procedures can negatively influence cuff integrity.",
+    "citations": [
+     "O109"
+    ]
+   },
+   {
+    "text": "Routine acromioplasty and distal clavicle resection do not improve outcomes; acromioplasty's reoperation benefit concentrates in type 2/3 acromions.",
+    "citations": [
+     "O81",
+     "O111"
+    ]
+   },
+   {
+    "text": "Suprascapular nerve release with massive cuff repair does not improve function or pain.",
+    "citations": [
+     "O81"
+    ]
+   },
+   {
+    "text": "Delayed infection is commonly Cutibacterium acnes; hold cultures 7-21 days.",
+    "citations": [
+     "O102",
+     "O158"
+    ]
+   },
+   {
+    "text": "Prophylactic corticosteroid injections do not prevent stiffness and may interfere with healing.",
+    "citations": [
+     "O7"
+    ]
+   }
+  ],
+  "postop": [
+   {
+    "text": "Sling for up to 6 weeks; this does not increase long-term stiffness, though early stiffness is an accepted trade-off of protection.",
+    "citations": [
+     "O28"
+    ]
+   },
+   {
+    "text": "Early versus delayed passive ROM give similar healing, terminal ROM, retear rates and function; delayed protocols have comparable or lower retear risk.",
+    "citations": [
+     "O78"
+    ]
+   },
+   {
+    "text": "Supervised PT is not required in the first 6 weeks after arthroscopic repair to obtain a good result.",
+    "citations": [
+     "O28"
+    ]
+   },
+   {
+    "text": "Avoid early strengthening or home strengthening programs; they risk early repair failure.",
+    "citations": [
+     "O80"
+    ]
+   },
+   {
+    "text": "Return to work no earlier than about 8-10 weeks, after progressive strengthening begins; heavy laborers generally reach full duty at about 6-10 months with initial light-duty restrictions.",
+    "citations": [
+     "O1",
+     "O82"
+    ]
+   },
+   {
+    "text": "Workers' compensation patients generally have less improvement, lower satisfaction and longer return to work.",
+    "citations": [
+     "O59"
+    ]
+   },
+   {
+    "text": "Wound check and suture removal at about 10-14 days; follow-up at roughly 6 weeks, 3 months, 6 months and 1 year per surgeon preference.",
+    "citations": [
+     "K"
+    ]
+   }
+  ]
+ },
+ "pimp_questions": [
+  {
+   "question": "What is the most common mode of rotator cuff repair failure?",
+   "answer": "Tendon tissue pulls out of the sutures, from failure to heal due to poor tissue quality, vascularity or bone quality.",
+   "citations": [
+    "O96",
+    "Q1"
+   ]
+  },
+  {
+   "question": "What is the rate-limiting step in recovery after arthroscopic repair?",
+   "answer": "Healing of the repaired tendon to the humerus.",
+   "citations": [
+    "O87",
+    "Q2"
+   ]
+  },
+  {
+   "question": "Single-row versus double-row: what's the difference?",
+   "answer": "Double-row has a lower imaging retear rate, especially partial retears, but functional scores (ASES, UCLA, Constant) do not differ.",
+   "citations": [
+    "O93",
+    "O83"
+   ]
+  },
+  {
+   "question": "When is double-row or transosseous-equivalent recommended?",
+   "answer": "Chronic tears, poor tissue quality, or tears >12-15 mm in AP dimension.",
+   "citations": [
+    "O98"
+   ]
+  },
+  {
+   "question": "Highest-risk patient factor for nonhealing?",
+   "answer": "Age over 65; higher Goutallier grade also raises retear risk.",
+   "citations": [
+    "O13",
+    "O106"
+   ]
+  },
+  {
+   "question": "What does Goutallier classify, and which grades suggest irreparability?",
+   "answer": "Fatty degeneration of cuff muscle; grades 3-4, with acromiohumeral interval under 5-7 mm, suggest irreparable tear.",
+   "citations": [
+    "O47",
+    "O48"
+   ]
+  },
+  {
+   "question": "Which structures are at risk debriding too medially in the subacromial space?",
+   "answer": "Suprascapular nerve and artery.",
+   "citations": [
+    "O119"
+   ]
+  },
+  {
+   "question": "Which vessel bleeds during CA ligament release, and why be cautious releasing it?",
+   "answer": "Acromial branch of the thoracoacromial artery; resection increases anterior/inferior glenohumeral translation.",
+   "citations": [
+    "O180",
+    "O71"
+   ]
+  },
+  {
+   "question": "Beach chair: blood pressure target and nerves to protect?",
+   "answer": "SBP >90 mm Hg with regional anesthesia; pad great auricular (mastoid), supraorbital, contralateral ulnar, and LFCN (waist flexion, belt).",
+   "citations": [
+    "O122",
+    "O123",
+    "O131"
+   ]
+  },
+  {
+   "question": "Should you do a routine acromioplasty?",
+   "answer": "No; not required without prior impingement symptoms; benefit concentrates in type 2/3 acromions.",
+   "citations": [
+    "O81",
+    "O111"
+   ]
+  },
+  {
+   "question": "Does early passive motion beat sling immobilization?",
+   "answer": "No; healing, ROM, pain, function and retear are similar; sling up to 6 weeks does not increase long-term stiffness.",
+   "citations": [
+    "O78",
+    "O28"
+   ]
+  },
+  {
+   "question": "Partial-thickness tear repair thresholds?",
+   "answer": "Bursal-sided >25% thickness (or >3 mm); articular-sided >50% thickness, completed and repaired.",
+   "citations": [
+    "O86",
+    "O88"
+   ]
+  },
+  {
+   "question": "Patient had a steroid injection 3 weeks ago; problem?",
+   "answer": "Injection within 1 month before arthroscopic repair significantly increases infection risk.",
+   "citations": [
+    "O7"
+   ]
+  },
+  {
+   "question": "Organism in delayed infection and culture duration?",
+   "answer": "Cutibacterium acnes; cultures may need 7-21 days.",
+   "citations": [
+    "O102"
+   ]
+  },
+  {
+   "question": "Requirements for superior capsular reconstruction?",
+   "answer": "Irreparable tear, minimal arthritis (Hamada <2; ≥3 contraindicated), intact/reparable subscapularis and intact deltoid.",
+   "citations": [
+    "O56",
+    "O42",
+    "O57"
+   ]
+  }
+ ],
+ "must_know": [
+  {
+   "text": "Repair fails most often by tissue pulling through sutures because the tendon does not heal; tendon-to-bone healing is the rate-limiting step.",
+   "citations": [
+    "O96",
+    "O87"
+   ]
+  },
+  {
+   "text": "Age over 65 is the highest-risk factor for nonhealing, and higher Goutallier fatty infiltration increases retear risk.",
+   "citations": [
+    "O13",
+    "O106"
+   ]
+  },
+  {
+   "text": "Double-row repair lowers imaging retear rates but does not improve functional scores over single-row.",
+   "citations": [
+    "O93",
+    "O83"
+   ]
+  },
+  {
+   "text": "Repair principles are tension-free fixation and footprint restoration, with double-row/TOE favored for chronic, poor-quality or >12-15 mm AP tears.",
+   "citations": [
+    "O98"
+   ]
+  },
+  {
+   "text": "Early repair of acute traumatic tears, ideally within about 3 weeks, gives better outcomes than delayed repair beyond about 4 months.",
+   "citations": [
+    "O17",
+    "O21"
+   ]
+  },
+  {
+   "text": "Early and delayed motion protocols give similar outcomes; sling up to 6 weeks does not cause long-term stiffness, and early strengthening risks failure.",
+   "citations": [
+    "O78",
+    "O28",
+    "O80"
+   ]
+  },
+  {
+   "text": "Suprascapular nerve and artery are at risk with medial subacromial debridement, and the axillary nerve with low posterior portals.",
+   "citations": [
+    "O119",
+    "O126"
+   ]
+  },
+  {
+   "text": "Corticosteroid injection within 1 month before arthroscopic repair significantly increases surgical site infection risk.",
+   "citations": [
+    "O7"
+   ]
+  }
+ ],
+ "gaps": [
+  "Conflict O7: 'delay surgery at least 3 months' after injection vs 1-month infection-risk data; left out",
+  "Conflict O94 (sling may improve healing) vs O78 (no healing difference); followed O78",
+  "LFCN BMI threshold differs (>30 vs >35) in O124",
+  "Articular-sided depth threshold inconsistent (>6 mm repair vs <7 mm debride) in O88",
+  "Anchor number, spacing and insertion angle specifics",
+  "Margin convergence and interval slide release techniques",
+  "Detailed week-by-week rehab milestones beyond 6 weeks"
+ ],
+ "sources": {
+  "O1": {
+   "title": "Orthobullets: rotator-cuff-tears — Return to work timing after rotator cuff repair",
+   "url": ""
+  },
+  "O100": {
+   "title": "Orthobullets: rotator-cuff-tears — Arthroscopic versus open rotator cuff repair for small and medium tears",
+   "url": ""
+  },
+  "O101": {
+   "title": "Orthobullets: rotator-cuff-tears — Less common anchor and suture-rupture failure modes of rotator cuff repair",
+   "url": ""
+  },
+  "O102": {
+   "title": "Orthobullets: rotator-cuff-tears — Organism and timing of infection after rotator cuff repair",
+   "url": ""
+  },
+  "O105": {
+   "title": "Orthobullets: rotator-cuff-tears — Xenograft augmentation for rotator cuff tears",
+   "url": ""
+  },
+  "O106": {
+   "title": "Orthobullets: rotator-cuff-tears — Fatty infiltration as a predictor of repair failure and retear",
+   "url": ""
+  },
+  "O107": {
+   "title": "Orthobullets: rotator-cuff-tears — Double-row rotator cuff repair construct and footprint restoration",
+   "url": ""
+  },
+  "O108": {
+   "title": "Orthobullets: rotator-cuff-tears — Rotator cable disruption and tear propagation",
+   "url": ""
+  },
+  "O109": {
+   "title": "Orthobullets: rotator-cuff-tears — Intrinsic and procedural factors contributing to cuff repair failure",
+   "url": ""
+  },
+  "O111": {
+   "title": "Orthobullets: rotator-cuff-tears — Acromioplasty benefit during rotator cuff repair",
+   "url": ""
+  },
+  "O113": {
+   "title": "Orthobullets: rotator-cuff-tears-total-shoulder-arthroplasty — Arthroscopic treatment of high-grade partial-thickness articular-sided cuff tears after failed conservative care",
+   "url": ""
+  },
+  "O119": {
+   "title": "Orthobullets: shoulder-arthroscopy-indications-and-approach — Structures at risk during subacromial debridement in shoulder arthroscopy",
+   "url": ""
+  },
+  "O120": {
+   "title": "Orthobullets: shoulder-arthroscopy-indications-and-approach — Neck hyperextension injury in beach chair shoulder surgery",
+   "url": ""
+  },
+  "O121": {
+   "title": "Orthobullets: shoulder-arthroscopy-indications-and-approach — Rotator interval and glenohumeral ligament landmarks in shoulder arthroscopy",
+   "url": ""
+  },
+  "O122": {
+   "title": "Orthobullets: shoulder-arthroscopy-indications-and-approach — Cerebral hypoperfusion and desaturation risk: beach chair versus lateral decubitus positioning",
+   "url": ""
+  },
+  "O123": {
+   "title": "Orthobullets: shoulder-arthroscopy-indications-and-approach — Great auricular nerve compression in beach chair positioning",
+   "url": ""
+  },
+  "O124": {
+   "title": "Orthobullets: shoulder-arthroscopy-indications-and-approach — Body mass index as a risk factor for LFCN palsy in beach chair position",
+   "url": ""
+  },
+  "O125": {
+   "title": "Orthobullets: shoulder-arthroscopy-indications-and-approach — Primary viewing portal in shoulder arthroscopy",
+   "url": ""
+  },
+  "O126": {
+   "title": "Orthobullets: shoulder-arthroscopy-indications-and-approach — Axillary nerve injury risk with low or inferior posterior portal placement in shoulder arthroscopy",
+   "url": ""
+  },
+  "O127": {
+   "title": "Orthobullets: shoulder-arthroscopy-indications-and-approach — Lateral femoral cutaneous nerve palsy after beach chair shoulder arthroscopy: mechanism, incidence and prognosis",
+   "url": ""
+  },
+  "O129": {
+   "title": "Orthobullets: shoulder-arthroscopy-indications-and-approach — Padding and positioning measures to prevent LFCN palsy in beach chair shoulder surgery",
+   "url": ""
+  },
+  "O13": {
+   "title": "Orthobullets: rotator-cuff-tears — Age over 65 as the leading risk factor for nonhealing or retear after cuff repair",
+   "url": ""
+  },
+  "O130": {
+   "title": "Orthobullets: shoulder-arthroscopy-indications-and-approach — Pneumothorax as a complication of shoulder arthroscopy and interscalene or supraclavicular blocks",
+   "url": ""
+  },
+  "O131": {
+   "title": "Orthobullets: shoulder-arthroscopy-indications-and-approach — Padding of the forehead and contralateral elbow in beach chair positioning",
+   "url": ""
+  },
+  "O133": {
+   "title": "Orthobullets: glenohumeral-joint-anatomy-stabilizer-and-biomechanics — Rotator interval contents",
+   "url": ""
+  },
+  "O14": {
+   "title": "Orthobullets: rotator-cuff-tears — Superior capsular reconstruction technique",
+   "url": ""
+  },
+  "O158": {
+   "title": "Orthobullets: glenohumeral-joint-anatomy-stabilizer-and-biomechanics — Cutibacterium acnes as a shoulder organism",
+   "url": ""
+  },
+  "O17": {
+   "title": "Orthobullets: rotator-cuff-tears — Timing of acute traumatic rotator cuff tear repair",
+   "url": ""
+  },
+  "O172": {
+   "title": "Orthobullets: subacromial-impingement — Operative management of partial-thickness rotator cuff tears in impingement",
+   "url": ""
+  },
+  "O180": {
+   "title": "Orthobullets: subacromial-impingement — Coracoacromial ligament function and debridement risk",
+   "url": ""
+  },
+  "O19": {
+   "title": "Orthobullets: rotator-cuff-tears — Rotator crescent and rotator cable anatomy",
+   "url": ""
+  },
+  "O20": {
+   "title": "Orthobullets: rotator-cuff-tears — Axial MRI role in rotator cuff imaging",
+   "url": ""
+  },
+  "O21": {
+   "title": "Orthobullets: rotator-cuff-tears — Age-based choice between nonoperative and operative care for rotator cuff tears",
+   "url": ""
+  },
+  "O25": {
+   "title": "Orthobullets: rotator-cuff-tears — Biceps tenodesis indication with subscapularis tear and painful dislocated biceps",
+   "url": ""
+  },
+  "O27": {
+   "title": "Orthobullets: rotator-cuff-tears — Prognostic factors for outcomes after rotator cuff repair",
+   "url": ""
+  },
+  "O28": {
+   "title": "Orthobullets: rotator-cuff-tears — Six-week sling immobilization after rotator cuff repair",
+   "url": ""
+  },
+  "O34": {
+   "title": "Orthobullets: rotator-cuff-tears — Rotator cuff repairability: candidacy for primary repair versus nonoperative or salvage care",
+   "url": ""
+  },
+  "O36": {
+   "title": "Orthobullets: rotator-cuff-tears — Supraspinatus footprint dimensions and tear location",
+   "url": ""
+  },
+  "O37": {
+   "title": "Orthobullets: rotator-cuff-tears — Initial nonoperative care for rotator cuff tears: which tears qualify",
+   "url": ""
+  },
+  "O38": {
+   "title": "Orthobullets: rotator-cuff-tears — Operative indication for rotator cuff repair after failed nonoperative care",
+   "url": ""
+  },
+  "O42": {
+   "title": "Orthobullets: rotator-cuff-tears — Superior capsular reconstruction contraindication",
+   "url": ""
+  },
+  "O43": {
+   "title": "Orthobullets: rotator-cuff-tears — Choosing nonoperative versus operative treatment of rotator cuff tears",
+   "url": ""
+  },
+  "O47": {
+   "title": "Orthobullets: rotator-cuff-tears — Goutallier classification of rotator cuff fatty degeneration",
+   "url": ""
+  },
+  "O48": {
+   "title": "Orthobullets: rotator-cuff-tears — Features defining irreparable rotator cuff tears",
+   "url": ""
+  },
+  "O56": {
+   "title": "Orthobullets: rotator-cuff-tears — Superior capsular reconstruction candidate selection for irreparable rotator cuff tears",
+   "url": ""
+  },
+  "O57": {
+   "title": "Orthobullets: rotator-cuff-tears — Superior capsular reconstruction candidate criteria",
+   "url": ""
+  },
+  "O58": {
+   "title": "Orthobullets: rotator-cuff-tears — Subacromial decompression with debridement for partial-thickness tears with impingement",
+   "url": ""
+  },
+  "O59": {
+   "title": "Orthobullets: rotator-cuff-tears — Work-related (workers' compensation) rotator cuff injury outcomes versus non-work-related",
+   "url": ""
+  },
+  "O64": {
+   "title": "Orthobullets: rotator-cuff-tears — Subscapularis tear effect on glenohumeral stability",
+   "url": ""
+  },
+  "O7": {
+   "title": "Orthobullets: rotator-cuff-tears — Preoperative corticosteroid injection risk before rotator cuff repair",
+   "url": ""
+  },
+  "O71": {
+   "title": "Orthobullets: rotator-cuff-tears — Coracoacromial ligament resection and glenohumeral translation",
+   "url": ""
+  },
+  "O72": {
+   "title": "Orthobullets: rotator-cuff-tears — Female sex as a risk factor for rotator cuff retear",
+   "url": ""
+  },
+  "O73": {
+   "title": "Orthobullets: rotator-cuff-tears — First-line nonoperative treatment for rotator cuff tears",
+   "url": ""
+  },
+  "O75": {
+   "title": "Orthobullets: rotator-cuff-tears — Surgical repair versus nonoperative care after dislocation-related cuff tear",
+   "url": ""
+  },
+  "O77": {
+   "title": "Orthobullets: rotator-cuff-tears — Delamination of subscapularis and infraspinatus and chronic repair healing",
+   "url": ""
+  },
+  "O78": {
+   "title": "Orthobullets: rotator-cuff-tears — Early versus delayed passive motion outcomes after arthroscopic rotator cuff repair",
+   "url": ""
+  },
+  "O80": {
+   "title": "Orthobullets: rotator-cuff-tears — Early strengthening exercise contraindication after rotator cuff repair",
+   "url": ""
+  },
+  "O81": {
+   "title": "Orthobullets: rotator-cuff-tears — Routine concomitant adjunct procedures at rotator cuff repair",
+   "url": ""
+  },
+  "O82": {
+   "title": "Orthobullets: rotator-cuff-tears — Return to work after rotator cuff repair by job demand",
+   "url": ""
+  },
+  "O83": {
+   "title": "Orthobullets: rotator-cuff-tears — Single-row versus double-row rotator cuff repair: retear and outcomes",
+   "url": ""
+  },
+  "O85": {
+   "title": "Orthobullets: rotator-cuff-tears — Transosseous-equivalent and suture-bridge double-row repair comparison",
+   "url": ""
+  },
+  "O86": {
+   "title": "Orthobullets: rotator-cuff-tears — Bursal-sided partial-thickness rotator cuff tear repair thresholds",
+   "url": ""
+  },
+  "O87": {
+   "title": "Orthobullets: rotator-cuff-tears — Rate-limiting step in recovery after arthroscopic rotator cuff repair",
+   "url": ""
+  },
+  "O88": {
+   "title": "Orthobullets: rotator-cuff-tears — Articular-sided partial-thickness rotator cuff tear debridement vs repair thresholds",
+   "url": ""
+  },
+  "O89": {
+   "title": "Orthobullets: rotator-cuff-tears — Subpectoral versus suprapectoral biceps tenodesis with rotator cuff repair",
+   "url": ""
+  },
+  "O90": {
+   "title": "Orthobullets: rotator-cuff-tears — Subacromial decompression for partial-thickness rotator cuff tears",
+   "url": ""
+  },
+  "O92": {
+   "title": "Orthobullets: rotator-cuff-tears — Suture anchor drilling effect on humeral head vascularity in rotator cuff repair",
+   "url": ""
+  },
+  "O93": {
+   "title": "Orthobullets: rotator-cuff-tears — Rotator cuff single-row vs double-row repair re-tear rate",
+   "url": ""
+  },
+  "O96": {
+   "title": "Orthobullets: rotator-cuff-tears — Most common mechanism of rotator cuff repair failure",
+   "url": ""
+  },
+  "O98": {
+   "title": "Orthobullets: rotator-cuff-tears — Rotator cuff footprint restoration principles and indications for double-row or transosseous-equivalent repair",
+   "url": ""
+  },
+  "O99": {
+   "title": "Orthobullets: rotator-cuff-tears — Full-thickness rotator cuff tear repair versus debridement in the throwing athlete",
+   "url": ""
+  },
+  "Q1": {
+   "title": "Pocket Pimped",
+   "url": ""
+  },
+  "Q2": {
+   "title": "Pocket Pimped",
+   "url": ""
+  }
+ }
+}

@@ -1,0 +1,765 @@
+{
+ "format_version": 1,
+ "slug": "elbow_arthroscopy",
+ "status": "ai_draft",
+ "review_label": "AI draft — not reviewed",
+ "model": "claude-opus-5-5",
+ "generated_batch": "msgbatch_01KefQowsXfQmT2krm3eYHdf",
+ "exported_at": "2026-12-05T17:11:07Z",
+ "sections": {
+  "indications": [
+   {
+    "text": "Core indications: loose body removal, osteophyte debridement, synovectomy and capsular release.",
+    "citations": [
+     "O5",
+     "M2"
+    ]
+   },
+   {
+    "text": "Other listed uses: diagnosis of suspected pathology, OCD treatment, assistance with intra-articular fracture fixation, and lateral epicondylitis.",
+    "citations": [
+     "M2",
+     "M3"
+    ]
+   },
+   {
+    "text": "Mechanical symptoms from loose bodies and stiffness from capsular contracture are indications for arthroscopic debridement and capsular release.",
+    "citations": [
+     "O5"
+    ]
+   },
+   {
+    "text": "Arthroscopic debridement and capsular release is preferred in patients with more than 90° of elbow motion.",
+    "citations": [
+     "O5"
+    ]
+   },
+   {
+    "text": "Post-traumatic stiffness is managed nonoperatively first, with therapy and static progressive splinting typically over 6-12 months. Release is considered when this fails and motion falls outside a ~30-130° functional arc.",
+    "citations": [
+     "O43",
+     "O36",
+     "O40"
+    ]
+   },
+   {
+    "text": "Operative release may also be considered when a contracture interferes with the patient's vocation or avocations despite nonoperative care.",
+    "citations": [
+     "O43"
+    ]
+   },
+   {
+    "text": "Elbow OCD: arthroscopic debridement, loose body excision and marrow stimulation or grafting are indicated for failed extended nonoperative care, mechanical symptoms or loose bodies on imaging.",
+    "citations": [
+     "O56"
+    ]
+   },
+   {
+    "text": "Elbow OA usually affects middle-aged manual labourers; arthroscopic or open osteophyte debridement and loose body removal are operative options.",
+    "citations": [
+     "M3"
+    ]
+   },
+   {
+    "text": "Relative contraindications: prior ulnar nerve transposition and prior extensive open elbow procedures. A prior olecranon osteotomy is not a contraindication.",
+    "citations": [
+     "O4"
+    ]
+   },
+   {
+    "text": "Not indicated acutely unless there is a separate indication such as an intra-articular loose body.",
+    "citations": [
+     "O10"
+    ]
+   },
+   {
+    "text": "Not indicated for cubital tunnel syndrome without limitation of motion.",
+    "citations": [
+     "O10"
+    ]
+   },
+   {
+    "text": "Severe rheumatoid joint destruction is often beyond arthroscopic osteocapsular arthroplasty; semiconstrained TEA is used in advanced refractory RA.",
+    "citations": [
+     "O10",
+     "M3"
+    ]
+   }
+  ],
+  "setup_positioning": [
+   {
+    "text": "Anesthesia is general, with or without a regional block. Some surgeons delay the block until a postoperative neurologic exam is documented (surgeon preference).",
+    "citations": [
+     "K"
+    ]
+   },
+   {
+    "text": "Position lateral decubitus or prone with the arm over a padded holder, or supine-suspended (surgeon preference). The elbow rests at ~90° flexion with the forearm hanging free. Pad all bony prominences.",
+    "citations": [
+     "K"
+    ]
+   },
+   {
+    "text": "Keep the elbow at 90° of flexion during portal placement to minimize neurovascular risk.",
+    "citations": [
+     "M1"
+    ]
+   },
+   {
+    "text": "Apply a nonsterile tourniquet high on the upper arm.",
+    "citations": [
+     "K"
+    ]
+   },
+   {
+    "text": "Mark landmarks before distension: olecranon, medial and lateral epicondyles, medial intermuscular septum, lateral supracondylar ridge, and the radial head-capitellum articulation.",
+    "citations": [
+     "R4"
+    ]
+   },
+   {
+    "text": "Before prepping, check whether the ulnar nerve subluxates anteriorly with flexion. A subluxating nerve is no longer protected by the medial intermuscular septum.",
+    "citations": [
+     "R4"
+    ]
+   }
+  ],
+  "approach": [
+   {
+    "text": "Distend the joint before any portal. This increases the distance of neurovascular structures from the articular surface. The capsule is maximally distended at ~70-80° of flexion.",
+    "citations": [
+     "O11",
+     "R4",
+     "M4"
+    ]
+   },
+   {
+    "text": "Inject saline through the lateral soft spot (between radial head, lateral epicondyle and olecranon) until the capsule is full. Volume is commonly roughly 15-30 mL; confirm by backflow.",
+    "citations": [
+     "K"
+    ]
+   },
+   {
+    "text": "Use nick-and-spread for every portal: incise skin only, spread bluntly to the capsule, then enter with a blunt trocar.",
+    "citations": [
+     "O11",
+     "M1"
+    ]
+   },
+   {
+    "text": "Far proximal portals are preferred; proximal medial and proximal lateral portals are reported to be safer than the traditional anteromedial and anterolateral portals.",
+    "citations": [
+     "O6",
+     "M1"
+    ]
+   },
+   {
+    "text": "Proximal medial portal: roughly 2 cm proximal to the medial epicondyle, kept strictly anterior to the medial intermuscular septum. Aim the trocar toward the radial head along the anterior humerus.",
+    "citations": [
+     "R4"
+    ]
+   },
+   {
+    "text": "Proximal anterolateral portal: roughly 2 cm proximal and 1 cm anterior to the lateral epicondyle, entering along the anterior humerus.",
+    "citations": [
+     "K"
+    ]
+   },
+   {
+    "text": "Anteromedial (direct medial) portal: 2 cm anterior and 2 cm distal to the medial epicondyle, placed under direct visualization. It augments the proximal medial portal to reach the medial recess.",
+    "citations": [
+     "O2"
+    ]
+   },
+   {
+    "text": "Anterolateral portal: just anterior to the radiocapitellar joint. The originally described position (3 cm distal, 2 cm anterior to the lateral epicondyle) puts the radial nerve at significant risk. The more proximal the portal, the lower the risk.",
+    "citations": [
+     "O3"
+    ]
+   },
+   {
+    "text": "Posterior and lateral portals include direct (central) posterior, proximal and distal posterolateral, and midlateral (soft spot) portals. Avoid a posteromedial portal.",
+    "citations": [
+     "M1",
+     "O8"
+    ]
+   }
+  ],
+  "key_steps": [
+   {
+    "text": "Examine under anesthesia, record arc of motion, mark landmarks and the ulnar nerve path, and confirm the nerve does not subluxate.",
+    "citations": [
+     "R4"
+    ]
+   },
+   {
+    "text": "Insufflate the joint with the elbow at ~90° of flexion.",
+    "citations": [
+     "O11",
+     "M1"
+    ]
+   },
+   {
+    "text": "Establish the first anterior portal. Traditionally this is anterolateral. Starting with a proximal medial or anteromedial portal may help avoid radial nerve injury.",
+    "citations": [
+     "O11"
+    ]
+   },
+   {
+    "text": "Create the opposite anterior portal under direct visualization, localizing with a spinal needle before nick-and-spread.",
+    "citations": [
+     "O11",
+     "O2"
+    ]
+   },
+   {
+    "text": "Anterior compartment: remove loose bodies, perform synovectomy, debride coronoid and coronoid fossa osteophytes, then perform anterior capsulectomy if indicated.",
+    "citations": [
+     "O5",
+     "M4"
+    ]
+   },
+   {
+    "text": "During anterior capsulectomy, rely on brachialis protection at and proximal to the joint line. Stay well proximal to the radial head; the source advises transecting capsule at least 2-3 cm proximal to it.",
+    "citations": [
+     "O7"
+    ]
+   },
+   {
+    "text": "Posterior compartment via posterolateral and direct posterior portals: debride olecranon tip and fossa osteophytes and remove loose bodies. Work cautiously in the posteromedial gutter, where the ulnar nerve lies directly on the capsule.",
+    "citations": [
+     "M1",
+     "R4"
+    ]
+   },
+   {
+    "text": "For restricted flexion in post-traumatic stiffness, address the cause, commonly the posterior bundle of the MCL and posterior capsule, with osteophyte excision.",
+    "citations": [
+     "O38"
+    ]
+   },
+   {
+    "text": "Address capitellar or radiocapitellar pathology (OCD debridement, marrow stimulation) through the midlateral/posterolateral portals.",
+    "citations": [
+     "O56",
+     "M1"
+    ]
+   },
+   {
+    "text": "Recheck motion, remove debris, then close portals with simple nylon sutures and apply a soft compressive dressing (surgeon preference on splint).",
+    "citations": [
+     "K"
+    ]
+   }
+  ],
+  "structures_at_risk": [
+   {
+    "text": "Radial nerve/PIN: most at risk with the anterolateral portal, especially when placed distally, and during capsular resection over the radial head and neck. Protect it with proximal portals, distension and proximal capsulectomy.",
+    "citations": [
+     "O3",
+     "O7",
+     "O1"
+    ]
+   },
+   {
+    "text": "The proximal anterolateral portal also places the radial nerve at risk.",
+    "citations": [
+     "O3",
+     "Q1"
+    ]
+   },
+   {
+    "text": "Lateral antebrachial cutaneous nerve: at risk with the distal anterolateral portal.",
+    "citations": [
+     "O3",
+     "Q2"
+    ]
+   },
+   {
+    "text": "Medial antebrachial cutaneous nerve: at risk with the proximal anteromedial portal. Its branches cross distal to the medial epicondyle 100% of the time. Incise skin only.",
+    "citations": [
+     "O2",
+     "O25",
+     "Q3"
+    ]
+   },
+   {
+    "text": "Median nerve and brachial artery: at risk with the anteromedial portal and anterior work.",
+    "citations": [
+     "O2",
+     "M1"
+    ]
+   },
+   {
+    "text": "Ulnar nerve: posterior to the medial intermuscular septum and directly superficial to the capsule in the posteromedial gutter. Keep medial portals anterior to the septum and avoid posteromedial portals.",
+    "citations": [
+     "R4",
+     "O8"
+    ]
+   },
+   {
+    "text": "Posterior antebrachial cutaneous nerve: lies near the posterolateral portals.",
+    "citations": [
+     "M1"
+    ]
+   }
+  ],
+  "implants_and_fixation": [
+   {
+    "text": "OCD options: debridement and loose body excision, with marrow stimulation or grafting for the lesion bed.",
+    "citations": [
+     "O56"
+    ]
+   },
+   {
+    "text": "Contracture with restricted flexion: posterior oblique MCL release can yield significant flexion gains without creating valgus instability. Do not release the LCL, which can render the elbow unstable.",
+    "citations": [
+     "O38",
+     "O27"
+    ]
+   },
+   {
+    "text": "Open salvage: lateral column approach, elevating brachioradialis and ECRL off the anterior supracondylar ridge. It gives robust anterior capsule access for release and heterotopic bone removal.",
+    "citations": [
+     "O41"
+    ]
+   },
+   {
+    "text": "Open release rather than arthroscopy is preferred after prior ulnar nerve transposition, because the nerve's location is variable.",
+    "citations": [
+     "O39"
+    ]
+   },
+   {
+    "text": "Advanced RA, primary or post-traumatic OA, and chronic instability resistant to lesser options may need TEA. Interposition arthroplasty is another OA option.",
+    "citations": [
+     "M3"
+    ]
+   }
+  ],
+  "checkpoints": [
+   {
+    "text": "Confirm the needle is intra-articular before portal placement: saline backflow and a distended capsule.",
+    "citations": [
+     "K"
+    ]
+   },
+   {
+    "text": "Visualize the spinal needle entering the joint at the planned site before making each second portal.",
+    "citations": [
+     "O11"
+    ]
+   },
+   {
+    "text": "Anatomic reference: the coronoid tip is intra-articular and visualized; the anterior capsule attaches ~6 mm distal to it.",
+    "citations": [
+     "M4"
+    ]
+   },
+   {
+    "text": "Measure the final flexion-extension arc on the table; the functional target is ~30-130°.",
+    "citations": [
+     "O44"
+    ]
+   },
+   {
+    "text": "Confirm all loose bodies and resected fragments are removed from both compartments and gutters; fluoroscopy is per surgeon preference.",
+    "citations": [
+     "K"
+    ]
+   },
+   {
+    "text": "In recovery, test thumb IP extension (PIN) and finger abduction/adduction and small-finger sensation (ulnar) before any long-acting block wears off or is placed.",
+    "citations": [
+     "O1",
+     "O8"
+    ]
+   }
+  ],
+  "pitfalls": [
+   {
+    "text": "Do not inject intra-articular steroid at the end of the case; it is a modifiable risk factor for postoperative infection.",
+    "citations": [
+     "O9"
+    ]
+   },
+   {
+    "text": "Avoid capsulectomy distally over the radial head and neck, the most dangerous area for radial nerve injury.",
+    "citations": [
+     "O7"
+    ]
+   },
+   {
+    "text": "Avoid a distal anterolateral portal; move it proximally.",
+    "citations": [
+     "O3"
+    ]
+   },
+   {
+    "text": "Avoid the posteromedial portal; ulnar nerve injury causes intrinsic weakness, loss of finger abduction/adduction and paresthesias in the 4th-5th digits.",
+    "citations": [
+     "O8"
+    ]
+   },
+   {
+    "text": "Be extra cautious with distorted anatomy, inflammatory arthritis, heterotopic ossification, prior ulnar nerve surgery and chronic contractures.",
+    "citations": [
+     "M1",
+     "M2"
+    ]
+   },
+   {
+    "text": "Do not arthroscope an elbow after ulnar nerve transposition without locating the nerve; open release is preferred.",
+    "citations": [
+     "O39",
+     "O4"
+    ]
+   },
+   {
+    "text": "Do not substitute closed manipulation under anesthesia; it can worsen stiffness through tearing, hemarthrosis and further fibrosis.",
+    "citations": [
+     "O45"
+    ]
+   }
+  ],
+  "postop": [
+   {
+    "text": "Document a full neurologic exam (radial/PIN, median, ulnar) before discharge.",
+    "citations": [
+     "K"
+    ]
+   },
+   {
+    "text": "Begin active and active-assisted ROM within the first few days; avoid prolonged immobilization (surgeon preference on splint after capsular release).",
+    "citations": [
+     "K"
+    ]
+   },
+   {
+    "text": "Remove portal sutures at roughly 10-14 days and watch portals for persistent drainage.",
+    "citations": [
+     "K"
+    ]
+   },
+   {
+    "text": "After contracture release, suspect delayed-onset ulnar neuritis if motion progressively worsens with end-range pain.",
+    "citations": [
+     "O39"
+    ]
+   },
+   {
+    "text": "Expect some residual symptoms after OCD loose fragment removal, particularly with advanced lesions or coexisting OA.",
+    "citations": [
+     "O49"
+    ]
+   }
+  ]
+ },
+ "pimp_questions": [
+  {
+   "question": "What is the most common nerve palsy after elbow arthroscopy?",
+   "answer": "A transient ulnar nerve palsy.",
+   "citations": [
+    "R4",
+    "M2"
+   ]
+  },
+  {
+   "question": "Which portal is most associated with PIN injury, and how do you reduce the risk?",
+   "answer": "The anterolateral portal, because it is close to the radial nerve. Place it more proximally, distend the joint, and consider starting medially and making the lateral portal under direct vision.",
+   "citations": [
+    "O3",
+    "O11"
+   ]
+  },
+  {
+   "question": "Postop the patient cannot extend the thumb IP joint. What is injured?",
+   "answer": "The posterior interosseous nerve, a branch of the radial nerve.",
+   "citations": [
+    "O1"
+   ]
+  },
+  {
+   "question": "Where is the anteromedial portal and what is at risk?",
+   "answer": "It is 2 cm anterior and 2 cm distal to the medial epicondyle, placed under direct vision. The medial antebrachial cutaneous and median nerves are at risk.",
+   "citations": [
+    "O2"
+   ]
+  },
+  {
+   "question": "What nerve is at risk with the distal anterolateral portal? With the proximal anteromedial portal?",
+   "answer": "Lateral antebrachial cutaneous nerve for the distal anterolateral portal; medial antebrachial cutaneous nerve for the proximal anteromedial portal.",
+   "citations": [
+    "O3",
+    "O2"
+   ]
+  },
+  {
+   "question": "Why distend the joint first, and at what angle is the capsule most distended?",
+   "answer": "Distension pushes neurovascular structures away from the articular surface. Maximal distension is at ~75° (70-80°) of flexion.",
+   "citations": [
+    "R4",
+    "O34",
+    "M4"
+   ]
+  },
+  {
+   "question": "Why avoid a posteromedial portal?",
+   "answer": "It lies very close to, or directly over, the ulnar nerve.",
+   "citations": [
+    "O8"
+   ]
+  },
+  {
+   "question": "What protects the radial nerve during anterior capsulectomy, and where is it most dangerous?",
+   "answer": "The brachialis lies between nerve and capsule at and proximal to the joint line. The most dangerous zone is distally over the radial head and neck.",
+   "citations": [
+    "O7"
+   ]
+  },
+  {
+   "question": "Is prior ulnar nerve transposition a contraindication?",
+   "answer": "It is a relative contraindication because the nerve's location is variable. Open release is preferred.",
+   "citations": [
+    "O39",
+    "O4"
+   ]
+  },
+  {
+   "question": "Is a prior olecranon osteotomy a contraindication?",
+   "answer": "No.",
+   "citations": [
+    "O4"
+   ]
+  },
+  {
+   "question": "What is the functional arc of the elbow?",
+   "answer": "About 30-130° of flexion-extension.",
+   "citations": [
+    "O44"
+   ]
+  },
+  {
+   "question": "What do you release for restricted flexion in post-traumatic stiffness, and what must you not release?",
+   "answer": "Release the posterior bundle of the MCL and the posterior capsule, with osteophyte excision; this does not create valgus instability. Do not release the LCL, which can destabilize the elbow.",
+   "citations": [
+    "O38"
+   ]
+  },
+  {
+   "question": "Should we inject steroid at the end?",
+   "answer": "No. Intra-articular steroid at arthroscopy is associated with higher odds of infection, and current standards advise against it.",
+   "citations": [
+    "O9"
+   ]
+  },
+  {
+   "question": "What is the reported overall rate of neurologic injury?",
+   "answer": "0-14%.",
+   "citations": [
+    "M2"
+   ]
+  },
+  {
+   "question": "Which motion arc favors arthroscopic over open release?",
+   "answer": "Arthroscopic debridement and capsular release is preferred with more than 90° of motion.",
+   "citations": [
+    "O5"
+   ]
+  }
+ ],
+ "must_know": [
+  {
+   "text": "Neurovascular injury is the key risk of elbow arthroscopy, with reported neurologic injury rates of 0-14%; the transient ulnar nerve palsy is the most common.",
+   "citations": [
+    "O1",
+    "M2",
+    "R4"
+   ]
+  },
+  {
+   "text": "Distend the joint and use nick-and-spread for every portal, keeping the elbow at 90° of flexion.",
+   "citations": [
+    "O11",
+    "M1"
+   ]
+  },
+  {
+   "text": "The anterolateral portal is the one most associated with PIN injury; the more proximal it is placed, the lower the radial nerve risk.",
+   "citations": [
+    "O3"
+   ]
+  },
+  {
+   "text": "The anteromedial portal (2 cm anterior and 2 cm distal to the medial epicondyle) risks the medial antebrachial cutaneous and median nerves; medial portals must stay anterior to the intermuscular septum.",
+   "citations": [
+    "O2",
+    "R4"
+   ]
+  },
+  {
+   "text": "Avoid the posteromedial portal and avoid capsular resection over the radial head and neck.",
+   "citations": [
+    "O8",
+    "O7"
+   ]
+  },
+  {
+   "text": "Prior ulnar nerve transposition is a relative contraindication; open release is preferred.",
+   "citations": [
+    "O39",
+    "O4"
+   ]
+  },
+  {
+   "text": "Stiffness is treated nonoperatively first; release is considered when motion falls outside the ~30-130° functional arc, and arthroscopy is preferred when more than 90° of motion is retained.",
+   "citations": [
+    "O43",
+    "O44",
+    "O5"
+   ]
+  },
+  {
+   "text": "Do not inject intra-articular steroid at arthroscopy because it raises infection risk.",
+   "citations": [
+    "O9"
+   ]
+  }
+ ],
+ "gaps": [
+  "O3 gives inconsistent locations for the 'proximal' anterolateral portal (sulcus between capitellum and radial head vs proximal to the epicondyle); exact coordinates not resolved.",
+  "No evidence on arthroscopic fluid pump pressure settings or retractor use.",
+  "No evidence on exact posterior portal coordinates or posteromedial gutter technique.",
+  "No evidence-based postoperative rehab protocol, splinting or CPM after arthroscopic release (O45 CPM data apply to established contractures, not postop)."
+ ],
+ "sources": {
+  "M1": {
+   "title": "Miller's Review of Orthopaedics, 8th ed. (printed p.610)",
+   "url": ""
+  },
+  "M2": {
+   "title": "Miller's Review of Orthopaedics, 8th ed. (printed p.610)",
+   "url": ""
+  },
+  "M3": {
+   "title": "Miller's Review of Orthopaedics, 8th ed. (printed p.617)",
+   "url": ""
+  },
+  "M4": {
+   "title": "Miller's Review of Orthopaedics, 8th ed. (printed p.115)",
+   "url": ""
+  },
+  "O1": {
+   "title": "Orthobullets: elbow-arthroscopy-indications-and-approach — Neurovascular complications of elbow arthroscopy and PIN injury recognition",
+   "url": ""
+  },
+  "O10": {
+   "title": "Orthobullets: elbow-arthroscopy-indications-and-approach — Elbow arthroscopy: conditions where debridement is not indicated or is limited",
+   "url": ""
+  },
+  "O11": {
+   "title": "Orthobullets: elbow-arthroscopy-indications-and-approach — Elbow arthroscopy portal sequence and technique to reduce nerve injury",
+   "url": ""
+  },
+  "O2": {
+   "title": "Orthobullets: elbow-arthroscopy-indications-and-approach — Anteromedial portal anatomy and medial nerve risk in elbow arthroscopy",
+   "url": ""
+  },
+  "O25": {
+   "title": "Orthobullets: elbow-anatomy-and-biomechanics — Medial antebrachial cutaneous nerve during ulnar nerve release",
+   "url": ""
+  },
+  "O27": {
+   "title": "Orthobullets: elbow-anatomy-and-biomechanics — Posterior oblique MCL release for post-traumatic elbow contracture",
+   "url": ""
+  },
+  "O3": {
+   "title": "Orthobullets: elbow-arthroscopy-indications-and-approach — Anterolateral portal placement and radial/posterior interosseous nerve risk",
+   "url": ""
+  },
+  "O34": {
+   "title": "Orthobullets: elbow-anatomy-and-biomechanics — Elbow capsule maximal distension angle",
+   "url": ""
+  },
+  "O36": {
+   "title": "Orthobullets: elbow-stiffness-and-contractures — Post-traumatic elbow stiffness: initial nonoperative progressive splinting",
+   "url": ""
+  },
+  "O38": {
+   "title": "Orthobullets: elbow-stiffness-and-contractures — Elbow contracture release: medial posterior structures and ligament selection",
+   "url": ""
+  },
+  "O39": {
+   "title": "Orthobullets: elbow-stiffness-and-contractures — Elbow contracture release after prior ulnar nerve transposition: open versus arthroscopic",
+   "url": ""
+  },
+  "O4": {
+   "title": "Orthobullets: elbow-arthroscopy-indications-and-approach — Prior elbow surgery as a contraindication to elbow arthroscopy and debridement",
+   "url": ""
+  },
+  "O40": {
+   "title": "Orthobullets: elbow-stiffness-and-contractures — Post-traumatic elbow stiffness: splinting duration",
+   "url": ""
+  },
+  "O41": {
+   "title": "Orthobullets: elbow-stiffness-and-contractures — Elbow contracture release: lateral column approach to the anterior capsule",
+   "url": ""
+  },
+  "O43": {
+   "title": "Orthobullets: elbow-stiffness-and-contractures — Post-traumatic elbow stiffness: timing of surgical release after nonoperative care",
+   "url": ""
+  },
+  "O44": {
+   "title": "Orthobullets: elbow-stiffness-and-contractures — Post-traumatic elbow stiffness: functional flexion arc definition",
+   "url": ""
+  },
+  "O45": {
+   "title": "Orthobullets: elbow-stiffness-and-contractures — Post-traumatic elbow contracture: passive modalities and manipulation to avoid",
+   "url": ""
+  },
+  "O49": {
+   "title": "Orthobullets: osteochondritis-dissecans-elbow — Long-term residual symptoms after elbow OCD treatment",
+   "url": ""
+  },
+  "O5": {
+   "title": "Orthobullets: elbow-arthroscopy-indications-and-approach — Elbow arthroscopic debridement and capsular release indications",
+   "url": ""
+  },
+  "O56": {
+   "title": "Orthobullets: osteochondritis-dissecans-elbow — Stable versus unstable elbow OCD: nonoperative versus surgical candidacy",
+   "url": ""
+  },
+  "O6": {
+   "title": "Orthobullets: elbow-arthroscopy-indications-and-approach — Proximal medial and proximal lateral portal alternatives in elbow arthroscopy",
+   "url": ""
+  },
+  "O7": {
+   "title": "Orthobullets: elbow-arthroscopy-indications-and-approach — Radial nerve protection during elbow anterior capsulectomy",
+   "url": ""
+  },
+  "O8": {
+   "title": "Orthobullets: elbow-arthroscopy-indications-and-approach — Posteromedial portal avoidance and ulnar nerve injury in elbow arthroscopy",
+   "url": ""
+  },
+  "O9": {
+   "title": "Orthobullets: elbow-arthroscopy-indications-and-approach — Intra-articular steroid injection at elbow arthroscopy and infection risk",
+   "url": ""
+  },
+  "Q1": {
+   "title": "Pocket Pimped",
+   "url": ""
+  },
+  "Q2": {
+   "title": "Pocket Pimped",
+   "url": ""
+  },
+  "Q3": {
+   "title": "Pocket Pimped",
+   "url": ""
+  },
+  "R4": {
+   "title": "AAOS ROCK: Elbow Anatomy and Function (p.22)",
+   "url": "https://rock.aaos.org/coursecontent.aspx?id=510000584"
+  }
+ }
+}
