@@ -8,6 +8,7 @@ import time
 from typing import Any, AsyncIterator, Dict, Iterable, List, Optional, Tuple
 
 from caseprep.engines.v1_1_web_stream import stream_caseprep_packet
+from caseprep.services import ai_draft_packets
 from caseprep.schemas_v1_1_packet import SECTION_IDS, sse_event
 
 
@@ -271,6 +272,41 @@ def evaluate_packet_coverage(
     }
 
 
+def _draft_section(section_id: str, *, items=None, payload=None) -> Dict[str, Any]:
+    """A packet section built from an AI draft: always generated, never grounded."""
+    items = list(items or [])
+    data: Dict[str, Any] = {
+        "section_id": section_id,
+        "status": "complete",
+        "source": "ai_draft",
+        "confidence": 0.7,
+        "generated_field_paths": ["payload"] if payload is not None else [],
+        "duration_ms": 0,
+        "coverage": "generated_fallback",
+        "grounded_count": 0,
+        "generated_count": len(items) if payload is None else 0,
+        "citation_count": len({s for entry in items for s in (entry.get("source_ids") or [])}),
+        "omission_reason": None,
+    }
+    if payload is None:
+        data["items"] = items
+    else:
+        data["payload"] = payload
+    return data
+
+
+def _recount(section: Dict[str, Any]) -> Dict[str, Any]:
+    items = section.get("items") or []
+    grounded = sum(1 for entry in items if not entry.get("generated"))
+    section.update({
+        "grounded_count": grounded,
+        "generated_count": len(items) - grounded,
+        "citation_count": len({s for entry in items for s in (entry.get("source_ids") or [])}),
+        "coverage": "grounded" if grounded else "generated_fallback",
+    })
+    return section
+
+
 async def stream_caseprep_packet_v1_2(
     prompt: str, *, openai_client: Any, config: Any,
     version: str = VERSION, engine: str = ENGINE,
@@ -279,6 +315,8 @@ async def stream_caseprep_packet_v1_2(
     header_data: Optional[Dict[str, Any]] = None
     emitted_sections: Dict[str, Dict[str, Any]] = {}
     warnings: List[str] = []
+    draft: Optional[Dict[str, Any]] = None
+    sources_seen = False
 
     async for frame in stream_caseprep_packet(
         prompt,
@@ -322,6 +360,11 @@ async def stream_caseprep_packet_v1_2(
                 return
             header = dict(data.get("header") or {})
             header["coverage_status"] = "certified" if header.get("certified") else "evaluating"
+            if version == "v1.3" and not header.get("certified"):
+                draft = ai_draft_packets.load_draft((data.get("case") or {}).get("canonical_slug"))
+            if draft:
+                header["review_label"] = ai_draft_packets.REVIEW_LABEL
+                header["ai_draft"] = True
             yield sse_event("header", {"case": data.get("case"), "header": header})
             continue
         if name == "section":
@@ -331,11 +374,44 @@ async def stream_caseprep_packet_v1_2(
             warnings.extend(section_warnings)
             for warning in section_warnings:
                 yield sse_event("warning", {"message": warning})
+            if transformed is not None and draft:
+                section_id = str(transformed.get("section_id"))
+                if section_id == "pimp_questions":
+                    transformed["items"] = ai_draft_packets.merge_pimp(draft, transformed.get("items") or [])
+                    _recount(transformed)
+                elif section_id == "sources":
+                    sources_seen = True
+                    payload = dict(transformed.get("payload") or {})
+                    payload["sources"] = [*(payload.get("sources") or []), *ai_draft_packets.draft_sources(draft)]
+                    transformed["payload"] = payload
             if transformed is not None:
                 emitted_sections[str(transformed.get("section_id"))] = transformed
                 yield sse_event("section", transformed)
             continue
         if name == "done":
+            if draft:
+                for section_id, items in ai_draft_packets.draft_sections(draft).items():
+                    if items and not _item_count(emitted_sections.get(section_id)):
+                        section = _draft_section(section_id, items=items)
+                        emitted_sections[section_id] = section
+                        yield sse_event("section", section)
+                if "pimp_questions" not in emitted_sections:
+                    items = ai_draft_packets.merge_pimp(draft, [])
+                    if items:
+                        section = _draft_section("pimp_questions", items=items)
+                        emitted_sections["pimp_questions"] = section
+                        yield sse_event("section", section)
+                if "essentials" not in emitted_sections:
+                    payload = ai_draft_packets.draft_essentials(draft)
+                    if payload:
+                        section = _draft_section("essentials", payload=payload)
+                        emitted_sections["essentials"] = section
+                        yield sse_event("section", section)
+                if not sources_seen:
+                    section = _draft_section("sources", payload={"sources": ai_draft_packets.draft_sources(draft)})
+                    section["coverage"] = "metadata"
+                    yield sse_event("section", section)
+                warnings.append(f"{ai_draft_packets.REVIEW_LABEL}: sections were drafted by AI from cited sources.")
             expected_sections = (
                 tuple(section for section in EXPECTED_CLINICAL_SECTIONS if section not in LEGACY_ESSENTIAL_SECTIONS)
                 if version == "v1.3"

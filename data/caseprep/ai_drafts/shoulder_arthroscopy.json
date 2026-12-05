@@ -1,0 +1,1078 @@
+{
+ "format_version": 1,
+ "slug": "shoulder_arthroscopy",
+ "status": "ai_draft",
+ "review_label": "AI draft — not reviewed",
+ "model": "claude-opus-5-5",
+ "generated_batch": "msgbatch_01KefQowsXfQmT2krm3eYHdf",
+ "exported_at": "2026-12-05T17:11:07Z",
+ "sections": {
+  "indications": [
+   {
+    "text": "Shoulder arthroscopy indications are broad and expanding: rotator cuff disease, instability, labral and biceps pathology, loose or foreign body removal, and irrigation/debridement or synovectomy of a septic joint.",
+    "citations": [
+     "R2"
+    ]
+   },
+   {
+    "text": "There are few contraindications. Advanced glenohumeral arthritis may be considered one, although select arthritic patients may benefit from arthroscopy.",
+    "citations": [
+     "R2"
+    ]
+   },
+   {
+    "text": "Nonoperative care (PT focused on cuff and periscapular strengthening, NSAIDs, subacromial corticosteroid) is generally first-line for most cuff tears, usually as a 3-6 month course.",
+    "citations": [
+     "O85",
+     "O121",
+     "O122"
+    ]
+   },
+   {
+    "text": "Full- and partial-thickness cuff tears that fail nonsurgical treatment are a relative indication for repair. Tear size and cuff integrity determine the operative approach.",
+    "citations": [
+     "O121",
+     "O86"
+    ]
+   },
+   {
+    "text": "Acute traumatic tears (<3 months) in patients <60 are a relative indication for repair. Repair within about 3 weeks gives the greatest improvement; repair after about 4 months gives significantly worse function.",
+    "citations": [
+     "O69",
+     "O65"
+    ]
+   },
+   {
+    "text": "Cuff tears are common after anterior dislocation in patients >40 (about 30% >40, up to 80% >60). Full-thickness traumatic tears after dislocation often fail to heal nonoperatively and usually need surgery.",
+    "citations": [
+     "O114",
+     "O123"
+    ]
+   },
+   {
+    "text": "Repair is favored when there are no end-stage radiographic changes, the patient is more active, and MRI shows minimal fatty infiltration. Acute massive tears without significant atrophy should undergo attempted repair before salvage.",
+    "citations": [
+     "O82"
+    ]
+   },
+   {
+    "text": "Irreparable tears are suggested by Goutallier 3-4 fatty infiltration, long tear duration, an acromiohumeral interval under 5-7 mm, and profound external rotation weakness.",
+    "citations": [
+     "O96",
+     "O72"
+    ]
+   },
+   {
+    "text": "Partial articular-sided tears: debride if <50% thickness; consider completion and repair if >50% (depth >6 mm). Bursal-sided tears: consider repair if >25% thickness (>3 mm deep).",
+    "citations": [
+     "O136",
+     "O134"
+    ]
+   },
+   {
+    "text": "Impingement with an intact cuff after 4-6 months of failed nonoperative care: options are subacromial decompression/acromioplasty. However, acromioplasty plus PT may add no benefit over PT alone, at greater cost.",
+    "citations": [
+     "O174",
+     "O161"
+    ]
+   },
+   {
+    "text": "Type II SLAP with a detached biceps anchor: repair with suture anchors after glenoid bed preparation. Patients <40 are generally (though controversially) repair candidates.",
+    "citations": [
+     "O177",
+     "O181"
+    ]
+   },
+   {
+    "text": "Age >36 is associated with failure of type II SLAP repair. In patients >40, debridement with biceps tenotomy or tenodesis is the mainstay because of stiffness risk.",
+    "citations": [
+     "O181"
+    ]
+   },
+   {
+    "text": "Type IV SLAP involving >30% of the long head of biceps: tenodesis is recommended. If less than one-third is involved, debridement alone may suffice.",
+    "citations": [
+     "O190"
+    ]
+   },
+   {
+    "text": "Subscapularis tear with a painful dislocated biceps and no significant arthritis: cuff repair combined with biceps tenodesis is recommended.",
+    "citations": [
+     "O73"
+    ]
+   },
+   {
+    "text": "Salvage for irreparable massive tears includes patch augmentation, SCR, latissimus or pectoralis major transfer, lower trapezius transfer, and reverse TSA in older low-demand patients with significant atrophy.",
+    "citations": [
+     "O151"
+    ]
+   },
+   {
+    "text": "SCR candidates: younger, active patients with Hamada <2 arthritis and an intact deltoid. SCR is contraindicated with Hamada ≥3 or an irreparable subscapularis.",
+    "citations": [
+     "O104",
+     "O105",
+     "O90"
+    ]
+   },
+   {
+    "text": "Pseudoparalysis contraindicates isolated long head of biceps tenotomy/tenodesis for irreparable cuff tears.",
+    "citations": [
+     "O56"
+    ]
+   }
+  ],
+  "setup_positioning": [
+   {
+    "text": "Beach chair carries a risk of cerebral hypoperfusion, with more desaturation events on NIRS than lateral decubitus, though absolute risk is small. Keep systolic BP >90 mm Hg and use regional anesthesia.",
+    "citations": [
+     "O4"
+    ]
+   },
+   {
+    "text": "Lateral decubitus allows joint distraction and may limit hypoperfusion risk, although stroke has been reported in it too. Beach chair allows arm repositioning and easy conversion to open.",
+    "citations": [
+     "R2",
+     "O4"
+    ]
+   },
+   {
+    "text": "General and regional anesthesia are both used. Interscalene/supraclavicular blocks rarely cause iatrogenic pneumothorax.",
+    "citations": [
+     "R2",
+     "O12"
+    ]
+   },
+   {
+    "text": "Avoid neck hyperextension in beach chair: it can cause stroke or CN XII palsy.",
+    "citations": [
+     "O2"
+    ]
+   },
+   {
+    "text": "Pad the mastoid area to protect the great auricular nerve (C2-C3); compression causes ear, posterior auricular and mandibular-angle paresthesias.",
+    "citations": [
+     "O5"
+    ]
+   },
+   {
+    "text": "Pad the forehead to protect the supraorbital nerve from the face mask. Pad the contralateral elbow to prevent ulnar neuropraxia.",
+    "citations": [
+     "O13"
+    ]
+   },
+   {
+    "text": "Prevent LFCN palsy, especially in obese patients: reduce waist flexion, pad the lateral abdomen and proximal thigh, position the belt carefully, and consider slight reverse Trendelenburg.",
+    "citations": [
+     "O11",
+     "O9"
+    ]
+   },
+   {
+    "text": "Typical setup is interscalene block with general anesthesia or sedation per surgeon/anesthesia preference. No tourniquet is used; secure the arm in a holder (beach chair) or balanced traction (lateral).",
+    "citations": [
+     "K"
+    ]
+   },
+   {
+    "text": "Before incision, mark the acromion, clavicle, coracoid and scapular spine, then the planned portal sites.",
+    "citations": [
+     "R1"
+    ]
+   }
+  ],
+  "approach": [
+   {
+    "text": "Posterior portal: the primary viewing portal.",
+    "citations": [
+     "O7"
+    ]
+   },
+   {
+    "text": "Create the posterior portal in the posterior soft spot, roughly 2 cm inferior and 1 cm medial to the posterolateral acromial corner, aiming the trocar toward the coracoid.",
+    "citations": [
+     "K"
+    ]
+   },
+   {
+    "text": "The standard anterior portal enters through the rotator interval. This triangle has the coracoid base as its base, anterior supraspinatus above and superior subscapularis below, and contains LHB, CHL, SGHL and capsule.",
+    "citations": [
+     "Q3",
+     "O15"
+    ]
+   },
+   {
+    "text": "Place the anterior portal under direct vision, outside-in with a spinal needle, lateral to the coracoid within the rotator interval.",
+    "citations": [
+     "K"
+    ]
+   },
+   {
+    "text": "Accessory portals include anterolateral, posterolateral, superolateral, anterosuperior, Neviaser, Wilmington, transrotator cuff, axillary pouch, and 5- and 7-o'clock. The 5-, 7-o'clock and anteroinferior portals are safely created inside-out.",
+    "citations": [
+     "R1"
+    ]
+   },
+   {
+    "text": "For subacromial work, redirect the scope from the posterior portal into the bursa beneath the acromion. Make a lateral working portal a few centimeters lateral to the lateral acromial edge, localized with a spinal needle.",
+    "citations": [
+     "K"
+    ]
+   }
+  ],
+  "key_steps": [
+   {
+    "text": "Examine both shoulders under anesthesia before positioning or draping: passive ROM and translation, compared with the contralateral side.",
+    "citations": [
+     "K"
+    ]
+   },
+   {
+    "text": "Perform a systematic diagnostic arthroscopy (biceps, labrum, glenohumeral ligaments, articular surfaces, cuff undersurface, axillary pouch) to ensure complete assessment.",
+    "citations": [
+     "R1"
+    ]
+   },
+   {
+    "text": "Identify the comma sign (CHL + SGHL) to locate the superolateral subscapularis border. Distinguish the MGHL, which runs obliquely across the subscapularis, from SGHL, IGHL and subscapularis.",
+    "citations": [
+     "O3",
+     "O34"
+    ]
+   },
+   {
+    "text": "Address intra-articular pathology. For type II SLAP, prepare the superior glenoid bed and reattach the labrum/biceps anchor with suture anchors.",
+    "citations": [
+     "O177"
+    ]
+   },
+   {
+    "text": "For cuff repair, mobilize the tendon for a tension-free repair and restore the footprint; a larger footprint is hypothesized to improve healing and strength.",
+    "citations": [
+     "O146"
+    ]
+   },
+   {
+    "text": "Lightly prepare the greater tuberosity footprint to bleeding bone. Anchor drilling increases the humeral head vascular response.",
+    "citations": [
+     "O140"
+    ]
+   },
+   {
+    "text": "Place anchors, pass sutures through the cuff, and tie or fix them (single-row, double-row or transosseous-equivalent per tear) while viewing the repair.",
+    "citations": [
+     "K"
+    ]
+   },
+   {
+    "text": "Close portals with simple nylon or absorbable sutures, apply a sterile dressing and place the arm in a sling (with abduction pillow per surgeon preference).",
+    "citations": [
+     "K"
+    ]
+   }
+  ],
+  "structures_at_risk": [
+   {
+    "text": "Suprascapular nerve/artery: at risk when subacromial debridement goes too medial.",
+    "citations": [
+     "O1",
+     "Q1"
+    ]
+   },
+   {
+    "text": "Suprascapular nerve: at risk during SLAP anchor placement, especially with deep drilling from anterior/anterosuperior portals or instruments passing medial to the glenoid.",
+    "citations": [
+     "O188"
+    ]
+   },
+   {
+    "text": "Axillary nerve: at risk with low or inferior posterior portals such as the 7-o'clock portal.",
+    "citations": [
+     "O8"
+    ]
+   },
+   {
+    "text": "Acromial branch of the thoracoacromial artery: may bleed during coracoacromial ligament debridement; anticipate and coagulate.",
+    "citations": [
+     "O173"
+    ]
+   },
+   {
+    "text": "Brachial plexus and axillary vessels lie medial to the coracoid. Keep anterior portals and instruments lateral to the coracoid.",
+    "citations": [
+     "K"
+    ]
+   },
+   {
+    "text": "Peripheral nerves from positioning: great auricular, supraorbital, contralateral ulnar, and lateral femoral cutaneous (compressed near the ASIS).",
+    "citations": [
+     "O5",
+     "O13",
+     "O9"
+    ]
+   }
+  ],
+  "implants_and_fixation": [
+   {
+    "text": "Single-row uses only a medial anchor row. Double-row adds a lateral row (medial mattress, lateral simple sutures) for a more anatomic footprint.",
+    "citations": [
+     "O155"
+    ]
+   },
+   {
+    "text": "Double-row repair has a lower re-tear rate than single-row, but functional scores (ASES, UCLA, Constant) do not differ.",
+    "citations": [
+     "O141",
+     "O131"
+    ]
+   },
+   {
+    "text": "Double-row or transosseous-equivalent repair is recommended for chronic tears, poor tissue quality, or tears >12-15 mm in AP dimension.",
+    "citations": [
+     "O146"
+    ]
+   },
+   {
+    "text": "Transosseous-equivalent constructs have the highest ultimate load, best shear/rotational resistance and least gapping. Traditional double-row and suture-bridge constructs have comparable re-tear rates.",
+    "citations": [
+     "O133"
+    ]
+   },
+   {
+    "text": "Supraspinatus footprint: average 14-16 mm medial-to-lateral and 12 mm AP.",
+    "citations": [
+     "O84"
+    ]
+   },
+   {
+    "text": "Metal anchors: suture abrasion at the eyelet is more common. Biocomposite anchors: high load-to-failure and less fatigue failure. Anchor pull-out is associated with poor bone density.",
+    "citations": [
+     "O149"
+    ]
+   },
+   {
+    "text": "Do not use non-cross-linked porcine small intestine submucosa xenograft patches for cuff tears (clinical practice guideline).",
+    "citations": [
+     "O153"
+    ]
+   },
+   {
+    "text": "Biceps tenodesis with cuff repair: subpectoral and suprapectoral showed no difference in re-tear, PROs or ROM in one retrospective series.",
+    "citations": [
+     "O137"
+    ]
+   },
+   {
+    "text": "SCR reconstructs the superior capsule (originally with fascia lata autograft) as a space-occupier and tether against superior humeral migration.",
+    "citations": [
+     "O62",
+     "O104"
+    ]
+   },
+   {
+    "text": "Arthroscopic and open repair do not differ in function, recovery, or 1-year integrity for small/medium tears.",
+    "citations": [
+     "O148"
+    ]
+   }
+  ],
+  "checkpoints": [
+   {
+    "text": "Drive-through sign: the scope passes easily between humeral head and glenoid inferiorly, indicating capsular laxity.",
+    "citations": [
+     "O10",
+     "O32"
+    ]
+   },
+   {
+    "text": "Recognize normal labral variants and do not mistake them for tears: sublabral foramen, sublabral foramen with cordlike MGHL, and Buford complex.",
+    "citations": [
+     "O19",
+     "O34"
+    ]
+   },
+   {
+    "text": "Supraspinatus tears most commonly lie about 15 mm posterior to the biceps, near the supraspinatus-infraspinatus junction.",
+    "citations": [
+     "O84"
+    ]
+   },
+   {
+    "text": "Assess the rotator cable, a thick band at the proximal margin of the thin crescent. Cable disruption destabilizes the cuff and allows tear propagation.",
+    "citations": [
+     "O67",
+     "O156"
+    ]
+   },
+   {
+    "text": "Assess for delamination of infraspinatus/subscapularis; it is associated with lower healing rates in chronic tears.",
+    "citations": [
+     "O125"
+    ]
+   },
+   {
+    "text": "After fixation, view the repair while gently rotating the arm to confirm footprint coverage without gapping or excess tension.",
+    "citations": [
+     "K"
+    ]
+   }
+  ],
+  "pitfalls": [
+   {
+    "text": "The most common repair failure mode is the tendon pulling out of the suture from failure to heal; anchor pull-out or breakage is less common.",
+    "citations": [
+     "O144",
+     "O149"
+    ]
+   },
+   {
+    "text": "Intrinsic failure factors: age, tear size, poor tendon/muscle quality, systemic disease, smoking. Extrinsic: inadequate construct and overaggressive rehab.",
+    "citations": [
+     "O157"
+    ]
+   },
+   {
+    "text": "Higher Goutallier grade (especially grade 4) and age >65 increase retear risk. Female sex is not a risk factor.",
+    "citations": [
+     "O154",
+     "O61",
+     "O120"
+    ]
+   },
+   {
+    "text": "Corticosteroid injection within 1 month before cuff repair significantly increases surgical site infection. Frequent injections increase revision risk.",
+    "citations": [
+     "O55"
+    ]
+   },
+   {
+    "text": "Routine acromioplasty, distal clavicle resection, and suprascapular nerve release do not improve outcomes when added to cuff repair. Acromioplasty's reoperation benefit concentrates in type 2/3 acromia.",
+    "citations": [
+     "O129",
+     "O159"
+    ]
+   },
+   {
+    "text": "Release the CA ligament cautiously when there is instability; resection increases anterior/inferior translation at 0-30° abduction.",
+    "citations": [
+     "O119"
+    ]
+   },
+   {
+    "text": "Debridement plus acromioplasty without repair fails in about 38% of grade 2 bursal-sided partial tears.",
+    "citations": [
+     "O165"
+    ]
+   },
+   {
+    "text": "SLAP: MRI has limited accuracy and repair is overused. Arthroscopy is the diagnostic gold standard, and stiffness is the most common complication of repair.",
+    "citations": [
+     "O179",
+     "O189",
+     "O195"
+    ]
+   },
+   {
+    "text": "Cutibacterium acnes causes delayed or indolent infection after cuff repair. Cultures may take 7-21 days to turn positive.",
+    "citations": [
+     "O150"
+    ]
+   },
+   {
+    "text": "Rotator interval release does not address a torn cuff and is inappropriate for failed cuff repair.",
+    "citations": [
+     "O143"
+    ]
+   }
+  ],
+  "postop": [
+   {
+    "text": "Sling up to 6 weeks after cuff repair does not increase long-term stiffness. Supervised PT is not required in the first 6 weeks.",
+    "citations": [
+     "O76"
+    ]
+   },
+   {
+    "text": "Early versus delayed passive ROM gives equivalent healing, 12-month ROM, pain, and function. Delayed protocols have comparable or reduced retear risk.",
+    "citations": [
+     "O126"
+    ]
+   },
+   {
+    "text": "Avoid early strengthening or home strengthening programs; they risk early repair failure. Tendon-to-bone healing is the rate-limiting step.",
+    "citations": [
+     "O128",
+     "O135"
+    ]
+   },
+   {
+    "text": "Return to work only after progressive strengthening has started, at the earliest 8-10 weeks. Heavy laborers generally return to full duty at about 6-10 months, often after restricted light duty.",
+    "citations": [
+     "O49",
+     "O130"
+    ]
+   },
+   {
+    "text": "SLAP repair: limit passive forward elevation to about 0-90° for 4 weeks. Avoid ER at 90° abduction and resisted biceps/elbow flexion early.",
+    "citations": [
+     "O192",
+     "O191"
+    ]
+   },
+   {
+    "text": "SLAP repair: isotonic strengthening usually starts around weeks 4-6. Sport-specific training follows from about 8-16 weeks.",
+    "citations": [
+     "O182"
+    ]
+   },
+   {
+    "text": "Prophylactic corticosteroid injection is not indicated to prevent stiffness after cuff repair and may interfere with healing.",
+    "citations": [
+     "O55"
+    ]
+   },
+   {
+    "text": "LFCN palsy after beach chair is usually transient, resolving over weeks to months.",
+    "citations": [
+     "O9"
+    ]
+   },
+   {
+    "text": "First wound check and suture removal at about 10-14 days, with follow-up visits during sling and rehab phases per surgeon protocol.",
+    "citations": [
+     "K"
+    ]
+   }
+  ]
+ },
+ "pimp_questions": [
+  {
+   "question": "What is the primary viewing portal, and through what does the standard anterior portal enter?",
+   "answer": "Posterior portal for viewing. The anterior portal enters through the rotator interval.",
+   "citations": [
+    "O7",
+    "Q3"
+   ]
+  },
+  {
+   "question": "What are the boundaries and contents of the rotator interval?",
+   "answer": "Coracoid base, anterior supraspinatus superiorly, superior subscapularis inferiorly. It contains the LHB, CHL, SGHL and capsule.",
+   "citations": [
+    "O15"
+   ]
+  },
+  {
+   "question": "What is the comma sign?",
+   "answer": "The CHL-SGHL complex seen anteriorly in the rotator interval. It marks the superolateral margin of the subscapularis.",
+   "citations": [
+    "O3"
+   ]
+  },
+  {
+   "question": "What is at risk if you debride too medially in the subacromial space?",
+   "answer": "The suprascapular nerve and artery.",
+   "citations": [
+    "O1",
+    "Q1"
+   ]
+  },
+  {
+   "question": "Which nerve is at risk with a low posterior (7-o'clock) portal?",
+   "answer": "The axillary nerve.",
+   "citations": [
+    "O8"
+   ]
+  },
+  {
+   "question": "What bleeds when you take down the CA ligament?",
+   "answer": "The acromial branch of the thoracoacromial artery.",
+   "citations": [
+    "O173"
+   ]
+  },
+  {
+   "question": "Name the anesthesia recommendations for beach chair positioning.",
+   "answer": "Keep systolic BP above 90 mm Hg and use regional anesthesia, because of cerebral hypoperfusion risk.",
+   "citations": [
+    "O4"
+   ]
+  },
+  {
+   "question": "A patient has anterolateral thigh numbness after beach chair surgery. Why, and what is the prognosis?",
+   "answer": "LFCN compression near the ASIS from the belt, waist flexion or poor padding, more likely with obesity. It is usually transient over weeks to months.",
+   "citations": [
+    "O9",
+    "O6"
+   ]
+  },
+  {
+   "question": "What is the drive-through sign?",
+   "answer": "Easy passage of the scope between humeral head and glenoid inferiorly.",
+   "citations": [
+    "O10",
+    "O32"
+   ]
+  },
+  {
+   "question": "What are the three labral variants?",
+   "answer": "Sublabral foramen, sublabral foramen with cordlike MGHL, and Buford complex.",
+   "citations": [
+    "O19"
+   ]
+  },
+  {
+   "question": "Single-row versus double-row repair: what is the difference?",
+   "answer": "Double-row has a lower re-tear rate, but functional outcome scores are no different.",
+   "citations": [
+    "O141",
+    "O131"
+   ]
+  },
+  {
+   "question": "How do cuff repairs most commonly fail?",
+   "answer": "The tissue pulls out of the suture because the tendon fails to heal.",
+   "citations": [
+    "O144"
+   ]
+  },
+  {
+   "question": "What is the strongest patient risk factor for nonhealing after cuff repair?",
+   "answer": "Age over 65.",
+   "citations": [
+    "O61"
+   ]
+  },
+  {
+   "question": "When should a partial-thickness tear be repaired rather than debrided?",
+   "answer": "Articular-sided tears >50% (>6 mm); bursal-sided tears >25% (>3 mm).",
+   "citations": [
+    "O136",
+    "O134"
+   ]
+  },
+  {
+   "question": "What is the nerve at risk and the most common complication with SLAP repair?",
+   "answer": "The suprascapular nerve is at risk with anchor placement. Stiffness is the most common complication.",
+   "citations": [
+    "O188",
+    "O195"
+   ]
+  }
+ ],
+ "must_know": [
+  {
+   "text": "Beach chair positioning risks cerebral hypoperfusion: keep systolic BP >90 mm Hg, use regional anesthesia, and avoid neck hyperextension (stroke, CN XII palsy).",
+   "citations": [
+    "O4",
+    "O2"
+   ]
+  },
+  {
+   "text": "The suprascapular nerve/artery is at risk with too-medial subacromial debridement and with medial or deep SLAP anchor placement.",
+   "citations": [
+    "O1",
+    "O188"
+   ]
+  },
+  {
+   "text": "The axillary nerve is at risk with low or inferior posterior portals such as the 7-o'clock portal.",
+   "citations": [
+    "O8"
+   ]
+  },
+  {
+   "text": "The rotator interval (coracoid base, supraspinatus, subscapularis) contains LHB, CHL, SGHL and capsule and is the entry for the standard anterior portal.",
+   "citations": [
+    "O15",
+    "Q3"
+   ]
+  },
+  {
+   "text": "Double-row repair lowers re-tear rate versus single-row, but functional outcomes are the same.",
+   "citations": [
+    "O141",
+    "O131"
+   ]
+  },
+  {
+   "text": "Cuff repairs most commonly fail by tissue pulling out of the suture; age >65 and higher Goutallier grade increase retear risk.",
+   "citations": [
+    "O144",
+    "O61",
+    "O154"
+   ]
+  },
+  {
+   "text": "Sling for up to 6 weeks does not cause long-term stiffness, and early versus delayed passive motion gives equivalent outcomes; early strengthening risks failure.",
+   "citations": [
+    "O76",
+    "O126",
+    "O128"
+   ]
+  },
+  {
+   "text": "Corticosteroid injection within 1 month before arthroscopic cuff repair significantly increases surgical site infection risk.",
+   "citations": [
+    "O55"
+   ]
+  }
+ ],
+ "gaps": [
+  "Conflict O131 vs O141: some O claims state no SR/DR difference in retear; majority teaching (DR lower retear, same function) used",
+  "Conflict O142 vs O126: whether 6-week sling improves tendon healing; O126 majority (no healing difference) used",
+  "Conflict in O55: injection-to-surgery interval (1 month increased SSI vs delay ≥3 months); only the 1-month finding stated",
+  "O6 BMI threshold for LFCN palsy inconsistent (>30 vs >35); stated as obesity only",
+  "O136 inconsistent articular-sided depth threshold (debride <7 mm vs repair >6 mm); 50%/6 mm used",
+  "Arthroscopic pump pressure and fluid management settings",
+  "Exact portal distances and lateral portal landmarks from evidence",
+  "Snyder SLAP type definitions, Bigliani acromion types and Hamada grade definitions",
+  "Specific suture-passing and knot-tying technique",
+  "Postoperative rehab schedule with weeks for cuff repair beyond sling phase"
+ ],
+ "sources": {
+  "O1": {
+   "title": "Orthobullets: shoulder-arthroscopy-indications-and-approach — Structures at risk during subacromial debridement in shoulder arthroscopy",
+   "url": ""
+  },
+  "O10": {
+   "title": "Orthobullets: shoulder-arthroscopy-indications-and-approach — Drive-through sign in shoulder arthroscopy",
+   "url": ""
+  },
+  "O104": {
+   "title": "Orthobullets: rotator-cuff-tears — Superior capsular reconstruction candidate selection for irreparable rotator cuff tears",
+   "url": ""
+  },
+  "O105": {
+   "title": "Orthobullets: rotator-cuff-tears — Superior capsular reconstruction candidate criteria",
+   "url": ""
+  },
+  "O11": {
+   "title": "Orthobullets: shoulder-arthroscopy-indications-and-approach — Padding and positioning measures to prevent LFCN palsy in beach chair shoulder surgery",
+   "url": ""
+  },
+  "O114": {
+   "title": "Orthobullets: rotator-cuff-tears — Rotator cuff tear incidence with anterior dislocation by age",
+   "url": ""
+  },
+  "O119": {
+   "title": "Orthobullets: rotator-cuff-tears — Coracoacromial ligament resection and glenohumeral translation",
+   "url": ""
+  },
+  "O12": {
+   "title": "Orthobullets: shoulder-arthroscopy-indications-and-approach — Pneumothorax as a complication of shoulder arthroscopy and interscalene or supraclavicular blocks",
+   "url": ""
+  },
+  "O120": {
+   "title": "Orthobullets: rotator-cuff-tears — Female sex as a risk factor for rotator cuff retear",
+   "url": ""
+  },
+  "O121": {
+   "title": "Orthobullets: rotator-cuff-tears — First-line nonoperative treatment for rotator cuff tears",
+   "url": ""
+  },
+  "O122": {
+   "title": "Orthobullets: rotator-cuff-tears — Initial nonoperative management of small or chronic rotator cuff tears",
+   "url": ""
+  },
+  "O123": {
+   "title": "Orthobullets: rotator-cuff-tears — Surgical repair versus nonoperative care after dislocation-related cuff tear",
+   "url": ""
+  },
+  "O125": {
+   "title": "Orthobullets: rotator-cuff-tears — Delamination of subscapularis and infraspinatus and chronic repair healing",
+   "url": ""
+  },
+  "O126": {
+   "title": "Orthobullets: rotator-cuff-tears — Early versus delayed passive motion outcomes after arthroscopic rotator cuff repair",
+   "url": ""
+  },
+  "O128": {
+   "title": "Orthobullets: rotator-cuff-tears — Early strengthening exercise contraindication after rotator cuff repair",
+   "url": ""
+  },
+  "O129": {
+   "title": "Orthobullets: rotator-cuff-tears — Routine concomitant adjunct procedures at rotator cuff repair",
+   "url": ""
+  },
+  "O13": {
+   "title": "Orthobullets: shoulder-arthroscopy-indications-and-approach — Padding of the forehead and contralateral elbow in beach chair positioning",
+   "url": ""
+  },
+  "O130": {
+   "title": "Orthobullets: rotator-cuff-tears — Return to work after rotator cuff repair by job demand",
+   "url": ""
+  },
+  "O131": {
+   "title": "Orthobullets: rotator-cuff-tears — Single-row versus double-row rotator cuff repair: retear and outcomes",
+   "url": ""
+  },
+  "O133": {
+   "title": "Orthobullets: rotator-cuff-tears — Transosseous-equivalent and suture-bridge double-row repair comparison",
+   "url": ""
+  },
+  "O134": {
+   "title": "Orthobullets: rotator-cuff-tears — Bursal-sided partial-thickness rotator cuff tear repair thresholds",
+   "url": ""
+  },
+  "O135": {
+   "title": "Orthobullets: rotator-cuff-tears — Rate-limiting step in recovery after arthroscopic rotator cuff repair",
+   "url": ""
+  },
+  "O136": {
+   "title": "Orthobullets: rotator-cuff-tears — Articular-sided partial-thickness rotator cuff tear debridement vs repair thresholds",
+   "url": ""
+  },
+  "O137": {
+   "title": "Orthobullets: rotator-cuff-tears — Subpectoral versus suprapectoral biceps tenodesis with rotator cuff repair",
+   "url": ""
+  },
+  "O140": {
+   "title": "Orthobullets: rotator-cuff-tears — Suture anchor drilling effect on humeral head vascularity in rotator cuff repair",
+   "url": ""
+  },
+  "O141": {
+   "title": "Orthobullets: rotator-cuff-tears — Rotator cuff single-row vs double-row repair re-tear rate",
+   "url": ""
+  },
+  "O143": {
+   "title": "Orthobullets: rotator-cuff-tears — Revision rotator cuff repair: indications, prognosis, and procedures to avoid",
+   "url": ""
+  },
+  "O144": {
+   "title": "Orthobullets: rotator-cuff-tears — Most common mechanism of rotator cuff repair failure",
+   "url": ""
+  },
+  "O146": {
+   "title": "Orthobullets: rotator-cuff-tears — Rotator cuff footprint restoration principles and indications for double-row or transosseous-equivalent repair",
+   "url": ""
+  },
+  "O148": {
+   "title": "Orthobullets: rotator-cuff-tears — Arthroscopic versus open rotator cuff repair for small and medium tears",
+   "url": ""
+  },
+  "O149": {
+   "title": "Orthobullets: rotator-cuff-tears — Less common anchor and suture-rupture failure modes of rotator cuff repair",
+   "url": ""
+  },
+  "O15": {
+   "title": "Orthobullets: glenohumeral-joint-anatomy-stabilizer-and-biomechanics — Rotator interval contents",
+   "url": ""
+  },
+  "O150": {
+   "title": "Orthobullets: rotator-cuff-tears — Organism and timing of infection after rotator cuff repair",
+   "url": ""
+  },
+  "O151": {
+   "title": "Orthobullets: rotator-cuff-tears — Salvage options for irreparable massive rotator cuff tears by patient age and demand",
+   "url": ""
+  },
+  "O153": {
+   "title": "Orthobullets: rotator-cuff-tears — Xenograft augmentation for rotator cuff tears",
+   "url": ""
+  },
+  "O154": {
+   "title": "Orthobullets: rotator-cuff-tears — Fatty infiltration as a predictor of repair failure and retear",
+   "url": ""
+  },
+  "O155": {
+   "title": "Orthobullets: rotator-cuff-tears — Double-row rotator cuff repair construct and footprint restoration",
+   "url": ""
+  },
+  "O156": {
+   "title": "Orthobullets: rotator-cuff-tears — Rotator cable disruption and tear propagation",
+   "url": ""
+  },
+  "O157": {
+   "title": "Orthobullets: rotator-cuff-tears — Intrinsic and procedural factors contributing to cuff repair failure",
+   "url": ""
+  },
+  "O159": {
+   "title": "Orthobullets: rotator-cuff-tears — Acromioplasty benefit during rotator cuff repair",
+   "url": ""
+  },
+  "O161": {
+   "title": "Orthobullets: subacromial-impingement — Acromioplasty indications in subacromial impingement",
+   "url": ""
+  },
+  "O165": {
+   "title": "Orthobullets: subacromial-impingement — Operative management of partial-thickness rotator cuff tears in impingement",
+   "url": ""
+  },
+  "O173": {
+   "title": "Orthobullets: subacromial-impingement — Coracoacromial ligament function and debridement risk",
+   "url": ""
+  },
+  "O174": {
+   "title": "Orthobullets: subacromial-impingement — Operative treatments for subacromial impingement in a patient that has failed non-op treatment for 4-6 months and has an intact rotator cuff (list of 2)",
+   "url": ""
+  },
+  "O177": {
+   "title": "Orthobullets: slap-lesion — Type II SLAP repair versus labral reattachment indication",
+   "url": ""
+  },
+  "O179": {
+   "title": "Orthobullets: slap-lesion — Diagnostic confirmation of SLAP tear: arthroscopy and MRI limits",
+   "url": ""
+  },
+  "O181": {
+   "title": "Orthobullets: slap-lesion — Age-based choice between SLAP repair and biceps tenodesis or debridement",
+   "url": ""
+  },
+  "O182": {
+   "title": "Orthobullets: slap-lesion — Timing of strengthening and sport return after SLAP repair",
+   "url": ""
+  },
+  "O188": {
+   "title": "Orthobullets: slap-lesion — Suprascapular nerve injury risk during SLAP repair anchor placement",
+   "url": ""
+  },
+  "O189": {
+   "title": "Orthobullets: slap-lesion — Overdiagnosis and overuse of SLAP repair",
+   "url": ""
+  },
+  "O19": {
+   "title": "Orthobullets: glenohumeral-joint-anatomy-stabilizer-and-biomechanics — Shoulder labral anatomical variants",
+   "url": ""
+  },
+  "O190": {
+   "title": "Orthobullets: slap-lesion — Type IV SLAP biceps tenodesis threshold",
+   "url": ""
+  },
+  "O191": {
+   "title": "Orthobullets: slap-lesion — Early resisted exercise restrictions after SLAP repair",
+   "url": ""
+  },
+  "O192": {
+   "title": "Orthobullets: slap-lesion — Early passive motion limits after SLAP repair",
+   "url": ""
+  },
+  "O195": {
+   "title": "Orthobullets: slap-lesion — Most common complication after SLAP repair",
+   "url": ""
+  },
+  "O2": {
+   "title": "Orthobullets: shoulder-arthroscopy-indications-and-approach — Neck hyperextension injury in beach chair shoulder surgery",
+   "url": ""
+  },
+  "O3": {
+   "title": "Orthobullets: shoulder-arthroscopy-indications-and-approach — Rotator interval and glenohumeral ligament landmarks in shoulder arthroscopy",
+   "url": ""
+  },
+  "O32": {
+   "title": "Orthobullets: glenohumeral-joint-anatomy-stabilizer-and-biomechanics — Drive-through sign location",
+   "url": ""
+  },
+  "O34": {
+   "title": "Orthobullets: glenohumeral-joint-anatomy-stabilizer-and-biomechanics — Middle glenohumeral ligament anatomy: origin, insertion, course and variability",
+   "url": ""
+  },
+  "O4": {
+   "title": "Orthobullets: shoulder-arthroscopy-indications-and-approach — Cerebral hypoperfusion and desaturation risk: beach chair versus lateral decubitus positioning",
+   "url": ""
+  },
+  "O49": {
+   "title": "Orthobullets: rotator-cuff-tears — Return to work timing after rotator cuff repair",
+   "url": ""
+  },
+  "O5": {
+   "title": "Orthobullets: shoulder-arthroscopy-indications-and-approach — Great auricular nerve compression in beach chair positioning",
+   "url": ""
+  },
+  "O55": {
+   "title": "Orthobullets: rotator-cuff-tears — Preoperative corticosteroid injection risk before rotator cuff repair",
+   "url": ""
+  },
+  "O56": {
+   "title": "Orthobullets: rotator-cuff-tears — Pseudoparalysis as contraindication to biceps procedures",
+   "url": ""
+  },
+  "O6": {
+   "title": "Orthobullets: shoulder-arthroscopy-indications-and-approach — Body mass index as a risk factor for LFCN palsy in beach chair position",
+   "url": ""
+  },
+  "O61": {
+   "title": "Orthobullets: rotator-cuff-tears — Age over 65 as the leading risk factor for nonhealing or retear after cuff repair",
+   "url": ""
+  },
+  "O62": {
+   "title": "Orthobullets: rotator-cuff-tears — Superior capsular reconstruction technique",
+   "url": ""
+  },
+  "O65": {
+   "title": "Orthobullets: rotator-cuff-tears — Timing of acute traumatic rotator cuff tear repair",
+   "url": ""
+  },
+  "O67": {
+   "title": "Orthobullets: rotator-cuff-tears — Rotator crescent and rotator cable anatomy",
+   "url": ""
+  },
+  "O69": {
+   "title": "Orthobullets: rotator-cuff-tears — Age-based choice between nonoperative and operative care for rotator cuff tears",
+   "url": ""
+  },
+  "O7": {
+   "title": "Orthobullets: shoulder-arthroscopy-indications-and-approach — Primary viewing portal in shoulder arthroscopy",
+   "url": ""
+  },
+  "O72": {
+   "title": "Orthobullets: rotator-cuff-tears — Irreparable rotator cuff tear external rotation weakness",
+   "url": ""
+  },
+  "O73": {
+   "title": "Orthobullets: rotator-cuff-tears — Biceps tenodesis indication with subscapularis tear and painful dislocated biceps",
+   "url": ""
+  },
+  "O76": {
+   "title": "Orthobullets: rotator-cuff-tears — Six-week sling immobilization after rotator cuff repair",
+   "url": ""
+  },
+  "O8": {
+   "title": "Orthobullets: shoulder-arthroscopy-indications-and-approach — Axillary nerve injury risk with low or inferior posterior portal placement in shoulder arthroscopy",
+   "url": ""
+  },
+  "O82": {
+   "title": "Orthobullets: rotator-cuff-tears — Rotator cuff repairability: candidacy for primary repair versus nonoperative or salvage care",
+   "url": ""
+  },
+  "O84": {
+   "title": "Orthobullets: rotator-cuff-tears — Supraspinatus footprint dimensions and tear location",
+   "url": ""
+  },
+  "O85": {
+   "title": "Orthobullets: rotator-cuff-tears — Initial nonoperative care for rotator cuff tears: which tears qualify",
+   "url": ""
+  },
+  "O86": {
+   "title": "Orthobullets: rotator-cuff-tears — Operative indication for rotator cuff repair after failed nonoperative care",
+   "url": ""
+  },
+  "O9": {
+   "title": "Orthobullets: shoulder-arthroscopy-indications-and-approach — Lateral femoral cutaneous nerve palsy after beach chair shoulder arthroscopy: mechanism, incidence and prognosis",
+   "url": ""
+  },
+  "O90": {
+   "title": "Orthobullets: rotator-cuff-tears — Superior capsular reconstruction contraindication",
+   "url": ""
+  },
+  "O96": {
+   "title": "Orthobullets: rotator-cuff-tears — Features defining irreparable rotator cuff tears",
+   "url": ""
+  },
+  "Q1": {
+   "title": "Pocket Pimped",
+   "url": ""
+  },
+  "Q3": {
+   "title": "Pocket Pimped",
+   "url": ""
+  },
+  "R1": {
+   "title": "AAOS ROCK: Shoulder Arthroscopy (p.10)",
+   "url": "https://rock.aaos.org/coursecontent.aspx?id=6000046"
+  },
+  "R2": {
+   "title": "AAOS ROCK: Shoulder Arthroscopy (p.2)",
+   "url": "https://rock.aaos.org/coursecontent.aspx?id=6000046"
+  }
+ }
+}

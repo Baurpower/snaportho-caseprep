@@ -1,0 +1,841 @@
+{
+ "format_version": 1,
+ "slug": "knee_arthroscopy",
+ "status": "ai_draft",
+ "review_label": "AI draft — not reviewed",
+ "model": "claude-opus-5-5",
+ "generated_batch": "msgbatch_01KefQowsXfQmT2krm3eYHdf",
+ "exported_at": "2026-12-05T17:11:07Z",
+ "sections": {
+  "indications": [
+   {
+    "text": "Repair candidates are generally non-degenerative vertical/longitudinal tears 1-4 cm long in the peripheral red-red zone (within about 3 mm of the meniscocapsular junction).",
+    "citations": [
+     "O1",
+     "O51"
+    ]
+   },
+   {
+    "text": "Smaller rim width means better vascularity and healing. Red-white (middle third) and white-white (inner third) tears heal less reliably after repair.",
+    "citations": [
+     "O49",
+     "O51"
+    ]
+   },
+   {
+    "text": "Complex, degenerative, radial and oblique (parrot beak) tears are generally treated with partial meniscectomy to a stable rim. Parrot beak repair is rarely possible.",
+    "citations": [
+     "O23",
+     "O24"
+    ]
+   },
+   {
+    "text": "Tears that may need no treatment: partial-thickness tears, tears <5-10 mm long, and tears that cannot be displaced >1-2 mm.",
+    "citations": [
+     "M1"
+    ]
+   },
+   {
+    "text": "In young active patients, repair is preferred over meniscectomy if the tear pattern allows. Peripheral bucket-handle tears should be repaired when feasible.",
+    "citations": [
+     "O60",
+     "O28",
+     "O32"
+    ]
+   },
+   {
+    "text": "A locked knee that cannot fully extend suggests a displaced bucket-handle fragment in the notch and may need more urgent surgery.",
+    "citations": [
+     "O15",
+     "O42"
+    ]
+   },
+   {
+    "text": "Medial posterior root tears without appreciable arthritis are best treated by repair to the native tibial insertion. Meniscectomy is generally avoided for root tears.",
+    "citations": [
+     "O47",
+     "O63"
+    ]
+   },
+   {
+    "text": "If significant arthritis is already present with a medial root tear, total knee arthroplasty may be considered instead.",
+    "citations": [
+     "O44"
+    ]
+   },
+   {
+    "text": "AAOS strongly recommends against arthroscopy for primary knee OA without mechanical symptoms. Arthroscopy is generally not recommended with moderate-severe OA or >50% joint space loss.",
+    "citations": [
+     "O97",
+     "R3"
+    ]
+   },
+   {
+    "text": "Arthroscopy may have a limited role in OA with a displaced meniscal tear and resulting mechanical symptoms. Advanced tibiofemoral cartilage lesions likely do worse.",
+    "citations": [
+     "R7"
+    ]
+   },
+   {
+    "text": "Degenerative tears (patients ≥45 with mild-moderate OA): PT and partial meniscectomy had similar 6- and 12-month outcomes, but 30% of the PT group crossed over to surgery. Exhaust nonsurgical care first.",
+    "citations": [
+     "R8"
+    ]
+   },
+   {
+    "text": "Joint line tenderness is the most sensitive exam finding but is less specific. McMurray, Apley, Ege and Thessaly tests are highly specific but have low sensitivity.",
+    "citations": [
+     "O66",
+     "O3"
+    ]
+   },
+   {
+    "text": "MRI is indicated when mechanical symptoms or locking are present. A tear appears as increased T2 signal within the meniscus extending to the surface.",
+    "citations": [
+     "O34",
+     "O48"
+    ]
+   },
+   {
+    "text": "Displaced medial bucket-handle tear: double PCL sign on sagittal MRI. Displaced lateral bucket-handle tear: double meniscus or large anterior horn sign.",
+    "citations": [
+     "O8",
+     "O68"
+    ]
+   },
+   {
+    "text": "Root tear MRI signs: radial tear into the root, vertical root defect, extrusion >3 mm, or ghost sign (absent meniscus at the root).",
+    "citations": [
+     "O10"
+    ]
+   },
+   {
+    "text": "Meniscal allograft transplantation is a salvage option for symptomatic meniscus-deficient patients under 50 after failed nonoperative care.",
+    "citations": [
+     "O67"
+    ]
+   },
+   {
+    "text": "Contraindications to allograft transplantation: uncorrected malalignment or ACL insufficiency (each may be corrected before or concurrently), femoral condyle or tibial plateau flattening, and inflammatory arthritis.",
+    "citations": [
+     "O36",
+     "O4"
+    ]
+   }
+  ],
+  "setup_positioning": [
+   {
+    "text": "Standard supine knee arthroscopy positioning. A circumferential leg holder may help apply valgus stress for posteromedial access.",
+    "citations": [
+     "R2"
+    ]
+   },
+   {
+    "text": "Figure-of-four positioning is standard for lateral compartment and lateral meniscus exposure.",
+    "citations": [
+     "R2"
+    ]
+   },
+   {
+    "text": "Anesthesia is general, regional or local with sedation per surgeon and anesthesia preference. Consider whether a regional block was used when setting postoperative restrictions.",
+    "citations": [
+     "R9"
+    ]
+   },
+   {
+    "text": "Pad bony prominences and the contralateral leg. Use a thigh tourniquet (inflated or not, per surgeon preference) and give preincision antibiotics.",
+    "citations": [
+     "K"
+    ]
+   },
+   {
+    "text": "If bucket-handle or root tears are seen on MRI, have extra instrumentation ready: inside-out cannulas, all-inside devices, and tibial guides.",
+    "citations": [
+     "R2"
+    ]
+   }
+  ],
+  "approach": [
+   {
+    "text": "Diagnostic arthroscopy uses standard anterolateral and anteromedial portals. Partial meniscectomy and all-inside repair can generally be done through these portals alone.",
+    "citations": [
+     "R2"
+    ]
+   },
+   {
+    "text": "Place portals just beside the patellar tendon at about the level of the inferior pole of the patella, with the knee flexed. Spinal-needle localize the anteromedial portal under direct vision.",
+    "citations": [
+     "K"
+    ]
+   },
+   {
+    "text": "For the posteromedial compartment, use a 70-degree scope through the PCL-medial femoral condyle interval (modified Gillquist) or a posteromedial portal.",
+    "citations": [
+     "M3"
+    ]
+   },
+   {
+    "text": "For the posterolateral compartment, place the scope through the ACL-lateral femoral condyle interval or use a posterolateral portal.",
+    "citations": [
+     "M3"
+    ]
+   },
+   {
+    "text": "Inside-out medial repair: posteromedial accessory incision with careful dissection to capsule, staying posterior to the MCL. The deep interval is between the medial gastrocnemius and the capsule.",
+    "citations": [
+     "O57"
+    ]
+   },
+   {
+    "text": "Inside-out lateral repair: develop the iliotibial band-biceps interval and retract the lateral gastrocnemius posteriorly and medially to expose the posterolateral capsule.",
+    "citations": [
+     "O37"
+    ]
+   },
+   {
+    "text": "Outside-in repair uses standard portals plus accessory anteromedial or anterolateral skin incisions. Dissect completely down to the capsule.",
+    "citations": [
+     "R4"
+    ]
+   }
+  ],
+  "key_steps": [
+   {
+    "text": "Perform a systematic diagnostic arthroscopy first: suprapatellar pouch, patellofemoral joint, gutters, medial compartment, notch (ACL/PCL), lateral compartment. Assess repairability and other pathology.",
+    "citations": [
+     "R2",
+     "M2"
+    ]
+   },
+   {
+    "text": "Probe the tear to define its zone, pattern, length, stability and displaceability, then decide between repair and partial meniscectomy.",
+    "citations": [
+     "O23"
+    ]
+   },
+   {
+    "text": "Partial meniscectomy: use baskets and a shaver to resect torn, frayed tissue back to a stable, contoured rim, preserving as much normal meniscus as possible.",
+    "citations": [
+     "O23",
+     "M1"
+    ]
+   },
+   {
+    "text": "Bucket-handle tear: reduce the displaced fragment out of the notch with a probe, then rasp or trephinate the tear edges and perimeniscal synovium to stimulate healing.",
+    "citations": [
+     "K"
+    ]
+   },
+   {
+    "text": "Inside-out repair: pass sutures through zone-specific cannulas and retrieve them through the posterior accessory incision. Tie them over the capsule under direct view of the nerve region.",
+    "citations": [
+     "O57",
+     "O26"
+    ]
+   },
+   {
+    "text": "Space vertical mattress sutures along the tear on both femoral and tibial surfaces as needed. Tension each with the knee near extension per surgeon preference.",
+    "citations": [
+     "K"
+    ]
+   },
+   {
+    "text": "Root repair: prepare the native footprint, pass sutures through the root, then use a transtibial tunnel to pull out and fix the sutures to the anterior tibial cortex. Suture anchors are an alternative.",
+    "citations": [
+     "O62",
+     "O47"
+    ]
+   },
+   {
+    "text": "When an ACL tear coexists, perform meniscal repair together with ACL reconstruction.",
+    "citations": [
+     "O38",
+     "O52"
+    ]
+   },
+   {
+    "text": "Close portals and accessory incisions with nylon or subcuticular suture per surgeon preference. Apply a sterile compressive dressing, plus a hinged brace after repair if desired.",
+    "citations": [
+     "K"
+    ]
+   }
+  ],
+  "structures_at_risk": [
+   {
+    "text": "Saphenous nerve and vein: posteromedial, at risk during inside-out medial repair, especially while tying sutures. Protect with an accessory incision to capsule posterior to the MCL and a retractor.",
+    "citations": [
+     "O14",
+     "O57"
+    ]
+   },
+   {
+    "text": "Infrapatellar branches of the saphenous nerve: injured by anteromedial portals and incisions.",
+    "citations": [
+     "M3"
+    ]
+   },
+   {
+    "text": "Peroneal nerve: lies posterior to the biceps on the lateral side. Stay anterior to the biceps in the ITB-biceps interval and retract the lateral gastrocnemius posteromedially.",
+    "citations": [
+     "O37",
+     "M1"
+    ]
+   },
+   {
+    "text": "Popliteal neurovascular bundle: at risk with all-inside devices on posterior lateral meniscus tears, and if a transtibial drill or guide pin breaches the posterior capsule.",
+    "citations": [
+     "R4"
+    ]
+   },
+   {
+    "text": "Articular cartilage: iatrogenic damage is the most common arthroscopic complication. Avoid levering instruments and forcing the scope into tight compartments.",
+    "citations": [
+     "M3"
+    ]
+   }
+  ],
+  "implants_and_fixation": [
+   {
+    "text": "Inside-out vertical mattress suture repair is the traditional gold standard and the standard for bucket-handle tears. All-inside devices are mainly used for smaller tears.",
+    "citations": [
+     "O26",
+     "M4"
+    ]
+   },
+   {
+    "text": "Inside-out, outside-in and all-inside techniques have shown equivalent outcomes in recent studies. Open repair is a fourth option.",
+    "citations": [
+     "O26",
+     "O31"
+    ]
+   },
+   {
+    "text": "In biomechanical testing, vertical mattress sutures are stronger than horizontal mattress, and suture constructs are stronger than biodegradable arrows or anchor devices.",
+    "citations": [
+     "O16"
+    ]
+   },
+   {
+    "text": "Outside-in is suited to anterior horn and anterolateral tears. All-inside is suited to posterior and middle zones, with fewer incisions and fewer saphenous and peroneal nerve injuries.",
+    "citations": [
+     "R4"
+    ]
+   },
+   {
+    "text": "Root repair: transtibial pull-out is common and biomechanically strong. Suture anchors had higher load to failure in some, but not all, biomechanical studies.",
+    "citations": [
+     "O62",
+     "O16"
+    ]
+   }
+  ],
+  "checkpoints": [
+   {
+    "text": "After root repair, confirm the meniscus is reduced to its footprint with minimal extrusion. Greater postoperative extrusion is associated with worse outcomes.",
+    "citations": [
+     "O19"
+    ]
+   },
+   {
+    "text": "Re-probe after tying: the repaired segment should be stable, without gapping or displacement through range of motion.",
+    "citations": [
+     "K"
+    ]
+   },
+   {
+    "text": "After partial meniscectomy, probe the remaining rim for residual unstable flaps and confirm a smooth transition.",
+    "citations": [
+     "K"
+    ]
+   },
+   {
+    "text": "Exam under anesthesia: varus/valgus opening at 30° only indicates an isolated collateral injury. Opening in full extension indicates a combined cruciate/collateral injury.",
+    "citations": [
+     "O133",
+     "M4"
+    ]
+   }
+  ],
+  "pitfalls": [
+   {
+    "text": "Over-resection: partial or complete meniscectomy increases peak contact loads in the compartment, and complete meniscectomy raises joint forces 2-3 times. Resect only unstable tissue.",
+    "citations": [
+     "O40",
+     "M1"
+    ]
+   },
+   {
+    "text": "Meniscectomy of a root tear does not restore hoop stress or extrusion. It is associated with about 30% TKA at 5 years.",
+    "citations": [
+     "O63",
+     "O33"
+    ]
+   },
+   {
+    "text": "Saphenous nerve branch entrapment from incomplete dissection to capsule during inside-out or outside-in tying.",
+    "citations": [
+     "R4",
+     "O57"
+    ]
+   },
+   {
+    "text": "Complication rates rise with complexity: about 7.6% for meniscal repair versus <4% for meniscectomy and chondroplasty (overall arthroscopy 1-5%).",
+    "citations": [
+     "R9"
+    ]
+   },
+   {
+    "text": "Other complications: instrument breakage, hemarthrosis, infection, arthrofibrosis and DVT. Septic arthritis is rare.",
+    "citations": [
+     "M3",
+     "R9"
+    ]
+   },
+   {
+    "text": "Do not operate on primary OA for pain alone: debridement or lavage showed no benefit over sham surgery within 2 years.",
+    "citations": [
+     "O97"
+    ]
+   }
+  ],
+  "postop": [
+   {
+    "text": "Postoperative management ranges from full weight bearing to brace with restrictions, driven by the structures treated. Start passive ROM soon after surgery for most procedures.",
+    "citations": [
+     "R9"
+    ]
+   },
+   {
+    "text": "After repair, mobilize immediately or immobilize only briefly. Prolonged immobilization reduces collagen content and healing quality.",
+    "citations": [
+     "O58"
+    ]
+   },
+   {
+    "text": "Partial meniscectomy: typically weight bearing as tolerated immediately, with quadriceps activation and early ROM.",
+    "citations": [
+     "K"
+    ]
+   },
+   {
+    "text": "Repair or root repair: protected weight bearing and limited deep flexion for several weeks per surgeon protocol, then progressive strengthening and sport-specific return.",
+    "citations": [
+     "K"
+    ]
+   },
+   {
+    "text": "Follow up for a wound check and suture removal at about 1-2 weeks. Counsel on signs of infection and DVT.",
+    "citations": [
+     "K"
+    ]
+   }
+  ]
+ },
+ "pimp_questions": [
+  {
+   "question": "Which meniscal tears are best suited to repair?",
+   "answer": "Non-degenerative vertical/longitudinal tears 1-4 cm long in the peripheral red-red zone, with a small rim width.",
+   "citations": [
+    "O1",
+    "O49"
+   ]
+  },
+  {
+   "question": "Where does the meniscus get its blood supply?",
+   "answer": "The genicular (medial and lateral geniculate) arteries at the capsular attachment. Supply decreases toward the inner meniscus: red-red, then red-white, then white-white.",
+   "citations": [
+    "O22",
+    "O73",
+    "O74"
+   ]
+  },
+  {
+   "question": "What is the most sensitive exam finding for a meniscal tear?",
+   "answer": "Joint line tenderness. Provocative tests (McMurray, Apley, Thessaly) are more specific but less sensitive.",
+   "citations": [
+    "O66",
+    "O3"
+   ]
+  },
+  {
+   "question": "What is the double PCL sign?",
+   "answer": "A displaced medial bucket-handle fragment flipped into the notch, seen on sagittal MRI.",
+   "citations": [
+    "O8"
+   ]
+  },
+  {
+   "question": "Why repair a root tear rather than resect it?",
+   "answer": "A root tear abolishes hoop stress and is biomechanically like a total meniscectomy. Repair restores contact pressures and is associated with less OA progression and arthroplasty.",
+   "citations": [
+    "O55",
+    "O19",
+    "O63"
+   ]
+  },
+  {
+   "question": "Who typically gets a medial posterior root tear?",
+   "answer": "Middle-aged and older women, often with obesity, varus alignment and low activity, from low-energy descending motions such as stairs.",
+   "citations": [
+    "O29",
+    "O46",
+    "O54"
+   ]
+  },
+  {
+   "question": "What is the gold-standard meniscal repair technique?",
+   "answer": "Inside-out vertical mattress suture repair. Vertical mattress sutures are biomechanically stronger than horizontal.",
+   "citations": [
+    "O26",
+    "O16"
+   ]
+  },
+  {
+   "question": "Most common complication of inside-out medial meniscal repair, and how do you prevent it?",
+   "answer": "Saphenous nerve injury. Prevent it with an accessory incision and careful dissection to capsule posterior to the MCL, tying in the interval between the medial gastrocnemius and the capsule.",
+   "citations": [
+    "O14",
+    "O57"
+   ]
+  },
+  {
+   "question": "Exposure for inside-out lateral repair?",
+   "answer": "Develop the iliotibial band-biceps interval and retract the lateral gastrocnemius posteriorly and medially to protect the neurovascular structures.",
+   "citations": [
+    "O37"
+   ]
+  },
+  {
+   "question": "How does ACL status affect meniscal repair healing?",
+   "answer": "Repairs done with ACL reconstruction heal about 92% of the time versus about 67% in stable knees.",
+   "citations": [
+    "O52"
+   ]
+  },
+  {
+   "question": "Why are meniscal tears common in the ACL-deficient knee?",
+   "answer": "The posterior horn of the medial meniscus is a secondary restraint to anterior tibial translation and is loaded heavily without the ACL.",
+   "citations": [
+    "O18",
+    "M4"
+   ]
+  },
+  {
+   "question": "Repair vs partial meniscectomy: short- and long-term trade-off?",
+   "answer": "Meniscectomy has lower short-term reoperation rates. Repair has less long-term radiographic degeneration and better function.",
+   "citations": [
+    "O27"
+   ]
+  },
+  {
+   "question": "How do you see the posteromedial compartment?",
+   "answer": "A 70-degree scope through the PCL-medial femoral condyle interval (modified Gillquist view) or a posteromedial portal.",
+   "citations": [
+    "M3"
+   ]
+  },
+  {
+   "question": "Why are lateral radial tears hard to heal?",
+   "answer": "Greater mobility, poor resistance to hoop stresses, and decreased blood supply. A complete radial tear is functionally like a total meniscectomy.",
+   "citations": [
+    "O24",
+    "O39"
+   ]
+  }
+ ],
+ "must_know": [
+  {
+   "text": "Repair is favoured for non-degenerative vertical/longitudinal 1-4 cm tears in the vascular red-red periphery, especially in young active patients.",
+   "citations": [
+    "O1",
+    "O60"
+   ]
+  },
+  {
+   "text": "Complex, degenerative, radial and parrot beak tears are generally treated with partial meniscectomy to a stable rim.",
+   "citations": [
+    "O23"
+   ]
+  },
+  {
+   "text": "Meniscectomy raises compartment contact loads, and complete meniscectomy increases joint forces 2-3 times, so resect as little as possible.",
+   "citations": [
+    "O40"
+   ]
+  },
+  {
+   "text": "A root tear is functionally a total meniscectomy and should be repaired to its native footprint when appreciable arthritis is absent.",
+   "citations": [
+    "O55",
+    "O47"
+   ]
+  },
+  {
+   "text": "The saphenous nerve is the main structure at risk in inside-out medial repair and is protected by dissecting to capsule posterior to the MCL.",
+   "citations": [
+    "O14",
+    "O57"
+   ]
+  },
+  {
+   "text": "Inside-out lateral repair uses the ITB-biceps interval with posteromedial retraction of the lateral gastrocnemius to protect neurovascular structures.",
+   "citations": [
+    "O37"
+   ]
+  },
+  {
+   "text": "Arthroscopy for primary knee OA without mechanical symptoms is strongly recommended against.",
+   "citations": [
+    "O97",
+    "R3"
+   ]
+  },
+  {
+   "text": "Repairs done with concomitant ACL reconstruction heal more reliably than repairs in stable knees.",
+   "citations": [
+    "O52"
+   ]
+  }
+ ],
+ "gaps": [
+  "Rim-width threshold differs within O1 (within 3 mm vs under 5 mm); packet uses red-red/within ~3 mm",
+  "Adult-specific post-repair weight-bearing and flexion limits and timelines not in evidence (R6 is pediatric context)",
+  "Tourniquet use, DVT prophylaxis and antibiotic regimen not evidence-supported here",
+  "Number and spacing of sutures for bucket-handle repair not specified",
+  "Biologic augmentation (marrow venting, PRP) evidence only in reference titles"
+ ],
+ "sources": {
+  "M1": {
+   "title": "Miller's Review of Orthopaedics, 8th ed. (printed p.293)",
+   "url": ""
+  },
+  "M2": {
+   "title": "Miller's Review of Orthopaedics, 8th ed. (printed p.294)",
+   "url": ""
+  },
+  "M3": {
+   "title": "Miller's Review of Orthopaedics, 8th ed. (printed p.290)",
+   "url": ""
+  },
+  "M4": {
+   "title": "Miller's Review of Orthopaedics, 8th ed. (printed p.353)",
+   "url": ""
+  },
+  "O1": {
+   "title": "Orthobullets: meniscal-tears — Meniscal tear repair candidacy criteria",
+   "url": ""
+  },
+  "O10": {
+   "title": "Orthobullets: meniscal-tears — Meniscal root tear diagnosis",
+   "url": ""
+  },
+  "O133": {
+   "title": "Orthobullets: ligaments-the-knee — Collateral ligament instability direction and flexion-angle laxity pattern",
+   "url": ""
+  },
+  "O14": {
+   "title": "Orthobullets: meniscal-tears — Saphenous nerve injury frequency after meniscal repair",
+   "url": ""
+  },
+  "O15": {
+   "title": "Orthobullets: meniscal-tears — Operative management of bucket-handle meniscal tear",
+   "url": ""
+  },
+  "O16": {
+   "title": "Orthobullets: meniscal-tears — Meniscal repair fixation construct strength",
+   "url": ""
+  },
+  "O18": {
+   "title": "Orthobullets: meniscal-tears — ACL deficiency and meniscal injury risk",
+   "url": ""
+  },
+  "O19": {
+   "title": "Orthobullets: meniscal-tears — Posterior medial root repair outcomes and restoration of contact mechanics",
+   "url": ""
+  },
+  "O22": {
+   "title": "Orthobullets: meniscal-tears — Blood supply of the meniscus",
+   "url": ""
+  },
+  "O23": {
+   "title": "Orthobullets: meniscal-tears — Meniscal tear morphology and repair versus partial meniscectomy selection",
+   "url": ""
+  },
+  "O24": {
+   "title": "Orthobullets: meniscal-tears — Radial meniscal tear healing potential and excision",
+   "url": ""
+  },
+  "O26": {
+   "title": "Orthobullets: meniscal-tears — Meniscal repair fixation technique selection (inside-out, outside-in, all-inside)",
+   "url": ""
+  },
+  "O27": {
+   "title": "Orthobullets: meniscal-tears — Meniscectomy versus meniscal repair long-term and short-term outcomes",
+   "url": ""
+  },
+  "O28": {
+   "title": "Orthobullets: meniscal-tears — Bucket-handle meniscal tear: repair versus meniscectomy choice",
+   "url": ""
+  },
+  "O29": {
+   "title": "Orthobullets: meniscal-tears — Medial meniscus posterior root tear risk factors",
+   "url": ""
+  },
+  "O3": {
+   "title": "Orthobullets: meniscal-tears — Provocative meniscal tests: McMurray, Apley, Ege and Thessaly performance",
+   "url": ""
+  },
+  "O31": {
+   "title": "Orthobullets: meniscal-tears — Surgical approaches for meniscal repair (list of 4)",
+   "url": ""
+  },
+  "O32": {
+   "title": "Orthobullets: meniscal-tears — Patient selection for medial root repair by age and joint status",
+   "url": ""
+  },
+  "O33": {
+   "title": "Orthobullets: meniscal-tears — Nonoperative outcomes of medial meniscal posterior root tears",
+   "url": ""
+  },
+  "O34": {
+   "title": "Orthobullets: meniscal-tears — MRI indication for suspected meniscal tear with mechanical symptoms",
+   "url": ""
+  },
+  "O36": {
+   "title": "Orthobullets: meniscal-tears — Correctable malalignment and ACL instability in meniscal transplantation",
+   "url": ""
+  },
+  "O37": {
+   "title": "Orthobullets: meniscal-tears — Lateral meniscus inside-out repair exposure",
+   "url": ""
+  },
+  "O38": {
+   "title": "Orthobullets: meniscal-tears — Concurrent ACL reconstruction and medial meniscal root repair",
+   "url": ""
+  },
+  "O39": {
+   "title": "Orthobullets: meniscal-tears — Complete radial meniscal tear biomechanics",
+   "url": ""
+  },
+  "O4": {
+   "title": "Orthobullets: meniscal-tears — Articular cartilage and arthritis contraindications to meniscal transplantation",
+   "url": ""
+  },
+  "O40": {
+   "title": "Orthobullets: meniscal-tears — Meniscectomy effect on tibiofemoral joint loading",
+   "url": ""
+  },
+  "O42": {
+   "title": "Orthobullets: meniscal-tears — Locked knee presentation of bucket-handle meniscal tear",
+   "url": ""
+  },
+  "O44": {
+   "title": "Orthobullets: meniscal-tears — Total knee arthroplasty in medial meniscal root tears with arthritis",
+   "url": ""
+  },
+  "O46": {
+   "title": "Orthobullets: meniscal-tears — Medial meniscus posterior root tear epidemiology and onset",
+   "url": ""
+  },
+  "O47": {
+   "title": "Orthobullets: meniscal-tears — Posterior medial meniscal root tear: repair versus nonoperative and transplant",
+   "url": ""
+  },
+  "O48": {
+   "title": "Orthobullets: meniscal-tears — General MRI appearance of meniscal tear",
+   "url": ""
+  },
+  "O49": {
+   "title": "Orthobullets: meniscal-tears — Meniscal rim width and repair healing",
+   "url": ""
+  },
+  "O51": {
+   "title": "Orthobullets: meniscal-tears — Healing potential by meniscal vascular zone",
+   "url": ""
+  },
+  "O52": {
+   "title": "Orthobullets: meniscal-tears — Meniscus repair outcome with concomitant ACL reconstruction",
+   "url": ""
+  },
+  "O54": {
+   "title": "Orthobullets: meniscal-tears — Medial meniscus posterior root tear mechanism of injury",
+   "url": ""
+  },
+  "O55": {
+   "title": "Orthobullets: meniscal-tears — Medial meniscus root tear biomechanics versus total meniscectomy",
+   "url": ""
+  },
+  "O57": {
+   "title": "Orthobullets: meniscal-tears — Protecting the saphenous nerve in inside-out medial meniscus repair",
+   "url": ""
+  },
+  "O58": {
+   "title": "Orthobullets: meniscal-tears — Immobilization after meniscus repair",
+   "url": ""
+  },
+  "O60": {
+   "title": "Orthobullets: meniscal-tears — Meniscus repair versus meniscectomy in young active patients",
+   "url": ""
+  },
+  "O62": {
+   "title": "Orthobullets: meniscal-tears — Posterior meniscal root repair technique options",
+   "url": ""
+  },
+  "O63": {
+   "title": "Orthobullets: meniscal-tears — Medial meniscus posterior root repair versus meniscectomy outcomes",
+   "url": ""
+  },
+  "O66": {
+   "title": "Orthobullets: meniscal-tears — Joint line tenderness as a screening test for meniscus tear",
+   "url": ""
+  },
+  "O67": {
+   "title": "Orthobullets: meniscal-tears — Indication for meniscal allograft transplantation",
+   "url": ""
+  },
+  "O68": {
+   "title": "Orthobullets: meniscal-tears — MRI signs of lateral meniscus bucket-handle tear",
+   "url": ""
+  },
+  "O73": {
+   "title": "Orthobullets: meniscus — Arterial blood supply of the medial and lateral menisci",
+   "url": ""
+  },
+  "O74": {
+   "title": "Orthobullets: meniscus — Meniscal vascular zone pattern (peripheral to central)",
+   "url": ""
+  },
+  "O8": {
+   "title": "Orthobullets: meniscal-tears — MRI signs of displaced medial bucket-handle meniscal tear",
+   "url": ""
+  },
+  "O97": {
+   "title": "Orthobullets: knee-osteoarthritis — Knee arthroscopy and debridement indications in knee osteoarthritis",
+   "url": ""
+  },
+  "R2": {
+   "title": "AAOS ROCK: Meniscal Tears and Discoid Meniscus (p.15)",
+   "url": "https://rock.aaos.org/coursecontent.aspx?id=6001056"
+  },
+  "R3": {
+   "title": "AAOS ROCK: Nonarthroplasty Management of Knee Osteoarthritis (p.8)",
+   "url": "https://rock.aaos.org/coursecontent.aspx?id=6001179"
+  },
+  "R4": {
+   "title": "AAOS ROCK: Meniscal Injuries (p.31)",
+   "url": "https://rock.aaos.org/coursecontent.aspx?id=6001181"
+  },
+  "R7": {
+   "title": "AAOS ROCK: Nonarthroplasty Management of Knee Osteoarthritis (p.20)",
+   "url": "https://rock.aaos.org/coursecontent.aspx?id=6001032"
+  },
+  "R8": {
+   "title": "AAOS ROCK: Nonarthroplasty Management of Knee Osteoarthritis (p.8)",
+   "url": "https://rock.aaos.org/coursecontent.aspx?id=6001179"
+  },
+  "R9": {
+   "title": "AAOS ROCK: Knee Arthroscopy (p.12)",
+   "url": "https://rock.aaos.org/coursecontent.aspx?id=6002093"
+  }
+ }
+}

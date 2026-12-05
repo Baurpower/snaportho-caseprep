@@ -1,0 +1,883 @@
+{
+ "format_version": 1,
+ "slug": "extensor_tendon_repair",
+ "status": "ai_draft",
+ "review_label": "AI draft — not reviewed",
+ "model": "claude-opus-5-5",
+ "generated_batch": "msgbatch_01KefQowsXfQmT2krm3eYHdf",
+ "exported_at": "2026-12-05T17:11:07Z",
+ "sections": {
+  "indications": [
+   {
+    "text": "Complete lacerations, or partial lacerations over 50% of tendon width, are treated with direct suture repair.",
+    "citations": [
+     "M3",
+     "M2"
+    ]
+   },
+   {
+    "text": "Partial lacerations under 50% of width do not need direct repair if the patient can extend the finger against resistance; treat with early protected motion to limit adhesions.",
+    "citations": [
+     "M3"
+    ]
+   },
+   {
+    "text": "Repair in the emergency department is discouraged, because meticulous soft-tissue handling and proper suture technique are needed.",
+    "citations": [
+     "R1"
+    ]
+   },
+   {
+    "text": "Zone V fight bite: surgical debridement of the MCP joint with loose or delayed wound closure and IV antibiotics. Eikenella corrodens is the most common organism.",
+    "citations": [
+     "M2",
+     "M1"
+    ]
+   },
+   {
+    "text": "Most mallet fingers are managed nonoperatively. Surgery is generally reserved for failed nonoperative treatment or grossly unstable fractures with DIPJ subluxation.",
+    "citations": [
+     "O31",
+     "O30"
+    ]
+   },
+   {
+    "text": "Operative mallet indications: open injury, volar subluxation of the distal phalanx (including subluxation persisting after splinting), >2 mm step-off, or a majority (>50%) of the articular surface. Use CRPP or ORIF.",
+    "citations": [
+     "O30"
+    ]
+   },
+   {
+    "text": "DIP fusion is reserved for failed treatment of chronic mallet injuries or those with significant DIP arthritis.",
+    "citations": [
+     "O32"
+    ]
+   },
+   {
+    "text": "Acute closed central slip injury: PIP extension splinting for about 4-6 weeks with active DIP motion. Lacerations and traumatic avulsions of the central slip may need operative repair.",
+    "citations": [
+     "O15",
+     "O10",
+     "A27"
+    ]
+   },
+   {
+    "text": "Chronic boutonnière: first regain passive motion (dynamic splinting or serial casting). Reconstruct the central slip if the deformity is flexible; PIP arthrodesis if the PIP is arthritic.",
+    "citations": [
+     "M5",
+     "M1"
+    ]
+   },
+   {
+    "text": "Acute sagittal band rupture: 4-6 weeks of MCP extension splinting. Repair or reconstruct the sagittal band after failed nonoperative management or a missed injury.",
+    "citations": [
+     "M2"
+    ]
+   },
+   {
+    "text": "Attritional EPL ruptures are usually irreparable primarily (tendon shortening, poor tissue), so tendon transfer is typically needed.",
+    "citations": [
+     "O18"
+    ]
+   },
+   {
+    "text": "Pre-rupture EPL irritation from hardware: release the third compartment, with or without a retinacular patch graft. Plate removal is reasonable once the fracture is well healed.",
+    "citations": [
+     "O1"
+    ]
+   },
+   {
+    "text": "Vaughan-Jackson syndrome is most commonly treated with tendon transfers plus distal ulna resection; prevention is considered the best treatment.",
+    "citations": [
+     "O5",
+     "O19"
+    ]
+   },
+   {
+    "text": "Extrinsic extensor tightness after a metacarpal fracture may be treated with tenolysis or fractional lengthening. Add a corrective metacarpal osteotomy depending on the residual bony deformity.",
+    "citations": [
+     "O6"
+    ]
+   }
+  ],
+  "setup_positioning": [
+   {
+    "text": "Anesthesia is regional block, WALANT or general per surgeon preference. WALANT allows active intraoperative testing of the repair.",
+    "citations": [
+     "K"
+    ]
+   },
+   {
+    "text": "Supine with the arm on a hand table and a padded upper-arm tourniquet; use loupe magnification and fine hand instruments.",
+    "citations": [
+     "K"
+    ]
+   },
+   {
+    "text": "Position the hand so the PIP can be flexed and extended, and so the dorsal DIP and nail fold are accessible under tourniquet.",
+    "citations": [
+     "A16",
+     "A1"
+    ]
+   },
+   {
+    "text": "Have mini C-arm fluoroscopy available when a bony mallet or other fracture fixation may be needed.",
+    "citations": [
+     "K"
+    ]
+   }
+  ],
+  "approach": [
+   {
+    "text": "Incorporate the traumatic laceration and extend it proximally and distally in an extensile fashion to retrieve the tendon ends. Avoid incisions crossing creases perpendicularly.",
+    "citations": [
+     "K"
+    ]
+   },
+   {
+    "text": "DIP (zone I-II): use an H-, Y- or Z-shaped incision. If H-shaped, diverge the sides slightly for flap vascularity. Mark the DIP crease, the dorsal crest of the distal-phalanx base and the nail matrix.",
+    "citations": [
+     "A3",
+     "A2"
+    ]
+   },
+   {
+    "text": "Elevate thin flaps, hold them with fine sutures rather than forceps, and coagulate small veins with bipolar.",
+    "citations": [
+     "A4",
+     "A9"
+    ]
+   },
+   {
+    "text": "PIP (zone III): straight midline, curved or zigzag dorsal incision, elevating skin and subcutis as one layer. Curve the scar off the radial index and ulnar small-finger borders.",
+    "citations": [
+     "A18",
+     "A17"
+    ]
+   },
+   {
+    "text": "Deep PIP interval: between the central slip and the lateral band, then a vertical capsulotomy. PIP flexion lets the lateral band slide palmar and improves the view.",
+    "citations": [
+     "A20"
+    ]
+   },
+   {
+    "text": "Proximal phalanx (zone IV): split the extensor along its midline fibers, or enter between the lateral band and central slip. Do not carry the split so far distal that it injures the central slip.",
+    "citations": [
+     "A35",
+     "A38"
+    ]
+   },
+   {
+    "text": "Wrist (zone VII): divide the extensor retinaculum obliquely or Z-lengthen it so it can be repaired later.",
+    "citations": [
+     "R6"
+    ]
+   }
+  ],
+  "key_steps": [
+   {
+    "text": "Irrigate and debride the wound. Identify the zone, the injured tendons and any joint violation, especially over the MCP where a bite is possible.",
+    "citations": [
+     "K"
+    ]
+   },
+   {
+    "text": "Retrieve the tendon ends. Juncturae tendinum limit proximal retraction in zones V-VI, so ends often lie near the wound.",
+    "citations": [
+     "O11",
+     "R4"
+    ]
+   },
+   {
+    "text": "Repair complete or >50% lacerations directly. Repair tendon with 4-0 nonabsorbable suture and ligament or periosteum with 6-0 nonabsorbable monofilament.",
+    "citations": [
+     "M3",
+     "A28"
+    ]
+   },
+   {
+    "text": "Thin, flat tendons in zones I-IV usually take mattress, figure-of-eight or running sutures. Thicker zone V-VIII tendons can accept core sutures; configuration per surgeon preference.",
+    "citations": [
+     "K"
+    ]
+   },
+   {
+    "text": "Central slip avulsion: reattach to the dorsal base of the middle phalanx, by suture anchor or bone tunnel per surgeon preference. Do not detach an intact central-slip insertion.",
+    "citations": [
+     "K"
+    ]
+   },
+   {
+    "text": "Zone VII: repair the extensor retinaculum to prevent tendon bowstringing.",
+    "citations": [
+     "M4"
+    ]
+   },
+   {
+    "text": "Delayed EPL rupture: transfer EIP to EPL. EIP is the more ulnar index extensor, in the fourth compartment; EPL lies in the third compartment.",
+    "citations": [
+     "O18",
+     "Q3",
+     "O24"
+    ]
+   },
+   {
+    "text": "Cover implants with periosteum and close the skin in a standard manner.",
+    "citations": [
+     "A28",
+     "A13"
+    ]
+   },
+   {
+    "text": "Close the skin with simple interrupted nonabsorbable sutures. Apply a padded splint appropriate to the zone of injury.",
+    "citations": [
+     "K"
+    ]
+   }
+  ],
+  "structures_at_risk": [
+   {
+    "text": "Posterior interosseous nerve: the only nerve within the dorsal wrist compartments. It lies consistently on the floor of the fourth compartment during zone VII exposure.",
+    "citations": [
+     "O27"
+    ]
+   },
+   {
+    "text": "Central-slip insertion at the middle-phalanx base: detaching it, or mishandling a midline split, can produce a boutonnière deformity.",
+    "citations": [
+     "A23",
+     "A22",
+     "A26"
+    ]
+   },
+   {
+    "text": "Nail and germinal matrix at the distal DIP exposure: injury can permanently deform the nail.",
+    "citations": [
+     "A7",
+     "A8"
+    ]
+   },
+   {
+    "text": "Terminal extensor tendon: it is poorly vascular and slow to heal. Do not detach it unnecessarily or stretch it off the dorsal crest.",
+    "citations": [
+     "A7",
+     "A9"
+    ]
+   },
+   {
+    "text": "Dorsal sensory nerves and longitudinal veins over the digits: protect them and preserve as many veins as possible. Zone VI lacerations often also injure superficial veins and nerves.",
+    "citations": [
+     "A19",
+     "A24",
+     "M2"
+    ]
+   },
+   {
+    "text": "At the wrist, the superficial radial nerve and the dorsal sensory branch of the ulnar nerve lie in the subcutaneous layer and should be protected.",
+    "citations": [
+     "K"
+    ]
+   }
+  ],
+  "implants_and_fixation": [
+   {
+    "text": "Zone I-II tenorrhaphy quality is limited: the flat tendon allows little core suture technique.",
+    "citations": [
+     "R4"
+    ]
+   },
+   {
+    "text": "Bony mallet with subluxation: closed reduction and percutaneous pinning or ORIF rather than splinting alone.",
+    "citations": [
+     "O30"
+    ]
+   },
+   {
+    "text": "EIP transfer is the most commonly used reconstruction for attritional EPL rupture; a palmaris longus graft is a reasonable alternative.",
+    "citations": [
+     "O18"
+    ]
+   },
+   {
+    "text": "After EIP transfer, independent index extension is generally preserved in reported series, though index extensor strength may be reduced.",
+    "citations": [
+     "O18"
+    ]
+   },
+   {
+    "text": "Extensor retinacular patch graft can be added to third-compartment release in the pre-rupture EPL setting.",
+    "citations": [
+     "O1"
+    ]
+   },
+   {
+    "text": "Rheumatoid dorsal tenosynovectomy: ruptured tendons are sewn to adjacent intact tendons or transfers. A split distal retinaculum can be placed volar to the tendons for protection.",
+    "citations": [
+     "R6"
+    ]
+   }
+  ],
+  "checkpoints": [
+   {
+    "text": "Preop and intraop, absent tenodesis extension with passive wrist flexion indicates extensor rupture.",
+    "citations": [
+     "R6"
+    ]
+   },
+   {
+    "text": "Distinguish rupture from ulnar subluxation at the MCP (the finger holds extension once passively corrected) and from PIN palsy.",
+    "citations": [
+     "R6"
+    ]
+   },
+   {
+    "text": "Elson test: PIP flexed 90° over a table edge with resisted middle-phalanx extension. A rigid DIP indicates central slip rupture; an intact slip leaves the DIP flail.",
+    "citations": [
+     "O9"
+    ]
+   },
+   {
+    "text": "After repair, take the digit through passive flexion under direct vision to check for gapping. Under WALANT, confirm active extension.",
+    "citations": [
+     "K"
+    ]
+   },
+   {
+    "text": "Bony mallet fixation: confirm on lateral fluoroscopy that the DIP joint is reduced, with no volar subluxation of the distal phalanx.",
+    "citations": [
+     "K"
+    ]
+   }
+  ],
+  "pitfalls": [
+   {
+    "text": "Adhesions are the most common complication after extensor repair. Risk rises with crush, excessive handling, associated fractures, infection and reconstruction of failed repairs.",
+    "citations": [
+     "R1",
+     "R2"
+    ]
+   },
+   {
+    "text": "Zone V/VI complete lacerations may be missed because an intact junctura provides accessory extension.",
+    "citations": [
+     "R4"
+    ]
+   },
+   {
+    "text": "Zone I-II repairs risk loss of DIP flexion from subdermal adhesions, nearby joint contracture and a weak repair.",
+    "citations": [
+     "R4"
+    ]
+   },
+   {
+    "text": "Beware a human bite mechanism over the MCP.",
+    "citations": [
+     "R1"
+    ]
+   },
+   {
+    "text": "Distinguish a true central slip injury from a pseudo-boutonnière.",
+    "citations": [
+     "R1"
+    ]
+   },
+   {
+    "text": "An untreated central slip injury can progress to boutonnière (PIP flexion, DIP hyperextension) as the lateral bands sublux volarly and act as PIP flexors.",
+    "citations": [
+     "O10",
+     "O39",
+     "O38"
+    ]
+   },
+   {
+    "text": "An untreated mallet can progress to swan neck: proximal lateral-band migration overloads the central slip.",
+    "citations": [
+     "O36"
+    ]
+   },
+   {
+    "text": "Zone VII-VIII lacerations commonly form adhesions, and results are not as good as in zones IV-VI.",
+    "citations": [
+     "M4"
+    ]
+   },
+   {
+    "text": "Combined flexor and extensor injuries have antagonistic rehab goals, which may put the extensor repair at greater risk of gapping.",
+    "citations": [
+     "R2"
+    ]
+   },
+   {
+    "text": "Dorsal screw penetration from a volar distal radius plate is a recognized cause of EPL rupture.",
+    "citations": [
+     "O1"
+    ]
+   }
+  ],
+  "postop": [
+   {
+    "text": "Relative motion (yoke) splint holds the involved MCP in relative extension. It allows early active motion with fewer adhesions and less ADL interference than full-time extension splinting.",
+    "citations": [
+     "O13"
+    ]
+   },
+   {
+    "text": "Zone VI: early protected motion is advocated. Dynamic splinting may give better short-term ROM and strength than static splinting.",
+    "citations": [
+     "M4"
+    ]
+   },
+   {
+    "text": "Zone IV: early protected ROM and dynamic splinting help prevent adhesions; failure may require extensor tenolysis.",
+    "citations": [
+     "M5"
+    ]
+   },
+   {
+    "text": "Zones VII-VIII: static immobilization in wrist extension with MCPs partially flexed for the first 3 weeks, then protected motion.",
+    "citations": [
+     "M4"
+    ]
+   },
+   {
+    "text": "Tendinous mallet: continuous 24-hour DIP extension splinting for 6-8 weeks. A bony mallet without subluxation is splinted for at least 6 weeks, with repeat radiographs.",
+    "citations": [
+     "O37",
+     "O30"
+    ]
+   },
+   {
+    "text": "Residual mallet extensor lag under 10° after healing has not been shown to impair function.",
+    "citations": [
+     "O28"
+    ]
+   },
+   {
+    "text": "For a stiff digit, dynamic or static progressive splinting may be used to recover flexibility.",
+    "citations": [
+     "R2"
+    ]
+   },
+   {
+    "text": "Refer to hand therapy within the first postoperative week and arrange a wound check and suture removal at about 10-14 days.",
+    "citations": [
+     "K"
+    ]
+   }
+  ]
+ },
+ "pimp_questions": [
+  {
+   "question": "Name the extensor tendon zones.",
+   "answer": "Zone 1 DIP, 2 middle phalanx, 3 PIP, 4 proximal phalanx, 5 MCP, 6 metacarpal, 7 radiocarpal, 8 distal forearm.",
+   "citations": [
+    "O3"
+   ]
+  },
+  {
+   "question": "Which zone is most commonly injured?",
+   "answer": "Zone 6, the metacarpal.",
+   "citations": [
+    "O16",
+    "Q2"
+   ]
+  },
+  {
+   "question": "What limits retraction of a lacerated extensor tendon, and what trap does it create?",
+   "answer": "The juncturae tendinum. An intact junctura can conceal a complete zone V/VI laceration.",
+   "citations": [
+    "O11",
+    "R4"
+   ]
+  },
+  {
+   "question": "Describe the Elson test.",
+   "answer": "Flex the PIP to 90° over a table edge and resist middle-phalanx extension. A rigid DIP means central slip rupture, because the lateral bands are recruited.",
+   "citations": [
+    "O9"
+   ]
+  },
+  {
+   "question": "Why does a boutonnière form?",
+   "answer": "Central slip rupture lets the lateral bands sublux volarly through incompetent triangular ligaments. The bands then act as PIP flexors, giving PIP flexion and DIP hyperextension.",
+   "citations": [
+    "O39",
+    "O38"
+   ]
+  },
+  {
+   "question": "Which nerve sits in the dorsal compartments, and where?",
+   "answer": "The posterior interosseous nerve, on the floor of the fourth compartment.",
+   "citations": [
+    "O27"
+   ]
+  },
+  {
+   "question": "Which index extensor is ulnar, and what is it used for?",
+   "answer": "The EIP. It is the most commonly used donor for EIP-to-EPL transfer in attritional EPL rupture.",
+   "citations": [
+    "Q3",
+    "O18"
+   ]
+  },
+  {
+   "question": "How does EPL rupture after a distal radius fracture present?",
+   "answer": "Painless loss of thumb IP extension and retropulsion. It can follow nondisplaced fractures and is usually attritional.",
+   "citations": [
+    "O12",
+    "O2"
+   ]
+  },
+  {
+   "question": "Why not repair an attritional EPL primarily?",
+   "answer": "Tendon shortening and poor tissue quality usually make it irreparable, so tendon transfer is typically needed.",
+   "citations": [
+    "O18"
+   ]
+  },
+  {
+   "question": "When is a bony mallet fixed?",
+   "answer": "For volar subluxation of the distal phalanx, open injury, >2 mm step-off, or a majority (>50%) articular fragment; otherwise splint.",
+   "citations": [
+    "O30",
+    "O31"
+   ]
+  },
+  {
+   "question": "Which tendon ruptures first in Vaughan-Jackson syndrome?",
+   "answer": "The EDM; ruptures then progress from ulnar to radial over a prominent ulnar head.",
+   "citations": [
+    "O8"
+   ]
+  },
+  {
+   "question": "Which partial lacerations need repair?",
+   "answer": "Those over 50% of tendon width. Smaller ones do not if the patient can extend against resistance.",
+   "citations": [
+    "M3"
+   ]
+  },
+  {
+   "question": "What is the organism and treatment for a fight bite?",
+   "answer": "Eikenella corrodens. Treat with surgical debridement of the MCP joint, loose or delayed closure, and IV antibiotics.",
+   "citations": [
+    "M2",
+    "M1"
+   ]
+  },
+  {
+   "question": "How do you distinguish extrinsic from intrinsic tightness?",
+   "answer": "Extrinsic: PIP flexion increases with the MCP extended. Intrinsic (Bunnell test): PIP flexion is lost with the MCP extended and improves with MCP flexion.",
+   "citations": [
+    "O17"
+   ]
+  },
+  {
+   "question": "What is the advantage of the relative motion splint?",
+   "answer": "It allows early active motion, which reduces adhesions, with less ADL interference. In a cadaver study it reduced strain on zone VI repairs.",
+   "citations": [
+    "O13"
+   ]
+  }
+ ],
+ "must_know": [
+  {
+   "text": "Directly repair complete or >50%-width extensor lacerations; partial lacerations under 50% with strong extension against resistance get early protected motion.",
+   "citations": [
+    "M3"
+   ]
+  },
+  {
+   "text": "Zone VI is the most commonly injured zone, and an intact junctura can mask a complete zone V/VI laceration.",
+   "citations": [
+    "O16",
+    "R4"
+   ]
+  },
+  {
+   "text": "Adhesions are the most common complication of extensor repair, so early protected motion such as a relative motion splint is favored.",
+   "citations": [
+    "R1",
+    "O13"
+   ]
+  },
+  {
+   "text": "A positive Elson test (rigid DIP during resisted extension with the PIP at 90°) indicates central slip rupture, which untreated progresses to boutonnière.",
+   "citations": [
+    "O9",
+    "O10"
+   ]
+  },
+  {
+   "text": "Most mallet fingers are splinted continuously in DIP extension for 6-8 weeks. Surgery is reserved for volar subluxation, open injury or failed treatment.",
+   "citations": [
+    "O37",
+    "O31",
+    "O30"
+   ]
+  },
+  {
+   "text": "The posterior interosseous nerve lies on the floor of the fourth dorsal compartment.",
+   "citations": [
+    "O27"
+   ]
+  },
+  {
+   "text": "Attritional EPL rupture after distal radius fracture presents as painless loss of thumb extension and is usually treated with EIP-to-EPL transfer.",
+   "citations": [
+    "O12",
+    "O18"
+   ]
+  },
+  {
+   "text": "Zone V wounds from a suspected human bite need surgical MCP joint debridement and IV antibiotics.",
+   "citations": [
+    "M2",
+    "R1"
+   ]
+  }
+ ],
+ "gaps": [
+  "O30 conflicts on mallet articular threshold (>1/3 vs >50%); majority >50% with subluxation used",
+  "Central slip nonoperative splint duration: O15 (about 4-6 wk) followed over Miller (at least 6 wk plus part-time)",
+  "Postoperative protocol after operative central slip repair not covered",
+  "EIP-to-EPL transfer tensioning and weave technique not covered",
+  "Optimal core suture configuration and strength by zone not covered",
+  "Fight bite antibiotic regimen and timing of acute repair not covered"
+ ],
+ "sources": {
+  "A1": {
+   "title": "AO Surgery Reference approach notes (unreviewed paraphrase): Dorsal approach to the distal interphalangeal joint",
+   "url": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/hand-distal-phalanges/approach/dorsal-approach-to-the-dip-joint"
+  },
+  "A13": {
+   "title": "AO Surgery Reference approach notes (unreviewed paraphrase): Dorsal approach to the distal interphalangeal joint",
+   "url": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/hand-distal-phalanges/approach/dorsal-approach-to-the-dip-joint"
+  },
+  "A16": {
+   "title": "AO Surgery Reference approach notes (unreviewed paraphrase): Dorsal approach to the proximal interphalangeal joint",
+   "url": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/hand-middle-phalanges/approach/dorsal-approach-to-pip-joint"
+  },
+  "A17": {
+   "title": "AO Surgery Reference approach notes (unreviewed paraphrase): Dorsal approach to the proximal interphalangeal joint",
+   "url": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/hand-middle-phalanges/approach/dorsal-approach-to-pip-joint"
+  },
+  "A18": {
+   "title": "AO Surgery Reference approach notes (unreviewed paraphrase): Dorsal approach to the proximal interphalangeal joint",
+   "url": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/hand-middle-phalanges/approach/dorsal-approach-to-pip-joint"
+  },
+  "A19": {
+   "title": "AO Surgery Reference approach notes (unreviewed paraphrase): Dorsal approach to the proximal interphalangeal joint",
+   "url": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/hand-middle-phalanges/approach/dorsal-approach-to-pip-joint"
+  },
+  "A2": {
+   "title": "AO Surgery Reference approach notes (unreviewed paraphrase): Dorsal approach to the distal interphalangeal joint",
+   "url": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/hand-distal-phalanges/approach/dorsal-approach-to-the-dip-joint"
+  },
+  "A20": {
+   "title": "AO Surgery Reference approach notes (unreviewed paraphrase): Dorsal approach to the proximal interphalangeal joint",
+   "url": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/hand-middle-phalanges/approach/dorsal-approach-to-pip-joint"
+  },
+  "A22": {
+   "title": "AO Surgery Reference approach notes (unreviewed paraphrase): Dorsal approach to the proximal interphalangeal joint",
+   "url": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/hand-middle-phalanges/approach/dorsal-approach-to-pip-joint"
+  },
+  "A23": {
+   "title": "AO Surgery Reference approach notes (unreviewed paraphrase): Dorsal approach to the proximal interphalangeal joint",
+   "url": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/hand-middle-phalanges/approach/dorsal-approach-to-pip-joint"
+  },
+  "A24": {
+   "title": "AO Surgery Reference approach notes (unreviewed paraphrase): Dorsal approach to the proximal interphalangeal joint",
+   "url": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/hand-middle-phalanges/approach/dorsal-approach-to-pip-joint"
+  },
+  "A26": {
+   "title": "AO Surgery Reference approach notes (unreviewed paraphrase): Dorsal approach to the proximal interphalangeal joint",
+   "url": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/hand-middle-phalanges/approach/dorsal-approach-to-pip-joint"
+  },
+  "A27": {
+   "title": "AO Surgery Reference approach notes (unreviewed paraphrase): Dorsal approach to the proximal interphalangeal joint",
+   "url": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/hand-middle-phalanges/approach/dorsal-approach-to-pip-joint"
+  },
+  "A28": {
+   "title": "AO Surgery Reference approach notes (unreviewed paraphrase): Dorsal approach to the proximal interphalangeal joint",
+   "url": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/hand-middle-phalanges/approach/dorsal-approach-to-pip-joint"
+  },
+  "A3": {
+   "title": "AO Surgery Reference approach notes (unreviewed paraphrase): Dorsal approach to the distal interphalangeal joint",
+   "url": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/hand-distal-phalanges/approach/dorsal-approach-to-the-dip-joint"
+  },
+  "A35": {
+   "title": "AO Surgery Reference approach notes (unreviewed paraphrase): Dorsal approach to the proximal phalanx",
+   "url": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/hand-proximal-phalanges/approach/dorsal-approach-to-the-proximal-phalanx"
+  },
+  "A38": {
+   "title": "AO Surgery Reference approach notes (unreviewed paraphrase): Dorsal approach to the proximal phalanx",
+   "url": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/hand-proximal-phalanges/approach/dorsal-approach-to-the-proximal-phalanx"
+  },
+  "A4": {
+   "title": "AO Surgery Reference approach notes (unreviewed paraphrase): Dorsal approach to the distal interphalangeal joint",
+   "url": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/hand-distal-phalanges/approach/dorsal-approach-to-the-dip-joint"
+  },
+  "A7": {
+   "title": "AO Surgery Reference approach notes (unreviewed paraphrase): Dorsal approach to the distal interphalangeal joint",
+   "url": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/hand-distal-phalanges/approach/dorsal-approach-to-the-dip-joint"
+  },
+  "A8": {
+   "title": "AO Surgery Reference approach notes (unreviewed paraphrase): Dorsal approach to the distal interphalangeal joint",
+   "url": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/hand-distal-phalanges/approach/dorsal-approach-to-the-dip-joint"
+  },
+  "A9": {
+   "title": "AO Surgery Reference approach notes (unreviewed paraphrase): Dorsal approach to the distal interphalangeal joint",
+   "url": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/hand-distal-phalanges/approach/dorsal-approach-to-the-dip-joint"
+  },
+  "M1": {
+   "title": "Miller's Review of Orthopaedics, 8th ed. (printed p.612)",
+   "url": ""
+  },
+  "M2": {
+   "title": "Miller's Review of Orthopaedics, 8th ed. (printed p.556)",
+   "url": ""
+  },
+  "M3": {
+   "title": "Miller's Review of Orthopaedics, 8th ed. (printed p.555)",
+   "url": ""
+  },
+  "M4": {
+   "title": "Miller's Review of Orthopaedics, 8th ed. (printed p.556)",
+   "url": ""
+  },
+  "M5": {
+   "title": "Miller's Review of Orthopaedics, 8th ed. (printed p.556)",
+   "url": ""
+  },
+  "O1": {
+   "title": "Orthobullets: extensor-tendon-injuries — Hardware-related EPL rupture: mechanism and management",
+   "url": ""
+  },
+  "O10": {
+   "title": "Orthobullets: extensor-tendon-injuries — Central slip rupture: causes and untreated deformity",
+   "url": ""
+  },
+  "O11": {
+   "title": "Orthobullets: extensor-tendon-injuries — Juncturae tendinum limiting extensor tendon retraction after rupture",
+   "url": ""
+  },
+  "O12": {
+   "title": "Orthobullets: extensor-tendon-injuries — Clinical presentation of EPL rupture",
+   "url": ""
+  },
+  "O13": {
+   "title": "Orthobullets: extensor-tendon-injuries — Relative motion splint versus full-time extension splinting after extensor repair",
+   "url": ""
+  },
+  "O15": {
+   "title": "Orthobullets: extensor-tendon-injuries — Acute central slip injury: nonoperative PIP extension splinting",
+   "url": ""
+  },
+  "O16": {
+   "title": "Orthobullets: extensor-tendon-injuries — Most commonly injured extensor tendon zone",
+   "url": ""
+  },
+  "O17": {
+   "title": "Orthobullets: extensor-tendon-injuries — Extrinsic versus intrinsic extensor tightness: diagnosis",
+   "url": ""
+  },
+  "O18": {
+   "title": "Orthobullets: extensor-tendon-injuries — Donor tendon options for reconstructing ruptured extensor pollicis longus (EIP and palmaris longus)",
+   "url": ""
+  },
+  "O19": {
+   "title": "Orthobullets: extensor-tendon-injuries — Vaughan-Jackson syndrome treatment and prevention",
+   "url": ""
+  },
+  "O2": {
+   "title": "Orthobullets: extensor-tendon-injuries — Timing and incidence of EPL rupture after distal radius fracture",
+   "url": ""
+  },
+  "O24": {
+   "title": "Orthobullets: extensor-tendon-compartments — Dorsal wrist extensor compartment contents: compartments 1, 3, 4, 5 and 6",
+   "url": ""
+  },
+  "O27": {
+   "title": "Orthobullets: extensor-tendon-compartments — Posterior interosseous nerve location relative to dorsal wrist compartments",
+   "url": ""
+  },
+  "O28": {
+   "title": "Orthobullets: mallet-finger — Residual extensor lag after healed mallet finger",
+   "url": ""
+  },
+  "O3": {
+   "title": "Orthobullets: extensor-tendon-injuries — Extensor tendon injury zone classification (Zones 1-8)",
+   "url": ""
+  },
+  "O30": {
+   "title": "Orthobullets: mallet-finger — Bony mallet finger: splinting versus operative fixation by subluxation and articular involvement",
+   "url": ""
+  },
+  "O31": {
+   "title": "Orthobullets: mallet-finger — Mallet finger: overall operative versus nonoperative choice",
+   "url": ""
+  },
+  "O32": {
+   "title": "Orthobullets: mallet-finger — Chronic or failed mallet finger: DIP joint fusion",
+   "url": ""
+  },
+  "O36": {
+   "title": "Orthobullets: mallet-finger — Untreated mallet finger: progression to swan neck deformity",
+   "url": ""
+  },
+  "O37": {
+   "title": "Orthobullets: mallet-finger — Isolated tendinous mallet finger: DIP extension splinting",
+   "url": ""
+  },
+  "O38": {
+   "title": "Orthobullets: boutonniere-deformity — Boutonniere deformity finger posture and differentiation from mallet finger",
+   "url": ""
+  },
+  "O39": {
+   "title": "Orthobullets: boutonniere-deformity — Boutonniere deformity mechanism after central slip injury",
+   "url": ""
+  },
+  "O5": {
+   "title": "Orthobullets: extensor-tendon-injuries — Vaughan-Jackson syndrome treatment",
+   "url": ""
+  },
+  "O6": {
+   "title": "Orthobullets: extensor-tendon-injuries — Extensor tightness after metacarpal fracture: surgical options",
+   "url": ""
+  },
+  "O8": {
+   "title": "Orthobullets: extensor-tendon-injuries — Vaughan-Jackson syndrome: definition and rupture sequence",
+   "url": ""
+  },
+  "O9": {
+   "title": "Orthobullets: extensor-tendon-injuries — Elson test technique and interpretation for central slip integrity",
+   "url": ""
+  },
+  "Q2": {
+   "title": "Pocket Pimped",
+   "url": ""
+  },
+  "Q3": {
+   "title": "Pocket Pimped",
+   "url": ""
+  },
+  "R1": {
+   "title": "AAOS ROCK: Hand and Wrist Extensor Tendon Repair and Reconstruction (p.19)",
+   "url": "https://rock.aaos.org/coursecontent.aspx?id=6002069"
+  },
+  "R2": {
+   "title": "AAOS ROCK: Hand and Wrist Extensor Tendon Repair and Reconstruction (p.16)",
+   "url": "https://rock.aaos.org/coursecontent.aspx?id=6002069"
+  },
+  "R4": {
+   "title": "AAOS ROCK: Hand and Wrist Extensor Tendon Repair and Reconstruction (p.14)",
+   "url": "https://rock.aaos.org/coursecontent.aspx?id=6002069"
+  },
+  "R6": {
+   "title": "AAOS ROCK: Inflammatory Arthritis (p.9)",
+   "url": "https://rock.aaos.org/coursecontent.aspx?id=6004030"
+  }
+ }
+}
