@@ -1,0 +1,264 @@
+{
+ "slug": "extensor_tendon_repair",
+ "topics": [
+  "extensor-tendon-injuries",
+  "mallet-finger"
+ ],
+ "boards_build": "boards-2026-11-08",
+ "facts": [
+  {
+   "id": "1efb065b-79c8-483b-9a25-cfe8e16d78ec",
+   "label": "Elson's test positive indicates central slip injury",
+   "statement": "Elson's test is performed with the PIP joint flexed to 90 degrees over a table edge and the patient extending the middle phalanx against resistance; a rigid DIP joint during this maneuver indicates central slip rupture.",
+   "tier": "core",
+   "tested": 2
+  },
+  {
+   "id": "58ef77b7-805c-4889-9214-c228ccf59b20",
+   "label": "Free DIP motion during PIP splinting prevents stiffness",
+   "statement": "Free DIP motion during PIP extension splinting helps prevent stiffness and adhesions in central slip injuries.",
+   "tier": "core",
+   "tested": 2
+  },
+  {
+   "id": "bb7972c2-b6e0-4159-bffd-3d21ead5f0d7",
+   "label": "Acute central slip injury: nonoperative PIP extension splinting",
+   "statement": "Acute closed central slip injuries of the PIP joint may be treated non-operatively with full-time extension splinting of the PIP joint for about 5 weeks.",
+   "tier": "core",
+   "tested": 2
+  },
+  {
+   "id": "de981214-9a0b-4327-85e4-7d48634bb480",
+   "label": "Relative motion splint allows early active motion after repair",
+   "statement": "The relative motion (yoke) splint holds the involved MCP joint in relative hyperextension, allowing safe early active MCP, PIP, and DIP motion after extensor tendon repair.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "0333b53a-51ec-48ef-8e59-07e1470c3543",
+   "label": "Extrinsic tightness: increased PIP flexion with MCP extended",
+   "statement": "Extrinsic extensor tightness is often caused by extensor tendon adhesions to surrounding bone and produces increased passive PIPJ flexion with the MCPJ extended, the opposite of intrinsic tightness.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "159a2234-34cc-4e55-a9b7-f7eafd5b0b34",
+   "label": "Extrinsic tightness after metacarpal malunion: tenolysis or lengthening",
+   "statement": "Extrinsic extensor tightness after a remote metacarpal fracture with residual bony deformity may be treated with tenolysis or fractional extensor tendon lengthening.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "24258b96-f7ef-4a05-a679-316953708988",
+   "label": "Intrinsic tightness: Bunnell test shows improvement with MCP flexion",
+   "statement": "Intrinsic tightness from crush injury, contracture, and fibrosis of the interossei and lumbricals causes loss of PIPJ flexion with MCPJ extension that improves with MCPJ flexion (Bunnell test).",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "d4cf107d-ff6d-4175-b95d-ce46c8257679",
+   "label": "Central slip tenotomy treats swan neck from extensor overpull",
+   "statement": "Central slip tenotomy (Fowler tenotomy) is employed to correct swan neck deformity when digital extensor overpull is the deforming force.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "c7780d76-d283-4723-89c9-32bc84f05b32",
+   "label": "Full-time DIP extension splinting for 6-8 weeks",
+   "statement": "Acute closed mallet finger without fracture (tendinous injury) is treated with full-time 24-hour extension splinting of the DIP joint for 6-8 weeks.",
+   "tier": "core",
+   "tested": 3
+  },
+  {
+   "id": "412c2723-a91c-494d-afe0-7fc5cc07f103",
+   "label": "Unstable bony mallet with volar subluxation needs surgery",
+   "statement": "Unstable bony mallet finger injuries with volar subluxation of the distal phalanx should be treated operatively.",
+   "tier": "core",
+   "tested": 3
+  },
+  {
+   "id": "facfac20-1737-4fe5-84f0-477e70c10d54",
+   "label": "Displaced mallet fracture requires operative fixation, not splinting",
+   "statement": "Mallet finger with a displaced fracture is treated with closed reduction and percutaneous pinning or open reduction internal fixation rather than splinting alone.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "d740b2c9-dd05-4e79-b822-33525bc1bc42",
+   "label": "Untreated mallet finger progresses to swan neck deformity",
+   "statement": "Untreated mallet finger can progress to a swan neck deformity, with lack of DIP extension and hyperextension of the PIP joint.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "ea0641cf-b768-4e13-b171-cd1e25e08560",
+   "label": "Small residual extensor lag under 10 degrees is benign",
+   "statement": "Mallet finger with residual extensor lag under 10 degrees after healing has not been shown to cause negative functional effects.",
+   "tier": "standard",
+   "tested": 1
+  }
+ ],
+ "practice": [
+  {
+   "fact_id": "1efb065b-79c8-483b-9a25-cfe8e16d78ec",
+   "stem": "A basketball player jammed his finger 5 days ago; the PIP is swollen with full passive extension. With the PIP flexed 90° over a table edge, he extends the middle phalanx against resistance and the DIP becomes rigid in extension. What is the injury?",
+   "choices": [
+    "Central slip rupture",
+    "Terminal tendon avulsion (mallet finger)",
+    "Volar plate avulsion of the PIP",
+    "Radial collateral ligament tear of the PIP"
+   ],
+   "answer": 0,
+   "why": "With the PIP at 90° the central slip is the only extensor of the middle phalanx. If it is torn, the effort is transmitted through the lateral bands to the DIP, which goes rigid. An intact slip extends the PIP and the DIP stays floppy.",
+   "trap": 1,
+   "trap_why": "Mallet finger (terminal tendon avulsion) gives a DIP extension lag with a drooped tip. It does not make the DIP rigid on this test, and the PIP is not the problem.",
+   "tier": "core",
+   "tested": 2
+  },
+  {
+   "fact_id": "58ef77b7-805c-4889-9214-c228ccf59b20",
+   "stem": "A 28-year-old has a closed central slip rupture of the long finger, treated with full-time PIP extension splinting for 6 weeks. How should the DIP joint be managed during this period?",
+   "choices": [
+    "Left free with active DIP flexion exercises",
+    "Splinted in full extension with the PIP",
+    "Splinted in slight hyperextension",
+    "Pinned in extension with a K-wire"
+   ],
+   "answer": 0,
+   "why": "Active DIP flexion glides the lateral bands distally, which pulls them away from the PIP and unloads the central slip. It also prevents adhesions and oblique retinacular ligament tightness, so the DIP does not stiffen.",
+   "trap": 1,
+   "trap_why": "Splinting the DIP in extension fits a mallet (terminal tendon) injury. Here it immobilizes the lateral bands and risks adhesions and a stiff DIP.",
+   "tier": "core",
+   "tested": 2
+  },
+  {
+   "fact_id": "bb7972c2-b6e0-4159-bffd-3d21ead5f0d7",
+   "stem": "A 24-year-old basketball player jammed his long finger 3 days ago. The PIP is swollen, and with the PIP flexed 90° over a table edge he cannot extend the middle phalanx while the DIP goes rigid. Radiographs show no fracture. What is the most appropriate treatment?",
+   "choices": [
+    "Full-time PIP extension splint for about 5 weeks with DIP free",
+    "Buddy taping with immediate active PIP motion",
+    "Full-time PIP and DIP extension splint for about 2 weeks",
+    "Open primary repair of the central slip with K-wire fixation"
+   ],
+   "answer": 0,
+   "why": "Positive Elson test (PIP flexed 90°, no active extension, rigid DIP) means central slip rupture. A closed, acute injury heals with about 5 weeks of full-time PIP extension splinting, DIP free.",
+   "trap": 2,
+   "trap_why": "Two weeks is too short for the tendon to heal. Including the DIP is for a mallet finger; here the free DIP is actively flexed to keep the lateral bands gliding and prevent stiffness.",
+   "tier": "core",
+   "tested": 2
+  },
+  {
+   "fact_id": "de981214-9a0b-4327-85e4-7d48634bb480",
+   "stem": "A 30-year-old has a zone V extensor tendon laceration of the long finger repaired. The surgeon wants to begin active finger motion the next week rather than immobilize. Which postoperative orthosis is most appropriate?",
+   "choices": [
+    "Relative motion orthosis holding the involved MCP in 15–20° extension relative to adjacent digits",
+    "Static wrist-hand orthosis with all MCPs and IPs in full extension for 6 weeks",
+    "Dorsal blocking splint with wrist and MCPs flexed",
+    "PIP extension gutter splint with MCP and DIP free"
+   ],
+   "answer": 0,
+   "why": "Holding the repaired digit's MCP in relative hyperextension offloads the repair, permitting safe early active MCP, PIP, and DIP motion and reducing adhesions and stiffness.",
+   "trap": 1,
+   "trap_why": "Full-time static extension is the traditional option. It protects the repair but prevents early motion and risks adhesions. It suits patients unable to comply with motion protocols.'",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "fact_id": "0333b53a-51ec-48ef-8e59-07e1470c3543",
+   "stem": "Months after a dorsal hand crush injury, a patient has limited composite fist. Passive PIP flexion is greater when the MCP joint is held extended than when it is held flexed. What is the diagnosis?",
+   "choices": [
+    "Extrinsic extensor tightness",
+    "Intrinsic muscle tightness",
+    "PIP volar plate contracture",
+    "Central slip attenuation"
+   ],
+   "answer": 0,
+   "why": "Extensor adhesions tether the tendon. MCP extension slackens it, so the PIP flexes more. MCP flexion pulls the tendon taut and blocks PIP flexion.",
+   "trap": 1,
+   "trap_why": "Intrinsic tightness shows the reverse pattern: PIP flexion is limited with the MCP extended and improves with MCP flexion (positive Bunnell test).",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "fact_id": "24258b96-f7ef-4a05-a679-316953708988",
+   "stem": "A man has stiff fingers 4 months after a hand crush injury. With the MCP joints held extended, passive PIP flexion is markedly limited; with the MCP joints flexed, passive PIP flexion improves substantially. What is the diagnosis?",
+   "choices": [
+    "Intrinsic muscle tightness",
+    "Extrinsic extensor tightness",
+    "PIP joint capsular contracture",
+    "Extensor tendon adhesions over the proximal phalanx"
+   ],
+   "answer": 0,
+   "why": "Interossei and lumbricals pass volar to the MCP and dorsal to the PIP. MCP extension stretches them and blocks PIP flexion; MCP flexion slackens them, so PIP flexion improves (Bunnell test).",
+   "trap": 1,
+   "trap_why": "Extrinsic tightness shows the reverse pattern: PIP flexion is better with the MCP extended and worse with it flexed, as after a metacarpal malunion.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "fact_id": "c7780d76-d283-4723-89c9-32bc84f05b32",
+   "stem": "A 34-year-old basketball player jammed his long finger 2 days ago and cannot actively extend the DIP joint, which rests in 40° of flexion. Radiographs show no fracture. What is the best treatment?",
+   "choices": [
+    "Continuous DIP extension splinting for 6-8 weeks, PIP left free",
+    "Nighttime-only DIP extension splinting for 6-8 weeks",
+    "Primary repair of the terminal extensor tendon with a pull-out suture",
+    "Closed reduction and transarticular DIP K-wire pinning"
+   ],
+   "answer": 0,
+   "why": "Acute closed tendinous mallet (no fracture) heals only if the DIP stays in extension; any flexion during the 6-8 weeks stretches the healing terminal tendon, so splint 24 hours a day with PIP free.",
+   "trap": 3,
+   "trap_why": "Pinning fits bony mallet with volar DIP subluxation or noncompliant patients; this is a tendinous injury with no fracture and a reliable splint candidate.",
+   "tier": "core",
+   "tested": 3
+  },
+  {
+   "fact_id": "412c2723-a91c-494d-afe0-7fc5cc07f103",
+   "stem": "A 30-year-old catches a ball on his ring finger. Lateral radiograph shows a dorsal base fracture of the distal phalanx involving 45% of the articular surface, with the distal phalanx sitting volar to the middle phalanx head. What is the best management?",
+   "choices": [
+    "Operative reduction and fixation of the DIP joint",
+    "Full-time DIP extension splinting for 6-8 weeks",
+    "DIP extension splinting with weekly radiographs",
+    "Buddy taping with early active motion"
+   ],
+   "answer": 0,
+   "why": "Volar subluxation of the distal phalanx makes a bony mallet unstable, and a splint cannot hold the joint reduced. Operative reduction and fixation restores and maintains DIP congruity.",
+   "trap": 1,
+   "trap_why": "Full-time extension splinting fits tendinous mallets and bony mallets with a congruent joint; this DIP is subluxated, so a splint cannot hold it reduced.",
+   "tier": "core",
+   "tested": 3
+  },
+  {
+   "fact_id": "facfac20-1737-4fe5-84f0-477e70c10d54",
+   "stem": "A 28-year-old basketball player has a droopy DIP after a jammed finger. Radiographs show a dorsal base distal phalanx fragment that is widely displaced from its bed. What is the most appropriate treatment?",
+   "choices": [
+    "Full-time DIP extension splinting for 6-8 weeks",
+    "Closed reduction and percutaneous pinning",
+    "Night-only DIP extension splinting for 4 weeks",
+    "Buddy taping and early range of motion"
+   ],
+   "answer": 1,
+   "why": "A displaced bony mallet fragment will not reliably reduce or heal in a splint alone, so the fracture is reduced and stabilized with percutaneous pins or ORIF.",
+   "trap": 0,
+   "trap_why": "Continuous extension splinting for 6-8 weeks is the treatment for tendinous or nondisplaced bony mallet injuries, not a displaced fracture.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "fact_id": "d740b2c9-dd05-4e79-b822-33525bc1bc42",
+   "stem": "A 45-year-old man jammed his ring finger 4 months ago and could not straighten the fingertip but never sought care. He now has a DIP extensor lag. What deformity is he at risk of developing?",
+   "choices": [
+    "Swan neck deformity",
+    "Boutonniere deformity",
+    "Pseudo-boutonniere deformity",
+    "Claw finger deformity"
+   ],
+   "answer": 0,
+   "why": "Loss of terminal extensor pull leaves the DIP flexed. The extensor force concentrates at the central slip, and the PIP gradually hyperextends, producing a swan neck.",
+   "trap": 1,
+   "trap_why": "Boutonniere (PIP flexion, DIP hyperextension) follows a central slip injury at the PIP, not a terminal tendon injury at the DIP.",
+   "tier": "standard",
+   "tested": 1
+  }
+ ],
+ "guidance": []
+}

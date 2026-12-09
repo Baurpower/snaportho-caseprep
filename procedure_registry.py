@@ -111,6 +111,14 @@ if not CERTIFIED_SLUGS:
 # and "radial", or "femoral neck" and "femur shaft", are different procedures.
 _TOKEN_SYNONYMS = {
     "perc": "percutaneous",
+    "tib": "tibial",
+    "trimal": "trimalleolar",
+    "bimal": "bimalleolar",
+    "drf": "distal radius fracture",
+    "bbfa": "both bone forearm",
+    "bbfx": "both bone forearm fracture",
+    "daa": "direct anterior",
+    "prox": "proximal",
     "fem": "femoral",
     "fx": "fracture",
     "fxs": "fracture",
@@ -445,10 +453,10 @@ def resolve_procedure(prompt: str, openai_client: Optional[Any] = None) -> Dict[
         (r"\bnailing\b.*\b(proximal femur|proximal femoral|intertrochanteric)\b", "intertrochanteric_hip_fracture_orif"),
         (r"\b(distal femur|distal femoral)\b.*\bnailing\b", "distal_femur_fracture_orif"),
         (r"\bnailing\b.*\b(distal femur|distal femoral)\b", "distal_femur_fracture_orif"),
-        (r"\b(femur|femoral) shaft\b.*\bnailing\b", "femoral_shaft_fracture_orif"),
-        (r"\bnailing\b.*\b(femur|femoral) shaft\b", "femoral_shaft_fracture_orif"),
-        (r"\b(humerus|humeral) shaft\b.*\bnailing\b", "humeral_shaft_fracture_orif"),
-        (r"\bnailing\b.*\b(humerus|humeral) shaft\b", "humeral_shaft_fracture_orif"),
+        (r"\b(femur|femoral) shaft\b.*\bnailing\b", "femoral_shaft_im_nail"),
+        (r"\bnailing\b.*\b(femur|femoral) shaft\b", "femoral_shaft_im_nail"),
+        (r"\b(humerus|humeral) shaft\b.*\bnailing\b", "humerus_im_nail"),
+        (r"\bnailing\b.*\b(humerus|humeral) shaft\b", "humerus_im_nail"),
         (r"\bclavicle\b.*\bnailing\b", "clavicle_fracture_orif"),
         (r"\bnailing\b.*\bclavicle\b", "clavicle_fracture_orif"),
         (r"^(?!.*\b(?:distal (?:radius|radial|ulna|ulnar)|radial (?:head|neck)|olecranon)\b).*\b(forearm|radius|radial|ulna|ulnar)\b.*\bnailing\b", "both_bone_forearm_fracture_orif"),
@@ -495,6 +503,7 @@ def resolve_procedure(prompt: str, openai_client: Optional[Any] = None) -> Dict[
         (r"\b(tibia|tibial)\b.*\bnailing\b", "tibial_shaft_im_nail"),
         (r"\bnailing\b.*\b(tibia|tibial)\b", "tibial_shaft_im_nail"),
         (r"\b(orif|fixation)\b.*\b(proximal tibia|tibial plateau)\b", "tibial_plateau_fracture_orif"),
+        (r"\bopen (tibia|tibial)( shaft)? fracture\b", "tibial_shaft_im_nail"),
     )
     for pattern, slug in deterministic_routes:
         if re.search(pattern, norm) and slug in SLUG_TO_DEF:

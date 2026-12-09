@@ -1,0 +1,196 @@
+{
+ "slug": "lateral_epicondylitis_release",
+ "topics": [
+  "lateral-epicondylitis-tennis-elbow"
+ ],
+ "boards_build": "boards-2026-11-08",
+ "facts": [
+  {
+   "id": "60802a01-01d2-44b6-a477-fd7e1a2bd5e6",
+   "label": "ECRB originates on lateral epicondyle, inserts third metacarpal",
+   "statement": "ECRB arises from the anterior lateral epicondyle and inserts on the third metacarpal base.",
+   "tier": "core",
+   "tested": 3
+  },
+  {
+   "id": "d01c32f4-5131-4718-b1f8-7717bc74d5c5",
+   "label": "Lateral epicondylitis: initial nonoperative management before surgery",
+   "statement": "In chronic lateral epicondylosis, initial nonoperative management emphasizes eccentric strengthening, activity modification, and pain management, reflecting the condition's degenerative tendinopathy pathology.",
+   "tier": "core",
+   "tested": 2
+  },
+  {
+   "id": "2653b920-02dc-41c0-8714-1ca39973de7e",
+   "label": "Corticosteroid injection: short-term relief, worse long-term than placebo",
+   "statement": "Corticosteroid injections can provide short-term pain relief for lateral epicondylitis but lack convincing evidence of improved long-term outcomes and may cause skin complications.",
+   "tier": "core",
+   "tested": 2
+  },
+  {
+   "id": "dfabffdf-0d83-4aec-b050-343aaadf3b5b",
+   "label": "Lateral epicondylitis is overuse injury of ECRB origin",
+   "statement": "Lateral epicondylitis (tennis elbow) is an overuse injury causing inflammation and degeneration at the origin of the extensor carpi radialis brevis tendon on the lateral epicondyle.",
+   "tier": "high",
+   "tested": 2
+  },
+  {
+   "id": "4d1bdeca-8ec7-44e5-b13f-f6084145bb9b",
+   "label": "Angiofibroblastic dysplasia is the histologic finding in lateral epicondylitis",
+   "statement": "Angiofibroblastic dysplasia, the microscopic finding in lateral epicondylitis, includes fibroblast hypertrophy, disorganized collagen, and vascular hyperplasia.",
+   "tier": "high",
+   "tested": 2
+  },
+  {
+   "id": "9d2e3201-938a-4b63-a3a5-1be1214295fc",
+   "label": "Lateral epicondylosis is degenerative tendinopathy, not inflammatory",
+   "statement": "Lateral epicondylosis is a chronic degenerative tendinopathy of the common extensor origin rather than an acute inflammatory condition.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "1f75b050-a025-43e2-9907-72eef8413766",
+   "label": "Physical therapy beats corticosteroid injection at 1 year",
+   "statement": "At 1 year, physical therapy alone yields greater symptomatic improvement than corticosteroid injection for lateral epicondylitis.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "cfd1fa32-edcd-4268-aac7-8a7f92d92aae",
+   "label": "No nonoperative treatment beats observation or placebo",
+   "statement": "No nonoperative treatment for lateral epicondylitis has consistently outperformed observation or placebo alone.",
+   "tier": "standard",
+   "tested": 1
+  }
+ ],
+ "practice": [
+  {
+   "fact_id": "60802a01-01d2-44b6-a477-fd7e1a2bd5e6",
+   "stem": "A 45-year-old carpenter has lateral elbow pain worse with resisted wrist extension with the elbow extended and the middle finger loaded. MRI shows tendinosis at the common extensor origin. Where does the involved muscle insert?",
+   "choices": [
+    "Base of the third metacarpal",
+    "Base of the second metacarpal",
+    "Base of the fifth metacarpal",
+    "Base of the proximal phalanx of the middle finger"
+   ],
+   "answer": 0,
+   "why": "Lateral epicondylitis is ECRB tendinosis at the common extensor origin. Pain with resisted wrist extension and middle finger loading localizes to ECRB, which inserts on the third metacarpal base.",
+   "trap": 1,
+   "trap_why": "Second metacarpal base is the ECRL insertion. ECRL arises from the supracondylar ridge, not the common extensor origin, so it is not the tennis elbow tendon.",
+   "tier": "core",
+   "tested": 3
+  },
+  {
+   "fact_id": "d01c32f4-5131-4718-b1f8-7717bc74d5c5",
+   "stem": "A 45-year-old carpenter has 4 months of lateral elbow pain worsened by resisted wrist extension, with tenderness just distal to the lateral epicondyle. Elbow is stable and neurovascular exam normal. What is the most appropriate initial management?",
+   "choices": [
+    "Eccentric wrist extensor strengthening with activity modification",
+    "Corticosteroid injection at the extensor origin",
+    "Open ECRB debridement and repair",
+    "Scheduled oral NSAIDs and complete elbow immobilization"
+   ],
+   "answer": 0,
+   "why": "Lateral epicondylosis is a degenerative tendinopathy of the ECRB origin, not an inflammatory process. First-line care is eccentric wrist extensor strengthening, activity modification and pain control.",
+   "trap": 1,
+   "trap_why": "Corticosteroid injection gives short-term relief, but later outcomes are worse than placebo or PT with higher recurrence; it is not first-line for a noninflammatory tendinopathy.",
+   "tier": "core",
+   "tested": 2
+  },
+  {
+   "fact_id": "2653b920-02dc-41c0-8714-1ca39973de7e",
+   "stem": "A 45-year-old carpenter with 3 months of lateral elbow pain worsened by resisted wrist extension asks about a corticosteroid injection. Compared with placebo injection, what outcome pattern should he expect?",
+   "choices": [
+    "Better pain relief at 6 weeks, but no proven long-term benefit and risk of skin atrophy or depigmentation",
+    "Better pain relief at 6 weeks that is sustained and superior to placebo at 1 year",
+    "No difference from placebo at any time point and no local complications",
+    "Delayed benefit beginning after 3 months that is superior to placebo at 1 year"
+   ],
+   "answer": 0,
+   "why": "Steroid gives short-term relief (about 6 weeks) but no proven long-term benefit, since epicondylosis is degenerative, not inflammatory. Skin atrophy and depigmentation are recognized local risks.",
+   "trap": 1,
+   "trap_why": "The early relief is real, but it does not last; at 1 year steroid is no better than placebo and recurrence trends higher.",
+   "tier": "core",
+   "tested": 2
+  },
+  {
+   "fact_id": "dfabffdf-0d83-4aec-b050-343aaadf3b5b",
+   "stem": "A 45-year-old carpenter has lateral elbow pain worsened by gripping and resisted wrist extension with the elbow extended, plus tenderness just distal and anterior to the lateral epicondyle. Which tendon origin is primarily affected?",
+   "choices": [
+    "Extensor carpi radialis brevis",
+    "Extensor carpi radialis longus",
+    "Extensor digitorum communis",
+    "Extensor carpi ulnaris"
+   ],
+   "answer": 0,
+   "why": "Pain with resisted wrist extension and tenderness just distal and anterior to the epicondyle localize to the ECRB origin, the site of angiofibroblastic degeneration (tendinosis) from repetitive gripping.",
+   "trap": 1,
+   "trap_why": "ECRL arises from the supracondylar ridge, proximal to the epicondyle, so tenderness there would sit more proximal; it is rarely the primary lesion.",
+   "tier": "high",
+   "tested": 2
+  },
+  {
+   "fact_id": "4d1bdeca-8ec7-44e5-b13f-f6084145bb9b",
+   "stem": "A 44-year-old tennis player has 9 months of lateral elbow pain worsened by resisted wrist extension and undergoes debridement of the ECRB origin. Histology of the excised tendon would most likely show which finding?",
+   "choices": [
+    "Fibroblast hypertrophy, disorganized collagen, and vascular hyperplasia",
+    "Dense neutrophilic and lymphocytic infiltrate with tissue edema",
+    "Chondroid metaplasia with calcium hydroxyapatite deposition",
+    "Mucoid degeneration with synovial-lined cystic spaces"
+   ],
+   "answer": 0,
+   "why": "Chronic lateral epicondylitis is degenerative tendinosis of the ECRB origin. Histology shows angiofibroblastic dysplasia: fibroblast hypertrophy, disorganized collagen, vascular hyperplasia.",
+   "trap": 1,
+   "trap_why": "An acute inflammatory infiltrate fits infection or acute injury; ECRB tendinosis at 9 months has no significant inflammatory cells despite the '-itis' name.",
+   "tier": "high",
+   "tested": 2
+  },
+  {
+   "fact_id": "9d2e3201-938a-4b63-a3a5-1be1214295fc",
+   "stem": "A 45-year-old tennis player has 8 months of lateral elbow pain worse with resisted wrist extension. Which best describes the underlying pathology at the common extensor origin?",
+   "choices": [
+    "Chronic degenerative tendinopathy with failed healing",
+    "Acute neutrophilic inflammatory tendinitis",
+    "Lateral ulnar collateral ligament insufficiency with instability",
+    "Posterior interosseous nerve compression at the arcade of Frohse"
+   ],
+   "answer": 0,
+   "why": "Lateral epicondylosis is a chronic degenerative tendinopathy of the common extensor (ECRB) origin, not an inflammatory process. Hence the shift in name from 'epicondylitis' to 'epicondylosis'.",
+   "trap": 1,
+   "trap_why": "Histology shows angiofibroblastic degeneration without inflammatory cells; acute neutrophilic tendinitis would fit only an early, acute overload injury.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "fact_id": "1f75b050-a025-43e2-9907-72eef8413766",
+   "stem": "A 44-year-old carpenter has 3 months of lateral elbow pain worsened by resisted wrist extension. He asks which of two options, physical therapy or a corticosteroid injection, will leave him better off at 1 year. What is the expected comparison?",
+   "choices": [
+    "Physical therapy yields greater improvement than injection",
+    "Injection yields greater improvement than physical therapy",
+    "Both yield equivalent improvement",
+    "Injection followed by therapy is superior to therapy alone"
+   ],
+   "answer": 0,
+   "why": "Injection gives faster early relief, but by 1 year patients treated with physical therapy alone have greater symptomatic improvement than those given corticosteroid injection.",
+   "trap": 1,
+   "trap_why": "Injection wins in the short term (weeks), which tempts residents. Its advantage reverses by 1 year, when outcomes favor therapy.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "fact_id": "cfd1fa32-edcd-4268-aac7-8a7f92d92aae",
+   "stem": "A 44-year-old carpenter has 3 months of lateral elbow pain worsened by resisted wrist extension. He asks which nonoperative treatment has been shown in randomized trials to consistently outperform observation or placebo. What is the best answer?",
+   "choices": [
+    "Corticosteroid injection",
+    "Platelet-rich plasma injection",
+    "Counterforce bracing",
+    "None has consistently done so"
+   ],
+   "answer": 3,
+   "why": "The condition is largely self-limited. No nonoperative modality (injections, bracing, therapy, ESWT) has consistently beaten observation or placebo in trials.",
+   "trap": 1,
+   "trap_why": "PRP is heavily marketed, and some trials favor it over steroid, but it has not consistently beaten placebo or saline injection.",
+   "tier": "standard",
+   "tested": 1
+  }
+ ],
+ "guidance": []
+}

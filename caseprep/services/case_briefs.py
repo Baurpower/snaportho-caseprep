@@ -1,0 +1,428 @@
+"""Variant-aware case briefs plus board content for CasePrep packets.
+
+Briefs live in ``data/caseprep/briefs/generated/<slug>.json`` (built offline by
+``scripts/briefs/generate.py`` from the procedure's AI draft or certified
+payload, its approved approach packets and Orthobullets-tested board facts;
+every line cites its evidence). Board content lives in
+``data/caseprep/briefs/board/<slug>.json`` (``scripts/briefs/export_board.py``):
+CORTEX practice questions and AAOS guideline recommendations for the
+procedure's topics.
+
+A brief holds ``common`` content plus 1-4 ``variants`` (e.g. lateral
+split-depression vs bicondylar plateau). The resident's prompt picks the
+variant by its match terms; otherwise the default variant is used and the
+packet names the others.
+
+Briefs are AI-written and not clinically reviewed: every item is marked
+generated, and uncertified packets carry REVIEW_LABEL. Set
+``CASEPREP_BRIEFS=0`` to turn briefs and board content off.
+"""
+
+from __future__ import annotations
+
+import json
+import os
+import re
+from functools import lru_cache
+from pathlib import Path
+from typing import Any, Dict, Iterable, List, Optional, Tuple
+
+from caseprep.pipelines.shared import item
+
+ROOT = Path(__file__).resolve().parents[2] / "data" / "caseprep" / "briefs"
+BRIEF_DIR = ROOT / "generated"
+BOARD_DIR = ROOT / "board"
+REVIEW_LABEL = "AI brief — not reviewed"
+SOURCE_PREFIX = "aibrief"
+BOARD_PREFIX = "board"
+APPROACH_SECTIONS = ("approach_quick_brief", "approach_exposure", "approach_safety")
+CLINICAL_SECTIONS = ("decision_points", "operative_flow", "anatomy", "pitfalls", "teaching_topics", "postop")
+PRACTICE_LIMIT = 8
+ORAL_LIMIT = 6
+PIMP_LIMIT = 24
+GUIDANCE_STRENGTH = {"strong": "Strong", "moderate": "Moderate", "limited": "Limited", "consensus": "Consensus"}
+
+
+def enabled() -> bool:
+    return os.getenv("CASEPREP_BRIEFS", "1").strip().lower() not in {"0", "false", "off", "no"}
+
+
+def _safe(slug: Optional[str]) -> bool:
+    return bool(slug) and "/" not in slug and "\\" not in slug and not slug.startswith(".")
+
+
+@lru_cache(maxsize=256)
+def _read(directory: str, slug: str) -> Optional[Dict[str, Any]]:
+    path = Path(directory) / f"{slug}.json"
+    if not path.is_file():
+        return None
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return None
+    return data if data.get("slug") == slug else None
+
+
+def load_brief(slug: Optional[str]) -> Optional[Dict[str, Any]]:
+    if not enabled() or not _safe(slug):
+        return None
+    data = _read(str(BRIEF_DIR), slug)
+    if not data or data.get("status") != "ai_brief" or not data.get("variants"):
+        return None
+    return data
+
+
+def load_board(slug: Optional[str]) -> Optional[Dict[str, Any]]:
+    return _read(str(BOARD_DIR), slug) if enabled() and _safe(slug) else None
+
+
+def has_brief(slug: Optional[str]) -> bool:
+    return load_brief(slug) is not None
+
+
+# ---------------------------------------------------------------- variant choice
+def _term_hits(prompt: str, terms: Iterable[str]) -> Tuple[int, int]:
+    hits = longest = 0
+    for term in terms or []:
+        term = str(term).strip().lower()
+        if len(term) < 2:
+            continue
+        if re.search(r"(?<![a-z0-9])" + re.escape(term) + r"(?![a-z0-9])", prompt):
+            hits += 1
+            longest = max(longest, len(term))
+    return hits, longest
+
+
+def pick_variant(brief: Dict[str, Any], prompt: str) -> Tuple[Dict[str, Any], bool]:
+    """(variant, matched): the variant the prompt names, else the default one."""
+    text = " " + re.sub(r"[^a-z0-9]+", " ", str(prompt or "").lower()) + " "
+    variants = brief.get("variants") or []
+    scored = [(_term_hits(text, v.get("match_terms")), i) for i, v in enumerate(variants)]
+    best = max(scored, key=lambda s: (s[0], -s[1]), default=((0, 0), 0))
+    if best[0][0] > 0:
+        return variants[best[1]], True
+    default = next((v for v in variants if v.get("is_default")), variants[0])
+    return default, False
+
+
+# ---------------------------------------------------------------- item helpers
+def _ids(slug: str, cites: Iterable[str]) -> List[str]:
+    return [f"{SOURCE_PREFIX}:{slug}:{c}" for c in dict.fromkeys(cites or []) if c]
+
+
+def _entry(slug: str, key: str, question: str, answer: str, category: str, cites: Iterable[str],
+           detail: str = "") -> Optional[Dict[str, Any]]:
+    cites = list(cites or [])
+    entry = item(prefix=f"aibrief-{key}", question=question, answer=answer, category=category,
+                 sources=_ids(slug, cites), supporting_detail=detail, confidence=0.75, generated=True)
+    if entry is None:
+        return None
+    entry.update({
+        "source": "ai_brief",
+        "provenance": "generated",
+        "claim_support": "unsupported" if set(cites) <= {"K"} else "indirect",
+        "procedure_relevance": "direct",
+    })
+    if set(cites) <= {"K"} and not detail:
+        entry["supporting_detail"] = "Standard technique; not from a cited source."
+    return entry
+
+
+def _keep(rows: Iterable[Optional[Dict[str, Any]]]) -> List[Dict[str, Any]]:
+    return [r for r in rows if r]
+
+
+def _danger(slug: str, rows: List[Dict[str, Any]], key: str) -> List[Dict[str, Any]]:
+    return _keep(_entry(slug, key, d.get("structure") or "Structure at risk",
+                        f"At risk: {d.get('when')}", "structure_at_risk", d.get("cite"),
+                        detail=f"Protect: {d.get('protect')}") for d in rows)
+
+
+def other_variant_note(brief: Dict[str, Any], variant: Dict[str, Any], matched: bool) -> Optional[str]:
+    others = [v.get("label") for v in brief.get("variants") or [] if v is not variant and v.get("label")]
+    if not others:
+        return None
+    lead = f"Brief for: {variant.get('label')}." if matched else f"Showing the most common version: {variant.get('label')}."
+    examples = [str((v.get("match_terms") or [""])[0]) for v in brief["variants"] if v is not variant]
+    hint = ", ".join(f"'{t}'" for t in examples if t)
+    return f"{lead} Other versions: {'; '.join(others)}." + (f" Add {hint} to your case to switch." if hint else "")
+
+
+# ---------------------------------------------------------------- packet pieces
+def brief_sections(brief: Dict[str, Any], variant: Dict[str, Any]) -> Dict[str, List[Dict[str, Any]]]:
+    slug = brief["slug"]
+    common = brief.get("common") or {}
+    postop = common.get("postop") or {}
+    out: Dict[str, List[Dict[str, Any]]] = {}
+    out["decision_points"] = _keep([
+        *(_entry(slug, "indication", "When to operate", r.get("text"), "indication", r.get("cite"))
+          for r in common.get("indication") or []),
+        *(_entry(slug, "decision", r.get("title"), r.get("text"), "decision", r.get("cite"))
+          for r in [*(variant.get("decisions") or []), *(common.get("decisions") or [])]),
+    ])
+    out["operative_flow"] = _keep([
+        *(_entry(slug, "setup", "Setup", r.get("text"), "setup", r.get("cite")) for r in common.get("setup") or []),
+        *(_entry(slug, "step", f"{i + 1}. {r.get('title')}", r.get("text"), "critical_step", r.get("cite"))
+          for i, r in enumerate(common.get("steps") or [])),
+    ])
+    out["pitfalls"] = _keep(
+        _entry(slug, "moment", m.get("step"), f"Mistake: {m.get('mistake')}", "pitfall", m.get("cite"),
+               detail=f"Check: {m.get('check')}")
+        for m in variant.get("critical_moments") or [])
+    out["anatomy"] = _danger(slug, [*(variant.get("danger") or []), *(common.get("danger") or [])], "danger")
+    out["teaching_topics"] = _keep(
+        _entry(slug, "mustknow", "Must know", r.get("text"), "must_know", r.get("cite"))
+        for r in common.get("must_know") or [])
+    weight_bearing = variant.get("weight_bearing") or postop.get("weight_bearing")
+    cites = postop.get("cite") or []
+    out["postop"] = _keep([
+        *(_entry(slug, "postop", label, value, "postop", cites) for label, value in (
+            ("Weight bearing", weight_bearing), ("Immobilization", postop.get("immobilization")),
+            ("Motion", postop.get("motion")), ("DVT prophylaxis", postop.get("dvt")),
+            ("Follow-up", postop.get("follow_up")))),
+        *(_entry(slug, "postop-note", "For this case", r.get("text"), "postop", r.get("cite"))
+          for r in variant.get("postop_notes") or []),
+        *(_entry(slug, "redflag", "Red flag", text, "postop", cites) for text in postop.get("red_flags") or []),
+        *(_entry(slug, "ask", "Ask your attending", text, "postop", ["K"],
+                  detail="Surgeon-dependent; confirm before the case.") for text in postop.get("ask_attending") or []),
+    ])
+    return {k: v for k, v in out.items() if v}
+
+
+def brief_approach_sections(brief: Dict[str, Any], variant: Dict[str, Any]) -> Dict[str, List[Dict[str, Any]]]:
+    slug = brief["slug"]
+    common = brief.get("common") or {}
+    approach = common.get("approach") or {}
+    name = variant.get("approach_name") or approach.get("name") or ""
+    incision = approach.get("incision") or {}
+    quick = _keep([
+        _entry(slug, "approach", "Approach", name, "exposure", incision.get("cite")),
+        *(_entry(slug, "approach-note", "For this case", r.get("text"), "exposure", r.get("cite"))
+          for r in variant.get("approach_notes") or []),
+        _entry(slug, "incision", "Incision", incision.get("text"), "exposure", incision.get("cite")),
+        *(_entry(slug, "setup", "Setup", r.get("text"), "setup", r.get("cite")) for r in common.get("setup") or []),
+    ])
+    exposure = _keep([
+        *(_entry(slug, "interval", "Interval", r.get("text"), "exposure", r.get("cite"))
+          for r in approach.get("intervals") or []),
+        *(_entry(slug, "exposure", "Exposure", r.get("text"), "exposure", r.get("cite"))
+          for r in approach.get("exposure") or []),
+    ])
+    safety = _keep(
+        _entry(slug, "risk", "Structure at risk", f"{d.get('structure')}: {d.get('when')}", "structure_at_risk",
+               d.get("cite"), detail=f"Protect: {d.get('protect')}")
+        for d in [*(variant.get("danger") or []), *(common.get("danger") or [])])
+    for entry in [*quick, *exposure, *safety]:
+        entry["approach_name"] = name
+    out = {"approach_quick_brief": quick, "approach_exposure": exposure, "approach_safety": safety}
+    return {k: v for k, v in out.items() if v}
+
+
+def brief_essentials(brief: Dict[str, Any], variant: Dict[str, Any], matched: bool) -> Optional[Dict[str, Any]]:
+    slug = brief["slug"]
+    common = brief.get("common") or {}
+    postop = common.get("postop") or {}
+    indications = [r.get("text") for r in common.get("indication") or [] if r.get("text")]
+    moments = variant.get("critical_moments") or []
+    if not (indications or moments):
+        return None
+    note = " ".join(t for t in (variant.get("your_case"), other_variant_note(brief, variant, matched)) if t)
+    must = [r.get("text") for r in common.get("must_know") or [] if r.get("text")]
+    priorities = [*(r.get("text") for r in variant.get("postop_notes") or []),
+                  *(f"DVT: {postop['dvt']}" for _ in [0] if postop.get("dvt"))]
+    asks = postop.get("ask_attending") or []
+
+    def cites(rows: Iterable[Dict[str, Any]]) -> List[str]:
+        return list(dict.fromkeys(s for r in rows for s in _ids(slug, [c for c in r.get("cite") or [] if c != "K"])))
+
+    return {
+        "indications": {
+            "summary": indications[0] if indications else variant.get("plan") or "",
+            "key_points": indications[1:4],
+            "case_specific_note": note or None,
+        },
+        "critical_portion": {
+            "name": f"Critical moments: {variant.get('label')}",
+            "summary": variant.get("plan") or common.get("plan") or "",
+            "why_it_matters": common.get("plan") or "",
+            "execution_points": [f"{m.get('step')} Check: {m.get('check')}" for m in moments],
+            "failure_mode": " ".join(m.get("mistake") or "" for m in moments[:2]).strip(),
+        },
+        "postop_protocol": {
+            "summary": variant.get("weight_bearing") or postop.get("weight_bearing") or "Confirm the post-op plan with your attending.",
+            "immediate_priorities": [p for p in priorities if p][:4],
+            "immobilization": postop.get("immobilization") or None,
+            "weight_bearing": variant.get("weight_bearing") or postop.get("weight_bearing") or None,
+            "motion": postop.get("motion") or None,
+            "follow_up": postop.get("follow_up") or None,
+            "red_flags": list(postop.get("red_flags") or [])[:5],
+            "variability_note": ("Ask your attending: " + " ".join(asks[:3])) if asks else
+                                "Surgeon protocols vary; confirm before the case.",
+        },
+        "must_know": must,
+        "variant": {"id": variant.get("id"), "label": variant.get("label"), "matched": matched,
+                    "others": [v.get("label") for v in brief["variants"] if v is not variant]},
+        "citations": {
+            "indications.summary": cites((common.get("indication") or [])[:1]),
+            "critical_portion.execution_points": cites(moments),
+            "postop_protocol.summary": cites([postop]),
+        },
+        "verification": {
+            "passed": False,
+            "errors": [f"{REVIEW_LABEL}: lines cite their evidence but have not been checked by a reviewer."],
+            "core_claim_coverage": 0.0,
+            "cited_evidence_count": len(cites([*moments, *(common.get("must_know") or [])])),
+            "source_ids": cites(common.get("must_know") or [])[:8],
+            "confidence": 0.75,
+            "ai_draft": True,
+        },
+    }
+
+
+def oral_items(brief: Dict[str, Any]) -> List[Dict[str, Any]]:
+    slug = brief["slug"]
+    return _keep(_entry(slug, "oral", q.get("q"), q.get("a"), "attending_question", q.get("cite"))
+                 for q in (brief.get("common") or {}).get("oral_questions") or [])[:ORAL_LIMIT]
+
+
+def practice_items(board: Optional[Dict[str, Any]]) -> List[Dict[str, Any]]:
+    """CORTEX board-style questions (choices inline) written from Orthobullets-tested facts."""
+    out = []
+    for rep in (board or {}).get("practice") or []:
+        choices = rep.get("choices") or []
+        answer = rep.get("answer")
+        if not isinstance(answer, int) or not 0 <= answer < len(choices):
+            continue
+        letters = "ABCDEFG"
+        stem = rep.get("stem", "").strip() + "\n" + "\n".join(f"{letters[i]}. {c}" for i, c in enumerate(choices))
+        trap = rep.get("trap")
+        detail = ""
+        if isinstance(trap, int) and 0 <= trap < len(choices) and trap != answer and rep.get("trap_why"):
+            detail = f"Why not {letters[trap]}: {rep['trap_why']}"
+        entry = item(prefix="board-practice", question=stem, answer=f"{letters[answer]}. {choices[answer]} — {rep.get('why')}",
+                     category="practice_question", sources=[f"{BOARD_PREFIX}:{board['slug']}:cortex"],
+                     supporting_detail=detail, confidence=0.8, generated=True)
+        if entry:
+            entry.update({"source": "cortex", "provenance": "generated", "claim_support": "indirect",
+                          "procedure_relevance": "direct", "difficulty": "medium"})
+            out.append(entry)
+        if len(out) >= PRACTICE_LIMIT:
+            break
+    return out
+
+
+def guidance_items(board: Optional[Dict[str, Any]]) -> List[Dict[str, Any]]:
+    out = []
+    for rec in (board or {}).get("guidance") or []:
+        strength = GUIDANCE_STRENGTH.get(str(rec.get("strength")), str(rec.get("strength") or "").title())
+        title = f"AAOS {rec.get('guideline')} ({rec.get('year')})"
+        entry = item(prefix="board-aaos", question=title, answer=rec.get("statement"), category="guideline",
+                     sources=[f"{BOARD_PREFIX}:{board['slug']}:{rec.get('id')}"],
+                     supporting_detail=f"{strength} strength recommendation.", confidence=0.9)
+        if entry:
+            entry.update({"source": "aaos_cpg", "provenance": "rag", "claim_support": "direct",
+                          "procedure_relevance": "indirect"})
+            out.append(entry)
+    return out
+
+
+def _norm(text: str) -> set:
+    words = re.findall(r"[a-z0-9]+", str(text or "").lower())
+    stop = {"the", "a", "an", "of", "in", "to", "for", "and", "or", "is", "what", "which", "how", "why",
+            "you", "your", "with", "on", "do", "does", "this", "that", "are", "be", "at", "it"}
+    return {w for w in words if w not in stop}
+
+
+def near_duplicate(question: str, seen: List[set], threshold: float = 0.6) -> bool:
+    words = _norm(question)
+    if not words:
+        return True
+    return any(len(words & other) / max(1, min(len(words), len(other))) >= threshold for other in seen)
+
+
+def merge_questions(first: List[Dict[str, Any]], live: List[Dict[str, Any]], practice: List[Dict[str, Any]],
+                    covered_text: str = "") -> List[Dict[str, Any]]:
+    """Brief oral questions, then live ones that are not near-duplicates, then practice questions."""
+    merged: List[Dict[str, Any]] = []
+    seen: List[set] = []
+    for entry in first:
+        merged.append(entry)
+        seen.append(_norm(entry.get("question")))
+    room = PIMP_LIMIT - len(practice)
+    for entry in live:
+        if len(merged) >= room:
+            break
+        question = str(entry.get("question") or "")
+        if not question or near_duplicate(question, seen):
+            continue
+        seen.append(_norm(question))
+        merged.append(entry)
+    return [*merged, *practice][:PIMP_LIMIT]
+
+
+def sources(brief: Optional[Dict[str, Any]], board: Optional[Dict[str, Any]]) -> List[Dict[str, Any]]:
+    rows: List[Dict[str, Any]] = []
+    if brief:
+        slug = brief["slug"]
+        evidence = brief.get("evidence") or {}
+        for cid, ev in sorted(evidence.items()):
+            titles = ev.get("source") or []
+            title = "; ".join(str(t) for t in titles[:2]) if titles else ev.get("kind") or cid
+            rows.append({"source_id": f"{SOURCE_PREFIX}:{slug}:{cid}", "url": "", "title": f"{title} — {ev.get('text', '')[:140]}"})
+        rows.append({"source_id": f"{SOURCE_PREFIX}:{slug}:K", "url": "",
+                     "title": "Standard technique (not source-backed; confirm with your attending)"})
+    if board:
+        slug = board["slug"]
+        if board.get("practice"):
+            rows.append({"source_id": f"{BOARD_PREFIX}:{slug}:cortex", "url": "https://snap-ortho.com/cortex",
+                         "title": "SnapOrtho CORTEX board-style questions (written from Orthobullets-tested facts)"})
+        for rec in board.get("guidance") or []:
+            rows.append({"source_id": f"{BOARD_PREFIX}:{slug}:{rec.get('id')}", "url": rec.get("url") or "",
+                         "title": f"AAOS CPG: {rec.get('guideline')} ({rec.get('year')})"})
+    return rows
+
+
+def _cited(node: Any, out: set) -> set:
+    if isinstance(node, dict):
+        for key, value in node.items():
+            if key == "cite" and isinstance(value, list):
+                out.update(str(v) for v in value)
+            else:
+                _cited(value, out)
+    elif isinstance(node, list):
+        for value in node:
+            _cited(value, out)
+    return out
+
+
+def brief_payload(brief: Dict[str, Any], board: Optional[Dict[str, Any]], variant: Dict[str, Any],
+                  matched: bool, *, certified: bool) -> Dict[str, Any]:
+    """The whole brief for brief-first clients (``case_brief`` section, brief_version 1).
+
+    Carries every variant so the client can switch locally, the evidence lines the brief
+    cites (tap-to-source) and structured practice questions (tap-to-answer).
+    """
+    cited = _cited([brief.get("common"), brief.get("variants")], set())
+    evidence = brief.get("evidence") or {}
+    return {
+        "brief_version": 1,
+        "slug": brief["slug"],
+        "review_label": REVIEW_LABEL,
+        "certified_packet": certified,
+        "generated_at": brief.get("generated_at"),
+        "selected_variant_id": variant.get("id"),
+        "variant_matched": matched,
+        "common": brief.get("common") or {},
+        "variants": brief.get("variants") or [],
+        "gaps": brief.get("gaps") or [],
+        "evidence": {
+            cid: {"text": ev.get("text"), "kind": ev.get("kind"),
+                  "source": "; ".join(str(t) for t in (ev.get("source") or [])[:2])}
+            for cid, ev in evidence.items() if cid in cited
+        },
+        "practice": [
+            {k: rep.get(k) for k in ("fact_id", "stem", "choices", "answer", "why", "trap", "trap_why", "tested")}
+            for rep in ((board or {}).get("practice") or [])[:PRACTICE_LIMIT]
+        ],
+        "guidance": list((board or {}).get("guidance") or []),
+    }

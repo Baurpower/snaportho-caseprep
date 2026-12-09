@@ -297,7 +297,7 @@ async def stream_caseprep_packet(
         refine_task.cancel()
         decision = approach_prep["decision"]
         yield protocol.clarification_event(identity, decision["message"], [
-            {"label": o["name"], "prompt": prompt + " using " + o["approach_id"]}
+            {"label": o["name"], "prompt": f"{prompt} using the {o['name']}"}
             for o in decision["approaches"]
         ])
         warnings.append(graph_response.get("reason") or decision["selection_reason"])
@@ -394,11 +394,13 @@ async def stream_caseprep_packet(
     # An uncertified procedure with an AI draft gets its Essentials from the
     # draft (added by the v1.2 layer), so skip the live synthesis call.
     from caseprep.services.ai_draft_packets import has_draft
+    from caseprep.services.case_briefs import has_brief
 
+    slug = identity.get("canonical_slug")
     uses_ai_draft = (
         policy_version == "v1.3"
         and not header.get("certified")
-        and has_draft(identity.get("canonical_slug"))
+        and (has_brief(slug) or has_draft(slug))
     )
     if policy_version == "v1.3" and not uses_ai_draft:
         from caseprep.services.essentials_v1_3 import generate_essentials

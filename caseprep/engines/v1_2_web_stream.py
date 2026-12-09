@@ -8,7 +8,7 @@ import time
 from typing import Any, AsyncIterator, Dict, Iterable, List, Optional, Tuple
 
 from caseprep.engines.v1_1_web_stream import stream_caseprep_packet
-from caseprep.services import ai_draft_packets
+from caseprep.services import ai_draft_packets, case_briefs
 from caseprep.schemas_v1_1_packet import SECTION_IDS, sse_event
 
 
@@ -272,13 +272,13 @@ def evaluate_packet_coverage(
     }
 
 
-def _draft_section(section_id: str, *, items=None, payload=None) -> Dict[str, Any]:
-    """A packet section built from an AI draft: always generated, never grounded."""
+def _draft_section(section_id: str, *, items=None, payload=None, source: str = "ai_draft") -> Dict[str, Any]:
+    """A packet section built from an AI draft or brief: always generated, never grounded."""
     items = list(items or [])
     data: Dict[str, Any] = {
         "section_id": section_id,
         "status": "complete",
-        "source": "ai_draft",
+        "source": source,
         "confidence": 0.7,
         "generated_field_paths": ["payload"] if payload is not None else [],
         "duration_ms": 0,
@@ -316,6 +316,12 @@ async def stream_caseprep_packet_v1_2(
     emitted_sections: Dict[str, Dict[str, Any]] = {}
     warnings: List[str] = []
     draft: Optional[Dict[str, Any]] = None
+    brief: Optional[Dict[str, Any]] = None
+    board: Optional[Dict[str, Any]] = None
+    variant: Optional[Dict[str, Any]] = None
+    variant_matched = False
+    brief_owned: set = set()
+    certified = False
     sources_seen = False
 
     async for frame in stream_caseprep_packet(
@@ -360,12 +366,40 @@ async def stream_caseprep_packet_v1_2(
                 return
             header = dict(data.get("header") or {})
             header["coverage_status"] = "certified" if header.get("certified") else "evaluating"
-            if version == "v1.3" and not header.get("certified"):
-                draft = ai_draft_packets.load_draft((data.get("case") or {}).get("canonical_slug"))
-            if draft:
+            slug = (data.get("case") or {}).get("canonical_slug")
+            certified = bool(header.get("certified"))
+            if version == "v1.3":
+                board = case_briefs.load_board(slug)
+                brief = case_briefs.load_brief(slug)
+                if brief:
+                    variant, variant_matched = case_briefs.pick_variant(brief, prompt)
+                    header["case_variant"] = variant.get("label")
+                    header["case_variants"] = [v.get("label") for v in brief["variants"]]
+                elif not certified:
+                    draft = ai_draft_packets.load_draft(slug)
+            if brief and not certified:
+                header["review_label"] = case_briefs.REVIEW_LABEL
+                header["ai_draft"] = True
+            elif draft:
                 header["review_label"] = ai_draft_packets.REVIEW_LABEL
                 header["ai_draft"] = True
             yield sse_event("header", {"case": data.get("case"), "header": header})
+            if brief:
+                yield sse_event("section", _draft_section("case_brief", source="ai_brief", payload=case_briefs.brief_payload(
+                    brief, board, variant, variant_matched, certified=certified)))
+            if brief and not certified:
+                # The brief is static: send the clinical body now instead of after live retrieval.
+                for section_id, items in case_briefs.brief_sections(brief, variant).items():
+                    section = _draft_section(section_id, items=items, source="ai_brief")
+                    emitted_sections[section_id] = section
+                    brief_owned.add(section_id)
+                    yield sse_event("section", section)
+                payload = case_briefs.brief_essentials(brief, variant, variant_matched)
+                if payload:
+                    section = _draft_section("essentials", payload=payload, source="ai_brief")
+                    emitted_sections["essentials"] = section
+                    brief_owned.add("essentials")
+                    yield sse_event("section", section)
             continue
         if name == "section":
             transformed, section_warnings = _transform_section(
@@ -374,21 +408,77 @@ async def stream_caseprep_packet_v1_2(
             warnings.extend(section_warnings)
             for warning in section_warnings:
                 yield sse_event("warning", {"message": warning})
-            if transformed is not None and draft:
+            if transformed is not None and str(transformed.get("section_id")) in brief_owned:
+                continue  # the brief already sent this section
+            if transformed is not None and brief and transformed.get("section_id") == "essentials" \
+                    and transformed.get("source") == "grounded_fallback":
+                payload = case_briefs.brief_essentials(brief, variant, variant_matched)
+                if payload:
+                    transformed = _draft_section("essentials", payload=payload, source="ai_brief")
+            if transformed is not None and (draft or brief or board):
                 section_id = str(transformed.get("section_id"))
                 if section_id == "pimp_questions":
-                    transformed["items"] = ai_draft_packets.merge_pimp(draft, transformed.get("items") or [])
+                    live = transformed.get("items") or []
+                    if draft:
+                        live = ai_draft_packets.merge_pimp(draft, live)
+                    transformed["items"] = case_briefs.merge_questions(
+                        case_briefs.oral_items(brief) if brief and not certified else [], live, case_briefs.practice_items(board))
+                    _recount(transformed)
+                elif section_id == "evidence":
+                    transformed["items"] = [*case_briefs.guidance_items(board), *(transformed.get("items") or [])]
                     _recount(transformed)
                 elif section_id == "sources":
                     sources_seen = True
                     payload = dict(transformed.get("payload") or {})
-                    payload["sources"] = [*(payload.get("sources") or []), *ai_draft_packets.draft_sources(draft)]
+                    extra = ai_draft_packets.draft_sources(draft) if draft else []
+                    payload["sources"] = [*(payload.get("sources") or []), *extra, *case_briefs.sources(brief, board)]
                     transformed["payload"] = payload
             if transformed is not None:
                 emitted_sections[str(transformed.get("section_id"))] = transformed
                 yield sse_event("section", transformed)
             continue
         if name == "done":
+            if brief:
+                # Certified packets keep their reviewed clinical sections; the brief only adds
+                # an approach guide when none serves.
+                fills = {} if certified else dict(case_briefs.brief_sections(brief, variant))
+                if not any(_item_count(emitted_sections.get(sid)) for sid in case_briefs.APPROACH_SECTIONS):
+                    fills.update(case_briefs.brief_approach_sections(brief, variant))
+                for section_id, items in fills.items():
+                    if items and not _item_count(emitted_sections.get(section_id)):
+                        section = _draft_section(section_id, items=items, source="ai_brief")
+                        emitted_sections[section_id] = section
+                        yield sse_event("section", section)
+                if "essentials" not in emitted_sections:
+                    payload = case_briefs.brief_essentials(brief, variant, variant_matched)
+                    if payload:
+                        section = _draft_section("essentials", payload=payload, source="ai_brief")
+                        emitted_sections["essentials"] = section
+                        yield sse_event("section", section)
+            if (brief or board) and not draft:
+                if not _item_count(emitted_sections.get("pimp_questions")):
+                    items = case_briefs.merge_questions(
+                        case_briefs.oral_items(brief) if brief and not certified else [], [], case_briefs.practice_items(board))
+                    if items:
+                        section = _draft_section("pimp_questions", items=items, source="ai_brief")
+                        _recount(section)
+                        emitted_sections["pimp_questions"] = section
+                        yield sse_event("section", section)
+                guidance = case_briefs.guidance_items(board)
+                if guidance and not _item_count(emitted_sections.get("evidence")):
+                    section = _draft_section("evidence", items=guidance, source="aaos_cpg")
+                    _recount(section)
+                    emitted_sections["evidence"] = section
+                    yield sse_event("section", section)
+                if not sources_seen:
+                    rows = case_briefs.sources(brief, board)
+                    if rows:
+                        section = _draft_section("sources", payload={"sources": rows}, source="ai_brief")
+                        section["coverage"] = "metadata"
+                        yield sse_event("section", section)
+                        sources_seen = True
+                if brief and not certified:
+                    warnings.append(f"{case_briefs.REVIEW_LABEL}: drafted by AI from cited sources; confirm with your attending.")
             if draft:
                 for section_id, items in ai_draft_packets.draft_sections(draft).items():
                     if items and not _item_count(emitted_sections.get(section_id)):

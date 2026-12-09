@@ -58,7 +58,12 @@ def test_explicit_selection_pins_evidence():
 
 def test_no_arbitrary_selection_or_local_fallback():
     r=fixture()
-    assert select_graph_approach('distal radius',r)[0]['status']=='choice_required'
+    decision=select_graph_approach('distal radius',r)[0]
+    assert decision['status']=='selected' and decision['selection_reason']=='only_eligible_option'
+    two=fixture(); row=deepcopy(two['candidates'][0]); row['approach_id']='dorsal_other'; row['packet']['approach_id']='dorsal_other'
+    row['packet']['name']='Dorsal approach'; row['packet']['aliases']=[]; two['candidates'].append(row)
+    assert select_graph_approach('distal radius',two)[0]['status']=='choice_required'
+    assert select_graph_approach('distal radius using the Dorsal approach',two)[0]['selected_approach_id']=='dorsal_other'
     r['candidates'][0]['mappings'][0]['mapping_status']='legacy_review_required'
     assert not select_graph_approach('modified Henry',r)[1]
     assert not build_approach_prep('posterior THA','tha_posterior',{},graph_response={'status':'unavailable','candidates':[]})['sections']

@@ -1,0 +1,443 @@
+{
+ "slug": "fasciotomy_leg",
+ "topics": [
+  "leg-compartment-syndrome"
+ ],
+ "boards_build": "boards-2026-11-08",
+ "facts": [
+  {
+   "id": "3c9377f1-75d6-4aad-b12a-4f884cceb8d4",
+   "label": "Delta P below 30 mmHg diagnoses compartment syndrome",
+   "statement": "A delta p (diastolic blood pressure minus intracompartmental pressure) less than 30 mmHg indicates compartment syndrome and supports fasciotomy.",
+   "tier": "core",
+   "tested": 3
+  },
+  {
+   "id": "d8549f71-5f4d-4a22-982e-89a7f6daf88e",
+   "label": "Measure compartment pressure in obtunded or sedated patients",
+   "statement": "In obtunded or intubated patients, continuous compartment pressure monitoring is the most effective objective method for diagnosing acute compartment syndrome.",
+   "tier": "core",
+   "tested": 3
+  },
+  {
+   "id": "59ddfa9a-9f9a-4c0e-a306-a396012ce2f8",
+   "label": "Children and young patients: rely on analgesia and agitation signs",
+   "statement": "Acute compartment syndrome after pediatric tibial shaft fracture is diagnosed clinically using the three As: anxiety, agitation, and increasing analgesic requirement, because classic adult pain findings are unreliable in young or non-verbal patients.",
+   "tier": "core",
+   "tested": 2
+  },
+  {
+   "id": "a5f51c48-f2c7-4c9a-9957-932ef96b612b",
+   "label": "Lateral compartment syndrome causes superficial peroneal numbness",
+   "statement": "Elevated lateral compartment pressure in acute leg compartment syndrome typically produces numbness of the dorsum of the foot involving the hallux, 3rd, and 4th toes due to superficial peroneal nerve compromise.",
+   "tier": "high",
+   "tested": 2
+  },
+  {
+   "id": "6f7deb14-0497-4b4c-9248-9d4e40efd179",
+   "label": "Intraoperative hypotension falsely lowers delta pressure",
+   "statement": "Intraoperative compartment pressure measurements taken during hypotension may spuriously underestimate delta pressure, so a low intraoperative delta pressure alone does not establish need for fasciotomy.",
+   "tier": "high",
+   "tested": 2
+  },
+  {
+   "id": "dd854914-3477-4085-b0b6-a4f990b64cae",
+   "label": "Venous outflow failure drives compartment pressure rise",
+   "statement": "Compartment syndrome initially results from decreased venous outflow relative to arterial inflow, causing rising compartment pressure that later compromises arterial perfusion.",
+   "tier": "high",
+   "tested": 2
+  },
+  {
+   "id": "84345f19-46ae-4f26-939d-dfd585770572",
+   "label": "Pain out of proportion is the most sensitive early sign",
+   "statement": "Pain out of proportion to the injury, exacerbated by passive stretch of the muscles in the compartment, is the most sensitive finding of compartment syndrome.",
+   "tier": "high",
+   "tested": 2
+  },
+  {
+   "id": "fcd70cf8-f6ac-496a-be42-cd38bfdd711d",
+   "label": "Cast ankle position minimizes compartment pressure",
+   "statement": "In a casted lower leg, neutral to about 30 degrees of plantar flexion is the ankle position associated with the safest compartment pressures.",
+   "tier": "high",
+   "tested": 2
+  },
+  {
+   "id": "1ebb19eb-59de-4635-8238-eaecc1e0b784",
+   "label": "Delta pressure is the most accurate diagnostic measure",
+   "statement": "The most accurate way to diagnose compartment syndrome is measuring the differential pressure (diastolic blood pressure minus intracompartmental pressure), termed delta p.",
+   "tier": "high",
+   "tested": 2
+  },
+  {
+   "id": "4c20eb5b-ab97-483a-9c59-774ee1501836",
+   "label": "Superficial peroneal nerve at risk in lateral approach",
+   "statement": "In the single lateral perifibular approach for leg compartment syndrome, the superficial peroneal nerve is at risk at the proximal end of the incision and must be identified and protected.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "d683e0d1-9ab4-4369-9120-3239b9d5eaad",
+   "label": "Soleus elevation accesses deep posterior compartment",
+   "statement": "In dual incision leg fasciotomy via the medial approach, the soleus is elevated off the posterior tibia to gain access to the deep posterior compartment.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "2d59779e-27ce-4c24-b993-847789276f02",
+   "label": "Fasciotomy must release all four leg compartments",
+   "statement": "In a patient with clinical acute leg compartment syndrome, immediate fasciotomy of all four leg compartments is recommended.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "49785a5c-810e-4570-88ad-d0acd2c20ad2",
+   "label": "Intracompartmental pressure monitoring has poor interobserver reliability",
+   "statement": "Intracompartmental pressure monitoring has poor interobserver reliability, and measurement technique errors are common, which narrows its indications.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "ad894771-2601-42e2-a86c-dad7b6144869",
+   "label": "Younger age is strongest risk factor for tibial compartment syndrome",
+   "statement": "Younger age (roughly under 20 to 29 years) is the strongest patient-level risk factor for tibial shaft compartment syndrome, with the highest prevalence in patients aged 12-19 years.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "12204472-5905-49ec-8dab-d7529c2ef6be",
+   "label": "Mechanism of injury does not predict pediatric compartment syndrome",
+   "statement": "Mechanism of injury is not the best predictor of pediatric compartment syndrome development or diagnosis.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "6b19f81f-cde2-483e-9036-c6d6b4039ef9",
+   "label": "Delta pressure above 30 mmHg with unclear picture: observe",
+   "statement": "Observation with serial clinical reassessment, rather than fasciotomy, is appropriate when the delta pressure exceeds 30 mmHg and the clinical picture is not unequivocally consistent with compartment syndrome.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "62b9e012-6359-4c36-a370-cf7dd1803ab0",
+   "label": "Early management: restore limb perfusion pressure gradient",
+   "statement": "Early compartment syndrome is initially managed by improving the limb perfusion pressure gradient, including treating hypotension, coagulopathy, vascular compromise, or external compression, with frequent reassessment.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "24109601-406a-4e64-9ce6-b4c19ac5b1a4",
+   "label": "Superficial peroneal nerve is the only lateral compartment nerve",
+   "statement": "The superficial peroneal nerve is the only nerve located within the lateral compartment of the leg.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "2d7553f9-d6e7-42db-98fb-4c34ba83938e",
+   "label": "Posterolateral tibia approach uses tibial-superficial peroneal internervous plan",
+   "statement": "The posterolateral approach to the tibial shaft uses the internervous plane between the tibial nerve and the superficial peroneal nerve.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "d0825ca3-c48c-450a-b58c-d16bdccc8f00",
+   "label": "Superficial peroneal nerve: lateral compartment, dorsal foot",
+   "statement": "The superficial peroneal nerve runs in the lateral compartment of the leg and supplies sensation to the dorsum of the foot, including the hallux and 3rd and 4th toes.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "eccf9f6f-5fa7-4925-ab4d-e65d27f52e55",
+   "label": "Posterolateral tibia approach elevates FDL and tibialis posterior",
+   "statement": "In the posterolateral approach to the tibia, the flexor digitorum longus and tibialis posterior are detached from the posterior tibia and interosseous membrane and elevated to expose the bone.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "b50f3dca-4e36-4c51-8a13-68f0d1ebbeaa",
+   "label": "First step for cast compartment syndrome: loosen the cast",
+   "statement": "For suspected compartment syndrome in a cast, loosening the cast by bivalving, spreading, or cutting underlying stockinette and softroll should be the first step in management.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "6e0b96d7-8402-4e64-b340-81862ccec01f",
+   "label": "Compartment syndrome in children presents with the three As",
+   "statement": "In children, acute compartment syndrome often presents with anxiety, agitation, and increased analgesic requirement (the three As) rather than classic adult signs.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "eb404671-141b-4039-b974-874ea49ddcb9",
+   "label": "Established compartment syndrome requires emergent fasciotomy",
+   "statement": "Once established compartment syndrome develops, emergent fasciotomy is indicated as the next step in management.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "67143a56-30db-4230-9170-a85fa04fbd2f",
+   "label": "Repeated or continuous pressure measurement beats single reading",
+   "statement": "Repeated needle manometry over 2 hours or continuous compartment pressure monitoring is more reliable for diagnosing compartment syndrome than a single pressure measurement.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "aeb8c14d-56eb-415e-bc47-5840db8e12da",
+   "label": "Repeat lower leg compartment exams hourly when uncertain",
+   "statement": "In uncertain cases of suspected lower leg compartment syndrome, clinical examinations should be repeated at least every hour because irreversible damage may occur within 3 hours.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "bea82c9e-38bc-49ab-8e02-cfbc39bc9fad",
+   "label": "Compartment pressure within 30 mmHg of diastolic: fasciotomy",
+   "statement": "A compartment pressure within 30 mm Hg of diastolic pressure (delta P ≤30) indicates emergent fasciotomy.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "95e84652-3071-433e-b527-313d173bc9e1",
+   "label": "Higher BMI raises pediatric tibial compartment syndrome risk",
+   "statement": "Higher body mass index is an independent risk factor for acute compartment syndrome after pediatric tibial shaft fracture, possibly due to greater soft tissue bulk raising intracompartmental pressure.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "2fecd1bc-235a-4289-9a3c-a827039f7868",
+   "label": "Pain control alone does not exclude compartment syndrome",
+   "statement": "Compartment syndrome can present with diminished pulses, paresthesias, or calf tightness despite good pain control, so pain control alone does not exclude it.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "46c0250e-d17b-4cfb-addc-a0a11b285c35",
+   "label": "Unreliable patients: measure compartment pressure if exam ambiguous",
+   "statement": "In young or otherwise unreliable patients who cannot give a dependable pain history, a high index of suspicion for compartment syndrome should exist and intracompartmental pressure monitoring should be performed when clinical findings are ambiguous.",
+   "tier": "standard",
+   "tested": 1
+  }
+ ],
+ "practice": [
+  {
+   "fact_id": "3c9377f1-75d6-4aad-b12a-4f884cceb8d4",
+   "stem": "An intubated, sedated patient with a closed tibial shaft fracture has a tense anterior leg. BP is 110/60 mmHg and the anterior compartment pressure is 38 mmHg. What is the best next step?",
+   "choices": [
+    "Emergent four-compartment fasciotomy",
+    "Repeat pressure measurement in 4 hours",
+    "Observe, since absolute pressure is below 45 mmHg",
+    "Bivalve the splint and reassess clinically"
+   ],
+   "answer": 0,
+   "why": "Delta p = diastolic 60 - compartment 38 = 22 mmHg, below 30, so perfusion is inadequate. In a sedated patient with no reliable exam, this threshold supports emergent fasciotomy.",
+   "trap": 2,
+   "trap_why": "Absolute-pressure cutoffs (older criteria, roughly 30-45 mmHg) ignore perfusion; delta p of 22 mmHg is the deciding number, so a value under 45 does not make observation safe.",
+   "tier": "core",
+   "tested": 3
+  },
+  {
+   "fact_id": "d8549f71-5f4d-4a22-982e-89a7f6daf88e",
+   "stem": "A 28-year-old intubated in the ICU after a head injury has a closed tibial shaft fracture. The leg is swollen but the exam is unreliable. What is the most effective way to detect developing compartment syndrome?",
+   "choices": [
+    "Continuous intracompartmental pressure monitoring",
+    "Hourly serial clinical examination of the leg",
+    "Hourly checks of distal pulses with Doppler",
+    "Serial serum creatine kinase measurements"
+   ],
+   "answer": 0,
+   "why": "An intubated patient cannot report pain, the earliest sign. Continuous compartment pressure monitoring gives objective trends (delta pressure) and flags a rising pressure early.",
+   "trap": 1,
+   "trap_why": "Serial exams suit an awake, cooperative patient who can report pain and stretch pain; here the exam is unreliable, so evolving compartment syndrome is missed.",
+   "tier": "core",
+   "tested": 3
+  },
+  {
+   "fact_id": "59ddfa9a-9f9a-4c0e-a306-a396012ce2f8",
+   "stem": "A 3-year-old is admitted after closed reduction and long-leg casting of a tibial shaft fracture. She cannot yet describe her symptoms. Which early clinical finding most reliably signals developing acute compartment syndrome?",
+   "choices": [
+    "Escalating analgesic requirement",
+    "Pain with passive toe stretch",
+    "Diminished dorsalis pedis pulse",
+    "Decreased first web space sensation"
+   ],
+   "answer": 0,
+   "why": "A non-verbal child cannot report pain or paresthesias, so compartment syndrome declares itself as the three As: anxiety, agitation and rising analgesic need. These are the earliest reliable signs.",
+   "trap": 1,
+   "trap_why": "Pain on passive stretch is the classic adult sign, but it relies on a pain report and cooperation; a 3-year-old in a cast cannot give either, and the toes may not be examinable.",
+   "tier": "core",
+   "tested": 2
+  },
+  {
+   "fact_id": "a5f51c48-f2c7-4c9a-9957-932ef96b612b",
+   "stem": "A 24-year-old has a closed tibial shaft fracture. Twelve hours later, the leg is tense directly over the fibula, and the catheter placed in the compartment containing the peroneus longus and brevis reads 10 mm Hg below diastolic. Which sensory change is most expected?",
+   "choices": [
+    "Numbness over the dorsal foot involving the hallux, 3rd and 4th toes",
+    "Numbness limited to the first dorsal web space",
+    "Numbness over the plantar sole and heel",
+    "Numbness along the lateral border of the foot and heel"
+   ],
+   "answer": 0,
+   "why": "The peroneals sit in the lateral compartment, whose only nerve is the superficial peroneal, supplying most of the dorsal foot (hallux, 3rd, 4th toes). Delta-P (diastolic minus compartment pressure) of 30 or less, here 10, is diagnostic.",
+   "trap": 1,
+   "trap_why": "First web space numbness is deep peroneal territory, so it fits anterior compartment pressure; the stem points to the lateral compartment.",
+   "tier": "high",
+   "tested": 2
+  },
+  {
+   "fact_id": "dd854914-3477-4085-b0b6-a4f990b64cae",
+   "stem": "A 24-year-old sustains a closed tibial shaft fracture. Hours later his leg is tense with pain on passive toe stretch, yet dorsalis pedis and posterior tibial pulses remain palpable. What initially caused his compartment pressure to rise?",
+   "choices": [
+    "Venous outflow falling below continued arterial inflow",
+    "Arterial occlusion causing distal ischemia",
+    "Lymphatic obstruction from fascial disruption",
+    "Direct muscle necrosis releasing myoglobin"
+   ],
+   "answer": 0,
+   "why": "Thin-walled veins collapse first as compartment pressure rises, while arterial inflow continues. Pressure climbs; arterial perfusion fails only late, so pulses stay palpable.",
+   "trap": 1,
+   "trap_why": "Arterial occlusion causes ischemia but is a late consequence of high pressure; with intact pulses, inflow persists. It fits a primary vascular injury (e.g. knee dislocation).",
+   "tier": "high",
+   "tested": 2
+  },
+  {
+   "fact_id": "84345f19-46ae-4f26-939d-dfd585770572",
+   "stem": "A 24-year-old has a closed tibial shaft fracture splinted 6 hours ago. He is awake and alert and asks for more analgesia despite repeated IV opioid doses. Which examination finding is the most sensitive early indicator of developing compartment syndrome?",
+   "choices": [
+    "Pain out of proportion, worse with passive stretch of the compartment muscles",
+    "Diminished dorsalis pedis pulse compared with the other side",
+    "Decreased sensation in the first dorsal web space",
+    "Weakness of active great toe extension"
+   ],
+   "answer": 0,
+   "why": "Pain out of proportion that worsens with passive stretch of the compartment muscles is the earliest and most sensitive finding; it appears before nerve or vascular deficits and is reliable in an alert patient.",
+   "trap": 2,
+   "trap_why": "First web space numbness (deep peroneal) is real nerve ischemia but appears later than pain; a sensory deficit is not the earliest sign.",
+   "tier": "high",
+   "tested": 2
+  },
+  {
+   "fact_id": "fcd70cf8-f6ac-496a-be42-cd38bfdd711d",
+   "stem": "A 25-year-old with a closed tibial shaft fracture is placed in a well-padded long leg cast. To keep his leg compartment pressures lowest, in which ankle position should the cast be applied?",
+   "choices": [
+    "10 to 30 degrees of dorsiflexion",
+    "Neutral to 30 degrees of plantar flexion",
+    "45 to 60 degrees of plantar flexion",
+    "Maximal dorsiflexion to protect the Achilles"
+   ],
+   "answer": 1,
+   "why": "Cast studies show compartment pressures are lowest from neutral to about 30 degrees of plantar flexion; dorsiflexion tightens the posterior compartments, so this range is safest.",
+   "trap": 0,
+   "trap_why": "Dorsiflexion guards against equinus contracture in long-term casting, but in an acute fracture it raises compartment pressures versus neutral to plantar flexion.",
+   "tier": "high",
+   "tested": 2
+  },
+  {
+   "fact_id": "1ebb19eb-59de-4635-8238-eaecc1e0b784",
+   "stem": "An intubated patient with a tibial shaft fracture has a tense leg. You measure the anterior compartment pressure. Which measurement is the most accurate way to diagnose acute compartment syndrome?",
+   "choices": [
+    "Absolute compartment pressure above 30 mmHg",
+    "Absolute compartment pressure above 45 mmHg",
+    "Diastolic blood pressure minus compartment pressure",
+    "Doppler pulse signal at the dorsalis pedis"
+   ],
+   "answer": 2,
+   "why": "Tissue perfusion depends on the gradient between diastolic pressure and compartment pressure. A delta p of 30 mmHg or less is diagnostic, and it holds up in the unexaminable patient.",
+   "trap": 0,
+   "trap_why": "An absolute 30 mmHg cutoff ignores systemic pressure, so it overcalls in hypertensive and undercalls in hypotensive patients. It is a fallback, not the most accurate test.",
+   "tier": "high",
+   "tested": 2
+  },
+  {
+   "fact_id": "4c20eb5b-ab97-483a-9c59-774ee1501836",
+   "stem": "A 24-year-old with a closed tibial shaft fracture develops leg compartment syndrome and undergoes a single-incision lateral perifibular four-compartment fasciotomy. Which nerve must be identified and protected at the proximal end of the incision?",
+   "choices": [
+    "Superficial peroneal nerve",
+    "Sural nerve",
+    "Saphenous nerve",
+    "Tibial nerve"
+   ],
+   "answer": 0,
+   "why": "The superficial peroneal nerve runs in the lateral compartment and pierces the fascia along the lateral leg, so the proximal extent of a lateral perifibular incision places it at risk.",
+   "trap": 1,
+   "trap_why": "The sural nerve runs posteriorly in the calf, away from a lateral perifibular incision. It is a classic concern in posterior approaches near the ankle.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "fact_id": "d683e0d1-9ab4-4369-9120-3239b9d5eaad",
+   "stem": "During a two-incision fasciotomy for acute leg compartment syndrome, the surgeon works through the posteromedial incision about 2 cm behind the tibia. Which step gives access to the deep posterior compartment?",
+   "choices": [
+    "Elevate the soleus off the posterior tibia",
+    "Retract the gastrocnemius medial head anteriorly",
+    "Release fascia over the tibialis anterior muscle",
+    "Divide the intermuscular septum behind the fibula"
+   ],
+   "answer": 0,
+   "why": "The deep posterior compartment lies beneath the soleus. Detaching the soleus from its posteromedial tibial origin exposes the deep fascia over FDL and tibialis posterior so it can be released.",
+   "trap": 1,
+   "trap_why": "The gastrocnemius is part of the superficial posterior compartment. Moving it alone leaves the soleus covering the deep compartment.'",
+   "tier": "standard",
+   "tested": 1
+  }
+ ],
+ "guidance": [
+  {
+   "id": "cpg:acute-compartment-syndrome-2025:1908",
+   "statement": "Moderate-level evidence indicates that measuring pressure inside a compartment contributes to identifying acute compartment syndrome. Evidence does not support a single absolute pressure cutoff for diagnosis.",
+   "strength": "moderate",
+   "kind": "recommendation",
+   "direction": "for",
+   "guideline": "Acute Compartment Syndrome",
+   "year": 2025,
+   "url": "https://www.orthoguidelines.org/guideline-detail?id=1908"
+  },
+  {
+   "id": "cpg:acute-compartment-syndrome-2025:1909",
+   "statement": "Moderate evidence supports repeated or continuous intracompartmental pressure monitoring, using a diastolic blood pressure minus intracompartmental pressure threshold above 30 mmHg, to help rule out acute compartment syndrome.",
+   "strength": "moderate",
+   "kind": "recommendation",
+   "direction": "for",
+   "guideline": "Acute Compartment Syndrome",
+   "year": 2025,
+   "url": "https://www.orthoguidelines.org/guideline-detail?id=1909"
+  },
+  {
+   "id": "cpg:acute-compartment-syndrome-2025:1904",
+   "statement": "Limited evidence suggests that myoglobinuria and serum troponin may help diagnose acute compartment syndrome in patients with traumatic lower extremity injury.",
+   "strength": "limited",
+   "kind": "option",
+   "direction": "for",
+   "guideline": "Acute Compartment Syndrome",
+   "year": 2025,
+   "url": "https://www.orthoguidelines.org/guideline-detail?id=1904"
+  },
+  {
+   "id": "cpg:acute-compartment-syndrome-2025:1911",
+   "statement": "Limited evidence suggests that serial clinical examination findings may help in ruling in acute compartment syndrome.",
+   "strength": "limited",
+   "kind": "option",
+   "direction": "for",
+   "guideline": "Acute Compartment Syndrome",
+   "year": 2025,
+   "url": "https://www.orthoguidelines.org/guideline-detail?id=1911"
+  },
+  {
+   "id": "cpg:acute-compartment-syndrome-2025:1916",
+   "statement": "Limited evidence supports operative fixation, external or internal, for initial stabilization of long bone fractures with acute compartment syndrome that requires fasciotomy.",
+   "strength": "limited",
+   "kind": "option",
+   "direction": "for",
+   "guideline": "Acute Compartment Syndrome",
+   "year": 2025,
+   "url": "https://www.orthoguidelines.org/guideline-detail?id=1916"
+  },
+  {
+   "id": "cpg:acute-compartment-syndrome-2025:1917",
+   "statement": "Limited evidence suggests that negative pressure wound therapy may be used for fasciotomy wounds, reducing time to wound closure and the need for skin grafting.",
+   "strength": "limited",
+   "kind": "option",
+   "direction": "for",
+   "guideline": "Acute Compartment Syndrome",
+   "year": 2025,
+   "url": "https://www.orthoguidelines.org/guideline-detail?id=1917"
+  }
+ ]
+}

@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import dataclasses
 import json
+import os
 import unittest
 from unittest.mock import patch
 
@@ -17,6 +18,13 @@ def decode(frame: bytes):
 
 
 class WebStreamV13Tests(unittest.IsolatedAsyncioTestCase):
+    """Live packet composition, without the static brief/board layer (covered in test_case_briefs)."""
+
+    def setUp(self):
+        env = patch.dict(os.environ, {"CASEPREP_BRIEFS": "0"})
+        env.start()
+        self.addCleanup(env.stop)
+
     async def test_tha_mobile_choice_round_trip(self):
         async def stream(prompt):
             with patch("caseprep.engines.v1_1_web_stream.retrieve_case_qas", return_value=[]):

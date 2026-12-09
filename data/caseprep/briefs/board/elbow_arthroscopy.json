@@ -1,0 +1,187 @@
+{
+ "slug": "elbow_arthroscopy",
+ "topics": [
+  "elbow-arthroscopy-indications-and-approach"
+ ],
+ "boards_build": "boards-2026-11-08",
+ "facts": [
+  {
+   "id": "24db8fa0-3f54-4112-ac5c-1ad454424f18",
+   "label": "Avoid posteromedial portal due to ulnar nerve risk",
+   "statement": "Posteromedial portal placement in elbow arthroscopy should be avoided because the ulnar nerve is at high risk in that region.",
+   "tier": "core",
+   "tested": 2
+  },
+  {
+   "id": "9b3050d3-3ee6-4df7-bcbd-6c1ef9712ea4",
+   "label": "Thumb IP extension loss signals PIN injury",
+   "statement": "Loss of thumb IP extension after elbow arthroscopy indicates posterior interosseous nerve (PIN) injury, a branch of the radial nerve.",
+   "tier": "core",
+   "tested": 2
+  },
+  {
+   "id": "d7bb0c97-12c9-45cb-905d-69045621475a",
+   "label": "Anterolateral portal places posterior interosseous nerve at risk",
+   "statement": "The anterolateral portal is the elbow arthroscopy portal most commonly associated with PIN injury because of its close proximity to the radial nerve.",
+   "tier": "core",
+   "tested": 2
+  },
+  {
+   "id": "8d8ddf63-e765-4900-ae35-aff66083ca29",
+   "label": "Ulnar nerve injury from posteromedial portal causes intrinsic weakness",
+   "statement": "Injury to the ulnar nerve from posteromedial portal placement may cause intrinsic weakness, loss of finger abduction and adduction, and paresthesias over the volar and dorsal aspects of the 4th and 5th digits.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "ca0245b2-8975-43bd-845f-4ab6d104828e",
+   "label": "Anteromedial portal risks medial antebrachial cutaneous and median nerves",
+   "statement": "The anteromedial (direct medial) portal carries neurovascular risk to the medial antebrachial cutaneous nerve and the median nerve.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "207b4e6b-bf8d-48d4-96aa-6c8d81185ac0",
+   "label": "Proximal anterolateral portal still risks radial nerve",
+   "statement": "The proximal anterolateral portal in elbow arthroscopy places the radial nerve at risk.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "fc67c67e-7bba-43f2-90d7-0ed8926c754c",
+   "label": "Radial nerve injury at elbow causes wrist drop",
+   "statement": "Radial nerve injury at the level of the elbow causes wrist drop, with loss of wrist extension and metacarpophalangeal extension.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "34029342-457a-4302-b8ce-ff03843c0c3e",
+   "label": "PIN injury presents as motor weakness without paresthesia",
+   "statement": "Injury to the posterior interosseous nerve from elbow arthroscopy portal placement presents as motor weakness without paresthesia.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "21fe48f8-024b-447a-8fba-33199e103a2f",
+   "label": "Distal anterolateral portal risks radial nerve; place proximally",
+   "statement": "A more proximal anterolateral portal, placed at the sulcus between the capitellum and radial head, is recommended to decrease the risk of radial nerve injury in elbow arthroscopy.",
+   "tier": "standard",
+   "tested": 1
+  }
+ ],
+ "practice": [
+  {
+   "fact_id": "9b3050d3-3ee6-4df7-bcbd-6c1ef9712ea4",
+   "stem": "The day after elbow arthroscopy through an anterolateral portal, a patient cannot extend the thumb IP joint or the MCP joints of the fingers. Wrist extension is preserved with radial deviation, and dorsal hand sensation is intact. Which nerve is injured?",
+   "choices": [
+    "Posterior interosseous nerve",
+    "Anterior interosseous nerve",
+    "Superficial radial nerve",
+    "Ulnar nerve"
+   ],
+   "answer": 0,
+   "why": "Loss of thumb IP and finger MCP extension with intact sensation is a motor-only radial deficit. The PIN supplies EPL and EDC and has no cutaneous branch; radial deviation on wrist extension means ECRL, innervated before the PIN branches, is spared.",
+   "trap": 1,
+   "trap_why": "The AIN supplies FPL, FDP to the index and long fingers, and pronator quadratus. Injury gives loss of thumb IP and index DIP flexion (no 'OK' sign), not extension.",
+   "tier": "core",
+   "tested": 2
+  },
+  {
+   "fact_id": "d7bb0c97-12c9-45cb-905d-69045621475a",
+   "stem": "After elbow arthroscopy for loose body removal, a patient cannot extend the thumb IP joint or MCP joints but has normal sensation over the dorsal hand. Which portal most likely caused this injury?",
+   "choices": [
+    "Anterolateral portal",
+    "Anteromedial portal",
+    "Posterolateral portal",
+    "Direct lateral (soft spot) portal"
+   ],
+   "answer": 0,
+   "why": "Loss of thumb and finger extension with preserved dorsal hand sensation is a PIN palsy (pure motor). The anterolateral portal lies closest to the radial nerve/PIN, so it is the classic offender.",
+   "trap": 2,
+   "trap_why": "Posterolateral portal lies posteriorly, and injury is uncommon; the nerve at risk is mainly the posterior antebrachial cutaneous, a sensory deficit rather than motor loss.",
+   "tier": "core",
+   "tested": 2
+  },
+  {
+   "fact_id": "8d8ddf63-e765-4900-ae35-aff66083ca29",
+   "stem": "After elbow arthroscopy with a posteromedial portal, a patient reports numbness of the volar and dorsal ring and small fingers and cannot spread or adduct the fingers. Which nerve was injured?",
+   "choices": [
+    "Ulnar nerve",
+    "Posterior interosseous nerve",
+    "Median nerve",
+    "Medial antebrachial cutaneous nerve"
+   ],
+   "answer": 0,
+   "why": "The ulnar nerve lies posteromedially in the cubital tunnel. Injury weakens the interossei (finger abduction/adduction) and numbs the volar and dorsal 4th–5th digits.",
+   "trap": 3,
+   "trap_why": "The MABC is purely sensory, supplies the medial forearm, and is at risk with the anteromedial portal. It cannot cause intrinsic weakness.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "fact_id": "ca0245b2-8975-43bd-845f-4ab6d104828e",
+   "stem": "During elbow arthroscopy, a surgeon establishes the standard anteromedial (direct medial) portal, anterior and distal to the medial epicondyle. Which nerves are at greatest risk from this portal?",
+   "choices": [
+    "Medial antebrachial cutaneous nerve and median nerve",
+    "Posterior interosseous nerve and lateral antebrachial cutaneous nerve",
+    "Radial nerve and posterior antebrachial cutaneous nerve",
+    "Anterior interosseous nerve and lateral antebrachial cutaneous nerve"
+   ],
+   "answer": 0,
+   "why": "The anteromedial portal passes through the flexor-pronator origin near the medial antebrachial cutaneous nerve and the median nerve, so these are the structures at risk.",
+   "trap": 1,
+   "trap_why": "PIN and lateral antebrachial cutaneous nerve are lateral-side risks. They apply to the anterolateral portal, not a medial one.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "fact_id": "207b4e6b-bf8d-48d4-96aa-6c8d81185ac0",
+   "stem": "During elbow arthroscopy, a portal is established 2 cm proximal and 1 cm anterior to the lateral epicondyle. Which nerve lies closest to this portal and is most at risk?",
+   "choices": [
+    "Radial nerve",
+    "Median nerve",
+    "Ulnar nerve",
+    "Medial antebrachial cutaneous nerve"
+   ],
+   "answer": 0,
+   "why": "This proximal anterolateral portal lies laterally, where the radial nerve runs anterior to the lateral capsule. Proximal placement adds distance, but the radial nerve remains at risk.",
+   "trap": 1,
+   "trap_why": "The median nerve is at risk with the anteromedial portal on the medial side, not with a lateral portal.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "fact_id": "34029342-457a-4302-b8ce-ff03843c0c3e",
+   "stem": "After elbow arthroscopy using an anterolateral portal, a patient cannot extend the thumb IP joint or the finger MCP joints. Wrist extension is preserved with radial deviation. Which sensory finding is expected?",
+   "choices": [
+    "Normal sensation throughout the hand",
+    "Numbness over the dorsal first web space",
+    "Numbness over the volar thumb and index finger",
+    "Numbness over the lateral forearm"
+   ],
+   "answer": 0,
+   "why": "This is a PIN palsy. The PIN is a motor nerve with no cutaneous territory, so the patient has extensor weakness without paresthesia or sensory loss.",
+   "trap": 1,
+   "trap_why": "Dorsal first web space numbness comes from superficial radial nerve injury, or from a radial nerve injury proximal to its bifurcation.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "fact_id": "21fe48f8-024b-447a-8fba-33199e103a2f",
+   "stem": "During elbow arthroscopy, a surgeon wants to establish the anterolateral working portal while minimizing risk to the radial nerve. Where should this portal be placed?",
+   "choices": [
+    "At the sulcus between the capitellum and radial head",
+    "3 cm distal and 1 cm anterior to the lateral epicondyle",
+    "2 cm proximal and 2 cm anterior to the medial epicondyle",
+    "In the soft spot between olecranon, radial head, and lateral epicondyle"
+   ],
+   "answer": 0,
+   "why": "Moving the anterolateral portal proximally, to the capitellum–radial head sulcus, increases its distance from the radial nerve and lowers injury risk compared with the original distal position.",
+   "trap": 1,
+   "trap_why": "This is the classic original distal anterolateral position. It lies closest to the radial nerve and is no longer recommended.",
+   "tier": "standard",
+   "tested": 1
+  }
+ ],
+ "guidance": []
+}

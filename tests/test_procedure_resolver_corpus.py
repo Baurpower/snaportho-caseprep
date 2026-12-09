@@ -43,13 +43,28 @@ def resolve_offline(prompt: str):
 
 
 class ResolverCorpus(unittest.TestCase):
+    def test_resident_shorthand(self):
+        cases = {
+            "open tib fx I&D": "tibial_shaft_im_nail",
+            "tib plateau": "tibial_plateau_fracture_orif",
+            "bicondylar tib plateau ORIF": "tibial_plateau_fracture_orif",
+            "open tibial plateau fracture": "tibial_plateau_fracture_orif",
+            "trimal ankle": "trimalleolar_ankle_orif",
+            "DRF ORIF": "distal_radius_fracture_orif",
+            "BBFA ORIF": "both_bone_forearm_fracture_orif",
+            "THA DAA": "tha_anterior",
+        }
+        for prompt, expected in cases.items():
+            with self.subTest(prompt=prompt):
+                self.assertEqual(resolve_offline(prompt)["procedure_slug"], expected)
+
     def test_im_nailing_shorthand_routes_across_anatomic_regions(self):
         cases = {
-            "femoral shaft IMN": "femoral_shaft_fracture_orif",
-            "femur shaft nailing": "femoral_shaft_fracture_orif",
+            "femoral shaft IMN": "femoral_shaft_im_nail",
+            "femur shaft nailing": "femoral_shaft_im_nail",
             "proximal femur nailing": "intertrochanteric_hip_fracture_orif",
-            "humeral shaft IM nail": "humeral_shaft_fracture_orif",
-            "humerus shaft intramedullary nailing": "humeral_shaft_fracture_orif",
+            "humeral shaft IM nail": "humerus_im_nail",
+            "humerus shaft intramedullary nailing": "humerus_im_nail",
             "clavicle IMN": "clavicle_fracture_orif",
             "forearm nailing": "both_bone_forearm_fracture_orif",
             "ulna intramedullary nail": "both_bone_forearm_fracture_orif",

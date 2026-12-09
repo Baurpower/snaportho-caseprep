@@ -1,0 +1,203 @@
+{
+ "slug": "perthes_disease_surgery",
+ "topics": [
+  "legg-calve-perthes-disease"
+ ],
+ "boards_build": "boards-2026-11-08",
+ "facts": [
+  {
+   "id": "5b9f8eca-cf04-4828-b9fa-506fa1c55fe9",
+   "label": "Lateral pillar group B or B/C, age over 8: surgery",
+   "statement": "In Legg-Calve-Perthes disease, a lateral pillar group B or B/C border hip in a child older than 8 years at onset has a better outcome with surgical treatment, such as femoral or pelvic osteotomy.",
+   "tier": "core",
+   "tested": 2
+  },
+  {
+   "id": "4f99c1b3-8531-48e2-bc43-70d22b331b77",
+   "label": "Herring lateral pillar classification definitions",
+   "statement": "The Herring lateral pillar classification grades Legg-Calve-Perthes disease by lateral pillar involvement: Group B has less than 50% height loss of the lateral pillar, and Group C has greater than 50% height loss.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "5921e37f-9658-4f75-ad15-a12ac264877d",
+   "label": "Herring C hip has worst prognosis, aspherical head",
+   "statement": "In Legg-Calve-Perthes disease, maintenance of less than 50% of lateral pillar height on the Herring classification (Herring C hip) is the worst prognostic category, with most children ultimately developing aspherical femoral heads.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "a349e236-074d-410e-8396-73c651a723e0",
+   "label": "Younger age at onset predicts better LCPD outcome",
+   "statement": "The association between age at diagnosis and prognosis for patients with Legg-Calve-Perthes is Age <6 years old at diagnosis = better outcomes.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "a9197c41-2c46-4d42-8a55-8d1e0c16ee5a",
+   "label": "Catterall at-risk signs indicate severe disease",
+   "statement": "Catterall at-risk signs in Legg-Calve-Perthes disease indicate a more severe disease course and include the Gage sign, lateral calcification, lateral subluxation of the femoral head, horizontal physis, and metaphyseal cysts.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "001e31cd-b1f4-4178-a000-9c468dcb5e28",
+   "label": "Perthes prognosis: age <6, pillar A/B, spherical head at maturity",
+   "statement": "The most important prognostic variables in Legg-Calve-Perthes disease are age under 6 years at diagnosis, lateral pillar group A or B classification, and a spherical femoral head at skeletal maturity.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "70f0350b-2351-4b08-a67e-4a08ed57ad75",
+   "label": "Valgus osteotomy for hinge abduction impingement",
+   "statement": "Valgus-producing proximal femoral osteotomy can be indicated for painful hinge abduction caused by lateral femoral head impingement on the lateral acetabulum after Legg-Calve-Perthes disease.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "85cf28a5-2641-489d-8170-a67f3238707d",
+   "label": "Aspherical head at maturity predicts early hip arthritis",
+   "statement": "In Legg-Calve-Perthes disease, asphericity of the femoral head at skeletal maturity is most associated with degenerative arthritis of the hip developing after about age 40 years.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "49cb440b-e7da-40a0-8412-2892c083b4f2",
+   "label": "Perthes before age 6, pillar A or B: ~80% good outcome",
+   "statement": "In Legg-Calve-Perthes disease, children diagnosed before age 6 with lateral pillar group A or B involvement have an approximately 80% chance of a good outcome at skeletal maturity by Stulberg classification.",
+   "tier": "standard",
+   "tested": 1
+  }
+ ],
+ "practice": [
+  {
+   "fact_id": "5b9f8eca-cf04-4828-b9fa-506fa1c55fe9",
+   "stem": "A 9-year-old boy has 4 months of limp and groin pain. Radiographs in the fragmentation stage show Legg-Calve-Perthes disease with the lateral pillar maintaining about 70% of its original height. Which management gives the best long-term outcome?",
+   "choices": [
+    "Observation with activity restriction",
+    "Femoral varus or pelvic osteotomy",
+    "Abduction bracing alone",
+    "Valgus osteotomy for hinge abduction"
+   ],
+   "answer": 1,
+   "why": "Over 50% pillar height preservation is Herring group B; 70% falls in that range. With onset after age 8, containment by femoral varus or pelvic osteotomy gives a better outcome than nonoperative care.",
+   "trap": 0,
+   "trap_why": "Observation suits onset before age 6 and group A hips, which do well without surgery. At age 9 with group B, outcomes are worse untreated.",
+   "tier": "core",
+   "tested": 2
+  },
+  {
+   "fact_id": "4f99c1b3-8531-48e2-bc43-70d22b331b77",
+   "stem": "A 7-year-old boy with Legg-Calve-Perthes disease is in the fragmentation stage. AP pelvis radiographs show the lateral pillar of the femoral head has collapsed to about 30% of its original height. What is the Herring lateral pillar group?",
+   "choices": [
+    "Group A",
+    "Group B",
+    "Catterall group IV",
+    "Group C"
+   ],
+   "answer": 3,
+   "why": "Collapse to 30% of original height is a 70% height loss. That exceeds the 50% threshold, so this is Herring Group C.",
+   "trap": 1,
+   "trap_why": "Group B is less than 50% height loss, for example a pillar that keeps 70% of its height. Here only 30% of the height remains.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "fact_id": "a349e236-074d-410e-8396-73c651a723e0",
+   "stem": "Four boys with Legg-Calve-Perthes disease have the same lateral pillar group B involvement and differ only in age at diagnosis. Which age at diagnosis carries the best long-term prognosis?",
+   "choices": [
+    "4 years",
+    "7 years",
+    "9 years",
+    "11 years"
+   ],
+   "answer": 0,
+   "why": "Onset before age 6 gives more remaining growth for the femoral head to remodel to a spherical shape, so prognosis is best in the youngest child.",
+   "trap": 1,
+   "trap_why": "At 7, the child is past the age-6 favorable cutoff. Age 6–8 is an intermediate zone. Prognosis worsens further after 8, where surgery is considered for group B or B/C.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "fact_id": "a9197c41-2c46-4d42-8a55-8d1e0c16ee5a",
+   "stem": "A 9-year-old boy with Legg-Calve-Perthes disease has an AP pelvis radiograph reviewed for Catterall head-at-risk signs. Which radiographic finding is one of these signs and predicts a more severe course?",
+   "choices": [
+    "Lateral subluxation of the femoral head",
+    "Medial joint space narrowing",
+    "Sclerosis of the entire epiphysis",
+    "Crescent sign in the subchondral bone"
+   ],
+   "answer": 0,
+   "why": "Catterall at-risk signs are the Gage sign, lateral calcification, lateral subluxation, a horizontal physis and metaphyseal cysts. Each one signals a worse prognosis.",
+   "trap": 3,
+   "trap_why": "The crescent sign marks a subchondral fracture in the early fragmentation stage. It helps with staging (Salter-Thompson) but is not a Catterall at-risk sign.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "fact_id": "001e31cd-b1f4-4178-a000-9c468dcb5e28",
+   "stem": "A 5-year-old boy has Legg-Calve-Perthes disease of the right hip. Which combination of features most strongly predicts a good long-term outcome?",
+   "choices": [
+    "Age under 6 at diagnosis and lateral pillar group A or B",
+    "Age over 8 at diagnosis and lateral pillar group B/C",
+    "Female sex and lateral pillar group C",
+    "Catterall group IV with lateral subluxation"
+   ],
+   "answer": 0,
+   "why": "Onset before age 6 with a preserved lateral pillar (A or B) predicts a good result, and the outcome is confirmed by a spherical femoral head at maturity.",
+   "trap": 1,
+   "trap_why": "Age over 8 with B/C involvement predicts a poorer outcome. This is the group in which surgical containment is considered.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "fact_id": "70f0350b-2351-4b08-a67e-4a08ed57ad75",
+   "stem": "A 12-year-old with healed Legg-Calve-Perthes has groin pain with abduction. Arthrogram shows a flattened, enlarged head that lateralizes and levers on the acetabular rim in abduction, with improved congruity in adduction. Best surgical option?",
+   "choices": [
+    "Valgus proximal femoral osteotomy",
+    "Varus proximal femoral osteotomy",
+    "Salter innominate osteotomy",
+    "Adductor tenotomy with Petrie casting"
+   ],
+   "answer": 0,
+   "why": "Hinge abduction from the lateral head impinging on the rim is relieved by valgus osteotomy. It moves the hinge segment out of the joint and places the more congruent adducted position into weight-bearing.",
+   "trap": 1,
+   "trap_why": "Varus osteotomy is a containment procedure for an active, reducible, still-moldable head. It worsens hinge abduction.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "fact_id": "85cf28a5-2641-489d-8170-a67f3238707d",
+   "stem": "A 35-year-old man treated for Legg-Calve-Perthes disease at age 9 has a healed, aspherical, incongruent femoral head on radiographs. Which long-term outcome is he most at risk for?",
+   "choices": [
+    "Degenerative hip arthritis after about age 40",
+    "Recurrent osteonecrosis of the femoral head",
+    "Contralateral Perthes disease in adulthood",
+    "Slipped capital femoral epiphysis"
+   ],
+   "answer": 0,
+   "why": "Residual femoral head asphericity at skeletal maturity causes joint incongruity, which leads to degenerative arthritis that typically appears after about age 40.",
+   "trap": 1,
+   "trap_why": "Perthes is a self-limited childhood process. Adult osteonecrosis is a separate disease with its own risk factors, such as steroid or alcohol use.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "fact_id": "49cb440b-e7da-40a0-8412-2892c083b4f2",
+   "stem": "A 5-year-old boy has a limp and is diagnosed with Legg-Calve-Perthes disease. Radiographs in fragmentation show the lateral pillar maintains at least 50% of its original height. What is his approximate chance of a good (Stulberg I/II) outcome at skeletal maturity?",
+   "choices": [
+    "About 20%",
+    "About 50%",
+    "About 80%",
+    "Nearly 100%"
+   ],
+   "answer": 2,
+   "why": "Onset before age 6 with Herring lateral pillar A or B involvement carries roughly an 80% chance of a good Stulberg outcome at maturity, reflecting remodeling potential in young children.",
+   "trap": 1,
+   "trap_why": "About 50% fits older children or B/C hips, which have intermediate prognosis. Young age plus pillar A/B does much better.'",
+   "tier": "standard",
+   "tested": 1
+  }
+ ],
+ "guidance": []
+}

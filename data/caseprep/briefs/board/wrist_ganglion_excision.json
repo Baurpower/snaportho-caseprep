@@ -1,0 +1,256 @@
+{
+ "slug": "wrist_ganglion_excision",
+ "topics": [
+  "ganglion-cysts"
+ ],
+ "boards_build": "boards-2026-11-08",
+ "facts": [
+  {
+   "id": "1a0f9bba-6e9b-4b89-8be0-a35e48382db3",
+   "label": "Pediatric hand ganglion cysts often resolve; observe first",
+   "statement": "In children, observation with splinting is the initial treatment of choice for hand ganglion cysts, since nearly 80% resolve without surgery.",
+   "tier": "core",
+   "tested": 3
+  },
+  {
+   "id": "589dce0f-f0c2-417f-a22b-96d0f6776951",
+   "label": "Ganglion cyst wall lacks true synovial lining",
+   "statement": "Ganglion cysts do not have a true synovial or epithelial lining; they are lined by fibrous tissue and contain mucinous material.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "1a422b85-5259-4da3-94fb-61be6d6f7d9b",
+   "label": "Intralesional excision causes high recurrence",
+   "statement": "Intralesional (incomplete) excision of a ganglion cyst carries a high risk of recurrence.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "1ecec148-d925-4d34-b01e-d16d0badfabe",
+   "label": "Ganglion cyst: synovial lining, mucin content",
+   "statement": "Ganglion cyst histology: mucin-filled cavity lined by synovial cells.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "cb82b03a-cbb4-47c5-b72f-71f248193f7a",
+   "label": "Volar wrist ganglion treated by marginal excision",
+   "statement": "Volar wrist ganglion: surgical treatment is marginal excision.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "05246cf5-a94c-479f-8275-97c3f239fe24",
+   "label": "Open wrist ganglion excision recurs in roughly 15-20%",
+   "statement": "Open surgical excision of wrist ganglion cysts has a recurrence risk of roughly 15-20%.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "b9542d75-51be-4029-a6a8-d85436551618",
+   "label": "Dorsal wrist ganglion histology: mucin with fibroblasts",
+   "statement": "Dorsal wrist ganglion cysts show a mucin-filled cystic space with scattered spindled fibroblasts on histopathology.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "27c6bfda-6251-400a-b764-24ce2d47fbdd",
+   "label": "Retinacular cysts arise from A1/A2 pulleys, don't move with tendon",
+   "statement": "Retinacular cysts arise from the flexor pulley system (A1 or A2) and therefore do not move with the flexor tendon.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "73dfb185-c633-43e1-84ca-d3b63a4565d1",
+   "label": "Open excision recurrence lower than aspiration",
+   "statement": "Surgical excision of wrist ganglion cysts yields lower recurrence than needle aspiration, with open excision recurrence reported as significantly lower than aspiration.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "c26da90d-5db6-4e5b-85c4-c9381dba7859",
+   "label": "Dorsal wrist ganglion MRI signal characteristics",
+   "statement": "Dorsal wrist ganglion cysts typically present as a low-signal homogeneous mass on T1 and high signal on T2 MRI.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "96e83198-fd20-44bd-9aaa-ca0b109727d7",
+   "label": "Benign-appearing painless pediatric ganglion can be observed",
+   "statement": "A painless hand ganglion cyst in a child that is consistent with a benign history, exam, and ultrasound findings can be managed with observation rather than biopsy or advanced imaging.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "b05667d4-deea-4da4-84c0-3c0647e5578c",
+   "label": "Excise pediatric ganglions only if symptomatic and persistent",
+   "statement": "Surgical excision is reserved for symptomatic pediatric hand ganglion cysts that persist despite observation.",
+   "tier": "standard",
+   "tested": 1
+  }
+ ],
+ "practice": [
+  {
+   "fact_id": "1a0f9bba-6e9b-4b89-8be0-a35e48382db3",
+   "stem": "A 6-year-old has a 1-cm painless, transilluminating dorsal wrist mass noted for 2 months. It does not limit activity and radiographs are normal. What is the most appropriate initial management?",
+   "choices": [
+    "Observation with splinting",
+    "Needle aspiration of the cyst",
+    "Marginal excision including the stalk",
+    "Aspiration with corticosteroid injection"
+   ],
+   "answer": 0,
+   "why": "A painless, non-limiting pediatric ganglion has a benign natural history: nearly 80% resolve spontaneously, so observation with splinting comes first and no procedure is needed.",
+   "trap": 2,
+   "trap_why": "Marginal excision with the stalk is for cysts that stay symptomatic or persistent after observation; it carries recurrence risk and surgical morbidity.",
+   "tier": "core",
+   "tested": 3
+  },
+  {
+   "fact_id": "589dce0f-f0c2-417f-a22b-96d0f6776951",
+   "stem": "A 28-year-old woman undergoes excision of a dorsal wrist mass that transilluminated and contained thick, clear, jelly-like fluid. Histologic examination of the cyst wall would most likely show which lining?",
+   "choices": [
+    "Compressed collagen and fibroblasts without a cellular lining",
+    "Synovial lining cells resembling joint synovium",
+    "Stratified squamous epithelium with keratin debris",
+    "Multinucleated giant cells with hemosiderin-laden macrophages"
+   ],
+   "answer": 0,
+   "why": "Ganglion cysts are pseudocysts. The wall is fibrous tissue (collagen and fibroblasts) enclosing mucinous material, with no true synovial or epithelial lining.",
+   "trap": 1,
+   "trap_why": "A ganglion may communicate with the joint via a stalk, but its wall has no synovial cells. A true synovial lining is seen in synovial cysts, such as a Baker cyst.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "fact_id": "1a422b85-5259-4da3-94fb-61be6d6f7d9b",
+   "stem": "A 34-year-old woman undergoes excision of a dorsal wrist ganglion. The operative note states the cyst wall was opened and debulked, leaving the stalk and capsular attachment at the scapholunate interval. What is the most likely complication?",
+   "choices": [
+    "Recurrence of the ganglion",
+    "Scapholunate instability",
+    "Extensor tendon rupture",
+    "Complex regional pain syndrome"
+   ],
+   "answer": 0,
+   "why": "Leaving cyst wall and stalk is an intralesional (incomplete) excision. Residual stalk keeps communicating with the joint and refills, so recurrence is high.",
+   "trap": 1,
+   "trap_why": "SL instability is a concern if the SL ligament is aggressively resected with the stalk. Here the stalk and ligament were left intact.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "fact_id": "cb82b03a-cbb4-47c5-b72f-71f248193f7a",
+   "stem": "A 34-year-old woman has a painful, transilluminating mass at the volar radial wrist near the radial artery that recurred after aspiration. She elects surgery. Which type of resection is most appropriate?",
+   "choices": [
+    "Marginal excision of the cyst with its stalk",
+    "Excision of the cyst wall leaving the stalk intact",
+    "Wide excision with a cuff of normal tissue",
+    "Radical excision of the entire compartment"
+   ],
+   "answer": 0,
+   "why": "A ganglion is a benign synovial-lined, mucin-filled cyst. Removing it intact along its margin, including the stalk to the joint capsule, is sufficient and limits recurrence.",
+   "trap": 1,
+   "trap_why": "Leaving the stalk/capsular origin raises recurrence risk; removing the cyst without its stalk is inadequate. It would suffice only for a non-joint-origin lesion.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "fact_id": "05246cf5-a94c-479f-8275-97c3f239fe24",
+   "stem": "A 28-year-old woman asks about the chance her dorsal wrist ganglion will come back after open surgical excision. What recurrence rate should she be quoted?",
+   "choices": [
+    "Less than 2%",
+    "Roughly 15-20%",
+    "Roughly 50%",
+    "Roughly 75%"
+   ],
+   "answer": 1,
+   "why": "Open excision of a wrist ganglion recurs in roughly 15-20% of cases. Removing the cyst with its stalk lowers the risk, but recurrence remains common enough to counsel patients about it.",
+   "trap": 2,
+   "trap_why": "About 50% or more is the recurrence range quoted after aspiration alone, not after open excision.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "fact_id": "b9542d75-51be-4029-a6a8-d85436551618",
+   "stem": "A 28-year-old woman has a firm, transilluminating mass over the dorsal wrist at the scapholunate interval. It is excised. Which histopathologic finding is expected?",
+   "choices": [
+    "Mucin-filled cystic space with scattered spindled fibroblasts",
+    "Cyst lined by synovial cells with villous hyperplasia",
+    "Multinucleated giant cells with hemosiderin-laden macrophages",
+    "Keratin-filled cyst lined by stratified squamous epithelium"
+   ],
+   "answer": 0,
+   "why": "A ganglion is a pseudocyst: mucinous fluid within a wall of compressed collagen and scattered spindled fibroblasts, without a true epithelial or synovial lining.",
+   "trap": 1,
+   "trap_why": "Ganglia lack a true synovial lining. Synovial hyperplasia suggests synovitis or a synovial cyst, as seen in inflammatory arthritis.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "fact_id": "27c6bfda-6251-400a-b764-24ce2d47fbdd",
+   "stem": "A 34-year-old woman has a firm, tender, 4-mm pea-sized mass at the volar base of her middle finger near the MCP flexion crease. It stays in place when she actively flexes and extends the finger. What is the most likely origin of this lesion?",
+   "choices": [
+    "Flexor tendon sheath pulley (A1/A2)",
+    "Flexor digitorum superficialis tendon",
+    "Distal interphalangeal joint capsule",
+    "Digital nerve sheath"
+   ],
+   "answer": 0,
+   "why": "A retinacular (volar flexor sheath) ganglion arises from the A1 or A2 pulley. The pulley is fixed to bone, so the cyst does not glide with the flexor tendon during finger motion.",
+   "trap": 1,
+   "trap_why": "A tendon-origin mass, such as a giant cell tumour or nodule, moves with tendon excursion. This mass stays fixed during flexion and extension.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "fact_id": "73dfb185-c633-43e1-84ca-d3b63a4565d1",
+   "stem": "A 28-year-old woman has a symptomatic dorsal wrist ganglion and wants the treatment option least likely to recur. Which management offers the lowest recurrence rate?",
+   "choices": [
+    "Needle aspiration alone",
+    "Aspiration with corticosteroid injection",
+    "Open surgical excision",
+    "Observation with splinting"
+   ],
+   "answer": 2,
+   "why": "Open excision removes the cyst along with its stalk at the capsular origin. Its recurrence is significantly lower than needle aspiration, which leaves the stalk and wall in place.",
+   "trap": 1,
+   "trap_why": "Adding steroid to aspiration does not meaningfully lower recurrence versus aspiration alone. It is a less invasive option, not the lowest-recurrence one.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "fact_id": "c26da90d-5db6-4e5b-85c4-c9381dba7859",
+   "stem": "A 28-year-old woman has a firm, transilluminating mass over the dorsal scapholunate interval that fluctuates in size. MRI is obtained to confirm the diagnosis. Which signal pattern is expected?",
+   "choices": [
+    "Homogeneous low signal on T1 and high signal on T2",
+    "Homogeneous high signal on T1 and low signal on T2",
+    "Heterogeneous intermediate signal on T1 and T2 with blooming on gradient echo",
+    "Low signal on both T1 and T2 sequences"
+   ],
+   "answer": 0,
+   "why": "A ganglion is a mucin-filled cyst. Its fluid-like contents give homogeneous low T1 and bright T2 signal, with no internal solid component.",
+   "trap": 2,
+   "trap_why": "Heterogeneous signal with gradient-echo blooming from hemosiderin suggests giant cell tumor of tendon sheath or PVNS, not a simple ganglion.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "fact_id": "96e83198-fd20-44bd-9aaa-ca0b109727d7",
+   "stem": "A 6-year-old has a painless, firm, transilluminating mass on the dorsal wrist noted 2 months ago. Exam shows full motion and no neurovascular deficit; ultrasound shows a simple anechoic cyst. What is the next step?",
+   "choices": [
+    "Observation with reassurance",
+    "MRI with gadolinium",
+    "Core needle biopsy",
+    "Surgical excision"
+   ],
+   "answer": 0,
+   "why": "History, exam, and ultrasound all fit a benign ganglion. Pediatric ganglions often resolve spontaneously, so observation is appropriate without biopsy or advanced imaging.",
+   "trap": 1,
+   "trap_why": "MRI adds nothing when ultrasound confirms a simple cyst. It is reserved for atypical, solid, enlarging, or painful masses with a concerning picture.",
+   "tier": "standard",
+   "tested": 1
+  }
+ ],
+ "guidance": []
+}

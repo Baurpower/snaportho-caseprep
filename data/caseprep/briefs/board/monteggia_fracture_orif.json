@@ -1,0 +1,104 @@
+{
+ "slug": "monteggia_fracture_orif",
+ "topics": [
+  "monteggia-fractures"
+ ],
+ "boards_build": "boards-2026-11-08",
+ "facts": [
+  {
+   "id": "15255262-ecc5-4a33-b057-f5e9c9268746",
+   "label": "Persistent radial head dislocation signals ulnar malreduction; revise ulna",
+   "statement": "After ulnar fixation in a Monteggia injury, the elbow should be flexed and radial head stability evaluated; if the radial head remains unstable or dislocated, the ulna is malreduced and requires revision ORIF.",
+   "tier": "core",
+   "tested": 3
+  },
+  {
+   "id": "cf5f4c5f-bf3d-461a-8b19-6fbf89d27069",
+   "label": "Radial head dislocation direction follows ulnar shaft apex direction",
+   "statement": "In Monteggia fractures, the direction of radial head dislocation is determined by the apex direction of the ulnar shaft fracture; an apex-anterior ulnar fracture is associated with anterior radial head dislocation.",
+   "tier": "core",
+   "tested": 2
+  },
+  {
+   "id": "0a53ab5a-12a3-4f41-976e-eb1a09bd1fdd",
+   "label": "Associated radial head or neck fracture worsens functional outcome",
+   "statement": "In Monteggia fractures, the presence of an associated radial head or neck fracture (Monteggia variant) is associated with worse functional outcomes such as higher DASH scores.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "20a53ae0-c96a-4a0a-bd32-9a91c832a7df",
+   "label": "If radial head unreduced, revise ulna before radial neck osteotomy",
+   "statement": "If the radial head cannot be reduced following anatomic reduction of the ulna, revision ulnar ORIF should be attempted before radial neck osteotomy.",
+   "tier": "standard",
+   "tested": 1
+  }
+ ],
+ "practice": [
+  {
+   "fact_id": "15255262-ecc5-4a33-b057-f5e9c9268746",
+   "stem": "A 34-year-old undergoes plate fixation of a proximal third ulnar shaft fracture with anterior radial head dislocation. Intraoperative fluoroscopy with the elbow flexed shows the radial head still subluxated anteriorly. What is the next step?",
+   "choices": [
+    "Revise the ulnar reduction and fixation",
+    "Open reduction and annular ligament reconstruction",
+    "Accept and immobilize in supination for 6 weeks",
+    "Radial head excision"
+   ],
+   "answer": 0,
+   "why": "In Monteggia fixation the ulna is the key to the radial head. A radial head still subluxated after fixation means the ulna is malreduced in length or alignment, so revise the ulna until the radial head reduces.",
+   "trap": 1,
+   "trap_why": "Open reduction or annular ligament work addresses interposed soft tissue; consider it only after the ulna is confirmed anatomic. Here the ulnar reduction is the suspect.",
+   "tier": "core",
+   "tested": 3
+  },
+  {
+   "fact_id": "cf5f4c5f-bf3d-461a-8b19-6fbf89d27069",
+   "stem": "A 7-year-old falls on an outstretched hand. Radiographs show a proximal-third ulnar shaft fracture angulated with its apex pointing toward the volar side. In which direction is the radial head most likely displaced?",
+   "choices": [
+    "Anterior",
+    "Posterior",
+    "Lateral",
+    "Medial"
+   ],
+   "answer": 0,
+   "why": "In Monteggia injuries the radial head dislocates in the direction of the ulnar apex. Apex volar means anterior dislocation (Bado I), the most common pattern in children.",
+   "trap": 1,
+   "trap_why": "Posterior dislocation (Bado II) goes with an apex-posterior ulnar fracture and is less common, seen mostly in adults; this apex points volar.",
+   "tier": "core",
+   "tested": 2
+  },
+  {
+   "fact_id": "0a53ab5a-12a3-4f41-976e-eb1a09bd1fdd",
+   "stem": "A 45-year-old sustains a Monteggia fracture-dislocation treated with ulnar ORIF and closed reduction of the radiocapitellar joint. Which associated finding most predicts a worse long-term DASH score?",
+   "choices": [
+    "Concomitant radial head or neck fracture",
+    "Anterior (Bado type I) radial head dislocation",
+    "Isolated ulnar styloid fracture",
+    "Transverse rather than oblique ulnar fracture line"
+   ],
+   "answer": 0,
+   "why": "An associated radial head or neck fracture (Monteggia variant) adds articular injury to the radiocapitellar joint and is linked to worse function and higher DASH scores.",
+   "trap": 1,
+   "trap_why": "Anterior (Bado I) is the most common pattern and generally does well once the ulna is anatomically fixed; it is not the outcome-worsening feature here.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "fact_id": "20a53ae0-c96a-4a0a-bd32-9a91c832a7df",
+   "stem": "An adult with a Monteggia fracture undergoes ulnar ORIF; intraoperative fluoroscopy suggests anatomic ulnar alignment, but the radial head remains dislocated and will not reduce with closed manipulation. What is the next step?",
+   "choices": [
+    "Revise the ulnar fixation to correct residual malreduction",
+    "Perform a radial neck osteotomy to realign the head",
+    "Excise the radial head",
+    "Accept the position and immobilize in supination"
+   ],
+   "answer": 0,
+   "why": "A persistently dislocated radial head almost always reflects subtle ulnar malreduction (length/angulation). Revising the ulna precedes any radial osteotomy or other salvage.",
+   "trap": 1,
+   "trap_why": "Radial neck osteotomy is a later option, considered only after ulnar revision fails to achieve reduction, not the first move.",
+   "tier": "standard",
+   "tested": 1
+  }
+ ],
+ "guidance": []
+}
