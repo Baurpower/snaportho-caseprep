@@ -1,0 +1,1744 @@
+{
+ "format_version": 1,
+ "slug": "periprosthetic_hip_fracture_orif",
+ "status": "ai_brief",
+ "prompt_version": "brief-v1",
+ "model": "claude-haiku-5-5",
+ "generated_at": "2026-12-09T04:56:21Z",
+ "evidence_base": "ai_draft",
+ "approach_ids": [
+  "approach_lower_ext_thigh_lateral",
+  "femur_lateral_shaft_periprosthetic",
+  "hip_anterior_intrapelvic_acetabulum",
+  "hip_asis_osteotomy"
+ ],
+ "evidence": {
+  "D1": {
+   "text": "Vancouver B1 fractures (around or just below a well-fixed stem) are generally treated with ORIF, retaining the stem, rather than revision arthroplasty.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: tha-periprosthetic-fracture — Vancouver B1 fracture with well-fixed stem: ORIF with stem retention as default treatment",
+    "Orthobullets: tha-periprosthetic-fracture — Well-fixed THA stem with good bone stock: fixation (ORIF) rather than revision"
+   ]
+  },
+  "D2": {
+   "text": "Vancouver C fractures, well distal to the stem tip, are best treated with ORIF using a locking plate, with or without cerclage, while retaining the components.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: tha-periprosthetic-fracture — THA periprosthetic femur fracture: Vancouver C location and treatment"
+   ]
+  },
+  "D3": {
+   "text": "Interprosthetic femur fractures between well-fixed hip and knee implants can be treated with a plate spanning both prostheses, without bone grafting, with high reported union rates.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: tha-periprosthetic-fracture — Interprosthetic femur fracture between stable hip and knee implants: fixation without grafting"
+   ]
+  },
+  "D4": {
+   "text": "Vancouver AG (greater trochanter) fractures displaced >2 cm should be fixed with wires, cables or claw plates; those displaced <2 cm may be managed nonoperatively with protected weight bearing.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: tha-periprosthetic-fracture — Vancouver AG greater trochanteric periprosthetic fracture: displacement-based treatment",
+    "Orthobullets: tha-periprosthetic-fracture — Vancouver A trochanteric periprosthetic fracture management"
+   ]
+  },
+  "D5": {
+   "text": "Nondisplaced periprosthetic femur fractures with a stable prosthesis may be treated nonoperatively with a cast or brace.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: tha-periprosthetic-fracture — Nonoperative management of periprosthetic femur fracture: indications and contraindications"
+   ]
+  },
+  "D6": {
+   "text": "Treatment is set by fracture location, implant stability, bone quality and the patient's general condition.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: tha-periprosthetic-fracture — Femoral stem stability assessment to guide periprosthetic femur fracture treatment",
+    "AAOS ROCK: Periprosthetic Fractures Near Total Hip and Knee Arthroplasty Implants (p.19)"
+   ]
+  },
+  "D7": {
+   "text": "Contraindication to ORIF alone: a loose stem (B2/B3). These generally need femoral revision, and nonoperative care is contraindicated.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: tha-periprosthetic-fracture — Loose femoral stem B2/B3 treatment: revision rather than ORIF",
+    "Orthobullets: tha-periprosthetic-fracture — Nonoperative management of periprosthetic femur fracture: indications and contraindications"
+   ]
+  },
+  "D8": {
+   "text": "External fixation as definitive treatment should rarely be used when other options exist, because of the theoretical risk of seeding the prosthetic joint.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: tha-periprosthetic-fracture — External fixation as definitive treatment of periprosthetic fracture"
+   ]
+  },
+  "D9": {
+   "text": "Supine or lateral decubitus, with the lateral thigh accessible along the full length of femur needed.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Lateral approach to the femoral shaft (periprosthetic)"
+   ]
+  },
+  "D10": {
+   "text": "General or neuraxial anesthesia per anesthesia and surgeon preference. Give preoperative antibiotics and have blood typed and crossed for an extensile exposure.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D11": {
+   "text": "Use a radiolucent table that allows fluoroscopy from hip to knee. Bring the C-arm from the opposite side, drape the whole limb free and do not use a tourniquet.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D12": {
+   "text": "Pad all bony prominences. If lateral, use an axillary roll and secure pelvic positioners.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D13": {
+   "text": "Have the revision stem system and cable set available in case the stem proves loose intraoperatively.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D14": {
+   "text": "Landmarks: mark a line from the greater trochanter to the lateral femoral epicondyle over the length needed for the fracture and plate.",
+   "kind": "draft:approach",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Lateral approach to the femoral shaft (periprosthetic)"
+   ]
+  },
+  "D15": {
+   "text": "Incise along the line and open the fascia lata parallel to its fibers.",
+   "kind": "draft:approach",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Lateral approach to the femoral shaft (periprosthetic)"
+   ]
+  },
+  "D16": {
+   "text": "Separate vastus lateralis bluntly from the fascia lata with a Cobb elevator and retract it anteromedially.",
+   "kind": "draft:approach",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Lateral approach to the femoral shaft (periprosthetic)"
+   ]
+  },
+  "D17": {
+   "text": "Incise the investing fascia about 1 cm anterior to the lateral intermuscular septum. Elevate vastus lateralis off the septum and linea aspera, ligating profunda perforators as they pierce the septum.",
+   "kind": "draft:approach",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Lateral approach to the femoral shaft (periprosthetic)",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Lateral approach to the femoral shaft (periprosthetic)"
+   ]
+  },
+  "D18": {
+   "text": "Proximal extension (direct lateral/Hardinge): split the fascia lata and release the anterior third of gluteus medius and minimus, keeping the posterior attachment. Elevate anterior vastus lateralis in continuity as an anterior sleeve.",
+   "kind": "draft:approach",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Direct lateral (Hardinge) approach to the proximal femur (periprosthetic)",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Direct lateral (Hardinge) approach to the proximal femur (periprosthetic)"
+   ]
+  },
+  "D19": {
+   "text": "Expose the fracture while preserving soft-tissue attachments to the fragments. Evacuate hematoma and clean the fracture ends minimally.",
+   "kind": "draft:key_steps",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D20": {
+   "text": "Directly stress-test the femoral stem before committing to fixation. If the stem is loose, convert to femoral revision rather than ORIF alone.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: tha-periprosthetic-fracture — Femoral stem stability assessment to guide periprosthetic femur fracture treatment",
+    "Orthobullets: tha-periprosthetic-fracture — THA periprosthetic femur fracture: assessing femoral stem stability in Vancouver B fractures"
+   ]
+  },
+  "D21": {
+   "text": "Reduce the fracture with traction and clamps, restoring length, alignment and rotation. Indirect reduction against a single lateral locking plate can give satisfactory results.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: tha-periprosthetic-fracture — Plate constructs for periprosthetic femur fracture around a stable femoral stem"
+   ]
+  },
+  "D22": {
+   "text": "Hold the reduction and gain proximal fixation with cerclage cables or wires, then apply a long lateral femoral locking plate.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: tha-periprosthetic-fracture — THA periprosthetic femur fracture: Vancouver B1 ORIF fixation constructs",
+    "Orthobullets: tha-periprosthetic-fracture — Plate constructs for periprosthetic femur fracture around a stable femoral stem"
+   ]
+  },
+  "D23": {
+   "text": "Position the plate to overlap the stem and bypass the fracture by at least 2 cortical diameters.",
+   "kind": "draft:key_steps",
+   "source": [
+    "AAOS ROCK: Intraoperative Periprosthetic Fractures (p.14)",
+    "Orthobullets: tha-periprosthetic-fracture — Femoral revision stem bypass distance after periprosthetic fracture or cortical defect"
+   ]
+  },
+  "D24": {
+   "text": "Proximally, combine cables with bicortical locking screws in the trochanteric region, directed around the stem.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: tha-periprosthetic-fracture — THA periprosthetic femur fracture: Vancouver B1 ORIF fixation constructs"
+   ]
+  },
+  "D25": {
+   "text": "Distally, fix a minimum of 6-8 cortices with locking screws.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: femoral-shaft-fractures — Vancouver B1 periprosthetic femur ORIF distal locking fixation"
+   ]
+  },
+  "D26": {
+   "text": "Close by letting vastus lateralis fall back and repairing it where possible. Close in layers over a subfascial drain.",
+   "kind": "draft:key_steps",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Lateral approach to the femoral shaft (periprosthetic)"
+   ]
+  },
+  "D27": {
+   "text": "Profunda femoris perforators at the lateral intermuscular septum are the main hazard. Ligate the larger ones and cauterize the smaller ones before they retract posteriorly.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Lateral approach to the femoral shaft (periprosthetic)",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Lateral approach to the femoral shaft (periprosthetic)"
+   ]
+  },
+  "D28": {
+   "text": "Deep femoral artery and its branches are at risk when passing cerclage around the proximal femur; the midshaft is generally the safest level for cerclage.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "Orthobullets: tha-periprosthetic-fracture — Cerclage wiring site selection and vascular injury risk in the femur"
+   ]
+  },
+  "D29": {
+   "text": "Cerclage passer vascular injury can present as acute bleeding or later as swelling, persistent pain or a falling hematocrit from pseudoaneurysm.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "Orthobullets: femoral-shaft-fractures — Cerclage passer femoral vascular injury presentation"
+   ]
+  },
+  "D30": {
+   "text": "Pass cable passers subperiosteally, hugging the bone, to keep medial and posterior soft tissues out of the loop.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D31": {
+   "text": "Superior gluteal nerve crosses 3-5 cm proximal to the greater trochanter tip. Do not split gluteus medius beyond this if extending proximally.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Direct lateral (Hardinge) approach to the proximal femur (periprosthetic)",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Direct lateral (Hardinge) approach to the proximal femur (periprosthetic)"
+   ]
+  },
+  "D32": {
+   "text": "Femoral vessels and sciatic nerve lie medially and posteromedially; they are rarely injured unless the far cortex is breached by drills or screws.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Lateral approach to the femoral shaft (periprosthetic)",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Lateral approach to the femoral shaft (periprosthetic)"
+   ]
+  },
+  "D33": {
+   "text": "Standard B1/C construct: a long lateral locking plate with screws, adding cables or wires, hook plates or trochanteric fixation as needed for proximal purchase.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: tha-periprosthetic-fracture — THA periprosthetic femur fracture: Vancouver B1 ORIF fixation constructs",
+    "Orthobullets: tha-periprosthetic-fracture — Plate constructs for periprosthetic femur fracture around a stable femoral stem"
+   ]
+  },
+  "D34": {
+   "text": "Isolated unicortical locking screws around the stem lack rotational stability. Unicortical locked screws are weaker in torsion, and bicortical screws are most advantageous in osteoporotic diaphyseal bone.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: tha-periprosthetic-fracture — THA periprosthetic femur fracture: Vancouver B1 ORIF fixation constructs",
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.738)"
+   ]
+  },
+  "D35": {
+   "text": "A long working-length bridge plate with relative stability promotes secondary bone healing.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: tha-periprosthetic-fracture — Bridge plate fixation biology in femoral fracture"
+   ]
+  },
+  "D36": {
+   "text": "No technique (locking plate with strut allograft, MIPO, plates spanning the stem) has been shown superior for B1; choice is individualized. Allograft struts with cables are an option.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: tha-periprosthetic-fracture — Vancouver B1 (and C) ORIF fixation constructs and outcomes",
+    "Orthobullets: tha-periprosthetic-fracture — Vancouver B1 fracture with well-fixed stem: ORIF with stem retention as default treatment"
+   ]
+  },
+  "D37": {
+   "text": "Percutaneous submuscular plating can fix B1 and select fractures while limiting soft-tissue disruption.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: tha-periprosthetic-fracture — Vancouver B1 (and C) ORIF fixation constructs and outcomes"
+   ]
+  },
+  "D38": {
+   "text": "Retrograde nailing is limited by an ipsilateral THA, a closed-box PS knee, limited bone stock or a distal fracture line, and risks malreduction.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: tha-periprosthetic-fracture — Retrograde femoral nailing limitations in periprosthetic or distal femur fracture"
+   ]
+  },
+  "D39": {
+   "text": "If the stem is loose (B2): use a long cementless diaphyseal-engaging or modular fluted tapered stem bypassing the fracture, plus ORIF. Proximally coated stems are unsuitable.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: tha-periprosthetic-fracture — Vancouver B2 loose stem revision stem type",
+    "Orthobullets: tha-periprosthetic-fracture — Proximally coated femoral stem: unsuitability in Vancouver B2 and B3 fractures"
+   ]
+  },
+  "D40": {
+   "text": "Uncemented revision stems show better results than cemented stems in most studies; cement may extrude into the fracture and impair healing.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: tha-periprosthetic-fracture — Vancouver B2 periprosthetic femur fracture: cemented versus uncemented revision stem",
+    "Orthobullets: tha-periprosthetic-fracture — Cemented versus uncemented femoral stem in revision for periprosthetic femur fracture"
+   ]
+  },
+  "D41": {
+   "text": "B3 salvage: proximal femoral replacement in older patients, allograft-prosthesis composite in younger patients. PFR is not indicated when bone stock is adequate.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: tha-periprosthetic-fracture — Proximal femoral replacement for severe proximal bone loss in Vancouver B3",
+    "Orthobullets: tha-periprosthetic-fracture — Proximal femoral replacement in periprosthetic femur fracture: indications versus unnecessary use"
+   ]
+  },
+  "D42": {
+   "text": "Intraoperative stem stability testing is the gold standard and should be done in every case; preoperative radiographs may misdiagnose stem stability.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "Orthobullets: tha-periprosthetic-fracture — Femoral stem stability assessment to guide periprosthetic femur fracture treatment",
+    "Orthobullets: tha-periprosthetic-fracture — THA periprosthetic femur fracture: assessing femoral stem stability in Vancouver B fractures"
+   ]
+  },
+  "D43": {
+   "text": "Take AP and lateral fluoroscopy of the whole femur, hip to knee, to confirm reduction, plate position on the lateral shaft and screw length.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D44": {
+   "text": "Confirm proximal screws pass anterior or posterior to the stem without contacting it, and that cables sit snugly on bone.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D45": {
+   "text": "Before leaving the OR, compare length and rotation clinically with the contralateral limb.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D46": {
+   "text": "Confirm the construct and fracture are stable, and that no unprotected gap or stress riser is left between plate end and stem.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "AAOS ROCK: Intraoperative Periprosthetic Fractures (p.14)"
+   ]
+  },
+  "D47": {
+   "text": "Treating a loose stem as B1 with ORIF alone leads to higher reoperation rates, nonunion and early failure.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: tha-periprosthetic-fracture — Loose femoral stem B2/B3 treatment: revision rather than ORIF"
+   ]
+  },
+  "D48": {
+   "text": "Nonunion is the most common cause of reoperation after B1 ORIF.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: tha-periprosthetic-fracture — Vancouver B1 (and C) ORIF fixation constructs and outcomes"
+   ]
+  },
+  "D49": {
+   "text": "Leaving a stress riser between the plate and the stem tip risks refracture; overlap the plate with the stem.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "AAOS ROCK: Intraoperative Periprosthetic Fractures (p.14)",
+    "AAOS ROCK: Intraoperative Periprosthetic Fractures (p.11)"
+   ]
+  },
+  "D50": {
+   "text": "An unligated perforator that retracts into the posterior compartment can cause troublesome occult bleeding and hematoma.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Lateral approach to the femoral shaft (periprosthetic)",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Lateral approach to the femoral shaft (periprosthetic)"
+   ]
+  },
+  "D51": {
+   "text": "Proximal Hardinge extension can cause abductor weakness or limp and heterotopic ossification.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Direct lateral (Hardinge) approach to the proximal femur (periprosthetic)",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Direct lateral (Hardinge) approach to the proximal femur (periprosthetic)"
+   ]
+  },
+  "D52": {
+   "text": "ORIF of B1 fractures aims at optimal stability and rapid mobilization.",
+   "kind": "draft:postop",
+   "source": [
+    "AAOS ROCK: Postoperative Periprosthetic Fractures of the Femur and Acetabulum (p.5)"
+   ]
+  },
+  "D53": {
+   "text": "Weight bearing is usually protected (toe-touch to partial) for about 6 weeks, then advanced with radiographic healing, per surgeon preference.",
+   "kind": "draft:postop",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D54": {
+   "text": "Give VTE prophylaxis and early physiotherapy-led mobilization. Limit postoperative antibiotics to about 24 hours and remove the drain early per surgeon preference.",
+   "kind": "draft:postop",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D55": {
+   "text": "Take serial radiographs at roughly 2, 6 and 12 weeks, then until union.",
+   "kind": "draft:postop",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D56": {
+   "text": "Union may take several months; this was reported for interprosthetic fractures plated with LISS.",
+   "kind": "draft:postop",
+   "source": [
+    "Orthobullets: femoral-shaft-fractures — Periprosthetic femur fracture around well-fixed arthroplasty: LISS plate prognosis"
+   ]
+  },
+  "D57": {
+   "text": "The Vancouver classification grades periprosthetic femur fractures by location (A trochanteric, B at the stem, C distal), stem stability and bone stock.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D58": {
+   "text": "Stem stability is the key decision, and intraoperative stress testing is the gold standard because radiographs may misdiagnose it.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D59": {
+   "text": "B1 and C fractures around a well-fixed stem are treated with ORIF retaining the stem, while B2/B3 loose stems need femoral revision rather than ORIF alone.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D60": {
+   "text": "The usual B1 construct is a long lateral locking plate with cables, using bicortical locking screws in the trochanteric region because unicortical screws alone lack rotational stability.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D61": {
+   "text": "Fixation should bypass the fracture by at least 2 cortical diameters, with a minimum of 6-8 locked cortices distally.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D62": {
+   "text": "Profunda perforators at the lateral intermuscular septum must be ligated, and proximal cerclage risks the deep femoral artery.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D63": {
+   "text": "Nonunion is the most common cause of reoperation after B1 ORIF.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D64": {
+   "text": "One-year mortality after periprosthetic femur fracture is about 11%, and revision surgery within the first year is roughly 10%.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D65": {
+   "text": "Q: Describe the Vancouver classification for postoperative periprosthetic femur fractures. A: A = trochanteric (AG greater, AL lesser). B = around or just below the stem: B1 well-fixed stem, B2 loose stem with good bone stock, B3 loose stem with poor bone stock or severe comminution. C = well below the stem.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D66": {
+   "text": "Q: What is the single most important decision in a Vancouver B fracture, and how is it made? A: Whether the stem is stable. Intraoperative stress testing is the gold standard because radiographs may misclassify a stable stem.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D67": {
+   "text": "Q: B1 versus B2 is unclear on plain films. What can help? A: CT may be used for further evaluation, since differentiating B1 from B2 on radiographs alone can be difficult.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D68": {
+   "text": "Q: You open and the stem is loose with good proximal bone. What now? A: Treat as B2: ORIF plus revision to a long cementless diaphyseal-engaging or modular fluted tapered stem that bypasses the fracture by at least 2 cortical diameters.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D69": {
+   "text": "Q: How is a B3 fracture managed? A: Proximal femoral replacement in older patients, or an allograft-prosthesis composite in younger patients; fixation relying on proximal bone is futile.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D70": {
+   "text": "Q: Why bicortical rather than unicortical screws proximally around the stem? A: Isolated unicortical locking screws in the trochanteric region do not give adequate rotational stability; unicortical locked screws are weaker in torsion.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D71": {
+   "text": "Q: How many cortices should you get distally? A: A minimum of 6-8 cortices with locking screws is associated with higher construct stability and success.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D72": {
+   "text": "Q: How far must fixation bypass the fracture, and why? A: At least 2 cortical diameters. Bypassing the most distal cortical defect by 2 diameters restored femoral strength to up to 84% of the contralateral side.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D73": {
+   "text": "Q: When does a greater trochanter (AG) fracture need fixation? A: When displaced >2 cm: wires, cables or claw plate. Less than 2 cm may be treated nonoperatively with protected weight bearing.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D74": {
+   "text": "Q: Which vessels must you control in the lateral femoral approach? A: The perforating branches of the profunda femoris as they pierce the lateral intermuscular septum.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D75": {
+   "text": "Q: Where is cerclage safest, and how does a cerclage vascular injury present? A: The midshaft is generally safest; proximal cerclage risks the deep femoral artery. Injury presents as acute bleeding or later as swelling, pain or a falling hematocrit from pseudoaneurysm.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D76": {
+   "text": "Q: Why not definitive external fixation? A: It should rarely be used when other options exist, given the theoretical risk of seeding the prosthetic joint.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D77": {
+   "text": "Q: What is the most common reason for reoperation after B1 ORIF? A: Nonunion.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D78": {
+   "text": "Q: What risk factors predispose to periprosthetic femur fracture after THA? A: Female sex and age over 65. A loosened stem fractures at substantially lower torque than a well-fixed one, and cementless stems carry more early fracture risk than cemented stems in elderly patients.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D79": {
+   "text": "Q: How far above the trochanteric tip does the superior gluteal nerve cross? A: About 3-5 cm proximal to the tip of the greater trochanter.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "A1": {
+   "text": "[Lateral approach to the femur (thigh)] corridor: Extraperiosteal plane along the lateral femur, elevating vastus lateralis anteriorly off the lateral intermuscular septum",
+   "kind": "approach:corridor",
+   "source": [
+    "Lateral approach to the femur (thigh)"
+   ]
+  },
+  "A2": {
+   "text": "[Lateral approach to the femur (thigh)] positioning: Position the patient supine on a radiolucent table with a bump under the ipsilateral hip, or lateral, with the limb free-draped so length, rotation, and alignment can be controlled.",
+   "kind": "approach:positioning",
+   "source": [
+    "Lateral approach to the femur (thigh)"
+   ]
+  },
+  "A3": {
+   "text": "[Lateral approach to the femur (thigh)] incision: Make a longitudinal lateral incision along the line from the greater trochanter to the lateral femoral condyle, centered over the fracture or planned implant and extended only as far as needed.",
+   "kind": "approach:incision",
+   "source": [
+    "Lateral approach to the femur (thigh)"
+   ]
+  },
+  "A4": {
+   "text": "[Lateral approach to the femur (thigh)] superficial interval: Incise the fascia lata and iliotibial tract in line with the skin incision to expose the vastus lateralis.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Lateral approach to the femur (thigh)"
+   ]
+  },
+  "A5": {
+   "text": "[Lateral approach to the femur (thigh)] deep interval: Reflect vastus lateralis anteriorly off the lateral intermuscular septum and elevate it extraperiosteally from the lateral femur; there is no true internervous plane because vastus lateralis is femoral-nerve innervated throughout.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Lateral approach to the femur (thigh)"
+   ]
+  },
+  "A6": {
+   "text": "[Lateral approach to the femur (thigh)] layers: Skin, subcutaneous tissue, fascia lata and iliotibial tract, vastus lateralis, and the periosteum of the lateral femur.",
+   "kind": "approach:layers",
+   "source": [
+    "Lateral approach to the femur (thigh)"
+   ]
+  },
+  "A7": {
+   "text": "[Lateral approach to the femur (thigh)] structures at risk: The perforating branches of the profunda femoris artery are the principal structures at risk; avulsion causes brisk bleeding and retraction into the posterior compartment.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Lateral approach to the femur (thigh)"
+   ]
+  },
+  "A8": {
+   "text": "[Lateral approach to the femur (thigh)] structures at risk: Femoral-nerve motor branches to vastus lateralis are endangered by dissection carried too far anteriorly or proximally into the muscle belly.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Lateral approach to the femur (thigh)"
+   ]
+  },
+  "A9": {
+   "text": "[Lateral approach to the femur (thigh)] danger zones: Control the profunda perforators as they traverse the lateral intermuscular septum before they are divided, because a retracted perforator bleeds into the posterior thigh and is difficult to retrieve.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Lateral approach to the femur (thigh)"
+   ]
+  },
+  "A10": {
+   "text": "[Lateral approach to the femur (thigh)] exposure: Provides access to the entire lateral femoral shaft for plate or nail fixation and is readily extensile both proximally and distally.",
+   "kind": "approach:exposure",
+   "source": [
+    "Lateral approach to the femur (thigh)"
+   ]
+  },
+  "A11": {
+   "text": "[Lateral approach to the femur (thigh)] indications: Used for femoral-shaft plating (open or minimally invasive), intertrochanteric and subtrochanteric fixation, and periprosthetic femoral fracture fixation.",
+   "kind": "approach:indications",
+   "source": [
+    "Lateral approach to the femur (thigh)"
+   ]
+  },
+  "A12": {
+   "text": "[Lateral approach to the femur (thigh)] closure: Reapproximate vastus lateralis to the intermuscular septum where feasible, repair the fascia lata and iliotibial tract, and close subcutaneous tissue and skin.",
+   "kind": "approach:closure",
+   "source": [
+    "Lateral approach to the femur (thigh)"
+   ]
+  },
+  "A13": {
+   "text": "[Lateral approach to the femoral shaft (periprosthetic)] corridor: Lateral approach splitting the fascia lata and elevating vastus lateralis off the lateral intermuscular septum and linea aspera, ligating profunda perforators, to expose the femoral shaft",
+   "kind": "approach:corridor",
+   "source": [
+    "Lateral approach to the femoral shaft (periprosthetic)"
+   ]
+  },
+  "A14": {
+   "text": "[Lateral approach to the femoral shaft (periprosthetic)] positioning: Position supine or lateral decubitus with the lateral thigh accessible along the needed length of femur.",
+   "kind": "approach:positioning",
+   "source": [
+    "Lateral approach to the femoral shaft (periprosthetic)"
+   ]
+  },
+  "A15": {
+   "text": "[Lateral approach to the femoral shaft (periprosthetic)] incision: Incise along that line and open the fascia lata with a scalpel and scissors parallel to the incision along its fibers.",
+   "kind": "approach:incision",
+   "source": [
+    "Lateral approach to the femoral shaft (periprosthetic)"
+   ]
+  },
+  "A16": {
+   "text": "[Lateral approach to the femoral shaft (periprosthetic)] superficial interval: Separate vastus lateralis bluntly from the fascia lata with a Cobb elevator and retract it anteromedially.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Lateral approach to the femoral shaft (periprosthetic)"
+   ]
+  },
+  "A17": {
+   "text": "[Lateral approach to the femoral shaft (periprosthetic)] deep interval: Incise the investing fascia about 1 cm anterior to the intermuscular septum and detach vastus lateralis from the septum and linea aspera with a periosteal elevator, identifying and ligating the profunda perforating vessels as they pierce the septum from behind.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Lateral approach to the femoral shaft (periprosthetic)"
+   ]
+  },
+  "A18": {
+   "text": "[Lateral approach to the femoral shaft (periprosthetic)] layers: Skin, subcutaneous tissue, fascia lata, vastus lateralis, the perforating vessels at the lateral intermuscular septum, and the lateral femoral shaft.",
+   "kind": "approach:layers",
+   "source": [
+    "Lateral approach to the femoral shaft (periprosthetic)"
+   ]
+  },
+  "A19": {
+   "text": "[Lateral approach to the femoral shaft (periprosthetic)] structures at risk: The perforating branches of the profunda femoris at the septum are the main structures at risk; the femoral vessels and sciatic nerve lie medially and posteromedially and are not exposed by this approach.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Lateral approach to the femoral shaft (periprosthetic)"
+   ]
+  },
+  "A20": {
+   "text": "[Lateral approach to the femoral shaft (periprosthetic)] danger zones: The lateral intermuscular septum is the danger zone for perforating-vessel bleeding; a retracted, unligated perforator can cause troublesome occult bleeding.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Lateral approach to the femoral shaft (periprosthetic)"
+   ]
+  },
+  "A21": {
+   "text": "[Lateral approach to the femoral shaft (periprosthetic)] exposure: Exposes the lateral femoral shaft for plating over the required length.",
+   "kind": "approach:exposure",
+   "source": [
+    "Lateral approach to the femoral shaft (periprosthetic)"
+   ]
+  },
+  "A22": {
+   "text": "[Lateral approach to the femoral shaft (periprosthetic)] indications: Indicated for periprosthetic femoral fractures with a stable prosthesis, fractures distal to a prosthesis, and femoral shaft plating.",
+   "kind": "approach:indications",
+   "source": [
+    "Lateral approach to the femoral shaft (periprosthetic)"
+   ]
+  },
+  "A23": {
+   "text": "[Lateral approach to the femoral shaft (periprosthetic)] closure: Let vastus lateralis fall back over the femur and repair it to its anterior and lateral origin where possible, closing in layers over a subfascial drain.",
+   "kind": "approach:closure",
+   "source": [
+    "Lateral approach to the femoral shaft (periprosthetic)"
+   ]
+  },
+  "A24": {
+   "text": "[Anterior intrapelvic (modified Stoppa) approach to the acetabulum (periprosthetic)] corridor: Low Pfannenstiel approach through the linea alba behind the pubis into the true pelvis, along the pelvic brim to the quadrilateral surface, protecting the bladder and pelvic vessels",
+   "kind": "approach:corridor",
+   "source": [
+    "Anterior intrapelvic (modified Stoppa) approach to the acetabulum (periprosthetic)"
+   ]
+  },
+  "A25": {
+   "text": "[Anterior intrapelvic (modified Stoppa) approach to the acetabulum (periprosthetic)] positioning: Position supine with a sterile bolster under the knee of the injured leg to relax the psoas and vessels.",
+   "kind": "approach:positioning",
+   "source": [
+    "Anterior intrapelvic (modified Stoppa) approach to the acetabulum (periprosthetic)"
+   ]
+  },
+  "A26": {
+   "text": "[Anterior intrapelvic (modified Stoppa) approach to the acetabulum (periprosthetic)] incision: Make a Pfannenstiel incision above the symphysis and incise the rectus fascia longitudinally along the linea alba.",
+   "kind": "approach:incision",
+   "source": [
+    "Anterior intrapelvic (modified Stoppa) approach to the acetabulum (periprosthetic)"
+   ]
+  },
+  "A27": {
+   "text": "[Anterior intrapelvic (modified Stoppa) approach to the acetabulum (periprosthetic)] superficial interval: Retract both rectus bellies laterally, partly detach the medial rectus from the symphysis, and stay in the preperitoneal space while dissecting the bladder off the pelvis.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Anterior intrapelvic (modified Stoppa) approach to the acetabulum (periprosthetic)"
+   ]
+  },
+  "A28": {
+   "text": "[Anterior intrapelvic (modified Stoppa) approach to the acetabulum (periprosthetic)] deep interval: Follow the pelvic brim laterally, identify and control the corona mortis before it is divided, mobilize the obturator neurovascular bundle with a malleable retractor, and elevate the obturator internus and periosteum off the quadrilateral surface with a Cobb elevator.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Anterior intrapelvic (modified Stoppa) approach to the acetabulum (periprosthetic)"
+   ]
+  },
+  "A29": {
+   "text": "[Anterior intrapelvic (modified Stoppa) approach to the acetabulum (periprosthetic)] layers: Skin, subcutaneous tissue, rectus fascia and linea alba, rectus abdominis, the preperitoneal space with the bladder, and the inner pelvis and quadrilateral surface.",
+   "kind": "approach:layers",
+   "source": [
+    "Anterior intrapelvic (modified Stoppa) approach to the acetabulum (periprosthetic)"
+   ]
+  },
+  "A30": {
+   "text": "[Anterior intrapelvic (modified Stoppa) approach to the acetabulum (periprosthetic)] structures at risk: The external iliac vein, the corona mortis, the obturator neurovascular bundle, and the bladder are at risk.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Anterior intrapelvic (modified Stoppa) approach to the acetabulum (periprosthetic)"
+   ]
+  },
+  "A31": {
+   "text": "[Anterior intrapelvic (modified Stoppa) approach to the acetabulum (periprosthetic)] danger zones: The retropubic corona mortis and the external iliac vein near the elevators are the danger zones for catastrophic bleeding.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Anterior intrapelvic (modified Stoppa) approach to the acetabulum (periprosthetic)"
+   ]
+  },
+  "A32": {
+   "text": "[Anterior intrapelvic (modified Stoppa) approach to the acetabulum (periprosthetic)] exposure: Gives excellent visualization of the entire quadrilateral surface, pelvic brim, and pubic symphysis, extendable with a lateral window to the iliac fossa.",
+   "kind": "approach:exposure",
+   "source": [
+    "Anterior intrapelvic (modified Stoppa) approach to the acetabulum (periprosthetic)"
+   ]
+  },
+  "A33": {
+   "text": "[Anterior intrapelvic (modified Stoppa) approach to the acetabulum (periprosthetic)] indications: Indicated for ORIF of quadrilateral surface, anterior column, and periprosthetic acetabular fractures.",
+   "kind": "approach:indications",
+   "source": [
+    "Anterior intrapelvic (modified Stoppa) approach to the acetabulum (periprosthetic)"
+   ]
+  },
+  "A34": {
+   "text": "[Anterior intrapelvic (modified Stoppa) approach to the acetabulum (periprosthetic)] closure: Close the midline rectus and superficial layers protecting the bladder and peritoneum, and consider a subfascial drain given significant blood loss.",
+   "kind": "approach:closure",
+   "source": [
+    "Anterior intrapelvic (modified Stoppa) approach to the acetabulum (periprosthetic)"
+   ]
+  },
+  "A35": {
+   "text": "[ASIS osteotomy to extend anterior pelvic exposure] corridor: Digastric osteotomy of the anterior superior iliac spine with the sartorius and inguinal ligament attached, reflected medially to widen anterior pelvic and acetabular exposure while sparing the lateral femoral cutaneous nerve",
+   "kind": "approach:corridor",
+   "source": [
+    "ASIS osteotomy to extend anterior pelvic exposure"
+   ]
+  },
+  "A36": {
+   "text": "[ASIS osteotomy to extend anterior pelvic exposure] positioning: Position supine as part of an anterior pelvic or ilioinguinal exposure.",
+   "kind": "approach:positioning",
+   "source": [
+    "ASIS osteotomy to extend anterior pelvic exposure"
+   ]
+  },
+  "A37": {
+   "text": "[ASIS osteotomy to extend anterior pelvic exposure] incision: Through the anterior pelvic incision, expose the ASIS while protecting the lateral femoral cutaneous nerve.",
+   "kind": "approach:incision",
+   "source": [
+    "ASIS osteotomy to extend anterior pelvic exposure"
+   ]
+  },
+  "A38": {
+   "text": "[ASIS osteotomy to extend anterior pelvic exposure] superficial interval: Perform a digastric osteotomy of the ASIS with an osteotome or sagittal saw, keeping the sartorius and external oblique attached.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "ASIS osteotomy to extend anterior pelvic exposure"
+   ]
+  },
+  "A39": {
+   "text": "[ASIS osteotomy to extend anterior pelvic exposure] deep interval: Retract the osteotomized ASIS with the sartorius and external oblique medially to widen access to the deeper pelvis.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "ASIS osteotomy to extend anterior pelvic exposure"
+   ]
+  },
+  "A40": {
+   "text": "[ASIS osteotomy to extend anterior pelvic exposure] layers: Skin, subcutaneous tissue with the lateral femoral cutaneous nerve, the ASIS fragment with inguinal ligament and sartorius, and the inner pelvis.",
+   "kind": "approach:layers",
+   "source": [
+    "ASIS osteotomy to extend anterior pelvic exposure"
+   ]
+  },
+  "A41": {
+   "text": "[ASIS osteotomy to extend anterior pelvic exposure] structures at risk: The lateral femoral cutaneous nerve at the ASIS and, with the anterior retractor, the superior gluteal artery and nerve are at risk.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "ASIS osteotomy to extend anterior pelvic exposure"
+   ]
+  },
+  "A42": {
+   "text": "[ASIS osteotomy to extend anterior pelvic exposure] danger zones: The region of the ASIS is the danger zone for the lateral femoral cutaneous nerve, and deep anterior retractor placement endangers the superior gluteal artery and nerve.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "ASIS osteotomy to extend anterior pelvic exposure"
+   ]
+  },
+  "A43": {
+   "text": "[ASIS osteotomy to extend anterior pelvic exposure] exposure: Widens the anterior pelvic and acetabular exposure by reflecting the ASIS and its attached structures.",
+   "kind": "approach:exposure",
+   "source": [
+    "ASIS osteotomy to extend anterior pelvic exposure"
+   ]
+  },
+  "A44": {
+   "text": "[ASIS osteotomy to extend anterior pelvic exposure] indications: Indicated to extend anterior exposure for ORIF of periprosthetic acetabular fractures or revision arthroplasty.",
+   "kind": "approach:indications",
+   "source": [
+    "ASIS osteotomy to extend anterior pelvic exposure"
+   ]
+  },
+  "A45": {
+   "text": "[ASIS osteotomy to extend anterior pelvic exposure] closure: Repair the osteotomy with a single lag screw of at least 3.5 mm to resist nonunion and failure, then close in layers.",
+   "kind": "approach:closure",
+   "source": [
+    "ASIS osteotomy to extend anterior pelvic exposure"
+   ]
+  },
+  "F1": {
+   "text": "Vancouver B2 periprosthetic femur fractures with a loose femoral stem and adequate proximal bone are treated with revision of the femoral component. (board fact, tested 9x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Vancouver B2 loose stem requires femoral revision"
+   ]
+  },
+  "F2": {
+   "text": "Vancouver type B2 periprosthetic femur fractures have a loose stem with good bone stock and are treated with revision to a cementless porous-coated long stem extending at least two diameters beyond the fracture site. (board fact, tested 8x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Revise to long uncemented stem bypassing fracture by two diameters"
+   ]
+  },
+  "F3": {
+   "text": "For Vancouver B1 periprosthetic femur fractures with a stable stem, open reduction and internal fixation is indicated. (board fact, tested 7x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Vancouver B1 stable stem treated with ORIF, stem retained"
+   ]
+  },
+  "F4": {
+   "text": "An intraoperative calcar fracture should be managed by removing the implant, cerclage wire or cable fixation of the fracture, and reinsertion of the same-size femoral implant. (board fact, tested 4x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Intraoperative calcar fracture: remove stem, cerclage, reinsert"
+   ]
+  },
+  "F5": {
+   "text": "A loose femoral component with subsidence in a periprosthetic femur fracture is treated by revision to a long stem that bypasses the fracture. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Loose component with subsidence: long stem bypassing fracture"
+   ]
+  },
+  "F6": {
+   "text": "A Vancouver B1 periprosthetic femur fracture has a stable femoral stem, whereas B2 and B3 fractures have unstable stems. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Vancouver B1 means stable femoral stem"
+   ]
+  },
+  "F7": {
+   "text": "Vancouver B3 periprosthetic femur fractures occur around a loose femoral stem with very poor proximal femoral bone stock, making reconstruction of the proximal bone unrealistic. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Vancouver B3: poor proximal stock and comminution"
+   ]
+  },
+  "F8": {
+   "text": "In the Vancouver classification, a B2 periprosthetic femur fracture occurs around or just below a loose femoral stem with good proximal bone stock. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Vancouver B2 is a loose stem with good bone stock"
+   ]
+  },
+  "F9": {
+   "text": "The Vancouver classification system for periprosthetic femoral fractures incorporates fracture location, stem fixation, and bone stock. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Vancouver type set by location, stability, and bone stock"
+   ]
+  },
+  "F10": {
+   "text": "A nondisplaced intraoperative acetabular fracture during THA with a stable acetabular component generally requires no additional fixation or revision. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Stable acetabular fracture with stable cup needs no fixation"
+   ]
+  },
+  "F11": {
+   "text": "Interprosthetic femur fractures with well-fixed implants can be treated with ORIF without bone grafting, with high rates of union reported. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Interprosthetic femur fracture: ORIF spanning well-fixed implants"
+   ]
+  },
+  "F12": {
+   "text": "Vancouver B3 fractures with poor proximal bone quality often require proximal femoral replacement rather than revision with a distally fixed prosthesis. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Vancouver B3 with massive bone loss: proximal femoral replacement"
+   ]
+  },
+  "F13": {
+   "text": "Cemented fixation is less ideal for femoral revision in the setting of a periprosthetic fracture because cement can interfere with fracture healing. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Avoid cemented femoral revision with periprosthetic fracture"
+   ]
+  },
+  "F14": {
+   "text": "In periprosthetic femur fractures requiring revision, uncemented stems have demonstrated superior clinical results compared with cemented stems in most studies. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Uncemented stems outperform cemented in periprosthetic revision"
+   ]
+  },
+  "F15": {
+   "text": "A stable implant does not need to be revised when there is adequate bone stock for fixation of a periprosthetic femoral fracture. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Stable stem needs no revision when bone stock suffices"
+   ]
+  },
+  "F16": {
+   "text": "Periprosthetic femoral fracture treatment is directed by fracture location, implant stability, and remaining bone stock. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Fracture location, implant stability, bone stock direct treatment"
+   ]
+  },
+  "F17": {
+   "text": "When revising a femoral stem for periprosthetic fracture, the uncemented stem should bypass the most distal cortical deficiency by two cortical diameters to restore femoral strength toward the contralateral side. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Revision stem should bypass distal deficit by two cortical diameters"
+   ]
+  },
+  "F18": {
+   "text": "Bridge plate fixation with long working length and relative stability promotes secondary bone healing. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Bridge plate fixation promotes secondary healing"
+   ]
+  },
+  "F19": {
+   "text": "Vancouver C periprosthetic femur fractures below a well-fixed femoral component are best treated with ORIF using a locking plate and cerclage wires/screws while retaining the components. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Vancouver C below well-fixed stem: ORIF with locking plate"
+   ]
+  },
+  "F20": {
+   "text": "Vancouver AL fractures involve the lesser trochanter, whereas Vancouver AG fractures involve the greater trochanter. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Lesser trochanter fractures are Vancouver AL, not AG"
+   ]
+  },
+  "F21": {
+   "text": "The femoral midshaft is generally considered the safest area for cerclage wiring because the superficial and deep femoral arteries lie at safe distances from the bone there. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Cerclage at midshaft is safest; proximal wiring risks deep femoral artery"
+   ]
+  },
+  "F22": {
+   "text": "Inadequate proximal femoral bone stock is the most important risk factor for fatigue fracture of fully porous-coated uncemented femoral stems. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Poor proximal bone stock drives fatigue fracture of porous stems"
+   ]
+  },
+  "F23": {
+   "text": "Intraoperative periprosthetic acetabular fractures that do not compromise implant stability may be treated with additional screws and postoperative weightbearing limitations. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Acetabular fracture with stable cup: screws and weightbearing limit"
+   ]
+  },
+  "F24": {
+   "text": "Acetabular fractures that propagate to cause acetabular discontinuity or compromise implant stability may require column plating or cup-cage constructs. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Acetabular discontinuity needs column plating or cup-cage"
+   ]
+  },
+  "F25": {
+   "text": "For a loose cemented femoral stem with good bone stock and an impending periprosthetic fracture, revision with an uncemented long-stem prosthesis is preferred. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Loose cemented stem with good stock: uncemented long stem"
+   ]
+  },
+  "F26": {
+   "text": "Vancouver B2 and B3 periprosthetic fractures treated without revision of the femoral component have a higher reoperation rate. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Nonrevised B2 and B3 fractures have higher reoperation"
+   ]
+  },
+  "F27": {
+   "text": "Posterior column fixation with a cup-cage construct addresses bi-columnar instability in a displaced transverse periprosthetic acetabular fracture with acetabular component migration. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Posterior column fixation with cup-cage for transverse fracture"
+   ]
+  },
+  "F28": {
+   "text": "Intraoperative femoral periprosthetic fracture during total hip arthroplasty is treated with adequate exposure, anatomic reduction, and bypass of the fracture with a long stem. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Intraoperative femur fracture: adequate exposure, reduction, long stem bypass"
+   ]
+  },
+  "F29": {
+   "text": "Intraoperative femoral fractures during total hip arthroplasty should be considered inherently unstable and treated with cerclage wiring. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Intraoperative femoral fracture: long stem versus cerclage debate"
+   ]
+  },
+  "F30": {
+   "text": "Vancouver Type A2 calcar fractures that are minimally displaced and stabilized with cerclage wiring and implant placement generally do not require postoperative weight bearing restriction. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Vancouver A2 calcar fracture: no weightbearing restriction after cerclage"
+   ]
+  }
+ },
+ "common": {
+  "plan": "Confirm stem stability by direct intraoperative stress test. If the stem is stable, fix the fracture with a long lateral locking plate and cables, retaining the components. If loose, convert to femoral revision.",
+  "indication": [
+   {
+    "text": "Vancouver B1 or C fracture around or below a well-fixed stem: ORIF with the stem retained.",
+    "cite": [
+     "D1",
+     "D2",
+     "F3",
+     "F19"
+    ]
+   },
+   {
+    "text": "A loose stem (B2/B3) is not an ORIF-alone indication; it needs femoral revision.",
+    "cite": [
+     "D7",
+     "F1",
+     "F5"
+    ]
+   },
+   {
+    "text": "Treatment is set by fracture location, stem stability, bone stock and general condition.",
+    "cite": [
+     "D6",
+     "F9",
+     "F16"
+    ]
+   }
+  ],
+  "setup": [
+   {
+    "text": "Supine or lateral decubitus, with the lateral thigh accessible along the full length of the femur.",
+    "cite": [
+     "D9"
+    ]
+   },
+   {
+    "text": "Radiolucent table allowing hip-to-knee fluoroscopy. C-arm from the opposite side, limb free-draped, no tourniquet.",
+    "cite": [
+     "D11"
+    ]
+   },
+   {
+    "text": "Pad all prominences. If lateral, use an axillary roll and secure pelvic positioners.",
+    "cite": [
+     "D12"
+    ]
+   },
+   {
+    "text": "Preoperative antibiotics. Type and cross for an extensile exposure. Anesthesia per preference.",
+    "cite": [
+     "D10"
+    ]
+   },
+   {
+    "text": "Revision stem system and cable set open in the room in case the stem proves loose.",
+    "cite": [
+     "D13"
+    ]
+   }
+  ],
+  "approach": {
+   "name": "Lateral approach to the femoral shaft (periprosthetic), extensile proximally",
+   "incision": {
+    "text": "Mark a line from the greater trochanter to the lateral femoral epicondyle over the fracture and plate length. Incise along it, extended only as needed.",
+    "cite": [
+     "D14",
+     "A3"
+    ]
+   },
+   "intervals": [
+    {
+     "text": "Open the fascia lata parallel to its fibers.",
+     "cite": [
+      "D15"
+     ]
+    },
+    {
+     "text": "Separate vastus lateralis bluntly from the fascia lata with a Cobb elevator and retract it anteromedially.",
+     "cite": [
+      "D16"
+     ]
+    },
+    {
+     "text": "Incise the investing fascia about 1 cm anterior to the lateral intermuscular septum. Elevate vastus lateralis off the septum and linea aspera.",
+     "cite": [
+      "D17"
+     ]
+    }
+   ],
+   "exposure": [
+    {
+     "text": "Proximal extension: split fascia lata and release the anterior third of gluteus medius and minimus, keeping the posterior attachment.",
+     "cite": [
+      "D18"
+     ]
+    },
+    {
+     "text": "Proximal extension can cause abductor weakness, limp or heterotopic ossification; keep it no longer than needed.",
+     "cite": [
+      "D51"
+     ]
+    },
+    {
+     "text": "Closure: let vastus lateralis fall back and repair it where possible. Close in layers over a subfascial drain.",
+     "cite": [
+      "D26",
+      "A23"
+     ]
+    }
+   ]
+  },
+  "steps": [
+   {
+    "title": "Expose the fracture",
+    "text": "Expose preserving soft-tissue attachments to the fragments. Evacuate hematoma and clean fracture ends minimally.",
+    "cite": [
+     "D19"
+    ]
+   },
+   {
+    "title": "Stress-test the stem",
+    "text": "Directly stress-test the femoral stem before committing to fixation. If loose, convert to femoral revision rather than ORIF alone.",
+    "cite": [
+     "D20",
+     "D42",
+     "D58"
+    ]
+   },
+   {
+    "title": "Reduce",
+    "text": "Use traction and clamps to restore length, alignment and rotation. Indirect reduction against a single lateral plate can be satisfactory.",
+    "cite": [
+     "D21"
+    ]
+   },
+   {
+    "title": "Hold and provisionally fix",
+    "text": "Hold the reduction with cerclage cables or wires to gain proximal purchase.",
+    "cite": [
+     "D22"
+    ]
+   },
+   {
+    "title": "Apply the plate",
+    "text": "Apply a long lateral femoral locking plate that overlaps the stem and bypasses the fracture by at least 2 cortical diameters.",
+    "cite": [
+     "D22",
+     "D23",
+     "D61"
+    ]
+   },
+   {
+    "title": "Fix proximally and distally",
+    "text": "Proximally, combine cables with bicortical locking screws around the stem. Distally, lock at least 6-8 cortices.",
+    "cite": [
+     "D24",
+     "D25",
+     "D60"
+    ]
+   },
+   {
+    "title": "Check fluoroscopy and length",
+    "text": "AP and lateral fluoroscopy hip to knee for reduction, plate position and screw length. Compare length and rotation with the contralateral limb before leaving.",
+    "cite": [
+     "D43",
+     "D45",
+     "D46"
+    ]
+   },
+   {
+    "title": "Close",
+    "text": "Close in layers over a subfascial drain.",
+    "cite": [
+     "D26"
+    ]
+   }
+  ],
+  "decisions": [
+   {
+    "title": "Stem stable or loose?",
+    "text": "Stable: ORIF retaining the stem. Loose: revision to a long cementless stem bypassing the fracture, plus ORIF.",
+    "cite": [
+     "D20",
+     "F1",
+     "F2",
+     "D39"
+    ]
+   },
+   {
+    "title": "Cement or uncemented revision?",
+    "text": "If revising, uncemented stems do better in most studies; cement can extrude into the fracture and impair healing.",
+    "cite": [
+     "D40",
+     "F13",
+     "F14"
+    ]
+   },
+   {
+    "title": "External fixation?",
+    "text": "Should rarely be used as definitive treatment because of the theoretical risk of seeding the prosthetic joint.",
+    "cite": [
+     "D8",
+     "D76"
+    ]
+   },
+   {
+    "title": "Cerclage level?",
+    "text": "Midshaft is generally safest. Proximal cerclage risks the deep femoral artery.",
+    "cite": [
+     "D28",
+     "F21"
+    ]
+   }
+  ],
+  "danger": [
+   {
+    "structure": "Profunda femoris perforators",
+    "when": "At the lateral intermuscular septum as vastus lateralis is elevated.",
+    "protect": "Ligate the larger ones and cauterize the smaller before they retract posteriorly.",
+    "cite": [
+     "D27",
+     "A7",
+     "D50"
+    ]
+   },
+   {
+    "structure": "Deep femoral artery",
+    "when": "Passing cerclage around the proximal femur.",
+    "protect": "Use midshaft cerclage. Pass cable passers subperiosteally, hugging the bone.",
+    "cite": [
+     "D28",
+     "D30",
+     "F21"
+    ]
+   },
+   {
+    "structure": "Cerclage passer vessels",
+    "when": "Passing cables or wires around the femur.",
+    "protect": "Keep medial and posterior soft tissue out of the loop. Suspect pseudoaneurysm if bleeding, swelling or falling hematocrit.",
+    "cite": [
+     "D29",
+     "D30"
+    ]
+   },
+   {
+    "structure": "Superior gluteal nerve",
+    "when": "Proximal extension splits gluteus medius.",
+    "protect": "Nerve crosses 3-5 cm above the trochanter tip. Do not split gluteus medius beyond this.",
+    "cite": [
+     "D31",
+     "D79"
+    ]
+   },
+   {
+    "structure": "Femoral nerve motor branches to vastus lateralis",
+    "when": "Dissection carried too far anteriorly or proximally into the muscle belly.",
+    "protect": "Keep elevation at the septum and linea aspera. Do not dig into the muscle belly.",
+    "cite": [
+     "A8",
+     "A17"
+    ]
+   }
+  ],
+  "postop": {
+   "immobilization": "No brace documented; the construct aims at stability for rapid mobilization.",
+   "weight_bearing": "Toe-touch to partial weight bearing for about 6 weeks, then advance with radiographic healing.",
+   "motion": "Early physiotherapy-led mobilization.",
+   "dvt": "VTE prophylaxis; agent and duration per attending.",
+   "follow_up": "Radiographs at about 2, 6 and 12 weeks, then until union.",
+   "red_flags": [
+    "Falling hematocrit, new swelling or persistent pain (possible pseudoaneurysm)",
+    "Wound drainage or fever",
+    "Loss of length or rotation on films or exam",
+    "New thigh or leg numbness or weakness"
+   ],
+   "ask_attending": [
+    "Toe-touch or partial weight bearing, and for how long: 6 weeks or longer?",
+    "VTE agent and duration?",
+    "Antibiotics stopped at about 24 hours?",
+    "Drain removal timing?",
+    "Number and spacing of cerclage cables?"
+   ],
+   "cite": [
+    "D52",
+    "D53",
+    "D54",
+    "D55"
+   ]
+  },
+  "must_know": [
+   {
+    "text": "Stem stability decides the case. Intraoperative stress testing is the gold standard.",
+    "cite": [
+     "D58",
+     "D42"
+    ]
+   },
+   {
+    "text": "B1 and C: ORIF retaining a well-fixed stem. B2/B3 loose stems need revision, not ORIF alone.",
+    "cite": [
+     "D59",
+     "F1",
+     "F6"
+    ]
+   },
+   {
+    "text": "Proximal fixation uses cables plus bicortical locking screws. Unicortical screws lack rotational stability.",
+    "cite": [
+     "D60",
+     "D34"
+    ]
+   },
+   {
+    "text": "Bypass the fracture by at least 2 cortical diameters, with 6-8 locked cortices distally.",
+    "cite": [
+     "D61",
+     "F17"
+    ]
+   },
+   {
+    "text": "Ligate profunda perforators at the lateral septum. Midshaft cerclage avoids the deep femoral artery.",
+    "cite": [
+     "D62",
+     "F21"
+    ]
+   },
+   {
+    "text": "Nonunion is the most common cause of reoperation after B1 ORIF.",
+    "cite": [
+     "D63",
+     "D48"
+    ]
+   },
+   {
+    "text": "One-year mortality is about 11%; revision within the first year is about 10%.",
+    "cite": [
+     "D64"
+    ]
+   }
+  ],
+  "oral_questions": [
+   {
+    "q": "What decides between ORIF and revision for a Vancouver B fracture?",
+    "a": "Stem stability. A stable stem gets ORIF. A loose stem needs femoral revision with a long stem bypassing the fracture.",
+    "cite": [
+     "D59",
+     "F6",
+     "F1"
+    ]
+   },
+   {
+    "q": "How do you test the stem, and why?",
+    "a": "Direct intraoperative stress test. Radiographs may misclassify stability.",
+    "cite": [
+     "D42",
+     "D66"
+    ]
+   },
+   {
+    "q": "Why bicortical proximal screws?",
+    "a": "Unicortical locked screws are weaker in torsion and do not give adequate rotational stability.",
+    "cite": [
+     "D70",
+     "D34"
+    ]
+   },
+   {
+    "q": "How far must fixation bypass the fracture, and how many distal cortices?",
+    "a": "At least 2 cortical diameters. A minimum of 6-8 locked cortices distally.",
+    "cite": [
+     "D72",
+     "D71",
+     "F17"
+    ]
+   },
+   {
+    "q": "Which vessels are at risk in the lateral approach, and how do you protect them?",
+    "a": "Profunda perforators at the lateral septum. Ligate larger ones and cauterize smaller before they retract.",
+    "cite": [
+     "D74",
+     "D27"
+    ]
+   },
+   {
+    "q": "Where is cerclage safest?",
+    "a": "Midshaft. Proximal cerclage risks the deep femoral artery.",
+    "cite": [
+     "D75",
+     "F21"
+    ]
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "b1",
+   "label": "Vancouver B1, stable stem",
+   "your_case": "Fracture around or just below a well-fixed stem, stable on intraoperative stress test.",
+   "match_terms": [
+    "b1",
+    "vancouver b1",
+    "stable stem",
+    "well fixed",
+    "well-fixed",
+    "around the stem",
+    "lateral plate"
+   ],
+   "is_default": true,
+   "plan": "Retain the stable stem. Use a long lateral locking plate with cables, overlapping the stem and bypassing the fracture by at least 2 cortical diameters.",
+   "approach_name": "",
+   "approach_notes": [
+    {
+     "text": "Extend proximally only if needed for proximal purchase, and protect the superior gluteal nerve.",
+     "cite": [
+      "D18",
+      "D31"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Overlap the plate with the stem and bypass the fracture by at least 2 cortical diameters.",
+     "check": "Fluoroscopy AP and lateral of the whole femur shows no gap or stress riser between plate end and stem.",
+     "mistake": "A stress riser between plate and stem tip leads to refracture.",
+     "cite": [
+      "D23",
+      "D46",
+      "D49",
+      "D61"
+     ]
+    },
+    {
+     "step": "Place proximal bicortical locking screws in the trochanteric region, directed around the stem, combined with cables.",
+     "check": "Screws pass anterior or posterior to the stem without contacting it. Cables sit snugly on bone.",
+     "mistake": "Unicortical screws give poor rotational stability. A screw touching the stem is a failure point.",
+     "cite": [
+      "D24",
+      "D44",
+      "D34"
+     ]
+    },
+    {
+     "step": "Lock at least 6-8 distal cortices.",
+     "check": "Count the locked cortices on fluoroscopy before leaving the table.",
+     "mistake": "Fewer distal cortices lowers construct stability and success.",
+     "cite": [
+      "D25",
+      "D71"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Plate technique",
+     "text": "Standard lateral locking plate with cables. Strut allograft or percutaneous submuscular plating are individualized options, with no proven superiority.",
+     "cite": [
+      "D36",
+      "D37",
+      "D60"
+     ]
+    },
+    {
+     "title": "Retrograde nail?",
+     "text": "Usually not. Limited by ipsilateral THA, closed-box PS knee, limited bone stock or distal fracture line, and risks malreduction.",
+     "cite": [
+      "D38"
+     ]
+    }
+   ],
+   "danger": [],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Nonunion is the most common reoperation after B1 ORIF. Watch serial films until union.",
+     "cite": [
+      "D48",
+      "D55"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "label": "Vancouver C, well distal to stem",
+   "your_case": "Fracture well below a well-fixed stem tip, with components retained.",
+   "match_terms": [
+    "c",
+    "vancouver c",
+    "distal to stem",
+    "below stem",
+    "well distal",
+    "distal femur"
+   ],
+   "is_default": false,
+   "plan": "Retain both well-fixed components. Use a locking plate with or without cerclage, bypassing the fracture on both sides.",
+   "approach_name": "",
+   "approach_notes": [
+    {
+     "text": "Incision covers the fracture and plate. Extend distally only as far as needed for distal fixation.",
+     "cite": [
+      "D14",
+      "A3"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Lay the plate to bypass the fracture by at least 2 cortical diameters and fix the distal cortices.",
+     "check": "Fluoroscopy hip to knee shows the fracture bridged, with no unprotected gap.",
+     "mistake": "A short plate leaves a stress riser and refracture.",
+     "cite": [
+      "D61",
+      "D2",
+      "D46"
+     ]
+    },
+    {
+     "step": "Pass cerclage at the midshaft, subperiosteally, if used.",
+     "check": "Cable sits snugly on bone. Passer stayed subperiosteal.",
+     "mistake": "Deep femoral artery or passer injury, later presenting as pseudoaneurysm.",
+     "cite": [
+      "D28",
+      "D30",
+      "D29",
+      "F21"
+     ]
+    },
+    {
+     "step": "Confirm the stem is still stable before fixation.",
+     "check": "Stress test shows no motion and components are unchanged.",
+     "mistake": "Missed loosening means ORIF alone is done for a loose stem, with higher reoperation rates.",
+     "cite": [
+      "F19",
+      "D20",
+      "D47"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Cerclage needed?",
+     "text": "Locking plate with or without cerclage are both acceptable per evidence.",
+     "cite": [
+      "D2"
+     ]
+    },
+    {
+     "title": "Stem loose at surgery?",
+     "text": "If loose, convert to femoral revision. Do not proceed with ORIF alone.",
+     "cite": [
+      "F1",
+      "F5",
+      "D20"
+     ]
+    }
+   ],
+   "danger": [],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Serial radiographs at 2, 6 and 12 weeks, then until union. Nonunion is the main reoperation risk.",
+     "cite": [
+      "D55",
+      "D48"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "interprosthetic",
+   "label": "Interprosthetic femur fracture",
+   "your_case": "Fracture between a well-fixed hip stem and a well-fixed knee implant.",
+   "match_terms": [
+    "interprosthetic",
+    "between implants",
+    "knee arthroplasty",
+    "tka",
+    "hip and knee",
+    "both implants",
+    "bridge plate"
+   ],
+   "is_default": false,
+   "plan": "Plate spanning both well-fixed prostheses without bone grafting, using full-length hip-to-knee exposure.",
+   "approach_name": "",
+   "approach_notes": [
+    {
+     "text": "Full-length lateral exposure reaches the knee implant. Incision runs trochanter to lateral epicondyle.",
+     "cite": [
+      "D9",
+      "D14"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Span both prostheses with a long lateral locking plate. Keep distal screws clear of the knee component.",
+     "check": "Fluoroscopy AP and lateral of the full femur shows screws clear of the knee component and the plate bridging the fracture.",
+     "mistake": "A screw intruding into the knee component, or an unsupported gap, causes construct failure.",
+     "cite": [
+      "D3",
+      "D43",
+      "K"
+     ]
+    },
+    {
+     "step": "Reduce with traction and clamps, restoring length, alignment and rotation.",
+     "check": "Clinical length and rotation match the contralateral limb before closing.",
+     "mistake": "Malrotation or shortening goes unrecognized.",
+     "cite": [
+      "D21",
+      "D45"
+     ]
+    },
+    {
+     "step": "Stress-check both implants before fixation.",
+     "check": "Both stems and the knee component are stable.",
+     "mistake": "A loose component treated with ORIF alone.",
+     "cite": [
+      "D20",
+      "F11"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Bone graft?",
+     "text": "Not required when implants are well fixed. ORIF without grafting has reported high union rates.",
+     "cite": [
+      "F11",
+      "D3"
+     ]
+    },
+    {
+     "title": "Plate or nail?",
+     "text": "Retrograde nail is limited by closed-box PS knee, distal fracture line or malreduction risk.",
+     "cite": [
+      "D38"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Knee implant",
+     "when": "Distal screws placed near the femoral component.",
+     "protect": "Confirm screw length and position on full-femur fluoroscopy before closing.",
+     "cite": [
+      "K",
+      "D43"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Union can take several months after plating; serial radiographs until union.",
+     "cite": [
+      "D56",
+      "D55"
+     ]
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  "No numeric weight-bearing duration beyond about 6 weeks; the evidence defers to surgeon preference.",
+  "No VTE agent, dose or duration in the evidence.",
+  "Antibiotic duration (about 24 hours) and drain removal timing are not specified beyond surgeon preference.",
+  "Number and spacing of cerclage cables are not specified.",
+  "Proximal cables for B1 (D24) versus midshaft cerclage (D28) need attending confirmation of placement.",
+  "No C-variant or interprosthetic-specific postoperative weight-bearing evidence.",
+  "Landmark conflict: D14 says lateral femoral epicondyle, A3 says lateral femoral condyle."
+ ]
+}

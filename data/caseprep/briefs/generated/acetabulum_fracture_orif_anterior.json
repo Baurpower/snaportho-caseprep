@@ -1,0 +1,1405 @@
+{
+ "format_version": 1,
+ "slug": "acetabulum_fracture_orif_anterior",
+ "status": "ai_brief",
+ "prompt_version": "brief-v1",
+ "model": "claude-haiku-5-5",
+ "generated_at": "2026-12-09T05:03:22Z",
+ "evidence_base": "certified",
+ "approach_ids": [
+  "acetabulum_anterior_intrapelvic_modified_stoppa",
+  "acetabulum_extended_iliofemoral",
+  "approach_lower_ext_pelvis_acetabulum_anterior_ilioinguinal",
+  "hip_anterior_intrapelvic_acetabulum"
+ ],
+ "evidence": {
+  "D1": {
+   "text": "Displaced acetabular fracture requiring operative reduction when the dominant fracture component is accessible through an anterior approach, including selected anterior-column, anterior-wall, both-column, or anterior-column/posterior-hemitransverse patterns. Primary structure at risk during exposure: Corona mortis (external iliac-obturator anastomosis).",
+   "kind": "certified:overview",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D2": {
+   "text": "Acetabulum supported by anterior and posterior columns forming an inverted Y connected to the sacrum via the sciatic buttress. Anterior column: anterior ilium (gluteus medius tubercle), anterior wall and dome, iliopectineal eminence, lateral superior pubic ramus.",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D3": {
+   "text": "Ilioinguinal approach windows: lateral (iliac crest to internal iliac fossa / pelvic brim), middle (between iliopsoas/femoral nerve and external iliac vessels for pelvic brim / quadrilateral surface), medial (medial to the vessels for superior pubic ramus / symphysis / retropubic space, where the corona mortis is found).",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D4": {
+   "text": "Corona mortis: anastomosis of external iliac (epigastric) and internal iliac (obturator) vessels; encountered on the superior pubic ramus in the medial (retropubic) window. Can cause brisk bleeding if injured.",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D5": {
+   "text": "External iliac vessels and femoral nerve: femoral nerve is most common compression neuropraxia from medial retraction in the middle window; vessels at risk of thrombosis or injury with aggressive retraction or dissection.",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D6": {
+   "text": "Obturator neurovascular bundle: exits the pelvis via the obturator canal in the medial window; at risk during medial dissection or plate placement on the quadrilateral surface or superior pubic ramus.",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D7": {
+   "text": "LFCN, iliopsoas, and round ligament/spermatic cord: LFCN at risk in the lateral window near ASIS; iliopsoas must be mobilized laterally in the middle window; round ligament or spermatic cord protected in the medial window.",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D8": {
+   "text": "Lateral window (iliac crest / internal iliac fossa): incision from iliac crest to ASIS or along the iliac wing. Elevate iliacus/iliopsoas from the internal fossa to the pelvic brim and SI joint. Protect LFCN near ASIS. Exposes anterior column and iliac fossa for reduction and plating.",
+   "kind": "certified:surgical_approach_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D9": {
+   "text": "Middle window (pelvic brim / quadrilateral surface): develop between iliopsoas (lateral) and femoral vessels (medial, protect femoral sheath). Exposes the pelvic brim and quadrilateral surface. Key for anterior column and quadrilateral plate access.",
+   "kind": "certified:surgical_approach_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D10": {
+   "text": "Medial window (superior pubic ramus / symphysis / retropubic space): develop medial to the femoral vessels (protect the femoral sheath). Exposes the superior pubic ramus, symphysis and retropubic space (corona mortis: ligate if needed). Useful for medial wall or rami fractures; protect obturator bundle and round ligament/spermatic cord.",
+   "kind": "certified:surgical_approach_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D11": {
+   "text": "Corona mortis (external iliac-obturator anastomosis)",
+   "kind": "certified:structures_at_risk",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D12": {
+   "text": "Femoral nerve (and external iliac vessels)",
+   "kind": "certified:structures_at_risk",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D13": {
+   "text": "Obturator neurovascular bundle",
+   "kind": "certified:structures_at_risk",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D14": {
+   "text": "Lateral femoral cutaneous nerve (LFCN)",
+   "kind": "certified:structures_at_risk",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D15": {
+   "text": "Acetabulum supported by anterior and posterior columns forming inverted Y, connected to sacrum via sciatic buttress. Ant",
+   "kind": "certified:key_landmarks",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D16": {
+   "text": "Essential palpable landmark from approach or reduction content.",
+   "kind": "certified:key_landmarks",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D17": {
+   "text": "Essential palpable landmark from approach or reduction content.",
+   "kind": "certified:key_landmarks",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D18": {
+   "text": "Essential palpable landmark from approach or reduction content.",
+   "kind": "certified:key_landmarks",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D19": {
+   "text": "Essential palpable landmark from approach or reduction content.",
+   "kind": "certified:key_landmarks",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D20": {
+   "text": "Failure to identify and control the corona mortis in the medial window, leading to brisk bleeding, hematoma, or need for embolization/revision.",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D21": {
+   "text": "Prolonged or aggressive medial retraction in the middle window causing femoral nerve compression neuropraxia (quadriceps weakness and buckling).",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D22": {
+   "text": "Injury to the obturator neurovascular bundle during medial window dissection or quadrilateral plate application, resulting in adductor weakness and medial thigh sensory loss.",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D23": {
+   "text": "LFCN injury near the ASIS in the lateral window incision or retraction, causing anterolateral thigh numbness or painful meralgia paresthetica.",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D24": {
+   "text": "Inadequate protection of the round ligament or spermatic cord in the medial window, especially in male patients, leading to cord injury or hernia risk.",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D25": {
+   "text": "{\"layer_name\": \"Lateral window (iliac crest / internal iliac fossa)\", \"what_user_should_know\": \"Incision from iliac crest to ASIS or along the iliac wing. Elevate iliacus/iliopsoas from the internal fossa to the pelvic brim and SI joint. Protect LFCN near ASIS. Exposes anterior column and iliac fossa for reduction and plating.\", \"key_structures\": [\"Iliac crest / internal iliac fossa\", \"Pelvic brim (anterior column)\",",
+   "kind": "certified:surgical_layers",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D26": {
+   "text": "{\"layer_name\": \"Middle window (pelvic brim / quadrilateral surface)\", \"what_user_should_know\": \"Develop between iliopsoas (lateral) and femoral vessels (medial, protect femoral sheath). Exposes the pelvic brim and quadrilateral surface. Key for anterior column and quadrilateral plate access. Limit medial retraction to protect femoral nerve.\", \"key_structures\": [\"Pelvic brim / iliopectineal eminence\", \"Quadrilateral s",
+   "kind": "certified:surgical_layers",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D27": {
+   "text": "{\"layer_name\": \"Medial window (superior pubic ramus / symphysis / retropubic space)\", \"what_user_should_know\": \"Develop medial to the femoral vessels (protect the femoral sheath). Exposes the superior pubic ramus, symphysis and retropubic space (corona mortis: ligate if needed). Useful for medial wall or rami fractures; protect obturator bundle and round ligament/spermatic cord. Less extensile than the middle window ",
+   "kind": "certified:surgical_layers",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D28": {
+   "text": "Corona mortis in medial window: identify and ligate early on superior pubic ramus; uncontrolled bleed or retraction into obturator foramen can be life-threatening.",
+   "kind": "certified:danger_zones",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D29": {
+   "text": "Femoral nerve (middle window retraction): limit force/duration; most common neuropraxia causing quad weakness; usually improves but can be permanent.",
+   "kind": "certified:danger_zones",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D30": {
+   "text": "Obturator neurovascular bundle (medial window): protect in obturator canal; injury causes adductor weakness and medial thigh sensory loss.",
+   "kind": "certified:danger_zones",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D31": {
+   "text": "LFCN (lateral window near ASIS): identify and protect; injury causes anterolateral thigh numbness or meralgia paresthetica.",
+   "kind": "certified:danger_zones",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D32": {
+   "text": "Review linked modules and source URLs",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D33": {
+   "text": "Memorize key SAR and landmarks",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D34": {
+   "text": "Practice the 10+ pimp questions",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D35": {
+   "text": "Walk through the night-before checklist",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D36": {
+   "text": "Confirm any case-specific fluoroscopy or approach details",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "A1": {
+   "text": "[Anterior intrapelvic approach (modified Stoppa)] corridor: Extraperitoneal retropubic corridor deep to rectus abdominis along the inner pelvis and quadrilateral surface",
+   "kind": "approach:corridor",
+   "source": [
+    "Anterior intrapelvic approach (modified Stoppa)"
+   ]
+  },
+  "A2": {
+   "text": "[Anterior intrapelvic approach (modified Stoppa)] positioning: Position supine on a radiolucent table with the injured leg in the field and the hip and knee flexed enough to relax iliopsoas and external iliac vessels.",
+   "kind": "approach:positioning",
+   "source": [
+    "Anterior intrapelvic approach (modified Stoppa)"
+   ]
+  },
+  "A3": {
+   "text": "[Anterior intrapelvic approach (modified Stoppa)] incision: Use a transverse Pfannenstiel incision just proximal to the pubic symphysis, with a separate lateral-window extension when upper anterior-column exposure is needed.",
+   "kind": "approach:incision",
+   "source": [
+    "Anterior intrapelvic approach (modified Stoppa)"
+   ]
+  },
+  "A4": {
+   "text": "[Anterior intrapelvic approach (modified Stoppa)] superficial interval: Open the rectus fascia at the linea alba, separate the rectus bellies, and remain strictly in the preperitoneal space.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Anterior intrapelvic approach (modified Stoppa)"
+   ]
+  },
+  "A5": {
+   "text": "[Anterior intrapelvic approach (modified Stoppa)] deep interval: Develop the inner surface of the superior pubic ramus and pelvic brim subperiosteally, mobilizing obturator structures and elevating obturator internus to expose the quadrilateral surface.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Anterior intrapelvic approach (modified Stoppa)"
+   ]
+  },
+  "A6": {
+   "text": "[Anterior intrapelvic approach (modified Stoppa)] layers: Skin and subcutaneous tissue, anterior rectus sheath and linea alba, rectus separation, preperitoneal retropubic space, periosteum and obturator internus, then quadrilateral surface and pelvic brim.",
+   "kind": "approach:layers",
+   "source": [
+    "Anterior intrapelvic approach (modified Stoppa)"
+   ]
+  },
+  "A7": {
+   "text": "[Anterior intrapelvic approach (modified Stoppa)] structures at risk: The obturator neurovascular bundle, corona mortis, external iliac vein, bladder, peritoneum, pelvic floor, and lumbosacral trunk are at risk during intrapelvic dissection and retraction.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Anterior intrapelvic approach (modified Stoppa)"
+   ]
+  },
+  "A8": {
+   "text": "[Anterior intrapelvic approach (modified Stoppa)] danger zones: Identify and control corona-mortis vessels before deeper lateral mobilization, and protect the obturator bundle with a malleable retractor while elevating obturator internus.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Anterior intrapelvic approach (modified Stoppa)"
+   ]
+  },
+  "A9": {
+   "text": "[Anterior intrapelvic approach (modified Stoppa)] exposure: Directly exposes the pubic symphysis, superior pubic ramus, quadrilateral surface, pelvic brim, and medial posterior column; a lateral window completes upper anterior-column exposure.",
+   "kind": "approach:exposure",
+   "source": [
+    "Anterior intrapelvic approach (modified Stoppa)"
+   ]
+  },
+  "A10": {
+   "text": "[Anterior intrapelvic approach (modified Stoppa)] indications: Useful for anterior-column, both-column, quadrilateral-surface, and selected transverse acetabular patterns requiring direct medial buttress access.",
+   "kind": "approach:indications",
+   "source": [
+    "Anterior intrapelvic approach (modified Stoppa)"
+   ]
+  },
+  "A11": {
+   "text": "[Anterior intrapelvic approach (modified Stoppa)] closure: Close linea alba and rectus fascia while protecting bladder and peritoneum; reconstruct each lateral-window fascial layer when used.",
+   "kind": "approach:closure",
+   "source": [
+    "Anterior intrapelvic approach (modified Stoppa)"
+   ]
+  },
+  "A12": {
+   "text": "[Extended iliofemoral approach to the acetabulum] corridor: Extensile lateral exposure created by posterior reflection of the abductors and short external rotators, with optional anterior extension into the iliac window",
+   "kind": "approach:corridor",
+   "source": [
+    "Extended iliofemoral approach to the acetabulum"
+   ]
+  },
+  "A13": {
+   "text": "[Extended iliofemoral approach to the acetabulum] positioning: Position lateral on a radiolucent or fracture table with the entire buttock, hemipelvis, and limb accessible for manipulation and imaging.",
+   "kind": "approach:positioning",
+   "source": [
+    "Extended iliofemoral approach to the acetabulum"
+   ]
+  },
+  "A14": {
+   "text": "[Extended iliofemoral approach to the acetabulum] incision: Use an inverted-J incision from the posterior iliac region along the crest to the ASIS, then continue distally over the anterolateral thigh to permit posterior flap reflection.",
+   "kind": "approach:incision",
+   "source": [
+    "Extended iliofemoral approach to the acetabulum"
+   ]
+  },
+  "A15": {
+   "text": "[Extended iliofemoral approach to the acetabulum] superficial interval: Develop the separately innervated abdominal-wall–gluteal interval along the iliac crest and the sartorius–tensor fasciae latae interval anteriorly.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Extended iliofemoral approach to the acetabulum"
+   ]
+  },
+  "A16": {
+   "text": "[Extended iliofemoral approach to the acetabulum] deep interval: Elevate the gluteal flap subperiosteally from the external ilium, then release gluteus minimus, gluteus medius, piriformis, and the conjoined short external rotators with repairable tendon stumps.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Extended iliofemoral approach to the acetabulum"
+   ]
+  },
+  "A17": {
+   "text": "[Extended iliofemoral approach to the acetabulum] layers: Skin and large musculocutaneous flap, fascia lata and tensor interval, subperiosteal external-iliac exposure, abductor and short-external-rotator releases, then capsule and acetabular columns.",
+   "kind": "approach:layers",
+   "source": [
+    "Extended iliofemoral approach to the acetabulum"
+   ]
+  },
+  "A18": {
+   "text": "[Extended iliofemoral approach to the acetabulum] structures at risk: The superior gluteal artery, veins, and nerve are at high risk where they exit the greater sciatic notch and travel on the deep gluteal surface.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Extended iliofemoral approach to the acetabulum"
+   ]
+  },
+  "A19": {
+   "text": "[Extended iliofemoral approach to the acetabulum] structures at risk: The sciatic nerve and medial femoral circumflex artery are at risk during short-external-rotator release, notch retraction, and posterior exposure.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Extended iliofemoral approach to the acetabulum"
+   ]
+  },
+  "A20": {
+   "text": "[Extended iliofemoral approach to the acetabulum] danger zones: Continuously assess gluteal-pedicle perfusion during posterior flap retraction; pedicle thrombosis can cause catastrophic flap necrosis.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Extended iliofemoral approach to the acetabulum"
+   ]
+  },
+  "A21": {
+   "text": "[Extended iliofemoral approach to the acetabulum] exposure: Exposes nearly the entire lateral innominate bone and posterior acetabulum, with anterior extension into the internal iliac fossa when required.",
+   "kind": "approach:exposure",
+   "source": [
+    "Extended iliofemoral approach to the acetabulum"
+   ]
+  },
+  "A22": {
+   "text": "[Extended iliofemoral approach to the acetabulum] indications: A salvage extensile option for complex acetabular fracture patterns whose columns, dome, or chronic displacement cannot be reduced through standard anterior or posterior exposures.",
+   "kind": "approach:indications",
+   "source": [
+    "Extended iliofemoral approach to the acetabulum"
+   ]
+  },
+  "A23": {
+   "text": "[Extended iliofemoral approach to the acetabulum] closure: Perform anatomic, mechanically secure repair of capsule, short external rotators, gluteus medius and minimus, rectus origin, iliac-crest muscle origins, fascia, and superficial layers.",
+   "kind": "approach:closure",
+   "source": [
+    "Extended iliofemoral approach to the acetabulum"
+   ]
+  },
+  "A24": {
+   "text": "[Ilioinguinal approach to the acetabulum] corridor: Three-window extraperitoneal exposure around the iliopsoas, femoral neurovascular bundle, and spermatic cord or round ligament",
+   "kind": "approach:corridor",
+   "source": [
+    "Ilioinguinal approach to the acetabulum"
+   ]
+  },
+  "A25": {
+   "text": "[Ilioinguinal approach to the acetabulum] positioning: Position supine on a radiolucent table with the injured limb included in the field so hip flexion can relax the iliopsoas and femoral neurovascular structures.",
+   "kind": "approach:positioning",
+   "source": [
+    "Ilioinguinal approach to the acetabulum"
+   ]
+  },
+  "A26": {
+   "text": "[Ilioinguinal approach to the acetabulum] incision: Use a curved incision along the iliac crest and inguinal region that can extend medially just proximal to the pubic symphysis according to the windows required.",
+   "kind": "approach:incision",
+   "source": [
+    "Ilioinguinal approach to the acetabulum"
+   ]
+  },
+  "A27": {
+   "text": "[Ilioinguinal approach to the acetabulum] superficial interval: Elevate the abdominal wall from the iliac crest, open the external-oblique aponeurosis above the inguinal canal, and mobilize the spermatic cord or round ligament medially.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Ilioinguinal approach to the acetabulum"
+   ]
+  },
+  "A28": {
+   "text": "[Ilioinguinal approach to the acetabulum] deep interval: Develop three windows: internal iliac fossa lateral to iliopsoas, pelvic brim between iliopsoas/femoral nerve and femoral vessels, and the medial retropubic window beside rectus and the cord or round ligament.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Ilioinguinal approach to the acetabulum"
+   ]
+  },
+  "A29": {
+   "text": "[Ilioinguinal approach to the acetabulum] layers: Skin and subcutaneous tissue, external-oblique aponeurosis and inguinal structures, iliacus and iliopsoas mobilization, iliopectineal fascia, then subperiosteal anterior pelvic and acetabular exposure.",
+   "kind": "approach:layers",
+   "source": [
+    "Ilioinguinal approach to the acetabulum"
+   ]
+  },
+  "A30": {
+   "text": "[Ilioinguinal approach to the acetabulum] structures at risk: Femoral and external iliac vessels, femoral nerve, lateral femoral cutaneous nerve, ilioinguinal nerve, bladder, spermatic cord or round ligament, and corona-mortis anastomoses require direct identification and protection.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Ilioinguinal approach to the acetabulum"
+   ]
+  },
+  "A31": {
+   "text": "[Ilioinguinal approach to the acetabulum] danger zones: Divide the iliopectineal fascia only under direct vision between gently mobilized vessels medially and iliopsoas/femoral nerve laterally; minimize circumferential vascular dissection.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Ilioinguinal approach to the acetabulum"
+   ]
+  },
+  "A32": {
+   "text": "[Ilioinguinal approach to the acetabulum] exposure: Exposes the internal iliac fossa from the sacroiliac joint to the iliopectineal eminence, pelvic brim and quadrilateral surface, and superior pubic ramus to the symphysis through three windows.",
+   "kind": "approach:exposure",
+   "source": [
+    "Ilioinguinal approach to the acetabulum"
+   ]
+  },
+  "A33": {
+   "text": "[Ilioinguinal approach to the acetabulum] indications: Used for anterior-wall and anterior-column fractures, many both-column patterns, and selected transverse or associated acetabular fractures requiring broad anterior access.",
+   "kind": "approach:indications",
+   "source": [
+    "Ilioinguinal approach to the acetabulum"
+   ]
+  },
+  "A34": {
+   "text": "[Ilioinguinal approach to the acetabulum] closure: Reconstruct the conjoint tendon and inguinal floor without trapping cord structures, repair external-oblique and rectus fascia, and securely reattach the abdominal wall to the iliac crest.",
+   "kind": "approach:closure",
+   "source": [
+    "Ilioinguinal approach to the acetabulum"
+   ]
+  },
+  "A35": {
+   "text": "[Anterior intrapelvic (modified Stoppa) approach to the acetabulum (periprosthetic)] corridor: Low Pfannenstiel approach through the linea alba behind the pubis into the true pelvis, along the pelvic brim to the quadrilateral surface, protecting the bladder and pelvic vessels",
+   "kind": "approach:corridor",
+   "source": [
+    "Anterior intrapelvic (modified Stoppa) approach to the acetabulum (periprosthetic)"
+   ]
+  },
+  "A36": {
+   "text": "[Anterior intrapelvic (modified Stoppa) approach to the acetabulum (periprosthetic)] positioning: Position supine with a sterile bolster under the knee of the injured leg to relax the psoas and vessels.",
+   "kind": "approach:positioning",
+   "source": [
+    "Anterior intrapelvic (modified Stoppa) approach to the acetabulum (periprosthetic)"
+   ]
+  },
+  "A37": {
+   "text": "[Anterior intrapelvic (modified Stoppa) approach to the acetabulum (periprosthetic)] incision: Make a Pfannenstiel incision above the symphysis and incise the rectus fascia longitudinally along the linea alba.",
+   "kind": "approach:incision",
+   "source": [
+    "Anterior intrapelvic (modified Stoppa) approach to the acetabulum (periprosthetic)"
+   ]
+  },
+  "A38": {
+   "text": "[Anterior intrapelvic (modified Stoppa) approach to the acetabulum (periprosthetic)] superficial interval: Retract both rectus bellies laterally, partly detach the medial rectus from the symphysis, and stay in the preperitoneal space while dissecting the bladder off the pelvis.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Anterior intrapelvic (modified Stoppa) approach to the acetabulum (periprosthetic)"
+   ]
+  },
+  "A39": {
+   "text": "[Anterior intrapelvic (modified Stoppa) approach to the acetabulum (periprosthetic)] deep interval: Follow the pelvic brim laterally, identify and control the corona mortis before it is divided, mobilize the obturator neurovascular bundle with a malleable retractor, and elevate the obturator internus and periosteum off the quadrilateral surface with a Cobb elevator.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Anterior intrapelvic (modified Stoppa) approach to the acetabulum (periprosthetic)"
+   ]
+  },
+  "A40": {
+   "text": "[Anterior intrapelvic (modified Stoppa) approach to the acetabulum (periprosthetic)] layers: Skin, subcutaneous tissue, rectus fascia and linea alba, rectus abdominis, the preperitoneal space with the bladder, and the inner pelvis and quadrilateral surface.",
+   "kind": "approach:layers",
+   "source": [
+    "Anterior intrapelvic (modified Stoppa) approach to the acetabulum (periprosthetic)"
+   ]
+  },
+  "A41": {
+   "text": "[Anterior intrapelvic (modified Stoppa) approach to the acetabulum (periprosthetic)] structures at risk: The external iliac vein, the corona mortis, the obturator neurovascular bundle, and the bladder are at risk.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Anterior intrapelvic (modified Stoppa) approach to the acetabulum (periprosthetic)"
+   ]
+  },
+  "A42": {
+   "text": "[Anterior intrapelvic (modified Stoppa) approach to the acetabulum (periprosthetic)] danger zones: The retropubic corona mortis and the external iliac vein near the elevators are the danger zones for catastrophic bleeding.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Anterior intrapelvic (modified Stoppa) approach to the acetabulum (periprosthetic)"
+   ]
+  },
+  "A43": {
+   "text": "[Anterior intrapelvic (modified Stoppa) approach to the acetabulum (periprosthetic)] exposure: Gives excellent visualization of the entire quadrilateral surface, pelvic brim, and pubic symphysis, extendable with a lateral window to the iliac fossa.",
+   "kind": "approach:exposure",
+   "source": [
+    "Anterior intrapelvic (modified Stoppa) approach to the acetabulum (periprosthetic)"
+   ]
+  },
+  "A44": {
+   "text": "[Anterior intrapelvic (modified Stoppa) approach to the acetabulum (periprosthetic)] indications: Indicated for ORIF of quadrilateral surface, anterior column, and periprosthetic acetabular fractures.",
+   "kind": "approach:indications",
+   "source": [
+    "Anterior intrapelvic (modified Stoppa) approach to the acetabulum (periprosthetic)"
+   ]
+  },
+  "A45": {
+   "text": "[Anterior intrapelvic (modified Stoppa) approach to the acetabulum (periprosthetic)] closure: Close the midline rectus and superficial layers protecting the bladder and peritoneum, and consider a subfascial drain given significant blood loss.",
+   "kind": "approach:closure",
+   "source": [
+    "Anterior intrapelvic (modified Stoppa) approach to the acetabulum (periprosthetic)"
+   ]
+  },
+  "F1": {
+   "text": "Acute THA combined with acetabular ORIF is considered in elderly patients with acetabular fractures involving femoral head damage, marginal impaction, or significant posterior wall involvement. (board fact, tested 5x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Elderly acetabular fracture with femoral head damage: acute THA"
+   ]
+  },
+  "F2": {
+   "text": "Dynamic fluoroscopic examination under anesthesia best predicts hip stability after a posterior wall fracture. (board fact, tested 5x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Dynamic examination under anesthesia best predicts posterior wall stability"
+   ]
+  },
+  "F3": {
+   "text": "Post-reduction CT is required after traumatic hip dislocation to evaluate concentricity of reduction and detect incarcerated intra-articular bony fragments. (board fact, tested 4x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: CT after reduction of hip dislocation detects loose fragments"
+   ]
+  },
+  "F4": {
+   "text": "A transverse acetabular fracture separates the innominate bone into a superior iliac fragment and an inferior ischiopubic fragment through a single horizontal fracture line crossing the acetabulum. (board fact, tested 4x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Transverse fracture separates hemipelvis via single horizontal line"
+   ]
+  },
+  "F5": {
+   "text": "A both column acetabular fracture is one in which both the anterior and posterior columns are fractured, so the acetabulum loses all bony connection to the axial skeleton (sacrum). (board fact, tested 4x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Both column fracture: no articular continuity with sacrum"
+   ]
+  },
+  "F6": {
+   "text": "Delay of acetabular fracture fixation beyond 3 weeks is associated with difficulty achieving anatomic reduction and poorer outcomes. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Fixation delayed beyond 3 weeks impairs anatomic reduction"
+   ]
+  },
+  "F7": {
+   "text": "Patient age under 40 years, simple fracture pattern by Judet and Letournel classification, and undamaged femoral head are positive predictors of successful outcome after operatively fixed acetabular fractures. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Younger age and simple fracture predict better outcome"
+   ]
+  },
+  "F8": {
+   "text": "During a Kocher-Langenbeck approach, the sciatic nerve experiences the least tension with the hip in extension (or minimal flexion) and the knee flexed to about 90 degrees. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Hip extension and knee flexion minimize sciatic nerve tension"
+   ]
+  },
+  "F9": {
+   "text": "The pelvic spur sign on plain radiography indicates an associated both column acetabular fracture. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Spur sign indicates both column fracture"
+   ]
+  },
+  "F10": {
+   "text": "Nonoperative management of posterior wall acetabular fractures is appropriate when the joint remains stable on dynamic fluoroscopic stress examination. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Posterior wall: stability determines nonoperative versus operative care"
+   ]
+  },
+  "F11": {
+   "text": "On an obturator oblique pelvic radiograph, the posterior wall of the acetabulum is best appreciated. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Obturator oblique view shows posterior wall"
+   ]
+  },
+  "F12": {
+   "text": "Non-anatomic reduction of a displaced acetabular fracture, defined as residual displacement greater than 1-2 mm, negatively affects clinical outcomes. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Nonanatomic reduction and CT accuracy predict outcome"
+   ]
+  },
+  "F13": {
+   "text": "The iliac oblique Judet view of an affected hip best visualizes the anterior wall and posterior column of that hip. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Iliac oblique Judet view shows posterior column"
+   ]
+  },
+  "F14": {
+   "text": "Articular malreduction at the time of fixation is the strongest predictor of eventual conversion to total hip arthroplasty after ORIF of acetabular fractures. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Articular malreduction predicts conversion to THA"
+   ]
+  },
+  "F15": {
+   "text": "Iliac oblique inlet view is used to assess anterior-posterior placement of an antegrade anterior column screw during percutaneous or limited-open acetabular fixation. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Inlet view checks anterior column screw position"
+   ]
+  },
+  "F16": {
+   "text": "Targeted radiation therapy (700-800 cGy) given within 72 hours postoperatively is the only postoperative protocol clearly shown to decrease heterotopic ossification risk after acetabular fracture fixation. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Radiation within 72 hours reduces heterotopic ossification"
+   ]
+  },
+  "F17": {
+   "text": "Kocher-Langenbeck approach indications: posterior wall, posterior column, posterior wall plus column, and simple transverse acetabular fractures. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Kocher-Langenbeck approach indicated for posterior column and wall"
+   ]
+  },
+  "F18": {
+   "text": "Femoral head damage seen on pre-operative imaging or during surgery is predictive of treatment failure after operatively fixed acetabular fractures. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Femoral head damage predicts poor outcome"
+   ]
+  },
+  "F19": {
+   "text": "An incarcerated posterior wall fragment after closed reduction of a traumatic hip dislocation requires urgent surgical intervention or skeletal traction with ORIF as soon as reasonably possible. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Incarcerated fragment after dislocation: urgent surgery or traction"
+   ]
+  },
+  "F20": {
+   "text": "Posterior wall acetabular fractures involving less than 20% of the weightbearing surface are generally considered stable and may be treated with protected weightbearing, but this size threshold alone does not reliably establish stability. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Fragment size alone does not establish posterior wall stability"
+   ]
+  },
+  "F21": {
+   "text": "Columnar acetabular fractures may involve only one column, separating the anterior and/or posterior column from the rest of the hemipelvis. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Columnar fracture involves only one column"
+   ]
+  },
+  "F22": {
+   "text": "The ilioinguinal approach is standard for associated both-column fractures, exposing the whole iliac fossa and anterior column from the symphysis to the SI joint. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Ilioinguinal approach standard for ABC fractures"
+   ]
+  },
+  "F23": {
+   "text": "Posterior wall acetabular fractures in patients older than 50 years have a high rate of conversion to total hip arthroplasty when reduction is non-anatomic. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Posterior wall nonanatomic reduction over 50 years leads to THA"
+   ]
+  },
+  "F24": {
+   "text": "An osseous loose body in the weight-bearing surface of the hip joint is an absolute indication for surgical intervention to prevent progressive joint destruction. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Osseous loose body in weightbearing joint needs surgery"
+   ]
+  },
+  "F25": {
+   "text": "Foot drop or dorsiflexion deficit after acetabular fracture most commonly results from injury to the peroneal division of the sciatic nerve. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Foot drop indicates peroneal division injury"
+   ]
+  },
+  "F26": {
+   "text": "Acetabular fracture-dislocations with significant articular injury, acetabular and femoral head impaction, and loose osteochondral fragments have approximately a 50% rate of eventual conversion to THA when treated with ORIF alone. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Impacted acetabular fracture-dislocation: ~50% THA after ORIF alone"
+   ]
+  },
+  "F27": {
+   "text": "In operatively treated acetabular fractures with neurologic injury, the L5 nerve root is the most commonly involved root level. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: L5 is most commonly involved nerve root"
+   ]
+  },
+  "F28": {
+   "text": "Transverse plus posterior wall acetabular fracture is the fracture pattern most frequently associated with nerve injury in acetabular fractures. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Transverse plus posterior wall fracture most linked to nerve injury"
+   ]
+  },
+  "F29": {
+   "text": "Acetabular fracture osteosynthesis is more prone to failure when osteopenia, pre-fracture hip arthritis, or significant chondral impaction injury is present. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Osteosynthesis failure risk with osteopenia or chondral injury"
+   ]
+  },
+  "F30": {
+   "text": "For displaced acetabular fractures, the surgical approach chosen has not been shown to change outcomes. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Surgical approach does not affect outcome"
+   ]
+  }
+ },
+ "common": {
+  "plan": "Ilioinguinal ORIF of displaced anterior-column, anterior-wall, or both-column acetabular fracture. Protect femoral nerve, corona mortis, obturator bundle, LFCN, and round ligament or cord.",
+  "indication": [
+   {
+    "text": "Displaced acetabular fracture whose dominant component is reached anteriorly: anterior column, anterior wall, or both-column.",
+    "cite": [
+     "D1",
+     "A33"
+    ]
+   },
+   {
+    "text": "Anatomic reduction is the goal; residual displacement over 1-2 mm worsens outcome.",
+    "cite": [
+     "F12"
+    ]
+   },
+   {
+    "text": "Fixation delayed beyond 3 weeks is associated with difficulty achieving anatomic reduction.",
+    "cite": [
+     "F6"
+    ]
+   }
+  ],
+  "setup": [
+   {
+    "text": "Radiolucent table, supine, injured limb in the field; flex hip and knee enough to relax iliopsoas and femoral vessels.",
+    "cite": [
+     "A25",
+     "K"
+    ]
+   },
+   {
+    "text": "Review Judet views and CT before incision. A pelvic spur sign indicates an associated both-column fracture.",
+    "cite": [
+     "F9",
+     "K"
+    ]
+   },
+   {
+    "text": "Fluoroscopy available for iliac oblique inlet view to check antegrade anterior column screw placement.",
+    "cite": [
+     "F15"
+    ]
+   },
+   {
+    "text": "Bleeding control ready: corona mortis injury causes brisk bleeding in the medial window.",
+    "cite": [
+     "D4",
+     "D20"
+    ]
+   }
+  ],
+  "approach": {
+   "name": "Ilioinguinal approach, three extraperitoneal windows",
+   "incision": {
+    "text": "Curved incision along the iliac crest and inguinal region, extended medially just proximal to the symphysis as windows require.",
+    "cite": [
+     "A26"
+    ]
+   },
+   "intervals": [
+    {
+     "text": "Elevate abdominal wall off the iliac crest; open external oblique above the inguinal canal; mobilize cord or round ligament medially.",
+     "cite": [
+      "A27"
+     ]
+    },
+    {
+     "text": "Develop three windows: lateral (internal iliac fossa), middle (pelvic brim between iliopsoas/femoral nerve and femoral vessels), medial (retropubic).",
+     "cite": [
+      "A28",
+      "D3"
+     ]
+    }
+   ],
+   "exposure": [
+    {
+     "text": "Exposes internal iliac fossa from SI joint to iliopectineal eminence, pelvic brim, quadrilateral surface, and superior pubic ramus to the symphysis.",
+     "cite": [
+      "A32"
+     ]
+    }
+   ]
+  },
+  "steps": [
+   {
+    "title": "Incision and abdominal wall",
+    "text": "Make the curved incision. Elevate the abdominal wall off the iliac crest and open the external oblique above the inguinal canal.",
+    "cite": [
+     "A26",
+     "A27",
+     "K"
+    ]
+   },
+   {
+    "title": "Identify LFCN",
+    "text": "Find the lateral femoral cutaneous nerve near the ASIS during the lateral incision and protect it.",
+    "cite": [
+     "D8",
+     "D31"
+    ]
+   },
+   {
+    "title": "Lateral window",
+    "text": "Elevate iliacus and iliopsoas from the internal iliac fossa to the pelvic brim and SI joint.",
+    "cite": [
+     "D8",
+     "A28"
+    ]
+   },
+   {
+    "title": "Middle window and femoral nerve",
+    "text": "Develop between iliopsoas and femoral vessels. Retract with limited force and for limited time.",
+    "cite": [
+     "D9",
+     "D5",
+     "D29"
+    ]
+   },
+   {
+    "title": "Medial window and corona mortis",
+    "text": "Divide iliopectineal fascia only under direct vision. Identify corona mortis on the superior pubic ramus before deeper dissection; ligate if needed.",
+    "cite": [
+     "A31",
+     "D10",
+     "D4",
+     "D28"
+    ]
+   },
+   {
+    "title": "Obturator bundle",
+    "text": "Protect the obturator neurovascular bundle during medial dissection and when placing plate on the quadrilateral surface or superior pubic ramus.",
+    "cite": [
+     "D6",
+     "D22",
+     "D30"
+    ]
+   },
+   {
+    "title": "Reduce under vision",
+    "text": "Reduce the fracture under direct vision and confirm reduction on fluoroscopy before final fixation.",
+    "cite": [
+     "F12",
+     "K"
+    ]
+   },
+   {
+    "title": "Fix the columns",
+    "text": "Fix with plate along the anterior column and iliac fossa. Check screw paths on iliac oblique inlet view.",
+    "cite": [
+     "F15",
+     "K"
+    ]
+   },
+   {
+    "title": "Closure",
+    "text": "Reconstruct conjoint tendon and inguinal floor without trapping cord; repair external oblique; reattach abdominal wall to iliac crest.",
+    "cite": [
+     "A34"
+    ]
+   }
+  ],
+  "decisions": [
+   {
+    "title": "Which windows to open",
+    "text": "Lateral for anterior column and iliac fossa; middle for brim and quadrilateral surface; medial for rami and symphysis.",
+    "cite": [
+     "D8",
+     "D9",
+     "D10"
+    ]
+   },
+   {
+    "title": "Anatomic reduction achieved?",
+    "text": "Target residual displacement under 1-2 mm. Articular malreduction is the strongest predictor of later THA conversion.",
+    "cite": [
+     "F12",
+     "F14"
+    ]
+   },
+   {
+    "title": "Femoral head damaged?",
+    "text": "Head damage on imaging or at surgery predicts failure. In elderly patients, acute THA is considered.",
+    "cite": [
+     "F18",
+     "F1"
+    ]
+   },
+   {
+    "title": "Timing of fixation",
+    "text": "Fix before 3 weeks. Later fixation makes anatomic reduction harder.",
+    "cite": [
+     "F6"
+    ]
+   }
+  ],
+  "danger": [
+   {
+    "structure": "Corona mortis",
+    "when": "Medial window on superior pubic ramus",
+    "protect": "Identify early and ligate before deeper retraction; uncontrolled bleed can be life-threatening.",
+    "cite": [
+     "D4",
+     "D20",
+     "D28"
+    ]
+   },
+   {
+    "structure": "Femoral nerve",
+    "when": "Middle window retraction, prolonged or aggressive",
+    "protect": "Limit retraction force and duration.",
+    "cite": [
+     "D5",
+     "D21",
+     "D29"
+    ]
+   },
+   {
+    "structure": "Obturator neurovascular bundle",
+    "when": "Medial dissection and quadrilateral plate placement",
+    "protect": "Protect in obturator canal during dissection and plate placement.",
+    "cite": [
+     "D6",
+     "D30"
+    ]
+   },
+   {
+    "structure": "LFCN",
+    "when": "Lateral incision or retraction near ASIS",
+    "protect": "Identify and protect near ASIS.",
+    "cite": [
+     "D7",
+     "D31"
+    ]
+   },
+   {
+    "structure": "Round ligament or spermatic cord",
+    "when": "Medial window dissection",
+    "protect": "Mobilize medially and avoid trapping in closure.",
+    "cite": [
+     "D24",
+     "A34"
+    ]
+   }
+  ],
+  "postop": {
+   "immobilization": "Not specified in evidence; confirm protocol with attending.",
+   "weight_bearing": "Not specified in evidence; confirm duration and status with attending.",
+   "motion": "Not specified in evidence; confirm hip precautions and early motion with attending.",
+   "dvt": "Not specified in evidence; confirm prophylaxis agent and duration with attending.",
+   "follow_up": "Post-op imaging per attending; confirm timing of plain films and CT.",
+   "red_flags": [
+    "New foot drop or dorsiflexion weakness: peroneal division of sciatic nerve injury.",
+    "Quadriceps weakness or buckling: femoral nerve.",
+    "Adductor weakness or medial thigh numbness: obturator nerve.",
+    "Anterolateral thigh numbness or burning: LFCN.",
+    "Groin or pelvic bleeding, falling hemoglobin, expanding hematoma: corona mortis."
+   ],
+   "ask_attending": [
+    "Weight-bearing status and duration?",
+    "DVT prophylaxis agent and duration?",
+    "Heterotopic ossification prophylaxis: targeted radiation 700-800 cGy within 72 hours?",
+    "Hip precautions and early motion?",
+    "Drain use and post-op CT timing?"
+   ],
+   "cite": [
+    "F25",
+    "D21",
+    "D22",
+    "D23",
+    "D20",
+    "F16"
+   ]
+  },
+  "must_know": [
+   {
+    "text": "Corona mortis is the external iliac-obturator anastomosis on the superior pubic ramus; brisk bleeding if injured.",
+    "cite": [
+     "D4"
+    ]
+   },
+   {
+    "text": "Femoral nerve palsy is the most common neuropraxia, from medial retraction in the middle window; limit force and duration.",
+    "cite": [
+     "D5",
+     "D29"
+    ]
+   },
+   {
+    "text": "Obturator bundle injury causes adductor weakness and medial thigh sensory loss.",
+    "cite": [
+     "D6",
+     "D30"
+    ]
+   },
+   {
+    "text": "LFCN is at risk near the ASIS in the lateral window; injury causes meralgia paresthetica.",
+    "cite": [
+     "D7",
+     "D31"
+    ]
+   },
+   {
+    "text": "Residual displacement over 1-2 mm worsens outcome; articular malreduction predicts THA conversion.",
+    "cite": [
+     "F12",
+     "F14"
+    ]
+   },
+   {
+    "text": "Fixation beyond 3 weeks is harder to reduce; femoral head damage predicts failure.",
+    "cite": [
+     "F6",
+     "F18"
+    ]
+   },
+   {
+    "text": "Approach choice alone has not been shown to change outcome; reduction quality and pattern matter.",
+    "cite": [
+     "F30"
+    ]
+   }
+  ],
+  "oral_questions": [
+   {
+    "q": "Which window controls the corona mortis?",
+    "a": "The medial retropubic window, on the superior pubic ramus. Identify and ligate early.",
+    "cite": [
+     "D10",
+     "D4"
+    ]
+   },
+   {
+    "q": "What causes femoral nerve palsy here, and how do you prevent it?",
+    "a": "Prolonged or aggressive medial retraction in the middle window. Limit force and duration.",
+    "cite": [
+     "D21",
+     "D29"
+    ]
+   },
+   {
+    "q": "What does a pelvic spur sign mean?",
+    "a": "An associated both-column acetabular fracture.",
+    "cite": [
+     "F9"
+    ]
+   },
+   {
+    "q": "Why is ilioinguinal used for both-column fractures?",
+    "a": "It exposes the whole iliac fossa and anterior column from symphysis to SI joint.",
+    "cite": [
+     "F22"
+    ]
+   },
+   {
+    "q": "What reduction standard do you aim for?",
+    "a": "Anatomic, residual displacement within 1-2 mm. Articular malreduction predicts THA conversion.",
+    "cite": [
+     "F12",
+     "F14"
+    ]
+   },
+   {
+    "q": "What causes foot drop after acetabular fracture?",
+    "a": "Most commonly injury to the peroneal division of the sciatic nerve.",
+    "cite": [
+     "F25"
+    ]
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "anterior_column_wall",
+   "label": "Anterior column or anterior wall",
+   "your_case": "Isolated anterior column or anterior wall fracture; lateral and middle windows usually suffice.",
+   "match_terms": [
+    "anterior column",
+    "anterior wall",
+    "lateral window",
+    "middle window",
+    "anterior wall fracture"
+   ],
+   "is_default": true,
+   "plan": "Reduce and fix the anterior column or wall through lateral and middle windows; open the medial window only if the fracture needs it.",
+   "approach_name": "",
+   "approach_notes": [
+    {
+     "text": "Lateral window exposes anterior column and iliac fossa; middle window exposes pelvic brim.",
+     "cite": [
+      "D8",
+      "D9"
+     ]
+    },
+    {
+     "text": "Limit medial dissection; use medial window only if rami or quadrilateral surface are involved.",
+     "cite": [
+      "D10",
+      "A31"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Lateral window: elevate iliacus and iliopsoas to the pelvic brim.",
+     "check": "Pelvic brim and iliopectineal eminence exposed; LFCN identified and protected.",
+     "mistake": "LFCN injured near ASIS; anterolateral thigh numbness or meralgia paresthetica.",
+     "cite": [
+      "D8",
+      "D31",
+      "D23"
+     ]
+    },
+    {
+     "step": "Middle window: develop between iliopsoas and femoral vessels; retract lightly.",
+     "check": "Femoral sheath and nerve seen; retractor not compressing the nerve.",
+     "mistake": "Prolonged retraction causes femoral neuropraxia with quadriceps weakness.",
+     "cite": [
+      "D9",
+      "D21"
+     ]
+    },
+    {
+     "step": "Confirm anterior column reduction and screw path on iliac oblique inlet view.",
+     "check": "Screw stays within the anterior column on the inlet view; reduction anatomic.",
+     "mistake": "Screw breaks medial wall or pelvic brim; malreduction drives later conversion risk.",
+     "cite": [
+      "F15",
+      "F14"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Medial window needed?",
+     "text": "Open only for rami, symphysis, or quadrilateral involvement. Corona mortis lies on the superior pubic ramus.",
+     "cite": [
+      "D10",
+      "D4"
+     ]
+    },
+    {
+     "title": "Plan windows from imaging",
+     "text": "Default lateral plus middle. Add medial only if the CT shows the fracture reaches the medial wall or rami.",
+     "cite": [
+      "D8",
+      "D9",
+      "D10"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Femoral nerve",
+     "when": "Middle window retraction",
+     "protect": "Limit retraction force and duration.",
+     "cite": [
+      "D29"
+     ]
+    },
+    {
+     "structure": "LFCN",
+     "when": "Lateral incision near ASIS",
+     "protect": "Identify before extending the incision.",
+     "cite": [
+      "D31"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Post-op plain films and CT per attending; confirm reduction and screw position.",
+     "cite": [
+      "F15"
+     ]
+    },
+    {
+     "text": "Document femoral nerve, LFCN, and foot dorsiflexion exams before and after surgery.",
+     "cite": [
+      "D29",
+      "F25"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "both_column",
+   "label": "Both-column (ilioinguinal standard)",
+   "your_case": "Both anterior and posterior columns fractured; hemipelvis disconnected from the sacrum. Ilioinguinal is the standard exposure.",
+   "match_terms": [
+    "both column",
+    "both-column",
+    "pelvic spur"
+   ],
+   "is_default": false,
+   "plan": "Ilioinguinal exposure of the whole iliac fossa to the symphysis; confirm the posterior column fixation route with the attending before incision.",
+   "approach_name": "Ilioinguinal, all three windows",
+   "approach_notes": [
+    {
+     "text": "Use all three windows; the medial window is needed for symphysis and superior pubic ramus.",
+     "cite": [
+      "A28",
+      "A32"
+     ]
+    },
+    {
+     "text": "Both-column fractures lose the sacral connection; column reduction needs stable, broad exposure.",
+     "cite": [
+      "F5"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Medial window: identify and control corona mortis before dividing iliopectineal fascia.",
+     "check": "Corona mortis seen and controlled; vessels mobilized gently under direct vision.",
+     "mistake": "Uncontrolled bleed causes hematoma, need for embolization, or revision.",
+     "cite": [
+      "D4",
+      "D28",
+      "A31"
+     ]
+    },
+    {
+     "step": "Elevate obturator internus; protect the obturator bundle while placing the plate on the quadrilateral surface.",
+     "check": "Obturator bundle visible and protected; plate positioned without capturing the bundle.",
+     "mistake": "Adductor weakness and medial thigh numbness.",
+     "cite": [
+      "D6",
+      "D30"
+     ]
+    },
+    {
+     "step": "Confirm reduction of both columns on fluoroscopy before final fixation.",
+     "check": "Articular surface anatomic within 1-2 mm on the views used.",
+     "mistake": "Articular malreduction drives later conversion to THA.",
+     "cite": [
+      "F12",
+      "F14"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Posterior column route?",
+     "text": "The ilioinguinal alone may not reach posterior column fixation. Confirm the plan with the attending before incision.",
+     "cite": [
+      "F22"
+     ]
+    },
+    {
+     "title": "Acute THA?",
+     "text": "In elderly patients with femoral head damage or marginal impaction, acute THA is considered.",
+     "cite": [
+      "F1"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Corona mortis",
+     "when": "Medial dissection on superior pubic ramus",
+     "protect": "Identify early; ligate if needed.",
+     "cite": [
+      "D28"
+     ]
+    },
+    {
+     "structure": "Obturator bundle",
+     "when": "Medial dissection and quadrilateral plate placement",
+     "protect": "Protect in the obturator canal; mobilize gently.",
+     "cite": [
+      "D30"
+     ]
+    },
+    {
+     "structure": "Round ligament or spermatic cord",
+     "when": "Medial window",
+     "protect": "Mobilize medially; avoid trapping in closure.",
+     "cite": [
+      "D24",
+      "A34"
+     ]
+    }
+   ],
+   "weight_bearing": "Not specified in evidence; confirm with the attending.",
+   "postop_notes": [
+    {
+     "text": "Post-op CT to confirm column reduction, per attending.",
+     "cite": [
+      "F5"
+     ]
+    },
+    {
+     "text": "Heterotopic ossification risk; radiation timing per attending.",
+     "cite": [
+      "F16"
+     ]
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  "D16-D19 are placeholder entries with no content; not used.",
+  "No evidence gives weight-bearing duration, DVT prophylaxis, immobilization, or follow-up schedule; confirm with attending.",
+  "No evidence gives plate or screw specifics, or the posterior column fixation route for both-column via ilioinguinal.",
+  "F11 (obturator oblique shows posterior wall) and F13 (iliac oblique shows anterior wall and posterior column) are not reconciled; verify Judet view assignments.",
+  "F30 (approach not shown to change outcome) sits alongside approach-specific claims; not resolved.",
+  "A-lines describing the modified Stoppa and extended iliofemoral approaches were excluded; they do not describe this ilioinguinal case."
+ ]
+}

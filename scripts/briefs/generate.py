@@ -422,14 +422,22 @@ def main():
                 print("FAILED", res.custom_id, res.result.type)
                 continue
             msg = res.result.message
-            ledger_add(meta["model"], msg.usage, f"{PROMPT_VERSION}:batch:{res.custom_id}", discount=0.5)
+            label = f"{PROMPT_VERSION}:batch:{meta['id']}:{res.custom_id}"
+            logged = {c["label"] for c in json.loads(LEDGER.read_text())["calls"]} if LEDGER.exists() else set()
+            if label not in logged and f"{PROMPT_VERSION}:batch:{res.custom_id}" not in logged:
+                ledger_add(meta["model"], msg.usage, label, discount=0.5)
             text = next((b.text for b in msg.content if b.type == "text"), "")
             if msg.stop_reason != "end_turn" or not text:
                 bad += 1
                 print("BAD", res.custom_id, msg.stop_reason)
                 continue
             _, ev = request_params(res.custom_id, meta["model"], args.effort)
-            save(res.custom_id, meta["model"], ev, text, msg.usage)
+            try:
+                save(res.custom_id, meta["model"], ev, text, msg.usage)
+            except Exception as exc:  # noqa: BLE001 - keep the other results
+                bad += 1
+                print("UNPARSEABLE", res.custom_id, type(exc).__name__, str(exc)[:120])
+                continue
             ok += 1
         print(f"saved {ok}, failed {bad}; spent ${ledger_total():.3f} of ${CAP:.2f}")
         return

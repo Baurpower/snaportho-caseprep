@@ -1,0 +1,1779 @@
+{
+ "format_version": 1,
+ "slug": "metacarpal_fracture_orif",
+ "status": "ai_brief",
+ "prompt_version": "brief-v1",
+ "model": "claude-haiku-5-5",
+ "generated_at": "2026-12-09T04:55:15Z",
+ "evidence_base": "ai_draft",
+ "approach_ids": [
+  "hand_mcp_joint_volar",
+  "metacarpal_dorsal_shaft",
+  "metacarpal_fifth_base_dorsoulnar",
+  "metacarpal_fifth_dorsoulnar"
+ ],
+ "evidence": {
+  "D1": {
+   "text": "Most metacarpal fractures are treated nonoperatively; operative fixation is indicated for open fractures, intra-articular involvement, malrotation, angulation or shortening beyond tolerances, and multiple metacarpal fractures.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: metacarpal-fractures — Metacarpal fracture general operative versus nonoperative indications"
+   ]
+  },
+  "D2": {
+   "text": "Any rotational malalignment (scissoring on fist making) is an absolute indication for fixation because it does not remodel and interferes with grip.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: metacarpal-fractures — Metacarpal rotational malalignment, scissoring and absolute surgical indication",
+    "Pocket Pimped"
+   ]
+  },
+  "D3": {
+   "text": "Shaft angulation tolerances for nonoperative care: index/long 10-20°, ring 30°, small 40°. Exceeding these typically requires reduction and fixation.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: metacarpal-fractures — Metacarpal fracture finger-specific angulation tolerance for nonoperative care"
+   ]
+  },
+  "D4": {
+   "text": "Neck (Boxer's) angulation tolerances: index/long about 15°, ring about 40°, small about 50-70° if there is no rotational deformity.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: metacarpal-fractures — Metacarpal fracture finger-specific angulation tolerance for nonoperative care",
+    "Orthobullets: metacarpal-fractures — Fifth metacarpal neck fracture: criteria for nonoperative management"
+   ]
+  },
+  "D5": {
+   "text": "Shaft shortening of 2-5 mm is generally accepted. Beyond this, MCP extensor lag and grip weakness may follow.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: metacarpal-fractures — Metacarpal shaft shortening tolerance and extensor lag consequences"
+   ]
+  },
+  "D6": {
+   "text": "Fifth metacarpal neck fractures without malrotation are generally stable and usually heal well nonoperatively, even with buddy taping. Surgery is discretionary and largely aesthetic.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: metacarpal-fractures — Fifth metacarpal neck fracture: criteria for nonoperative management",
+    "Orthobullets: metacarpal-fractures — Fifth metacarpal neck fracture: buddy taping versus rigid immobilization"
+   ]
+  },
+  "D7": {
+   "text": "For minimally displaced stable fractures, ORIF does not give faster union, better grip or better final ROM than nonoperative care, but likely gives faster return to play.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: metacarpal-fractures — ORIF versus nonoperative outcomes for minimally displaced stable metacarpal fractures",
+    "Orthobullets: metacarpal-fractures — Competitive athlete metacarpal fracture operative indication and return to play"
+   ]
+  },
+  "D8": {
+   "text": "In competitive athletes, ORIF may be favored for level of play, season timing, position and splint rules; it gives stability with early rehab.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: metacarpal-fractures — Competitive athlete metacarpal fracture operative indication and return to play",
+    "AAOS ROCK: Athletic Injuries of the Hand and Wrist (p.11)"
+   ]
+  },
+  "D9": {
+   "text": "Multiple metacarpal shaft fractures are best managed with rigid ORIF. Nonoperative care risks loss of motion, asynchronous grasp and weak grip.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: metacarpal-fractures — Multiple metacarpal shaft fractures: preferred definitive rigid fixation"
+   ]
+  },
+  "D10": {
+   "text": "Articular surface displacement >1 mm is an indication for surgery.",
+   "kind": "draft:indications",
+   "source": [
+    "AAOS ROCK: Athletic Injuries of the Hand and Wrist (p.11)"
+   ]
+  },
+  "D11": {
+   "text": "Undisplaced or minimally ulnarly displaced fifth base fractures can be casted. Displaced, comminuted or impacted fractures often have dorsal subluxation on the hamate.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: metacarpal-fractures — Fifth metacarpal base fracture: initial treatment by displacement"
+   ]
+  },
+  "D12": {
+   "text": "CMC fracture-dislocations that are irreducible, cannot hold reduction, or present late require operative fixation.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: metacarpal-fractures — Delayed or irreducible CMC fracture-dislocation: need for operative fixation",
+    "Orthobullets: metacarpal-fractures — Acute fourth and fifth CMC fracture-dislocation: closed versus operative treatment by stability"
+   ]
+  },
+  "D13": {
+   "text": "CMC arthrodesis is not appropriate initial treatment; reserve it for painful post-traumatic arthritis.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: metacarpal-fractures — Fifth metacarpal base fracture: initial treatment by displacement",
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.551)"
+   ]
+  },
+  "D14": {
+   "text": "Supine with the hand pronated on a hand table under tourniquet control.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Dorsoulnar approach to the 5th metacarpal"
+   ]
+  },
+  "D15": {
+   "text": "Regional block or general anesthesia. Wide-awake local anesthesia is an alternative per surgeon preference.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D16": {
+   "text": "Use a padded upper-arm pneumatic tourniquet. Position a mini C-arm so AP, lateral and oblique views can be taken without moving the hand.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D17": {
+   "text": "Fifth metacarpal, dorsoulnar approach: start distal to the base, in line with the ulnar diaphysis, and curve slightly dorsally to the head.",
+   "kind": "draft:approach",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Dorsoulnar approach to the 5th metacarpal"
+   ]
+  },
+  "D18": {
+   "text": "Mark the ECU insertion at the ulnar fifth metacarpal base and the course of the dorsal sensory branch of the ulnar nerve over the base.",
+   "kind": "draft:approach",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Dorsoulnar approach to the 5th metacarpal"
+   ]
+  },
+  "D19": {
+   "text": "Layers: skin, subcutaneous tissue containing the dorsal ulnar sensory nerve, ulnar border of the extensor mechanism, then the fifth metacarpal.",
+   "kind": "draft:approach",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Dorsoulnar approach to the 5th metacarpal",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Dorsoulnar approach to the 5th metacarpal"
+   ]
+  },
+  "D20": {
+   "text": "Expose the diaphysis subperiosteally, keeping the exposure ulnar to the extensor tendons.",
+   "kind": "draft:approach",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Dorsoulnar approach to the 5th metacarpal"
+   ]
+  },
+  "D21": {
+   "text": "The dorsoulnar approach suits extra-articular shaft and neck fractures but gives limited MCP joint access.",
+   "kind": "draft:approach",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Dorsoulnar approach to the 5th metacarpal",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Dorsoulnar approach to the 5th metacarpal"
+   ]
+  },
+  "D22": {
+   "text": "Index-ring metacarpals: dorsal longitudinal incision placed beside rather than directly over the extensor tendon. Retract the extensors and juncturae, then incise periosteum longitudinally.",
+   "kind": "draft:approach",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D23": {
+   "text": "For a retrograde intramedullary screw, make a small incision over the metacarpal head with the MCP flexed and split the extensor hood longitudinally to reach the entry point.",
+   "kind": "draft:approach",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D24": {
+   "text": "Attempt closed reduction first with the Jahss maneuver: flex MCP and PIP to 90° and push dorsally on the metacarpal head through the proximal phalanx.",
+   "kind": "draft:key_steps",
+   "source": [
+    "AAOS ROCK: Athletic Injuries of the Hand and Wrist (p.10)",
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.612)"
+   ]
+  },
+  "D25": {
+   "text": "If the fracture is axially stable, correct angulation and rotation closed and fix percutaneously with an intramedullary screw.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: metacarpal-fractures — Metacarpal shaft fracture intramedullary headless screw candidacy"
+   ]
+  },
+  "D26": {
+   "text": "If open: clear hematoma or early callus, then reduce length, angulation and rotation with pointed reduction clamps.",
+   "kind": "draft:key_steps",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D27": {
+   "text": "Hold provisionally with a K-wire or clamp. Confirm reduction on fluoroscopy and by clinical rotation check before definitive fixation.",
+   "kind": "draft:key_steps",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D28": {
+   "text": "Definitive fixation by pattern: lag screws for long oblique/spiral, dorsal plate for unstable or comminuted, pins or intramedullary device for neck fractures.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.551)",
+    "AAOS ROCK: Fractures and Dislocations of the Hand and Digits (p.12)"
+   ]
+  },
+  "D29": {
+   "text": "Cover the implant with periosteum as far as possible, repair any cut junctura tendinum, and close the skin.",
+   "kind": "draft:key_steps",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Dorsoulnar approach to the 5th metacarpal"
+   ]
+  },
+  "D30": {
+   "text": "Splint in the intrinsic plus position.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: metacarpal-fractures — Intrinsic plus splint position for metacarpal fractures"
+   ]
+  },
+  "D31": {
+   "text": "Dorsal sensory branch of the ulnar nerve: leaves the ulnar nerve about 6 cm proximal to the ulnar styloid and crosses the fifth metacarpal base. Injury causes numbness or painful neuroma.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "Orthobullets: ulnar-nerve — Dorsal branch of the ulnar nerve: origin, sensory territory, and surgical risk",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Dorsoulnar approach to the 5th metacarpal"
+   ]
+  },
+  "D32": {
+   "text": "Protect the dorsal ulnar nerve by identifying and mobilizing it in the subcutaneous tissue, then shifting it dorsally or palmarly rather than retracting it under tension.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Dorsoulnar approach to the 5th metacarpal",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Dorsoulnar approach to the 5th metacarpal"
+   ]
+  },
+  "D33": {
+   "text": "Extensor tendons (zone 6) and juncturae: stay ulnar to the extensors on the fifth. Prominent dorsal plates may irritate or injure the tendons.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Dorsoulnar approach to the 5th metacarpal",
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.551)"
+   ]
+  },
+  "D34": {
+   "text": "ECU inserts on the ulnar fifth base and is the deforming force in ulnar CMC injuries; preserve it during base exposure.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Dorsoulnar approach to the 5th metacarpal",
+    "Orthobullets: metacarpal-fractures — Fifth metacarpal base displacement by ECU in ulnar CMC fracture-dislocation"
+   ]
+  },
+  "D35": {
+   "text": "Superficial radial nerve branches are at risk with dorsal approaches to the index metacarpal.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D36": {
+   "text": "Retrograde headless intramedullary screw: suits length-stable transverse shaft or neck fractures. It relies on axial stability; compression cannot correct shortening and often worsens it.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: metacarpal-fractures — Metacarpal shaft fracture intramedullary headless screw candidacy"
+   ]
+  },
+  "D37": {
+   "text": "Intramedullary screws are less favorable when fracture length is ≥2x shaft diameter, or with shortening or comminution.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: metacarpal-fractures — Metacarpal shaft fracture intramedullary headless screw candidacy"
+   ]
+  },
+  "D38": {
+   "text": "Lag screws alone are an option when fracture length is at least twice the bone diameter.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.551)"
+   ]
+  },
+  "D39": {
+   "text": "Dorsal plating of oblique fractures has low rates of tendon adhesion because extensors are less adherent to bone at the metacarpal level. It does carry risk of tendon irritation from prominence.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: metacarpal-fractures — Dorsal plating of oblique metacarpal fractures",
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.551)"
+   ]
+  },
+  "D40": {
+   "text": "K-wires (antegrade or retrograde intramedullary, transverse, or cross-pinning) are standard. More rigid fixation may be considered in athletes for earlier return.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "AAOS ROCK: Fractures and Dislocations of the Hand and Digits (p.12)",
+    "AAOS ROCK: Athletic Injuries of the Hand and Wrist (p.11)"
+   ]
+  },
+  "D41": {
+   "text": "Neck fractures with volar cortical comminution are often unstable after reduction and frequently need pinning.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: metacarpal-fractures — Fifth metacarpal neck fracture: criteria for nonoperative management"
+   ]
+  },
+  "D42": {
+   "text": "External fixation is reserved for severe open or comminuted injuries. It can bind the extensor mechanism, prevents early motion, and heals by secondary bone healing.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: metacarpal-fractures — External fixation of metacarpal fractures: binding and healing",
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.551)"
+   ]
+  },
+  "D43": {
+   "text": "CMC fracture-dislocation: use closed reduction and percutaneous pinning acutely; open reduction with pinning if irreducible or delayed. Intramedullary fixation is not effective.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: metacarpal-fractures — CMC fracture-dislocation fixation method: pinning and intramedullary fixation",
+    "Orthobullets: metacarpal-fractures — Carpometacarpal joint fracture-dislocation acute management"
+   ]
+  },
+  "D44": {
+   "text": "Intra-articular base fractures: options are pinning, ORIF or arthrodesis, depending on pattern and time from injury.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: metacarpal-fractures — Surgical options for intra-articular metacarpal base fractures"
+   ]
+  },
+  "D45": {
+   "text": "Rotation: with the fingers flexed, all fingertips should point to the scaphoid tubercle. Compare with the contralateral hand, because malrotation may be subtle in extension.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "Orthobullets: metacarpal-fractures — Metacarpal rotational malalignment, scissoring and absolute surgical indication"
+   ]
+  },
+  "D46": {
+   "text": "After fixation, check the digital cascade with wrist tenodesis (passive wrist extension flexes the fingers) to confirm there is no scissoring.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D47": {
+   "text": "Restore length: residual shortening ≤2-5 mm. About 7° of MCP extensor lag results per 2 mm of shortening.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "Orthobullets: metacarpal-fractures — Metacarpal shaft shortening tolerance and extensor lag consequences",
+    "AAOS ROCK: Athletic Injuries of the Hand and Wrist (p.10)"
+   ]
+  },
+  "D48": {
+   "text": "Articular step-off ≤1 mm on fluoroscopy.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "AAOS ROCK: Athletic Injuries of the Hand and Wrist (p.11)"
+   ]
+  },
+  "D49": {
+   "text": "Fluoroscopy on true AP, lateral and oblique views: confirm reduction, no intra-articular or volarly prominent screws, and appropriate screw lengths.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D50": {
+   "text": "Fifth base or CMC injuries: assess CMC congruity on a 30° pronated oblique view. Use CT for complex injuries or to judge reduction after closed treatment.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.551)",
+    "Orthobullets: metacarpal-fractures — CT after closed reduction of fifth metacarpal base fracture"
+   ]
+  },
+  "D51": {
+   "text": "Missed malrotation: it is magnified with flexion and causes scissoring. Each degree is roughly magnified at the fingertip, and about 5° of malrotation gives about 1.5 cm overlap.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: metacarpal-fractures — Metacarpal rotational malalignment, scissoring and absolute surgical indication",
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.551)"
+   ]
+  },
+  "D52": {
+   "text": "Missed dorsal 4th/5th CMC fracture-dislocation: look for metacarpal shortening on the AP view and always evaluate the CMC joint with base fractures.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: metacarpal-fractures — Dorsal fourth and fifth CMC fracture-dislocation: missed diagnosis",
+    "Pocket Pimped"
+   ]
+  },
+  "D53": {
+   "text": "Using an intramedullary screw in an axially unstable (shortened or comminuted) fracture can worsen shortening.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: metacarpal-fractures — Metacarpal shaft fracture intramedullary headless screw candidacy"
+   ]
+  },
+  "D54": {
+   "text": "Index and small (border) oblique fractures tend to shorten and rotate because they lack bilateral transverse metacarpal ligament support.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: metacarpal-fractures — Oblique metacarpal fracture shortening and malrotation pattern",
+    "Orthobullets: metacarpal-fractures — Metacarpal shaft shortening tolerance and extensor lag consequences"
+   ]
+  },
+  "D55": {
+   "text": "Joint stiffness is the most common complication with both operative and nonoperative treatment. Rigid fixation allowing early motion mitigates it.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.551)",
+    "Orthobullets: metacarpal-fractures — Multiple metacarpal shaft fractures: preferred definitive rigid fixation"
+   ]
+  },
+  "D56": {
+   "text": "Other complications include extensor lag and loss of knuckle prominence.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "AAOS ROCK: Fractures and Dislocations of the Hand and Digits (p.12)"
+   ]
+  },
+  "D57": {
+   "text": "Subacute (>2 weeks) CMC dislocations often have interposed scar blocking closed reduction. Plan for open reduction.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: metacarpal-fractures — Delayed or irreducible CMC fracture-dislocation: need for operative fixation"
+   ]
+  },
+  "D58": {
+   "text": "Residual deformity causing extrinsic extensor tightness (more passive PIP flexion with MCP flexed than with MCP extended) may need tenolysis, fractional lengthening, or corrective osteotomy.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: extensor-tendon-injuries — Extensor tightness after metacarpal fracture: surgical options",
+    "Orthobullets: extensor-tendon-injuries — Extrinsic versus intrinsic extensor tightness: diagnosis"
+   ]
+  },
+  "D59": {
+   "text": "Splint in intrinsic plus position (MCP flexed, IPs extended) to keep the collateral ligaments taut and prevent stiffness.",
+   "kind": "draft:postop",
+   "source": [
+    "Orthobullets: metacarpal-fractures — Intrinsic plus splint position for metacarpal fractures"
+   ]
+  },
+  "D60": {
+   "text": "Rigid fixation permits early mobilization and tendon excursion; start motion early.",
+   "kind": "draft:postop",
+   "source": [
+    "Orthobullets: metacarpal-fractures — Multiple metacarpal shaft fractures: preferred definitive rigid fixation",
+    "AAOS ROCK: Athletic Injuries of the Hand and Wrist (p.11)"
+   ]
+  },
+  "D61": {
+   "text": "Elevate and begin early active motion of uninvolved joints; refer to hand therapy as needed.",
+   "kind": "draft:postop",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D62": {
+   "text": "Wound check and suture removal at about 10-14 days, with serial radiographs to union.",
+   "kind": "draft:postop",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D63": {
+   "text": "If K-wires are used, they are typically removed at about 3-6 weeks once clinically stable, per surgeon preference.",
+   "kind": "draft:postop",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D64": {
+   "text": "Any rotational malalignment (scissoring, fingers not pointing to the scaphoid tubercle in flexion) is an absolute indication for fixation.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D65": {
+   "text": "Shaft angulation tolerance is index/long 10-20°, ring 30° and small 40°; small-finger neck fractures tolerate about 50-70° without malrotation.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D66": {
+   "text": "Shortening of 2-5 mm is acceptable; every 2 mm causes about 7° of MCP extensor lag.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D67": {
+   "text": "Boxer's fractures without malrotation usually heal well nonoperatively, and ORIF of stable minimally displaced fractures does not improve union, grip or motion.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D68": {
+   "text": "Retrograde intramedullary screws require an axially stable (transverse, length-stable) fracture; shortened, comminuted or long oblique patterns need other fixation.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D69": {
+   "text": "The dorsal sensory branch of the ulnar nerve crosses the fifth metacarpal base and must be identified and protected to avoid neuroma.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D70": {
+   "text": "Always check for a 4th/5th CMC fracture-dislocation (shortening on AP view). Treat it with reduction and pinning, not intramedullary fixation.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D71": {
+   "text": "Multiple metacarpal fractures are best treated with rigid fixation to allow early motion, and the hand is splinted in intrinsic plus.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D72": {
+   "text": "Q: What is a Boxer's fracture, and what is a baby Bennett? A: A Boxer's fracture is a fifth metacarpal neck fracture. A baby Bennett is a fifth metacarpal base fracture (reverse Bennett / small-finger CMC fracture-dislocation).",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D73": {
+   "text": "Q: Why do metacarpal neck and shaft fractures angulate apex dorsal? A: The interossei (intrinsics) flex the distal fragment.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D74": {
+   "text": "Q: What is pseudoclawing and how do you test for it? A: With apex dorsal angulation, the MCP hyperextends to compensate for the flexed metacarpal. Test PIP extension with the MCP held both flexed and extended.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D75": {
+   "text": "Q: Why do ring and small metacarpals tolerate more angulation than index and long? A: The 4th and 5th CMC joints are more mobile and compensate. Index and long CMC joints are stiffer, so they are more prone to pseudoclawing.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D76": {
+   "text": "Q: Give the acceptable angulation for shaft and neck fractures by digit. A: Shaft: index/long 10-20°, ring 30°, small 40°. Neck: index/long about 15°, ring about 40°, small about 50-70° without malrotation.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D77": {
+   "text": "Q: How much shortening and rotation are acceptable? A: Shortening of 2-5 mm, and no rotation. About 7° of MCP extensor lag results per 2 mm of shortening.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D78": {
+   "text": "Q: How do you assess rotation clinically? A: Fingers flexed: all should point to the scaphoid tubercle, compared with the other hand. Malrotation may look like mild nail malalignment only in extension.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D79": {
+   "text": "Q: Which structure primarily resists shortening of shaft fractures, and which digits are most at risk? A: The transverse intermetacarpal ligament. Index and small (border) metacarpals shorten and rotate more because middle and ring are stabilized on both sides.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D80": {
+   "text": "Q: Describe the Jahss maneuver. A: Flex the MCP and PIP to 90° and apply a dorsally directed force on the metacarpal head through the proximal phalanx, then reassess rotation.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D81": {
+   "text": "Q: When is an intramedullary headless screw a poor choice? A: Axially unstable fractures (shortened or comminuted) and long oblique fractures with length ≥2x shaft diameter, because compression worsens shortening.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D82": {
+   "text": "Q: Which nerve crosses the fifth metacarpal base during a dorsoulnar approach? A: The dorsal sensory branch of the ulnar nerve. It arises about 6 cm proximal to the ulnar styloid and supplies the dorsal small finger and ulnar ring finger. Injury risks painful neuroma.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D83": {
+   "text": "Q: What deforms the fifth metacarpal in an ulnar CMC fracture-dislocation, and how is it treated acutely? A: The ECU pulls it dorsally and proximally. Treat with closed reduction and percutaneous pinning; open reduction if irreducible or delayed. Intramedullary fixation is ineffective.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D84": {
+   "text": "Q: Why splint in intrinsic plus? A: It keeps the MCP collateral ligaments under tension to prevent stiffness.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D85": {
+   "text": "Q: Why fix multiple metacarpal fractures rigidly? A: Rigid fixation allows tendon excursion and early motion. Nonoperative care risks loss of motion, asynchronous grasp and weak grip.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D86": {
+   "text": "Q: What is the most common complication after metacarpal fracture treatment? A: Joint stiffness, with both operative and nonoperative treatment.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "A1": {
+   "text": "[Volar approach to the metacarpophalangeal joint] corridor: Volar Z-incision over the MCP joint through the A1 pulley region, retracting the flexor tendons to reach the volar plate and joint, protecting the collateral digital nerves",
+   "kind": "approach:corridor",
+   "source": [
+    "Volar approach to the metacarpophalangeal joint"
+   ]
+  },
+  "A2": {
+   "text": "[Volar approach to the metacarpophalangeal joint] positioning: Position supine with the hand on a hand table under tourniquet control.",
+   "kind": "approach:positioning",
+   "source": [
+    "Volar approach to the metacarpophalangeal joint"
+   ]
+  },
+  "A3": {
+   "text": "[Volar approach to the metacarpophalangeal joint] incision: Make a Z-shaped incision over the MCP joint with the apex radial or ulnar at a skin crease, extending proximally in Z-fashion along the creases to avoid contracture.",
+   "kind": "approach:incision",
+   "source": [
+    "Volar approach to the metacarpophalangeal joint"
+   ]
+  },
+  "A4": {
+   "text": "[Volar approach to the metacarpophalangeal joint] superficial interval: Expose the flexor retinaculum and A1 pulley and identify the collateral neurovascular bundles, remembering the digital nerve may be displaced volarly with the metacarpal head after dislocation.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Volar approach to the metacarpophalangeal joint"
+   ]
+  },
+  "A5": {
+   "text": "[Volar approach to the metacarpophalangeal joint] deep interval: Sharply dissect the flexor digitorum superficialis and profundus off the volar plate and capsule and retract them to expose the volar joint.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Volar approach to the metacarpophalangeal joint"
+   ]
+  },
+  "A6": {
+   "text": "[Volar approach to the metacarpophalangeal joint] layers: Skin, subcutaneous tissue with collateral digital nerves, flexor retinaculum and A1 pulley, flexor tendons, volar plate, and the MCP joint.",
+   "kind": "approach:layers",
+   "source": [
+    "Volar approach to the metacarpophalangeal joint"
+   ]
+  },
+  "A7": {
+   "text": "[Volar approach to the metacarpophalangeal joint] structures at risk: The collateral neurovascular bundles of the digit and the common digital nerve are at risk, especially when a nerve is displaced volarly with the metacarpal head.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Volar approach to the metacarpophalangeal joint"
+   ]
+  },
+  "A8": {
+   "text": "[Volar approach to the metacarpophalangeal joint] danger zones: The volar-displaced metacarpal head region is the danger zone because the digital nerve can be draped over it.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Volar approach to the metacarpophalangeal joint"
+   ]
+  },
+  "A9": {
+   "text": "[Volar approach to the metacarpophalangeal joint] exposure: Exposes the volar MCP joint and any interposed ruptured capsule after dislocation.",
+   "kind": "approach:exposure",
+   "source": [
+    "Volar approach to the metacarpophalangeal joint"
+   ]
+  },
+  "A10": {
+   "text": "[Volar approach to the metacarpophalangeal joint] indications: Indicated for irreducible volar MCP dislocation and selected volar MCP joint pathology.",
+   "kind": "approach:indications",
+   "source": [
+    "Volar approach to the metacarpophalangeal joint"
+   ]
+  },
+  "A11": {
+   "text": "[Volar approach to the metacarpophalangeal joint] closure: Repair the joint capsule with fine sutures, reposition the flexor tendons, and do not repair the A1 pulley to avoid tendon sheath contracture.",
+   "kind": "approach:closure",
+   "source": [
+    "Volar approach to the metacarpophalangeal joint"
+   ]
+  },
+  "A12": {
+   "text": "[Dorsal approach to the metacarpals] corridor: Longitudinal dorsal interval just to the side of the extensor tendons, retracting the tendons and subperiosteally elevating the interossei to reach the metacarpal shaft",
+   "kind": "approach:corridor",
+   "source": [
+    "Dorsal approach to the metacarpals"
+   ]
+  },
+  "A13": {
+   "text": "[Dorsal approach to the metacarpals] positioning: Position supine with the hand pronated on a hand table under tourniquet control.",
+   "kind": "approach:positioning",
+   "source": [
+    "Dorsal approach to the metacarpals"
+   ]
+  },
+  "A14": {
+   "text": "[Dorsal approach to the metacarpals] incision: Make a straight longitudinal incision not directly over the extensor tendons, extending obliquely at the ends if needed.",
+   "kind": "approach:incision",
+   "source": [
+    "Dorsal approach to the metacarpals"
+   ]
+  },
+  "A15": {
+   "text": "[Dorsal approach to the metacarpals] superficial interval: Protect the dorsal sensory nerve branches and longitudinal veins, retracting the extensor tendons with their surrounding tissue and incising intertendinous connections only when necessary for repair later.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Dorsal approach to the metacarpals"
+   ]
+  },
+  "A16": {
+   "text": "[Dorsal approach to the metacarpals] deep interval: Partially detach the dorsal interosseous muscles subperiosteally from the metacarpal, using short blunt Langenbeck retractors rather than Hohmann levers to avoid complete muscle detachment and volar injury.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Dorsal approach to the metacarpals"
+   ]
+  },
+  "A17": {
+   "text": "[Dorsal approach to the metacarpals] layers: Skin, subcutaneous tissue with dorsal veins and sensory nerves, extensor tendons and intertendinous connections, interosseous muscle, and the metacarpal.",
+   "kind": "approach:layers",
+   "source": [
+    "Dorsal approach to the metacarpals"
+   ]
+  },
+  "A18": {
+   "text": "[Dorsal approach to the metacarpals] structures at risk: The dorsal sensory branches of the radial and ulnar nerves (especially the ulnar branches over the proximal fifth metacarpal) and the longitudinal dorsal veins are at risk.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Dorsal approach to the metacarpals"
+   ]
+  },
+  "A19": {
+   "text": "[Dorsal approach to the metacarpals] danger zones: The proximal third of the fifth metacarpal is the danger zone for the dorsal sensory branches of the ulnar nerve.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Dorsal approach to the metacarpals"
+   ]
+  },
+  "A20": {
+   "text": "[Dorsal approach to the metacarpals] exposure: Exposes the diaphysis and metaphysis of the metacarpal for plating or osteotomy.",
+   "kind": "approach:exposure",
+   "source": [
+    "Dorsal approach to the metacarpals"
+   ]
+  },
+  "A21": {
+   "text": "[Dorsal approach to the metacarpals] indications: Indicated for oblique, spiral, transverse, and multifragmentary metacarpal shaft fractures and corrective osteotomies.",
+   "kind": "approach:indications",
+   "source": [
+    "Dorsal approach to the metacarpals"
+   ]
+  },
+  "A22": {
+   "text": "[Dorsal approach to the metacarpals] closure: Cover the implant with periosteum as far as possible, repair any divided intertendinous connections, and close the skin.",
+   "kind": "approach:closure",
+   "source": [
+    "Dorsal approach to the metacarpals"
+   ]
+  },
+  "A23": {
+   "text": "[Dorsoulnar approach to the 5th metacarpal base] corridor: Small dorsoulnar window over the fifth metacarpal base exposing the extensor carpi ulnaris insertion, protecting the dorsal sensory branch of the ulnar nerve",
+   "kind": "approach:corridor",
+   "source": [
+    "Dorsoulnar approach to the 5th metacarpal base"
+   ]
+  },
+  "A24": {
+   "text": "[Dorsoulnar approach to the 5th metacarpal base] positioning: Position supine with the hand pronated on a hand table under tourniquet control.",
+   "kind": "approach:positioning",
+   "source": [
+    "Dorsoulnar approach to the 5th metacarpal base"
+   ]
+  },
+  "A25": {
+   "text": "[Dorsoulnar approach to the 5th metacarpal base] incision: Make a small longitudinal incision over the dorsoulnar aspect of the metacarpal base.",
+   "kind": "approach:incision",
+   "source": [
+    "Dorsoulnar approach to the 5th metacarpal base"
+   ]
+  },
+  "A26": {
+   "text": "[Dorsoulnar approach to the 5th metacarpal base] superficial interval: Protect the dorsal sensory branch of the ulnar nerve in the subcutaneous tissue and use blunt dissection to expose the extensor carpi ulnaris insertion.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Dorsoulnar approach to the 5th metacarpal base"
+   ]
+  },
+  "A27": {
+   "text": "[Dorsoulnar approach to the 5th metacarpal base] deep interval: Expose the metacarpal base subperiosteally at the extensor carpi ulnaris insertion for fixation or intramedullary wire entry.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Dorsoulnar approach to the 5th metacarpal base"
+   ]
+  },
+  "A28": {
+   "text": "[Dorsoulnar approach to the 5th metacarpal base] layers: Skin, subcutaneous tissue with the dorsal ulnar sensory nerve, the extensor carpi ulnaris insertion, and the fifth metacarpal base.",
+   "kind": "approach:layers",
+   "source": [
+    "Dorsoulnar approach to the 5th metacarpal base"
+   ]
+  },
+  "A29": {
+   "text": "[Dorsoulnar approach to the 5th metacarpal base] structures at risk: The dorsal sensory branch of the ulnar nerve at the base and the extensor carpi ulnaris tendon are at risk.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Dorsoulnar approach to the 5th metacarpal base"
+   ]
+  },
+  "A30": {
+   "text": "[Dorsoulnar approach to the 5th metacarpal base] danger zones: The dorsoulnar base is the danger zone for the dorsal sensory branch of the ulnar nerve.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Dorsoulnar approach to the 5th metacarpal base"
+   ]
+  },
+  "A31": {
+   "text": "[Dorsoulnar approach to the 5th metacarpal base] exposure: Exposes the fifth metacarpal base and the extensor carpi ulnaris insertion.",
+   "kind": "approach:exposure",
+   "source": [
+    "Dorsoulnar approach to the 5th metacarpal base"
+   ]
+  },
+  "A32": {
+   "text": "[Dorsoulnar approach to the 5th metacarpal base] indications: Indicated for fifth metacarpal base and avulsion fractures and as an entry for intramedullary wiring of neck fractures.",
+   "kind": "approach:indications",
+   "source": [
+    "Dorsoulnar approach to the 5th metacarpal base"
+   ]
+  },
+  "A33": {
+   "text": "[Dorsoulnar approach to the 5th metacarpal base] closure: Cover the implant with periosteum as far as possible, repair any cut intertendinous connection, and close the skin.",
+   "kind": "approach:closure",
+   "source": [
+    "Dorsoulnar approach to the 5th metacarpal base"
+   ]
+  },
+  "A34": {
+   "text": "[Dorsoulnar approach to the 5th metacarpal] corridor: Dorsoulnar longitudinal interval along the fifth metacarpal, mobilizing the dorsal sensory branch of the ulnar nerve and staying ulnar to the extensor mechanism to reach the diaphysis and neck",
+   "kind": "approach:corridor",
+   "source": [
+    "Dorsoulnar approach to the 5th metacarpal"
+   ]
+  },
+  "A35": {
+   "text": "[Dorsoulnar approach to the 5th metacarpal] positioning: Position supine with the hand pronated on a hand table under tourniquet control.",
+   "kind": "approach:positioning",
+   "source": [
+    "Dorsoulnar approach to the 5th metacarpal"
+   ]
+  },
+  "A36": {
+   "text": "[Dorsoulnar approach to the 5th metacarpal] incision: Start distal to the metacarpal base, lateral in line with the diaphysis, and continue with a slight dorsal curve to the metacarpal head.",
+   "kind": "approach:incision",
+   "source": [
+    "Dorsoulnar approach to the 5th metacarpal"
+   ]
+  },
+  "A37": {
+   "text": "[Dorsoulnar approach to the 5th metacarpal] superficial interval: Identify the dorsal sensory branch of the ulnar nerve in the subcutaneous tissue and mobilize it so it can be shifted dorsally or palmarly to gain access, staying ulnar to the extensor mechanism.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Dorsoulnar approach to the 5th metacarpal"
+   ]
+  },
+  "A38": {
+   "text": "[Dorsoulnar approach to the 5th metacarpal] deep interval: Expose the diaphysis down to bone subperiosteally, keeping the exposure ulnar to avoid the extensor tendons.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Dorsoulnar approach to the 5th metacarpal"
+   ]
+  },
+  "A39": {
+   "text": "[Dorsoulnar approach to the 5th metacarpal] layers: Skin, subcutaneous tissue with the dorsal ulnar sensory nerve, the ulnar border of the extensor mechanism, and the fifth metacarpal.",
+   "kind": "approach:layers",
+   "source": [
+    "Dorsoulnar approach to the 5th metacarpal"
+   ]
+  },
+  "A40": {
+   "text": "[Dorsoulnar approach to the 5th metacarpal] structures at risk: The dorsal sensory branch of the ulnar nerve crossing the base and the extensor mechanism are at risk.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Dorsoulnar approach to the 5th metacarpal"
+   ]
+  },
+  "A41": {
+   "text": "[Dorsoulnar approach to the 5th metacarpal] danger zones: The base of the fifth metacarpal, where the dorsal sensory branch of the ulnar nerve crosses, is the danger zone.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Dorsoulnar approach to the 5th metacarpal"
+   ]
+  },
+  "A42": {
+   "text": "[Dorsoulnar approach to the 5th metacarpal] exposure: Exposes the fifth metacarpal diaphysis and neck while avoiding the MCP extensor mechanism.",
+   "kind": "approach:exposure",
+   "source": [
+    "Dorsoulnar approach to the 5th metacarpal"
+   ]
+  },
+  "A43": {
+   "text": "[Dorsoulnar approach to the 5th metacarpal] indications: Indicated for extraarticular fifth metacarpal fractures, especially extraarticular neck fractures, avoiding conflict with the MCP extensor mechanism.",
+   "kind": "approach:indications",
+   "source": [
+    "Dorsoulnar approach to the 5th metacarpal"
+   ]
+  },
+  "A44": {
+   "text": "[Dorsoulnar approach to the 5th metacarpal] closure: Cover the implant with periosteum as far as possible, repair any cut intertendinous connection, and close the skin.",
+   "kind": "approach:closure",
+   "source": [
+    "Dorsoulnar approach to the 5th metacarpal"
+   ]
+  },
+  "F1": {
+   "text": "Metacarpal fractures are generally treated nonoperatively, but operative fixation is indicated for open fractures, intra-articular involvement, rotational malalignment, angulation or displacement beyond tolerances, and multiple metacarpal fractures. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Surgery indicated for open, intra-articular, or multiple shaft fractures"
+   ]
+  },
+  "F2": {
+   "text": "Fifth metacarpal neck fractures without rotational deformity and with less than 70 degrees of volar angulation can be treated nonoperatively. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Fifth neck fracture nonoperative if no rotation and under 70 degrees"
+   ]
+  },
+  "F3": {
+   "text": "Rotational malalignment of a metacarpal fracture, seen as scissoring of the digits on fist making, is an absolute indication for surgical fixation. (board fact, tested 2x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Rotational malalignment causes scissoring and needs surgery"
+   ]
+  },
+  "F4": {
+   "text": "For minimally displaced, stable metacarpal fractures, ORIF is likely to result in faster return to play than non-operative management. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: ORIF gives faster return to play for minimally displaced fractures"
+   ]
+  },
+  "F5": {
+   "text": "The transverse intermetacarpal ligament is the primary restraint against longitudinal shortening of metacarpal shaft fractures. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Transverse intermetacarpal ligament restrains shaft shortening"
+   ]
+  },
+  "F6": {
+   "text": "Metacarpal shortening greater than 2-5 mm may cause MCP extension lag and reduced grip strength by loss of tension on the extensor mechanism. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Shortening over 2-5 mm causes MCP extension lag and weak grip"
+   ]
+  },
+  "F7": {
+   "text": "Transverse metacarpal shaft fractures are the most stable fracture pattern and are generally amenable to intramedullary screw fixation. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Transverse shaft fractures are most stable and suit IM screws"
+   ]
+  },
+  "F8": {
+   "text": "Index and middle finger metacarpal fractures tolerate dorsal angulation less well than ring and small finger fractures, so they are more prone to pseudoclawing. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Finger-specific angulation tolerance; index and middle less tolerant"
+   ]
+  },
+  "F9": {
+   "text": "For minimally displaced, stable metacarpal fractures, ORIF does not produce faster bony union than non-operative management. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: ORIF does not speed bony union for minimally displaced fractures"
+   ]
+  },
+  "F10": {
+   "text": "Buddy taping of the fifth digit to the adjacent fourth digit with a soft wrap can provide adequate stability for healing of uncomplicated fifth metacarpal neck fractures. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Buddy taping or soft wrap suits uncomplicated fifth neck fractures"
+   ]
+  },
+  "F11": {
+   "text": "Axially unstable metacarpal fractures, such as those with shortening or comminution, are less suitable for intramedullary screw fixation because compression cannot easily correct axial instability and it often worsens with screw insertion. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Retrograde IM screw requires axial stability; unstable fractures excluded"
+   ]
+  },
+  "F12": {
+   "text": "Metacarpal shaft fractures with angulation exceeding the finger-specific tolerance (ring finger about 30 degrees, small finger about 40 degrees) typically require reduction and fixation. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Shaft angulation beyond 30° ring / 40° small needs fixation"
+   ]
+  },
+  "F13": {
+   "text": "Apex dorsal angulation of metacarpal fractures causes pseudoclawing because the MCP joint hyperextends to compensate for the flexed metacarpal. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Apex dorsal angulation causes pseudoclawing via MCP hyperextension"
+   ]
+  },
+  "F14": {
+   "text": "The dorsal branch of the ulnar nerve is at risk during dorsal ulnar approaches to the distal ulna, carpus, and ulnar metacarpals and should be retracted to avoid injury and painful neuroma. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Dorsal ulnar nerve at risk in dorsal ulnar approaches; retract it"
+   ]
+  },
+  "F15": {
+   "text": "Closed reduction with percutaneous pinning is most often performed for acute carpometacarpal fracture-dislocations, while open reduction with pinning is reserved for irreducible or delayed injuries. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: CMC fracture-dislocation: closed pinning usual, open for irreducible or delayed"
+   ]
+  },
+  "F16": {
+   "text": "The posterior interosseous nerve, the deep motor branch of the radial nerve, innervates extensor pollicis longus and extensor carpi ulnaris. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: PIN is deep radial branch supplying EPL and ECU"
+   ]
+  },
+  "F17": {
+   "text": "The dorsal branch of the ulnar nerve supplies sensation to the dorsal ulnar wrist, the dorsal small finger, and the dorsal ulnar half of the ring finger. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Dorsal ulnar nerve sensory territory: small finger and ulnar wrist"
+   ]
+  },
+  "F18": {
+   "text": "The dorsal branch of the ulnar nerve is a direct branch of the ulnar nerve, which arises from the medial cord of the brachial plexus. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Dorsal ulnar nerve arises from medial cord of brachial plexus"
+   ]
+  },
+  "F19": {
+   "text": "In ulnar-sided CMC fracture-dislocations, ECU pull displaces the fifth metacarpal proximally and dorsally. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: ECU pulls fifth metacarpal dorsally and proximally in ulnar CMC injury"
+   ]
+  }
+ },
+ "common": {
+  "plan": "Fix metacarpal fractures that exceed nonoperative tolerance. Check rotation first, because malrotation is an absolute indication. Choose fixation by fracture pattern and digit.",
+  "indication": [
+   {
+    "text": "Operate for open fractures, articular step-off over 1 mm, rotational malalignment, or angulation or shortening beyond digit tolerance.",
+    "cite": [
+     "F1",
+     "D10",
+     "D48"
+    ]
+   },
+   {
+    "text": "Rotational malalignment (scissoring on fist making) does not remodel and is an absolute indication for fixation.",
+    "cite": [
+     "F3",
+     "D2"
+    ]
+   },
+   {
+    "text": "Shortening beyond 2-5 mm or multiple metacarpal shaft fractures favor fixation. Stable minimally displaced fractures gain no union or grip benefit from ORIF.",
+    "cite": [
+     "D5",
+     "D9",
+     "F6",
+     "F9"
+    ]
+   }
+  ],
+  "setup": [
+   {
+    "text": "Supine, hand pronated on a hand table, padded upper-arm pneumatic tourniquet.",
+    "cite": [
+     "D14",
+     "D16"
+    ]
+   },
+   {
+    "text": "Regional or general anesthesia. Wide-awake local is an alternative per surgeon preference.",
+    "cite": [
+     "D15"
+    ]
+   },
+   {
+    "text": "Position mini C-arm so true AP, lateral and oblique views can be taken without moving the hand.",
+    "cite": [
+     "D16",
+     "D49"
+    ]
+   },
+   {
+    "text": "Have K-wires, small screws or plate set, pointed reduction clamps and a periosteal elevator open before draping.",
+    "cite": [
+     "K"
+    ]
+   }
+  ],
+  "approach": {
+   "name": "Per variant: dorsoulnar for fifth neck or base; dorsal longitudinal for shaft (index to ring).",
+   "incision": {
+    "text": "Incision follows the fracture pattern and digit. For the fifth digit, mark the ECU insertion and dorsal ulnar sensory nerve before incising.",
+    "cite": [
+     "D17",
+     "D18"
+    ]
+   },
+   "intervals": [
+    {
+     "text": "Skin, subcutaneous tissue containing dorsal sensory nerves, ulnar border of extensor mechanism, then the metacarpal.",
+     "cite": [
+      "D19",
+      "A17"
+     ]
+    }
+   ],
+   "exposure": [
+    {
+     "text": "Expose the diaphysis subperiosteally. Keep the exposure ulnar to the extensors on the fifth, and avoid complete detachment of the interossei.",
+     "cite": [
+      "D20",
+      "A16"
+     ]
+    }
+   ]
+  },
+  "steps": [
+   {
+    "title": "Assess before draping",
+    "text": "Check rotation with fingers flexed against the other hand, check length on AP, and check the CMC joint for base fractures.",
+    "cite": [
+     "D45",
+     "D50",
+     "D52"
+    ]
+   },
+   {
+    "title": "Closed reduction first",
+    "text": "Use the Jahss maneuver: MCP and PIP flexed to 90 degrees, dorsal force on the metacarpal head through the proximal phalanx. Reassess rotation.",
+    "cite": [
+     "D24",
+     "D80"
+    ]
+   },
+   {
+    "title": "Provisional hold",
+    "text": "Hold with K-wire or pointed clamp. Confirm reduction on fluoroscopy and by clinical rotation check before definitive fixation.",
+    "cite": [
+     "D27"
+    ]
+   },
+   {
+    "title": "Definitive fixation by pattern",
+    "text": "Intramedullary screw or pins for length-stable transverse or neck fractures. Lag screws or dorsal plate for oblique or comminuted shaft fractures.",
+    "cite": [
+     "D28",
+     "D36",
+     "D38"
+    ]
+   },
+   {
+    "title": "Check cascade and implants",
+    "text": "Confirm no scissoring with wrist tenodesis. Confirm no volar or prominent screws and appropriate lengths on fluoroscopy.",
+    "cite": [
+     "D46",
+     "D49"
+    ]
+   },
+   {
+    "title": "Close and splint",
+    "text": "Cover implant with periosteum as far as possible, repair any cut junctura, close skin, splint in intrinsic plus.",
+    "cite": [
+     "D29",
+     "A22",
+     "D30",
+     "D59"
+    ]
+   }
+  ],
+  "decisions": [
+   {
+    "title": "Open or closed reduction?",
+    "text": "Try closed first. Go open for an irreducible fracture, open injury, or interposed clot or callus.",
+    "cite": [
+     "D24",
+     "D26"
+    ]
+   },
+   {
+    "title": "Fixation pattern",
+    "text": "Axial stability and length-to-diameter ratio decide intramedullary screw versus lag screw or plate. Shortened or comminuted fractures are not for intramedullary screws.",
+    "cite": [
+     "D36",
+     "D37",
+     "D68"
+    ]
+   },
+   {
+    "title": "Athlete timing",
+    "text": "ORIF of a stable fracture gives faster return to play, but not better union, grip or final motion.",
+    "cite": [
+     "F4",
+     "D7",
+     "D8"
+    ]
+   }
+  ],
+  "danger": [
+   {
+    "structure": "Dorsal sensory branch of the ulnar nerve",
+    "when": "Fifth base or neck exposure through dorsoulnar approach; nerve crosses the base.",
+    "protect": "Identify and mobilize it in subcutaneous tissue. Shift dorsally or palmarly rather than retracting under tension.",
+    "cite": [
+     "D31",
+     "D32",
+     "D69"
+    ]
+   },
+   {
+    "structure": "Extensor tendons and junctura tendinum",
+    "when": "Retraction, hood split, or a prominent dorsal plate.",
+    "protect": "Stay ulnar on the fifth. Repair any cut junctura. Contour the implant and keep it under periosteum.",
+    "cite": [
+     "D33",
+     "D29"
+    ]
+   },
+   {
+    "structure": "ECU insertion",
+    "when": "Exposure of the fifth metacarpal base.",
+    "protect": "Mark and preserve the ECU insertion during base exposure.",
+    "cite": [
+     "D34",
+     "D18"
+    ]
+   },
+   {
+    "structure": "Superficial radial nerve branches",
+    "when": "Dorsal approach to the index metacarpal.",
+    "protect": "Protect branches with the incision placed beside the extensors.",
+    "cite": [
+     "D35"
+    ]
+   }
+  ],
+  "postop": {
+   "immobilization": "Intrinsic plus splint with IPs extended. Remove for hand therapy per attending protocol.",
+   "weight_bearing": "Not specified in evidence for hand fractures. Confirm with attending.",
+   "motion": "Rigid fixation permits early tendon excursion. Start early active motion of uninvolved joints and begin hand therapy as needed.",
+   "dvt": "Not addressed in the evidence. Follow institutional protocol.",
+   "follow_up": "Wound check and suture removal at about 10-14 days, with serial radiographs to union.",
+   "red_flags": [
+    "Pain or swelling out of proportion, suggesting compartment or hematoma",
+    "Wound drainage, spreading redness or fever",
+    "New numbness over the dorsal ulnar hand",
+    "Loss of reduction on films or pin or screw prominence"
+   ],
+   "ask_attending": [
+    "Splint duration before starting active motion?",
+    "Weight bearing through the hand after pins or plate?",
+    "Pin removal at 3 or 6 weeks?"
+   ],
+   "cite": [
+    "D61",
+    "D62",
+    "D59",
+    "K"
+   ]
+  },
+  "must_know": [
+   {
+    "text": "Rotational malalignment (scissoring) is an absolute indication for fixation.",
+    "cite": [
+     "F3",
+     "D2"
+    ]
+   },
+   {
+    "text": "Shaft angulation tolerance: index/long 10-20 degrees, ring 30 degrees, small 40 degrees.",
+    "cite": [
+     "D3",
+     "F12"
+    ]
+   },
+   {
+    "text": "Neck angulation without malrotation: index/long about 15 degrees, ring about 40 degrees, small about 50-70 degrees.",
+    "cite": [
+     "D4",
+     "D76"
+    ]
+   },
+   {
+    "text": "Shortening of 2-5 mm is acceptable; every 2 mm causes about 7 degrees of MCP extensor lag.",
+    "cite": [
+     "D5",
+     "D47",
+     "F6"
+    ]
+   },
+   {
+    "text": "Retrograde intramedullary screws need axial stability. Avoid them in shortened, comminuted or long oblique fractures.",
+    "cite": [
+     "D68",
+     "F11"
+    ]
+   },
+   {
+    "text": "Check every base fracture for a 4th/5th CMC fracture-dislocation. Treat with reduction and pinning, not intramedullary fixation.",
+    "cite": [
+     "D70",
+     "F15"
+    ]
+   },
+   {
+    "text": "The dorsal sensory branch of the ulnar nerve crosses the fifth base and must be protected to avoid neuroma.",
+    "cite": [
+     "D69",
+     "F17"
+    ]
+   }
+  ],
+  "oral_questions": [
+   {
+    "q": "What is a Boxer's fracture and what is a baby Bennett?",
+    "a": "Boxer's is a fifth metacarpal neck fracture. Baby Bennett is a fifth metacarpal base or small-finger CMC fracture-dislocation.",
+    "cite": [
+     "D72"
+    ]
+   },
+   {
+    "q": "How do you check rotation?",
+    "a": "With fingers flexed, all fingertips should point to the scaphoid tubercle. Compare with the other hand.",
+    "cite": [
+     "D45",
+     "D78"
+    ]
+   },
+   {
+    "q": "Why does apex dorsal angulation cause clawing?",
+    "a": "The MCP hyperextends to compensate for the flexed metacarpal. Test PIP extension with the MCP flexed and extended.",
+    "cite": [
+     "F13",
+     "D74"
+    ]
+   },
+   {
+    "q": "Which digits tolerate more angulation, and why?",
+    "a": "Ring and small tolerate more because their 4th/5th CMC joints are mobile. Index and long are stiffer and prone to pseudoclawing.",
+    "cite": [
+     "D75",
+     "F8"
+    ]
+   },
+   {
+    "q": "When is a headless intramedullary screw a poor choice?",
+    "a": "Shortened or comminuted fractures, or long oblique fractures with length at least twice shaft diameter. Compression worsens shortening.",
+    "cite": [
+     "D81",
+     "F11"
+    ]
+   },
+   {
+    "q": "Which nerve crosses the fifth base dorsoulnarly?",
+    "a": "The dorsal sensory branch of the ulnar nerve, arising about 6 cm proximal to the ulnar styloid. Injury risks painful neuroma.",
+    "cite": [
+     "D82",
+     "D31"
+    ]
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "boxers_neck",
+   "label": "Fifth metacarpal neck (Boxer's) needing fixation",
+   "your_case": "Displaced fifth neck fracture beyond angulation tolerance, or unstable after closed reduction.",
+   "match_terms": [
+    "boxer",
+    "boxers",
+    "boxer's",
+    "fifth neck",
+    "5th neck",
+    "small finger neck",
+    "neck fracture"
+   ],
+   "is_default": true,
+   "plan": "Closed reduction with Jahss maneuver, then percutaneous pinning or retrograde headless screw. Open reduction only if closed reduction fails.",
+   "approach_name": "Percutaneous retrograde entry or dorsoulnar mini-open window",
+   "approach_notes": [
+    {
+     "text": "Retrograde: small incision over the head with MCP flexed. Split extensor hood longitudinally to reach the entry point.",
+     "cite": [
+      "D23"
+     ]
+    },
+    {
+     "text": "Dorsoulnar window over the fifth base for pin entry. Protect the dorsal sensory branch of the ulnar nerve.",
+     "cite": [
+      "A23",
+      "D17"
+     ]
+    },
+    {
+     "text": "A volarly comminuted neck often needs pins rather than a screw.",
+     "cite": [
+      "D41"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Jahss reduction, then rotation check before pinning.",
+     "check": "Fingertips point to scaphoid tubercle when flexed. Angulation corrected to tolerance on fluoroscopy.",
+     "mistake": "Correcting angle but missing rotation leaves scissoring. Rotation is magnified at the fingertip.",
+     "cite": [
+      "D24",
+      "D45",
+      "D51"
+     ]
+    },
+    {
+     "step": "Place entry point and pin or screw under true lateral fluoroscopy, then cross the neck.",
+     "check": "Lateral view shows angulation corrected and fixation in the canal without shortening.",
+     "mistake": "Compressing a shortened neck with a screw worsens length and causes extensor lag.",
+     "cite": [
+      "D36",
+      "D53"
+     ]
+    },
+    {
+     "step": "Provisional hold, then definitive fixation and cascade check.",
+     "check": "Wrist tenodesis shows no scissoring. No volar or prominent screw on fluoroscopy.",
+     "mistake": "Prominent or volar hardware irritates tendons. Missed rotation gives scissoring.",
+     "cite": [
+      "D46",
+      "D49"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Pins or screw?",
+     "text": "Screw for a length-stable, non-comminuted neck. Pins if volar cortex is comminuted or the fracture is unstable after reduction.",
+     "cite": [
+      "D36",
+      "D41"
+     ]
+    },
+    {
+     "title": "Cast or fix?",
+     "text": "Within tolerance and without rotation, cast or buddy tape. Fix if beyond tolerance, rotated, or athlete timing favors it.",
+     "cite": [
+      "F2",
+      "F10",
+      "D8"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Dorsal sensory branch of the ulnar nerve",
+     "when": "Dorsoulnar window over the base for pin entry.",
+     "protect": "Mobilize in subcutaneous tissue and shift it. Do not retract under tension.",
+     "cite": [
+      "D32",
+      "A23"
+     ]
+    },
+    {
+     "structure": "Extensor tendon and junctura",
+     "when": "Pin placement or hood split.",
+     "protect": "Keep the approach ulnar to the extensors. Repair any cut junctura.",
+     "cite": [
+      "D33",
+      "D29"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Splint in intrinsic plus. Pins are typically removed at about 3-6 weeks once clinically stable, per surgeon preference.",
+     "cite": [
+      "D30",
+      "D59",
+      "D63"
+     ]
+    },
+    {
+     "text": "Start early motion of uninvolved joints. Watch for residual deformity causing extrinsic extensor tightness.",
+     "cite": [
+      "D61",
+      "D58"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shaft_oblique_unstable",
+   "label": "Shaft fracture: oblique, spiral, comminuted or shortened",
+   "your_case": "Oblique, spiral, multifragmentary or shortened shaft fracture beyond tolerance.",
+   "match_terms": [
+    "oblique",
+    "spiral",
+    "comminuted",
+    "shortened",
+    "shaft",
+    "long oblique",
+    "plate",
+    "lag screw",
+    "unstable shaft"
+   ],
+   "is_default": false,
+   "plan": "Open reduction through a dorsal approach. Lag screws if length is at least twice bone diameter, otherwise dorsal plate. Avoid intramedullary screw.",
+   "approach_name": "Dorsal longitudinal approach with extensors retracted",
+   "approach_notes": [
+    {
+     "text": "Incision beside the extensors, not directly over them. Retract extensors and juncturae.",
+     "cite": [
+      "D22",
+      "A12",
+      "A14"
+     ]
+    },
+    {
+     "text": "Incise periosteum longitudinally. Elevate interossei subperiosteally with short blunt retractors, not Hohmann levers.",
+     "cite": [
+      "D22",
+      "A16"
+     ]
+    },
+    {
+     "text": "For the fifth shaft, use a dorsoulnar longitudinal interval staying ulnar to the extensors.",
+     "cite": [
+      "D20",
+      "A34"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Restore length, angulation and rotation with pointed reduction clamps after clearing hematoma.",
+     "check": "Length within 2-5 mm, rotation matched clinically, confirmed on AP and oblique views.",
+     "mistake": "A compression screw in a shortened fracture shortens it further, and extensor lag follows.",
+     "cite": [
+      "D26",
+      "D47",
+      "D53"
+     ]
+    },
+    {
+     "step": "Provisional hold with K-wire or clamp, then check rotation before definitive fixation.",
+     "check": "Fingers point to scaphoid tubercle when flexed. Alignment confirmed on fluoroscopy.",
+     "mistake": "Definitive fixation with missed rotation results in scissoring.",
+     "cite": [
+      "D27",
+      "D45"
+     ]
+    },
+    {
+     "step": "Place lag screws perpendicular to the fracture or apply plate. Check screw length on lateral view.",
+     "check": "No volar prominence. Articular step-off 1 mm or less if the joint is involved.",
+     "mistake": "An overlong or volar screw irritates flexor tendons. An intra-articular screw breaks the joint.",
+     "cite": [
+      "D49",
+      "D48",
+      "D33"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Lag screw or plate?",
+     "text": "Lag screws alone if length is at least twice bone diameter. Dorsal plate for unstable or comminuted patterns.",
+     "cite": [
+      "D38",
+      "D28",
+      "D37"
+     ]
+    },
+    {
+     "title": "Plate prominence?",
+     "text": "Dorsal plates carry risk of tendon irritation. Contour carefully and check tendon motion before closing.",
+     "cite": [
+      "D39",
+      "D33"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Dorsal sensory branch of the ulnar nerve",
+     "when": "Fifth shaft or base exposure.",
+     "protect": "Identify and mobilize. Shift dorsally or palmarly.",
+     "cite": [
+      "D31",
+      "A18"
+     ]
+    },
+    {
+     "structure": "Superficial radial nerve branches",
+     "when": "Dorsal approach to the index metacarpal.",
+     "protect": "Protect branches with incision beside the extensors.",
+     "cite": [
+      "D35"
+     ]
+    },
+    {
+     "structure": "Extensor tendons",
+     "when": "Plate prominence or retraction.",
+     "protect": "Keep plate off the tendons. Cover the implant with periosteum.",
+     "cite": [
+      "D33",
+      "D29"
+     ]
+    }
+   ],
+   "weight_bearing": "Not specified in evidence for hand fractures. Confirm with attending.",
+   "postop_notes": [
+    {
+     "text": "Rigid fixation allows early motion. Start early active motion of uninvolved joints.",
+     "cite": [
+      "D60",
+      "D61"
+     ]
+    },
+    {
+     "text": "Splint in intrinsic plus. Check length on follow-up films, since shortening beyond 2-5 mm causes extensor lag.",
+     "cite": [
+      "D30",
+      "D59",
+      "D47",
+      "D62"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "base_cmc_fx_dislocation",
+   "label": "Fifth base (baby Bennett) or CMC fracture-dislocation",
+   "your_case": "Ulnar-sided CMC fracture-dislocation or intra-articular fifth base needing reduction.",
+   "match_terms": [
+    "baby bennett",
+    "bennett",
+    "fifth base",
+    "5th base",
+    "cmc",
+    "carpometacarpal",
+    "fracture-dislocation",
+    "base",
+    "ulnar cmc",
+    "reverse bennett"
+   ],
+   "is_default": false,
+   "plan": "Closed reduction with percutaneous pinning acutely. Open reduction and pinning if irreducible or delayed. No intramedullary fixation.",
+   "approach_name": "Dorsoulnar base window, open if needed",
+   "approach_notes": [
+    {
+     "text": "Small dorsoulnar window over the base exposing the ECU insertion. Protect the dorsal sensory branch of the ulnar nerve.",
+     "cite": [
+      "A23",
+      "A25"
+     ]
+    },
+    {
+     "text": "Mark the ECU insertion and nerve before incising.",
+     "cite": [
+      "D18"
+     ]
+    },
+    {
+     "text": "For intra-articular base fractures, choose pinning, ORIF or arthrodesis by pattern and time from injury.",
+     "cite": [
+      "D44"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Reduce the CMC under fluoroscopy. Closed first, then pin percutaneously.",
+     "check": "30-degree pronated oblique view shows CMC congruity. AP shows no metacarpal shortening.",
+     "mistake": "A missed dislocation leaves shortening and dorsal subluxation.",
+     "cite": [
+      "D50",
+      "D52",
+      "D11"
+     ]
+    },
+    {
+     "step": "Pin across the CMC into the metacarpal. Do not use an intramedullary construct.",
+     "check": "Pins cross the reduced joint on AP and oblique views. Reduction holds after provisional fixation.",
+     "mistake": "Intramedullary devices are ineffective here and lose reduction.",
+     "cite": [
+      "D43",
+      "F15",
+      "D83"
+     ]
+    },
+    {
+     "step": "If open: clear interposed scar, reduce under direct vision, then pin.",
+     "check": "Reduction holds after clamps released. ECU insertion preserved.",
+     "mistake": "Subacute dislocations over 2 weeks often have scar blocking closed reduction. Forcing it risks injury to tissue.",
+     "cite": [
+      "D57",
+      "D34"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Closed or open?",
+     "text": "Closed with percutaneous pins if acute and reducible. Open with pins if irreducible, delayed, or scar is interposed.",
+     "cite": [
+      "D43",
+      "D57",
+      "D12"
+     ]
+    },
+    {
+     "title": "CT needed?",
+     "text": "Use CT for complex injuries or to judge reduction after closed treatment.",
+     "cite": [
+      "D50"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Dorsal sensory branch of the ulnar nerve",
+     "when": "Dorsoulnar exposure of the base.",
+     "protect": "Identify, mobilize, and shift dorsally or palmarly. Avoid tension.",
+     "cite": [
+      "D31",
+      "D32"
+     ]
+    },
+    {
+     "structure": "ECU tendon and insertion",
+     "when": "Base exposure.",
+     "protect": "Preserve the insertion. Mark it before incision.",
+     "cite": [
+      "D34"
+     ]
+    },
+    {
+     "structure": "Extensor mechanism",
+     "when": "Pin placement across the fifth.",
+     "protect": "Keep pins out of extensor tendons. Confirm position on fluoroscopy.",
+     "cite": [
+      "D33"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Splint with pins in place. K-wires are typically removed at about 3-6 weeks once stable.",
+     "cite": [
+      "D63",
+      "D30"
+     ]
+    },
+    {
+     "text": "Follow up with radiographs for union and pin removal.",
+     "cite": [
+      "D62"
+     ]
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  "DVT prophylaxis protocol for hand surgery is not in the evidence.",
+  "Weight bearing through the hand after pinning, plate or screw fixation is not specified.",
+  "Hand therapy protocol and start timing are not specified beyond early motion.",
+  "Tourniquet time limits and open-fracture antibiotic course are not specified.",
+  "Screw diameter, pin diameter and plate type are not specified.",
+  "Volar MCP approach lines (A1-A11) were excluded as not applicable to these fracture patterns.",
+  "Red flag list is standard clinical knowledge, not drawn from the evidence lines."
+ ]
+}

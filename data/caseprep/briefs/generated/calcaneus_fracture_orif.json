@@ -1,0 +1,1815 @@
+{
+ "format_version": 1,
+ "slug": "calcaneus_fracture_orif",
+ "status": "ai_brief",
+ "prompt_version": "brief-v1",
+ "model": "claude-haiku-5-5",
+ "generated_at": "2026-12-09T04:48:26Z",
+ "evidence_base": "ai_draft",
+ "approach_ids": [
+  "calcaneus_extensile_lateral",
+  "calcaneus_medial_sustentacular",
+  "calcaneus_mio_lateral",
+  "calcaneus_mio_posterior"
+ ],
+ "evidence": {
+  "D1": {
+   "text": "Sanders type II (one posterior facet fracture line, 2 fragments) and type III (two lines, 3 fragments) displaced intra-articular fractures are generally treated with ORIF unless comorbidities or other factors preclude surgery.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: calcaneus-fractures — Calcaneus fracture Sanders II and III: general operative indication",
+    "Orthobullets: calcaneus-fractures — Sanders-based acute treatment algorithm for calcaneus fractures"
+   ]
+  },
+  "D2": {
+   "text": "Listed operative indications: Sanders II-IV, displaced tongue-type, joint depression, sustentaculum tali displacement, and anterior process fracture disrupting the calcaneocuboid joint.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: calcaneus-fractures — Operative indications for calcaneus fractures (list of 5)",
+    "Pocket Pimped"
+   ]
+  },
+  "D3": {
+   "text": "Sanders IV (comminuted, four or more posterior facet fragments) is generally treated with primary subtalar arthrodesis.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: calcaneus-fractures — Sanders IV calcaneus fracture: primary treatment",
+    "Orthobullets: calcaneus-fractures — Sanders-based acute treatment algorithm for calcaneus fractures"
+   ]
+  },
+  "D4": {
+   "text": "Sanders I (nondisplaced posterior facet) is generally treated with cast immobilization and non-weight bearing for 10-12 weeks.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: calcaneus-fractures — Sanders type I calcaneus fracture nonoperative treatment",
+    "Orthobullets: calcaneus-fractures — Sanders-based acute treatment algorithm for calcaneus fractures"
+   ]
+  },
+  "D5": {
+   "text": "Displaced tongue-type fractures threaten the posterior skin and need urgent reduction and fixation; splint in plantarflexion while awaiting surgery.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: calcaneus-fractures — Urgent treatment of displaced tongue-type and tuberosity fractures to prevent skin necrosis",
+    "Orthobullets: calcaneus-fractures — Tongue-type calcaneus fracture: plantarflexion splinting before definitive surgery"
+   ]
+  },
+  "D6": {
+   "text": "Decision should be individualized to patient factors, functional demands and fracture characteristics; randomized trials show no significant difference in patient-reported outcomes at 5 years, with more complications and reoperations after ORIF.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: calcaneus-fractures — Operative versus nonoperative management decision for displaced intra-articular calcaneus fractures",
+    "Orthobullets: calcaneus-fractures — Displaced intra-articular calcaneus fracture: ORIF versus nonoperative outcome"
+   ]
+  },
+  "D7": {
+   "text": "Subgroups that did better with operative treatment: age under ~29-30 years, women, light-work or sedentary occupation, non-workers' compensation, nonsmokers, and Böhler angle 0-14°.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: calcaneus-fractures — Intra-articular calcaneus fracture: ORIF benefit by age under 29-30 years",
+    "Orthobullets: calcaneus-fractures — Displaced intra-articular calcaneus fracture: ORIF benefit in women"
+   ]
+  },
+  "D8": {
+   "text": "Smoking and open fracture are associated with poorer operative outcomes; anatomic reduction and less comminution are associated with better operative results.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: calcaneus-fractures — Calcaneus fracture: smoking effect on operative outcome",
+    "Orthobullets: calcaneus-fractures — Open calcaneus fracture: operative outcome"
+   ]
+  },
+  "D9": {
+   "text": "Delay surgery until swelling subsides and the wrinkle sign returns over the lateral hindfoot; protect fracture blisters and confirm skin viability before incising.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.518)",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Extensile lateral approach to the calcaneus"
+   ]
+  },
+  "D10": {
+   "text": "General anesthesia, with or without a popliteal or ankle block, per surgeon and anesthesia preference.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D11": {
+   "text": "Lateral or floppy lateral decubitus with the operative hindfoot uppermost and supported so the lateral calcaneus and fluoroscopic views remain accessible.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Extensile lateral approach to the calcaneus"
+   ]
+  },
+  "D12": {
+   "text": "Pad the down-side fibular head and bony prominences and elevate the operative leg on a ramp of foam or blankets so the lateral fluoroscopic view is clear of the other limb.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D13": {
+   "text": "Thigh tourniquet; preoperative weight-based antibiotics before inflation.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D14": {
+   "text": "Plan fluoroscopy for lateral, Harris axial and Broden views of the calcaneus.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "Orthobullets: calcaneus-fractures — Broden and Harris radiographic views for calcaneus",
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.519)"
+   ]
+  },
+  "D15": {
+   "text": "Extensile lateral and sinus tarsi are the two most common approaches for ORIF of displaced intra-articular calcaneus fractures.",
+   "kind": "draft:approach",
+   "source": [
+    "Orthobullets: calcaneus-fractures — Two most common approaches to the calcaneus",
+    "Orthobullets: extensile-lateral-approach-to-calcaneus — Extensile lateral versus sinus tarsi approach for displaced intra-articular calcaneus fractures"
+   ]
+  },
+  "D16": {
+   "text": "Extensile lateral landmarks: Achilles tendon, lateral malleolus, base of fifth metatarsal, junction of lateral and plantar skin, and posterior midline.",
+   "kind": "draft:approach",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Extensile lateral approach to the calcaneus"
+   ]
+  },
+  "D17": {
+   "text": "Gently curved L-shaped incision: vertical limb along the lateral Achilles border behind the malleolus, horizontal limb at the lateral-plantar skin junction toward the fifth metatarsal base.",
+   "kind": "draft:approach",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Extensile lateral approach to the calcaneus"
+   ]
+  },
+  "D18": {
+   "text": "Cut straight to bone at the corner and raise one full-thickness subperiosteal flap containing periosteum, calcaneofibular ligament, peroneal tendons and inferior peroneal retinaculum, without undermining skin.",
+   "kind": "draft:approach",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Extensile lateral approach to the calcaneus",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Extensile lateral approach to the calcaneus"
+   ]
+  },
+  "D19": {
+   "text": "Exposure: lateral wall, tuberosity, anterior process, calcaneocuboid region and posterior facet; posterior facet view can be extended between flexor hallucis longus and peroneal tendons.",
+   "kind": "draft:approach",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Extensile lateral approach to the calcaneus",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Extensile lateral approach to the calcaneus"
+   ]
+  },
+  "D20": {
+   "text": "Sinus tarsi approach: incision from the fibular tip toward the base of the fourth metatarsal; it allows direct visualization of the posterior facet, anterolateral fragment and lateral wall.",
+   "kind": "draft:approach",
+   "source": [
+    "Orthobullets: calcaneus-fractures — Sinus tarsi approach advantages and limitations for calcaneus fractures"
+   ]
+  },
+  "D21": {
+   "text": "Trade-off: in a randomized trial the extensile approach had more wound complications than sinus tarsi with no difference in reduction; sinus tarsi is shorter but harder in subacute or highly comminuted fractures.",
+   "kind": "draft:approach",
+   "source": [
+    "Orthobullets: extensile-lateral-approach-to-calcaneus — Extensile lateral versus sinus tarsi approach for displaced intra-articular calcaneus fractures",
+    "Orthobullets: calcaneus-fractures — Sinus tarsi approach advantages and limitations for calcaneus fractures"
+   ]
+  },
+  "D22": {
+   "text": "After raising the flap, hold it with gentle periosteal sutures or carefully placed retractors rather than forceful retraction.",
+   "kind": "draft:key_steps",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Extensile lateral approach to the calcaneus"
+   ]
+  },
+  "D23": {
+   "text": "Reflect or remove the blown-out lateral wall fragment to expose the depressed posterior facet fragments impacted into the body.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.516)"
+   ]
+  },
+  "D24": {
+   "text": "Place a Schanz pin in the tuberosity and apply traction and valgus to restore calcaneal height and length and correct tuberosity varus.",
+   "kind": "draft:key_steps",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D25": {
+   "text": "Reduce the depressed posterior facet fragments to the superomedial constant (sustentacular) fragment, which serves as the guide to anatomic reduction.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: calcaneus-fractures — Lateral ORIF of calcaneus fracture using constant fragment guide",
+    "Orthobullets: calcaneus-fractures — Intra-articular calcaneus fracture primary fragments"
+   ]
+  },
+  "D26": {
+   "text": "Hold provisionally with K-wires and confirm articular reduction on fluoroscopy before definitive fixation.",
+   "kind": "draft:key_steps",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D27": {
+   "text": "Fix the posterior facet with subchondral lateral-to-medial lag screws aimed into the sustentaculum, keeping screws short of the medial cortex.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: calcaneus-fractures — Flexor hallucis longus injury risk during calcaneus fixation"
+   ]
+  },
+  "D28": {
+   "text": "Reduce the anterior process and calcaneocuboid joint, replace the lateral wall, then apply a lateral plate spanning tuberosity to anterior process.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.518)"
+   ]
+  },
+  "D29": {
+   "text": "Close in layers (single-layer closure is a wound breakdown risk factor); drain use per surgeon preference.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: calcaneus-fractures — Calcaneus ORIF wound complication risk factors"
+   ]
+  },
+  "D30": {
+   "text": "Apply a well-padded posterior splint with the ankle in neutral.",
+   "kind": "draft:key_steps",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D31": {
+   "text": "Lateral calcaneal branch of the peroneal artery: sole supply of the extensile flap; leaving the subperiosteal plane, malpositioned incision limbs or fibular K-wire retraction risk flap necrosis.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "Orthobullets: extensile-lateral-approach-to-calcaneus — Extensile lateral approach to calcaneus: lateral skin flap blood supply and wound complications",
+    "Orthobullets: extensile-lateral-approach-to-calcaneus — Structures at risk with the extensile lateral calcaneal approach"
+   ]
+  },
+  "D32": {
+   "text": "Sural nerve: crosses the extensile incision both proximally and distally; protect by correct posterior placement of the vertical limb rather than aggressive isolation.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "Orthobullets: extensile-lateral-approach-to-calcaneus — Structures at risk with the extensile lateral calcaneal approach",
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.472)"
+   ]
+  },
+  "D33": {
+   "text": "Sural nerve in the sinus tarsi approach: identify and protect it inferiorly during the incision.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "Orthobullets: calcaneus-fractures — Sural nerve protection during sinus tarsi approach"
+   ]
+  },
+  "D34": {
+   "text": "Flexor hallucis longus: runs medial to the posterior facet and inferior to the sustentaculum; at risk from lateral-to-medial drills or screws at the sustentaculum level.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "Orthobullets: calcaneus-fractures — Flexor hallucis longus injury risk during calcaneus fixation",
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.518)"
+   ]
+  },
+  "D35": {
+   "text": "Peroneal tendons and superior peroneal retinaculum: often torn with joint-depression fractures and lateral wall blowout, causing tendon subluxation anterior over the fibula.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "Orthobullets: calcaneus-fractures — Peroneal tendon instability after intra-articular calcaneus fracture: causes",
+    "Orthobullets: calcaneus-fractures — Peroneal tendon complications after intra-articular calcaneal fracture"
+   ]
+  },
+  "D36": {
+   "text": "Extensile approach allows lateral plate placement with access to subtalar and CC joints but carries a high wound complication rate.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.518)"
+   ]
+  },
+  "D37": {
+   "text": "Locking plates did not change clinical failure rates but showed better stability under cyclic loading in models.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "AAOS ROCK: Fractures of the Calcaneus (p.43)"
+   ]
+  },
+  "D38": {
+   "text": "Less invasive options (sinus tarsi incision, percutaneous screws) have lower wound and infection rates and may be used within the first 2 weeks; harder as callus forms.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.518)",
+    "AAOS ROCK: Fractures of the Calcaneus (p.43)"
+   ]
+  },
+  "D39": {
+   "text": "Tongue-type fractures: lag screws placed perpendicular to the fracture line are appropriate.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: calcaneus-fractures — Lag screw fixation for tongue-type calcaneus fracture"
+   ]
+  },
+  "D40": {
+   "text": "Sanders IV: ORIF combined with primary subtalar arthrodesis.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: calcaneus-fractures — Sanders IV calcaneus fracture: primary treatment",
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.518)"
+   ]
+  },
+  "D41": {
+   "text": "Reduction targets: anatomic posterior facet, restored calcaneal height, length, width and hindfoot alignment.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "Orthobullets: calcaneus-fractures — Operative goals and reduction targets for calcaneus fracture fixation"
+   ]
+  },
+  "D42": {
+   "text": "Lateral view: restore Böhler angle (normal 25-40°) and critical angle of Gissane (normal 130-145°).",
+   "kind": "draft:checkpoints",
+   "source": [
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.519)",
+    "Orthobullets: calcaneus-fractures — Calcaneus Gissane angle definition, normal value, and change with collapse"
+   ]
+  },
+  "D43": {
+   "text": "Broden views to assess posterior facet reduction and screw position.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "Orthobullets: calcaneus-fractures — Broden and Harris radiographic views for calcaneus"
+   ]
+  },
+  "D44": {
+   "text": "Harris axial view for tuberosity varus, width, lateral wall displacement and fibular abutment.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.519)"
+   ]
+  },
+  "D45": {
+   "text": "Check for intra-articular screw penetration, reported in up to 20% of calcaneal ORIFs.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "AAOS ROCK: Fractures of the Calcaneus (p.43)"
+   ]
+  },
+  "D46": {
+   "text": "Test the SPR: advancing an instrument in the peroneal sheath anterior to the fibula confirms disruption; preoperative CT is not reliable.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "Orthobullets: calcaneus-fractures — Peroneal sheath instrument test for superior peroneal retinaculum disruption",
+    "Orthobullets: calcaneus-fractures — Peroneal tendon injury with calcaneus fracture: imaging and intraoperative diagnosis"
+   ]
+  },
+  "D47": {
+   "text": "Wound complications occur in 10-35% after ORIF; risk is highest with smoking, diabetes and open fractures, also high BMI, and is cumulative.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: calcaneus-fractures — Calcaneus ORIF wound complication rates and system-level predictors",
+    "Orthobullets: calcaneus-fractures — Calcaneus ORIF wound complication risk factors"
+   ]
+  },
+  "D48": {
+   "text": "Low surgeon and institutional case volume is associated with more wound complications and serious infection.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: calcaneus-fractures — Calcaneus ORIF wound complication rates and system-level predictors"
+   ]
+  },
+  "D49": {
+   "text": "Reduction delayed beyond 14 days is associated with poorer outcomes; with minimally invasive techniques, delay past 7-10 days may increase wound complications.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: calcaneus-fractures — Calcaneus fracture: delayed reduction and outcome",
+    "AAOS ROCK: Fractures of the Calcaneus (p.43)"
+   ]
+  },
+  "D50": {
+   "text": "Overlong screws into the constant fragment can tether FHL, giving a fixed flexed great toe in recovery; check toe motion preop and postop.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: calcaneus-fractures — Flexor hallucis longus injury presentation and detection after calcaneus fracture"
+   ]
+  },
+  "D51": {
+   "text": "Prominent lateral hardware can cause subfibular impingement.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "AAOS ROCK: Fractures of the Calcaneus (p.43)"
+   ]
+  },
+  "D52": {
+   "text": "Failure to restore width and alignment leads to varus malunion, shortening, widening, subfibular impingement and shoe wear problems.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: calcaneus-fractures — Hindfoot deformity and shape change after calcaneal fracture malunion",
+    "Orthobullets: calcaneus-fractures — Deformity and functional sequelae of malunion after nonoperative calcaneus fracture treatment"
+   ]
+  },
+  "D53": {
+   "text": "Foot compartment syndrome can complicate calcaneus fractures; if unrecognized it may cause intrinsic contracture and claw toes.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: calcaneus-fractures — Soft tissue and compartment complications after calcaneus fracture"
+   ]
+  },
+  "D54": {
+   "text": "Associated injuries are often missed (e.g., spine fractures; CC joint, lateral talar process and fibular tip with fracture-dislocations).",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: calcaneus-fractures — Associated injuries missed in calcaneus fracture-dislocation",
+    "Orthobullets: calcaneus-fractures — Calcaneus fracture-dislocation: associated fractures"
+   ]
+  },
+  "D55": {
+   "text": "Sural nerve injury may cause painful neuroma and lateral foot numbness.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: calcaneus-fractures — Sural nerve injury after calcaneal fracture"
+   ]
+  },
+  "D56": {
+   "text": "Non-weight bearing in a splint, then boot, typically for about 8-12 weeks per surgeon preference, until radiographic healing.",
+   "kind": "draft:postop",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D57": {
+   "text": "Hardware failure typically results from weight bearing before the fracture has healed.",
+   "kind": "draft:postop",
+   "source": [
+    "AAOS ROCK: Fractures of the Calcaneus (p.43)"
+   ]
+  },
+  "D58": {
+   "text": "Wound check at about 2 weeks with suture removal around 2-3 weeks once healed; begin ankle and subtalar motion after the wound has sealed.",
+   "kind": "draft:postop",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D59": {
+   "text": "Superficial dehiscence: stop range of motion, immobilize, give antibiotics and local wound care; purulent or deep breakdown needs admission, serial debridement and antibiotics.",
+   "kind": "draft:postop",
+   "source": [
+    "Orthobullets: calcaneus-fractures — Superficial calcaneal ORIF wound dehiscence: nonsurgical management"
+   ]
+  },
+  "D60": {
+   "text": "Subtalar arthritis is common after both operative and nonoperative treatment; risk rises with Sanders grade and articular damage.",
+   "kind": "draft:postop",
+   "source": [
+    "Orthobullets: calcaneus-fractures — Subtalar arthritis occurrence after calcaneus fracture treatment",
+    "Orthobullets: calcaneus-fractures — Sanders classification as a prognostic marker in displaced intra-articular calcaneus fractures"
+   ]
+  },
+  "D61": {
+   "text": "Sanders II and III displaced intra-articular fractures are generally treated with ORIF, Sanders IV with primary subtalar arthrodesis.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D62": {
+   "text": "The superomedial constant fragment usually stays in place and guides posterior facet reduction.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D63": {
+   "text": "Goals are anatomic posterior facet reduction plus restored height, length, width and hindfoot alignment.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D64": {
+   "text": "The extensile flap depends on the lateral calcaneal branch of the peroneal artery, and the sural nerve crosses both ends.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D65": {
+   "text": "Lateral-to-medial screws at the sustentaculum endanger FHL.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D66": {
+   "text": "Wound complications occur in 10-35%, especially in smokers, diabetics and open fractures.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D67": {
+   "text": "Randomized trials show no 5-year difference in patient-reported outcomes, with more complications and reoperations after ORIF.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D68": {
+   "text": "Displaced tongue-type fractures threaten posterior skin and need plantarflexion splinting and urgent fixation.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D69": {
+   "text": "Q: What is the Sanders classification based on? A: Coronal CT at the widest part of the posterior facet; I nondisplaced, II one line (2 fragments), III two lines (3 fragments), IV four or more fragments.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D70": {
+   "text": "Q: Treatment by Sanders type? A: I: cast, NWB 10-12 weeks; II and III: ORIF; IV: primary subtalar arthrodesis.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D71": {
+   "text": "Q: What are the two primary fragments, and why is one 'constant'? A: Superomedial (sustentacular) and superolateral; the superomedial stays in place because of its deltoid and talocalcaneal ligament attachments.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D72": {
+   "text": "Q: What happens to Böhler and Gissane angles with posterior facet collapse? A: Böhler decreases (normal 25-40°); Gissane increases (normal 130-145°).",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D73": {
+   "text": "Q: Structures at risk with the extensile lateral approach? A: Sural nerve (proximal and distal) and lateral calcaneal branch of the peroneal artery, which supplies the flap.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D74": {
+   "text": "Q: Patient in recovery has a fixed flexed great toe. Cause? A: Screws into the constant fragment too long, tethering FHL below the sustentaculum.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D75": {
+   "text": "Q: Which patients benefit most from ORIF? A: Under ~29-30, women, light or sedentary work, non-workers' compensation, nonsmokers, Böhler 0-14°.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D76": {
+   "text": "Q: Extensile lateral vs sinus tarsi in a randomized trial? A: Extensile had more wound complications; no difference in reduction parameters; sinus tarsi shorter but technically harder.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D77": {
+   "text": "Q: When is the soft tissue ready? A: When the wrinkle sign returns over the lateral hindfoot; surgery within 2 weeks is often limited by swelling.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D78": {
+   "text": "Q: Why is a displaced tongue-type fracture urgent and how is it splinted? A: Achilles pull displaces the tuberosity and threatens posterior skin necrosis; splint in plantarflexion and fix urgently.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D79": {
+   "text": "Q: How do you test for peroneal instability intraoperatively? A: Pass an instrument within the peroneal sheath anterior to the fibula; preoperative CT is unreliable.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D80": {
+   "text": "Q: What deformity results from malunion? A: Shortening, widening and varus, with subfibular impingement and loss of talar declination.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D81": {
+   "text": "Q: Risk factors for wound complications? A: Smoking, diabetes, open fracture, high BMI and single-layer closure; cumulative.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D82": {
+   "text": "Q: What hindfoot procedure is used for later subtalar arthritis with height loss and impingement? A: Subtalar distraction bone block arthrodesis; in situ fusion if no height loss.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "A1": {
+   "text": "[Extensile lateral approach to the calcaneus] corridor: Full-thickness lateral calcaneal artery flap elevated strictly subperiosteally with the lateral ligaments and inferior peroneal retinaculum",
+   "kind": "approach:corridor",
+   "source": [
+    "Extensile lateral approach to the calcaneus"
+   ]
+  },
+  "A2": {
+   "text": "[Extensile lateral approach to the calcaneus] positioning: Position lateral or floppy lateral with the operative hindfoot uppermost and supported so the lateral calcaneus and fluoroscopic views remain accessible.",
+   "kind": "approach:positioning",
+   "source": [
+    "Extensile lateral approach to the calcaneus"
+   ]
+  },
+  "A3": {
+   "text": "[Extensile lateral approach to the calcaneus] incision: Create a gently curved L-shaped incision with the vertical limb posterior to the lateral malleolus/Achilles border and the horizontal limb at the lateral–plantar skin junction toward the fifth-metatarsal base.",
+   "kind": "approach:incision",
+   "source": [
+    "Extensile lateral approach to the calcaneus"
+   ]
+  },
+  "A4": {
+   "text": "[Extensile lateral approach to the calcaneus] superficial interval: Cut directly to bone at the corner and raise one full-thickness flap without undermining skin or separating the lateral calcaneal arterial supply.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Extensile lateral approach to the calcaneus"
+   ]
+  },
+  "A5": {
+   "text": "[Extensile lateral approach to the calcaneus] deep interval: Continue strictly subperiosteally, elevating periosteum, lateral collateral ligament, and inferior peroneal retinaculum together; split abductor digiti minimi in line with its fibers.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Extensile lateral approach to the calcaneus"
+   ]
+  },
+  "A6": {
+   "text": "[Extensile lateral approach to the calcaneus] layers: Skin and full-thickness soft-tissue flap, subperiosteal lateral-wall plane with ligament/retinacular sleeve, lateral calcaneal wall, then subtalar posterior facet.",
+   "kind": "approach:layers",
+   "source": [
+    "Extensile lateral approach to the calcaneus"
+   ]
+  },
+  "A7": {
+   "text": "[Extensile lateral approach to the calcaneus] structures at risk: The lateral calcaneal artery and its anastomoses are the critical flap blood supply; leaving the subperiosteal plane or malpositioning either incision limb risks necrosis.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Extensile lateral approach to the calcaneus"
+   ]
+  },
+  "A8": {
+   "text": "[Extensile lateral approach to the calcaneus] structures at risk: The sural nerve is at risk near the superior vertical limb and should be protected by correct posterior incision placement rather than aggressive isolation.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Extensile lateral approach to the calcaneus"
+   ]
+  },
+  "A9": {
+   "text": "[Extensile lateral approach to the calcaneus] danger zones: Do not place the vertical limb too anterior, the horizontal limb too superior, or dissect off the periosteum; each error jeopardizes flap perfusion and wound healing.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Extensile lateral approach to the calcaneus"
+   ]
+  },
+  "A10": {
+   "text": "[Extensile lateral approach to the calcaneus] exposure: Provides broad visualization of the lateral calcaneal wall, tuberosity, anterior process, calcaneocuboid region, and posterior subtalar facet.",
+   "kind": "approach:exposure",
+   "source": [
+    "Extensile lateral approach to the calcaneus"
+   ]
+  },
+  "A11": {
+   "text": "[Extensile lateral approach to the calcaneus] indications: Used for ORIF of displaced intra-articular and severe calcaneal fractures and selected elective hindfoot reconstructions requiring broad lateral visualization.",
+   "kind": "approach:indications",
+   "source": [
+    "Extensile lateral approach to the calcaneus"
+   ]
+  },
+  "A12": {
+   "text": "[Extensile lateral approach to the calcaneus] closure: Perform tension-free layered closure of deep fascia and abductor fascia followed by meticulous skin closure; use a drain selectively to limit hematoma.",
+   "kind": "approach:closure",
+   "source": [
+    "Extensile lateral approach to the calcaneus"
+   ]
+  },
+  "A13": {
+   "text": "[Medial approach to the calcaneus] corridor: Interval between the posterior tibial neurovascular bundle and flexor hallucis longus to the sustentaculum tali and medial calcaneal wall",
+   "kind": "approach:corridor",
+   "source": [
+    "Medial approach to the calcaneus"
+   ]
+  },
+  "A14": {
+   "text": "[Medial approach to the calcaneus] positioning: Position supine with the hip externally rotated or use a bump so the medial hindfoot faces upward and remains accessible to imaging.",
+   "kind": "approach:positioning",
+   "source": [
+    "Medial approach to the calcaneus"
+   ]
+  },
+  "A15": {
+   "text": "[Medial approach to the calcaneus] incision: Place an approximately 5-cm incision parallel to the neurovascular bundle, centered inferior to the medial malleolus and directed toward the proximal navicular.",
+   "kind": "approach:incision",
+   "source": [
+    "Medial approach to the calcaneus"
+   ]
+  },
+  "A16": {
+   "text": "[Medial approach to the calcaneus] superficial interval: Open flexor retinaculum and identify posterior tibial tendon, flexor digitorum longus, posterior tibial vessels and nerve, and flexor hallucis longus before developing a deep window.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Medial approach to the calcaneus"
+   ]
+  },
+  "A17": {
+   "text": "[Medial approach to the calcaneus] deep interval: Develop the interval between the posterior tibial neurovascular bundle and flexor hallucis longus, retracting FHL plantarly to expose sustentaculum and medial calcaneal wall.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Medial approach to the calcaneus"
+   ]
+  },
+  "A18": {
+   "text": "[Medial approach to the calcaneus] layers: Skin and subcutaneous tissue, flexor retinaculum, identified tarsal-tunnel tendons and neurovascular bundle, interval beside FHL, then medial calcaneal periosteum and sustentaculum.",
+   "kind": "approach:layers",
+   "source": [
+    "Medial approach to the calcaneus"
+   ]
+  },
+  "A19": {
+   "text": "[Medial approach to the calcaneus] structures at risk: The posterior tibial neurovascular bundle, medial calcaneal nerve branches, nerve to abductor digiti minimi, and flexor hallucis longus are at risk during exposure and fixation.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Medial approach to the calcaneus"
+   ]
+  },
+  "A20": {
+   "text": "[Medial approach to the calcaneus] danger zones: Do not create a blind window across the neurovascular bundle; identify every tarsal-tunnel structure and protect the bundle before working on either side of FHL.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Medial approach to the calcaneus"
+   ]
+  },
+  "A21": {
+   "text": "[Medial approach to the calcaneus] exposure: Directly exposes the sustentaculum tali and medial/inferomedial calcaneal wall but does not provide the broad posterior-facet visualization of lateral approaches.",
+   "kind": "approach:exposure",
+   "source": [
+    "Medial approach to the calcaneus"
+   ]
+  },
+  "A22": {
+   "text": "[Medial approach to the calcaneus] indications: Indicated for displaced sustentaculum-tali fractures, selected medial-wall reduction, and debridement of medial open calcaneal fractures.",
+   "kind": "approach:indications",
+   "source": [
+    "Medial approach to the calcaneus"
+   ]
+  },
+  "A23": {
+   "text": "[Medial approach to the calcaneus] closure: Release retractors and confirm neurovascular integrity, repair flexor retinaculum when appropriate, and close subcutaneous tissue and skin without tension.",
+   "kind": "approach:closure",
+   "source": [
+    "Medial approach to the calcaneus"
+   ]
+  },
+  "A24": {
+   "text": "[Minimally invasive lateral approach to the calcaneus] corridor: Small subfibular lateral window around the peroneal tendons to the lateral calcaneal fracture plane without direct articular visualization",
+   "kind": "approach:corridor",
+   "source": [
+    "Minimally invasive lateral approach to the calcaneus"
+   ]
+  },
+  "A25": {
+   "text": "[Minimally invasive lateral approach to the calcaneus] positioning: Position lateral or floppy lateral with the injured heel uppermost and free for traction, percutaneous manipulation, and fluoroscopy.",
+   "kind": "approach:positioning",
+   "source": [
+    "Minimally invasive lateral approach to the calcaneus"
+   ]
+  },
+  "A26": {
+   "text": "[Minimally invasive lateral approach to the calcaneus] incision: Place a short subfibular incision slightly distal to the sinus-tarsi corridor and centered on the target fracture window.",
+   "kind": "approach:incision",
+   "source": [
+    "Minimally invasive lateral approach to the calcaneus"
+   ]
+  },
+  "A27": {
+   "text": "[Minimally invasive lateral approach to the calcaneus] superficial interval: Identify and protect the sural nerve, then mobilize the peroneal tendons superiorly or plantarly according to the required access.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Minimally invasive lateral approach to the calcaneus"
+   ]
+  },
+  "A28": {
+   "text": "[Minimally invasive lateral approach to the calcaneus] deep interval: Enter the fracture plane with an elevator through the limited lateral window; reduction is indirect because the posterior facet is not directly seen.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Minimally invasive lateral approach to the calcaneus"
+   ]
+  },
+  "A29": {
+   "text": "[Minimally invasive lateral approach to the calcaneus] layers: Skin, subcutaneous tissue with sural nerve, peroneal tendon interval, lateral calcaneal periosteum, and fracture plane.",
+   "kind": "approach:layers",
+   "source": [
+    "Minimally invasive lateral approach to the calcaneus"
+   ]
+  },
+  "A30": {
+   "text": "[Minimally invasive lateral approach to the calcaneus] structures at risk: The sural nerve, peroneal tendons, lateral calcaneal artery, lateral skin envelope, and subtalar cartilage are at risk.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Minimally invasive lateral approach to the calcaneus"
+   ]
+  },
+  "A31": {
+   "text": "[Minimally invasive lateral approach to the calcaneus] danger zones: Do not enlarge the subfibular window blindly posteriorly across the sural nerve or proximally through the lateral calcaneal vascular territory.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Minimally invasive lateral approach to the calcaneus"
+   ]
+  },
+  "A32": {
+   "text": "[Minimally invasive lateral approach to the calcaneus] exposure: Provides a limited path to manipulate the lateral fracture and pass fixation while preserving most of the lateral skin flap.",
+   "kind": "approach:exposure",
+   "source": [
+    "Minimally invasive lateral approach to the calcaneus"
+   ]
+  },
+  "A33": {
+   "text": "[Minimally invasive lateral approach to the calcaneus] indications: Use for selected simpler displaced intra-articular calcaneal fractures that can be reduced indirectly and stabilized percutaneously or through a small lateral window.",
+   "kind": "approach:indications",
+   "source": [
+    "Minimally invasive lateral approach to the calcaneus"
+   ]
+  },
+  "A34": {
+   "text": "[Minimally invasive lateral approach to the calcaneus] closure: Release tendon and nerve retraction, irrigate, and close the small wound in layers without tension.",
+   "kind": "approach:closure",
+   "source": [
+    "Minimally invasive lateral approach to the calcaneus"
+   ]
+  },
+  "A35": {
+   "text": "[Minimally invasive posterior approach to the calcaneus] corridor: Posterolateral para-Achilles interval through pre-Achilles fat to the superior calcaneus and posterior ankle/subtalar capsules",
+   "kind": "approach:corridor",
+   "source": [
+    "Minimally invasive posterior approach to the calcaneus"
+   ]
+  },
+  "A36": {
+   "text": "[Minimally invasive posterior approach to the calcaneus] positioning: Position prone or lateral with the heel free, the Achilles relaxed when needed, and unobstructed access for posterior reduction and fluoroscopy.",
+   "kind": "approach:positioning",
+   "source": [
+    "Minimally invasive posterior approach to the calcaneus"
+   ]
+  },
+  "A37": {
+   "text": "[Minimally invasive posterior approach to the calcaneus] incision: Place a posterior incision adjacent to, but not directly over, the lateral border of the Achilles tendon; keep its superior extent posterior to the sural nerve.",
+   "kind": "approach:incision",
+   "source": [
+    "Minimally invasive posterior approach to the calcaneus"
+   ]
+  },
+  "A38": {
+   "text": "[Minimally invasive posterior approach to the calcaneus] superficial interval: Deepen lateral to the Achilles paratenon through the pre-Achilles fat while preserving the tendon, paratenon, sural nerve, and lateral calcaneal vascular supply.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Minimally invasive posterior approach to the calcaneus"
+   ]
+  },
+  "A39": {
+   "text": "[Minimally invasive posterior approach to the calcaneus] deep interval: Continue to the superior calcaneus; vertical capsulotomies of the posterior ankle and subtalar joints can expose distal tibia, talus, and calcaneus, with distraction added when required.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Minimally invasive posterior approach to the calcaneus"
+   ]
+  },
+  "A40": {
+   "text": "[Minimally invasive posterior approach to the calcaneus] layers: Skin, subcutaneous tissue with sural-nerve protection, lateral Achilles paratenon boundary, pre-Achilles fat, posterior joint capsules, and superior calcaneus.",
+   "kind": "approach:layers",
+   "source": [
+    "Minimally invasive posterior approach to the calcaneus"
+   ]
+  },
+  "A41": {
+   "text": "[Minimally invasive posterior approach to the calcaneus] structures at risk: The sural nerve, Achilles tendon and paratenon, lateral calcaneal artery, posterior skin, FHL, and posterior tibial neurovascular bundle are at risk.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Minimally invasive posterior approach to the calcaneus"
+   ]
+  },
+  "A42": {
+   "text": "[Minimally invasive posterior approach to the calcaneus] danger zones: Do not cross medially beyond the protective FHL plane toward the posterior tibial bundle, and do not place the incision directly over or violate the Achilles tendon.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Minimally invasive posterior approach to the calcaneus"
+   ]
+  },
+  "A43": {
+   "text": "[Minimally invasive posterior approach to the calcaneus] exposure: Exposes the superior and posterior calcaneus and, after capsulotomy, the posterior ankle and subtalar intervals for reduction and fixation.",
+   "kind": "approach:exposure",
+   "source": [
+    "Minimally invasive posterior approach to the calcaneus"
+   ]
+  },
+  "A44": {
+   "text": "[Minimally invasive posterior approach to the calcaneus] indications: Use for selected simpler displaced intra- or extra-articular calcaneal patterns, particularly posterior tuberosity or tongue-type displacement amenable to posterior reduction and percutaneous fixation.",
+   "kind": "approach:indications",
+   "source": [
+    "Minimally invasive posterior approach to the calcaneus"
+   ]
+  },
+  "A45": {
+   "text": "[Minimally invasive posterior approach to the calcaneus] closure: Close posterior capsules and deep tissue with absorbable suture as appropriate, preserve the paratenon, and perform tension-free skin closure.",
+   "kind": "approach:closure",
+   "source": [
+    "Minimally invasive posterior approach to the calcaneus"
+   ]
+  },
+  "F1": {
+   "text": "Subtalar distraction arthrodesis with a bone block is indicated for post-traumatic subtalar arthritis with hindfoot deformity that an in situ subtalar arthrodesis cannot correct. (board fact, tested 6x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Distraction bone block for height loss with impingement"
+   ]
+  },
+  "F2": {
+   "text": "Displaced tongue-type calcaneus fractures place the overlying posterior skin at high risk of necrosis, which makes urgent reduction and fixation necessary. (board fact, tested 5x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Displaced tongue-type and tuberosity fractures risk skin necrosis"
+   ]
+  },
+  "F3": {
+   "text": "For calcaneal stress injuries, MRI should be obtained for definitive diagnosis when radiographs are negative and heel pain persists. (board fact, tested 4x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Negative radiographs: MRI needed for stress fracture"
+   ]
+  },
+  "F4": {
+   "text": "Loss of calcaneal height after calcaneal malunion can limit ankle dorsiflexion and cause anterior ankle impingement. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Calcaneal malunion height loss causes ankle impingement"
+   ]
+  },
+  "F5": {
+   "text": "Higher Sanders classification of displaced intra-articular calcaneus fractures, based on preoperative coronal CT through the posterior facet, is prognostic for poor outcome and treatment failure. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Higher Sanders grade predicts poor outcome and fusion"
+   ]
+  },
+  "F6": {
+   "text": "Patients younger than 29 years with intra-articular calcaneus fractures did better after operative treatment than after nonoperative treatment. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: ORIF benefits younger, female, light-workload subgroups"
+   ]
+  },
+  "F7": {
+   "text": "Operative fixation of displaced intra-articular calcaneal fractures carries an increased risk of surgical complications and reoperation compared with nonoperative management. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Operative fixation carries more reoperation than nonoperative"
+   ]
+  },
+  "F8": {
+   "text": "Superior peroneal retinaculum disruption in operatively treated intra-articular calcaneus fractures can cause intraoperative peroneal tendon instability with anterior subluxation over the fibula. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Superior peroneal retinaculum disruption causes peroneal instability"
+   ]
+  },
+  "F9": {
+   "text": "The flexor hallucis longus tendon runs medial to the posterior facet of the calcaneus and can become entrapped at the fracture site when the posterior facet is markedly displaced. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Flexor hallucis longus at risk around posterior facet"
+   ]
+  },
+  "F10": {
+   "text": "Calcaneal stress fractures on sagittal T1-weighted MRI appear as a fracture line within the calcaneus. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: T1 fracture line confirms calcaneal stress fracture"
+   ]
+  },
+  "F11": {
+   "text": "Calcaneus malunion with both tuberosity widening and subtalar arthritis is treated with subtalar arthrodesis combined with lateral wall exostectomy. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Lateral wall exostectomy needed with fusion for malunion"
+   ]
+  },
+  "F12": {
+   "text": "The sinus tarsi approach for calcaneus fractures is associated with shorter operative time compared with the extensile lateral approach. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Sinus tarsi approach shorter operative time"
+   ]
+  },
+  "F13": {
+   "text": "For displaced intraarticular calcaneus fractures, operative treatment (ORIF) has been shown to improve outcome in at least one measure compared with nonoperative treatment in patients not involved in workers' compensation. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: ORIF equal or better outcomes than nonoperative"
+   ]
+  },
+  "F14": {
+   "text": "Open fractures increase the risk of wound complications after surgical stabilization of calcaneus fractures. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Open fractures raise wound complication risk"
+   ]
+  },
+  "F15": {
+   "text": "Why is the superomedial fragment referred to as the constant fragment following intraarticular calcaneus fracture: Does not typically displace due to the deltoid and talocalcaneal ligaments. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Constant fragment resists displacement via ligaments"
+   ]
+  },
+  "F16": {
+   "text": "After calcaneus ORIF, an isolated fixed flexed great toe means a screw in the constant (sustentacular) fragment is too long. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Fixed flexed hallux after calcaneus ORIF: long screw"
+   ]
+  },
+  "F17": {
+   "text": "Superficial wound dehiscence after calcaneal ORIF is initially treated with cessation of range-of-motion exercises, immobilization, and nonsurgical wound management. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Superficial dehiscence managed nonoperatively first"
+   ]
+  },
+  "F18": {
+   "text": "In displaced intra-articular calcaneal fractures, operative ORIF and nonoperative treatment show no significant difference in patient-reported outcomes at 5-year follow-up in randomized trials. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Displaced intra-articular calcaneus: ORIF equals nonop at 5 years"
+   ]
+  },
+  "F19": {
+   "text": "Distraction subtalar arthrodesis corrects the talus-first metatarsal axis, which addresses anterior ankle (tibiotalar) impingement after calcaneus malunion. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Distraction subtalar fusion fixes malunion anterior ankle impingement"
+   ]
+  },
+  "F20": {
+   "text": "Stress fractures are diagnosed primarily clinically, with imaging such as radiography, scintigraphy, CT, or MRI providing confirmation. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Calcaneal stress fracture is clinical diagnosis with imaging"
+   ]
+  },
+  "F21": {
+   "text": "Smoking is associated with poorer outcomes after operative treatment of calcaneal fractures. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Smoking worsens outcomes after calcaneal ORIF"
+   ]
+  },
+  "F22": {
+   "text": "Greater articular injury in displaced intra-articular calcaneal fractures is associated with greater risk of post-traumatic arthritis, independent of patient gender and occupation. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Articular injury severity predicts posttraumatic arthritis"
+   ]
+  },
+  "F23": {
+   "text": "The flexor hallucis longus tendon wraps inferiorly around the sustentacular fragment within an osseous groove. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: FHL wraps beneath the sustentacular fragment in a bony groove"
+   ]
+  },
+  "F24": {
+   "text": "Smoking raises the risk of wound dehiscence after calcaneal fracture ORIF. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Smoking causes wound dehiscence after calcaneal ORIF"
+   ]
+  },
+  "F25": {
+   "text": "Persistent heel pain with a positive squeeze test and normal initial radiographs should raise suspicion for a calcaneal stress fracture. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Heel pain, positive squeeze, normal x-rays: calcaneal stress fracture"
+   ]
+  },
+  "F26": {
+   "text": "Calcaneal stress fractures result from repetitive loading and should be suspected in physically active patients with exercise-induced heel pain and medial and lateral calcaneal compression tenderness. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Exercise-induced heel pain suggests calcaneal stress fracture"
+   ]
+  },
+  "F27": {
+   "text": "The flexor hallucis longus originates from the inferior two-thirds of the posterior surface of the fibula and the lower part of the interosseous membrane. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: FHL originates from inferior fibula and interosseous membrane"
+   ]
+  },
+  "F28": {
+   "text": "Minimal comminution at the posterior facet is associated with a more favorable long-term functional outcome in displaced intra-articular calcaneus fractures. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Minimal posterior facet comminution gives better function"
+   ]
+  },
+  "F29": {
+   "text": "A small cortical avulsion fragment from the distal fibula on CT suggests superior peroneal retinaculum injury in calcaneus fractures. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Fibular cortical avulsion on CT suggests SPR injury"
+   ]
+  },
+  "F30": {
+   "text": "Sanders type III calcaneus fractures have two fracture lines in the posterior facet or three fragments, and often disrupt subtalar joint alignment and congruity. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Sanders grading uses posterior facet fracture lines"
+   ]
+  }
+ },
+ "common": {
+  "plan": "Displaced intra-articular calcaneus fracture: reduce posterior facet to the constant fragment, restore height, length, width and alignment, and fix via extensile lateral approach once soft tissue allows.",
+  "indication": [
+   {
+    "text": "Sanders II and III displaced intra-articular fractures are generally treated with ORIF unless comorbidity or other factors preclude surgery.",
+    "cite": [
+     "D1",
+     "D61"
+    ]
+   },
+   {
+    "text": "Sanders IV: primary subtalar arthrodesis, often combined with ORIF. Sanders I: cast immobilization, non-weight bearing.",
+    "cite": [
+     "D3",
+     "D40",
+     "D4"
+    ]
+   },
+   {
+    "text": "Operative benefit is greater under about 29-30 years, women, light or sedentary work, non-workers' comp, nonsmokers, and Böhler angle 0-14°.",
+    "cite": [
+     "D7",
+     "F6",
+     "F13"
+    ]
+   }
+  ],
+  "setup": [
+   {
+    "text": "Delay surgery until swelling subsides and the wrinkle sign returns over the lateral hindfoot. Protect blisters and confirm skin viability before incising.",
+    "cite": [
+     "D9",
+     "D77"
+    ]
+   },
+   {
+    "text": "Displaced tongue-type fracture is urgent: splint in plantarflexion until fixed, because posterior skin is at risk of necrosis.",
+    "cite": [
+     "D5",
+     "F2",
+     "D78"
+    ]
+   },
+   {
+    "text": "General anesthesia, with or without popliteal or ankle block, per anesthesia and surgeon preference.",
+    "cite": [
+     "D10"
+    ]
+   },
+   {
+    "text": "Lateral or floppy lateral decubitus, operative hindfoot up. Pad down-side fibular head, elevate leg on a ramp so the lateral view is clear.",
+    "cite": [
+     "D11",
+     "D12",
+     "A2"
+    ]
+   },
+   {
+    "text": "Thigh tourniquet. Weight-based antibiotics before inflation. Fluoroscopy for lateral, Harris axial and Broden views, set before prepping.",
+    "cite": [
+     "D13",
+     "D14",
+     "D43",
+     "D44"
+    ]
+   }
+  ],
+  "approach": {
+   "name": "Extensile lateral approach",
+   "incision": {
+    "text": "Gently curved L: vertical limb along the lateral Achilles border behind the malleolus; horizontal limb at the lateral-plantar skin junction toward the fifth metatarsal base.",
+    "cite": [
+     "D17",
+     "A3",
+     "D16"
+    ]
+   },
+   "intervals": [
+    {
+     "text": "Cut straight to bone at the corner. Raise one full-thickness subperiosteal flap with periosteum, calcaneofibular ligament, peroneal tendons and inferior peroneal retinaculum. No skin undermining.",
+     "cite": [
+      "D18",
+      "A4",
+      "A5"
+     ]
+    }
+   ],
+   "exposure": [
+    {
+     "text": "Lateral wall, tuberosity, anterior process, calcaneocuboid region and posterior facet. Posterior facet can be extended between FHL and peroneal tendons.",
+     "cite": [
+      "D19",
+      "A10"
+     ]
+    }
+   ]
+  },
+  "steps": [
+   {
+    "title": "Protect the flap",
+    "text": "Hold the flap with gentle periosteal sutures or careful retractors. Avoid forceful retraction.",
+    "cite": [
+     "D22",
+     "A9"
+    ]
+   },
+   {
+    "title": "Expose depressed facet",
+    "text": "Reflect or remove the blown-out lateral wall fragment to expose the posterior facet fragments impacted into the body.",
+    "cite": [
+     "D23"
+    ]
+   },
+   {
+    "title": "Restore height and length",
+    "text": "Place a Schanz pin in the tuberosity. Apply traction and valgus to restore height, length and tuberosity varus.",
+    "cite": [
+     "D24",
+     "D41"
+    ]
+   },
+   {
+    "title": "Reduce facet to constant fragment",
+    "text": "Reduce the depressed posterior facet fragments to the superomedial constant (sustentacular) fragment, which guides anatomic reduction.",
+    "cite": [
+     "D25",
+     "D62"
+    ]
+   },
+   {
+    "title": "Provisional fixation and check",
+    "text": "Hold with K-wires. Confirm articular reduction on fluoroscopy before definitive fixation.",
+    "cite": [
+     "D26"
+    ]
+   },
+   {
+    "title": "Posterior facet screws",
+    "text": "Insert subchondral lateral-to-medial lag screws aimed into the sustentaculum, keeping them short of the medial cortex.",
+    "cite": [
+     "D27",
+     "D65"
+    ]
+   },
+   {
+    "title": "Anterior process and lateral wall",
+    "text": "Reduce anterior process and calcaneocuboid joint. Replace lateral wall, then apply lateral plate from tuberosity to anterior process.",
+    "cite": [
+     "D28"
+    ]
+   },
+   {
+    "title": "Check hardware and tendons",
+    "text": "Confirm no intra-articular screw penetration. Test the SPR. Check FHL and toe motion.",
+    "cite": [
+     "D45",
+     "D46",
+     "D50"
+    ]
+   },
+   {
+    "title": "Close and splint",
+    "text": "Close in layers, tension-free. Drain per surgeon preference. Well-padded posterior splint with ankle in neutral.",
+    "cite": [
+     "D29",
+     "D30",
+     "A12"
+    ]
+   }
+  ],
+  "decisions": [
+   {
+    "title": "Urgent or delayed fixation?",
+    "text": "Tongue-type displacement needs urgent fixation. Otherwise wait for soft tissue. Reduction delayed beyond 14 days is associated with poorer outcomes.",
+    "cite": [
+     "D5",
+     "D49",
+     "F2"
+    ]
+   },
+   {
+    "title": "Grade-based pathway",
+    "text": "Sanders II-III: ORIF. Sanders IV: primary subtalar arthrodesis. Sanders I: cast. Confirm grade on coronal CT through the posterior facet.",
+    "cite": [
+     "D61",
+     "D3",
+     "F5"
+    ]
+   },
+   {
+    "title": "Extensile or sinus tarsi?",
+    "text": "Extensile gives broad view but more wound complications. Sinus tarsi is shorter but harder in subacute or comminuted fractures.",
+    "cite": [
+     "D21",
+     "F12"
+    ]
+   },
+   {
+    "title": "Wound-risk patient?",
+    "text": "Smoking, diabetes, open fracture and high BMI raise wound risk, cumulative. Weigh against expected benefit before committing to ORIF.",
+    "cite": [
+     "D8",
+     "D47",
+     "F14",
+     "F21"
+    ]
+   }
+  ],
+  "danger": [
+   {
+    "structure": "Lateral calcaneal branch of peroneal artery",
+    "when": "Leaving the subperiosteal plane, malpositioned incision limbs, or fibular K-wire retraction",
+    "protect": "Stay subperiosteal, place limbs correctly, avoid forceful retraction. This artery is the sole flap supply.",
+    "cite": [
+     "D31",
+     "A7",
+     "D64"
+    ]
+   },
+   {
+    "structure": "Sural nerve",
+    "when": "Crosses both ends of the extensile incision",
+    "protect": "Place vertical limb correctly posterior. Avoid aggressive isolation.",
+    "cite": [
+     "D32",
+     "A8",
+     "D55"
+    ]
+   },
+   {
+    "structure": "Flexor hallucis longus",
+    "when": "Lateral-to-medial drills or overlong screws at the sustentaculum",
+    "protect": "Keep screws short of the medial cortex. Check toe motion pre- and postop.",
+    "cite": [
+     "D34",
+     "D50",
+     "F9",
+     "F16"
+    ]
+   },
+   {
+    "structure": "Peroneal tendons and SPR",
+    "when": "Joint depression or lateral wall blowout",
+    "protect": "Test SPR with an instrument in the peroneal sheath anterior to the fibula. Repair if disrupted.",
+    "cite": [
+     "D35",
+     "D46",
+     "F8"
+    ]
+   },
+   {
+    "structure": "Posterior skin",
+    "when": "Displaced tongue-type fracture",
+    "protect": "Splint in plantarflexion and fix urgently.",
+    "cite": [
+     "F2",
+     "D5"
+    ]
+   }
+  ],
+  "postop": {
+   "immobilization": "Well-padded posterior splint, ankle neutral. Then boot once wound has sealed and radiographs allow.",
+   "weight_bearing": "Non-weight bearing in splint, then boot, typically about 8-12 weeks until radiographic healing.",
+   "motion": "Start ankle and subtalar motion only after the wound has sealed.",
+   "dvt": "Not in evidence. See ask_attending.",
+   "follow_up": "Wound check at about 2 weeks. Sutures out around 2-3 weeks. Radiographs for healing before any weight bearing.",
+   "red_flags": [
+    "Superficial dehiscence: stop ROM, immobilize, antibiotics, local wound care.",
+    "Purulent or deep breakdown: admit, serial debridement and antibiotics.",
+    "Fixed flexed great toe: suspect overlong screw in constant fragment.",
+    "Pain out of proportion or tense foot: consider compartment syndrome.",
+    "Hardware failure usually follows weight bearing before healing."
+   ],
+   "ask_attending": [
+    "NWB duration: 8 or 12 weeks before boot and progressive weight bearing?",
+    "Drain use and closure technique?",
+    "VTE prophylaxis agent and duration?",
+    "Compartment pressure monitoring plan postop?"
+   ],
+   "cite": [
+    "D56",
+    "D58",
+    "D59",
+    "D50",
+    "D53",
+    "D57",
+    "D29"
+   ]
+  },
+  "must_know": [
+   {
+    "text": "Sanders II and III get ORIF. Sanders IV gets primary subtalar arthrodesis, often with ORIF.",
+    "cite": [
+     "D61"
+    ]
+   },
+   {
+    "text": "The superomedial constant fragment stays in place and guides posterior facet reduction.",
+    "cite": [
+     "D62",
+     "D71"
+    ]
+   },
+   {
+    "text": "Goals: anatomic posterior facet plus restored height, length, width and hindfoot alignment.",
+    "cite": [
+     "D63",
+     "D41"
+    ]
+   },
+   {
+    "text": "The extensile flap depends on the lateral calcaneal artery. The sural nerve crosses both ends of the incision.",
+    "cite": [
+     "D64"
+    ]
+   },
+   {
+    "text": "Lateral-to-medial screws at the sustentaculum endanger FHL.",
+    "cite": [
+     "D65"
+    ]
+   },
+   {
+    "text": "Wound complications occur in 10-35%, especially in smokers, diabetics and open fractures.",
+    "cite": [
+     "D66",
+     "D47"
+    ]
+   },
+   {
+    "text": "Randomized trials show no 5-year difference in patient-reported outcomes, with more complications and reoperations after ORIF.",
+    "cite": [
+     "D67",
+     "F18",
+     "F7"
+    ]
+   }
+  ],
+  "oral_questions": [
+   {
+    "q": "What is the Sanders classification based on?",
+    "a": "Preoperative coronal CT at the widest part of the posterior facet. I nondisplaced; II one line (2 fragments); III two lines (3 fragments); IV four or more fragments.",
+    "cite": [
+     "D69",
+     "F5"
+    ]
+   },
+   {
+    "q": "What happens to Böhler and Gissane angles with facet collapse?",
+    "a": "Böhler decreases (normal 25-40°). Gissane increases (normal 130-145°).",
+    "cite": [
+     "D72",
+     "D42"
+    ]
+   },
+   {
+    "q": "Which structures are at risk with the extensile approach?",
+    "a": "Sural nerve, proximally and distally, and the lateral calcaneal branch of the peroneal artery that supplies the flap.",
+    "cite": [
+     "D73",
+     "D64"
+    ]
+   },
+   {
+    "q": "A patient has a fixed flexed great toe in recovery. Why?",
+    "a": "A screw into the constant fragment is too long and tethers FHL below the sustentaculum.",
+    "cite": [
+     "D74",
+     "F16"
+    ]
+   },
+   {
+    "q": "How do you test for peroneal instability intraoperatively?",
+    "a": "Pass an instrument in the peroneal sheath anterior to the fibula. Preoperative CT is unreliable.",
+    "cite": [
+     "D79",
+     "D46"
+    ]
+   },
+   {
+    "q": "How do you manage a displaced tongue-type fracture?",
+    "a": "Splint in plantarflexion because the Achilles pull threatens posterior skin. Fix urgently.",
+    "cite": [
+     "D78",
+     "F2"
+    ]
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "sanders_ii_iii_extensile",
+   "label": "Sanders II-III, extensile lateral ORIF",
+   "your_case": "Displaced intra-articular fracture with one or two posterior facet lines, treated by ORIF through the extensile lateral approach.",
+   "match_terms": [
+    "sanders ii",
+    "sanders iii",
+    "sanders 2",
+    "sanders 3",
+    "extensile",
+    "lateral",
+    "split depression",
+    "default"
+   ],
+   "is_default": true,
+   "plan": "Reduce posterior facet to the constant fragment, fix with lag screws, and add lateral plate through the extensile approach.",
+   "approach_name": "",
+   "approach_notes": [
+    {
+     "text": "Flap is the main morbidity. Keep it full-thickness and subperiosteal, with no skin undermining.",
+     "cite": [
+      "D18",
+      "A4",
+      "A9"
+     ]
+    },
+    {
+     "text": "Extensile carries higher wound complication rate than sinus tarsi.",
+     "cite": [
+      "D21",
+      "D36"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Place lag screws into the sustentaculum from lateral to medial.",
+     "check": "Subchondral, short of medial cortex, and facet congruent on Broden view.",
+     "mistake": "Screw breaches medial cortex or tethers FHL, causing fixed flexed toe.",
+     "cite": [
+      "D27",
+      "D34",
+      "D45",
+      "D50"
+     ]
+    },
+    {
+     "step": "Reduce facet to constant fragment and hold with K-wires.",
+     "check": "Böhler restored toward 25-40° and Gissane toward 130-145° on lateral view. Articular on fluoroscopy.",
+     "mistake": "Malreduction leads to varus, shortening and subfibular impingement.",
+     "cite": [
+      "D26",
+      "D42",
+      "D52"
+     ]
+    },
+    {
+     "step": "Apply Schanz pin traction and valgus before final fixation.",
+     "check": "Height, length and tuberosity varus corrected on lateral and Harris axial views.",
+     "mistake": "Missed tuberosity varus gives a wide, shoe-wear-prone heel.",
+     "cite": [
+      "D24",
+      "D44",
+      "D52"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Plate needed?",
+     "text": "Add lateral plate from tuberosity to anterior process after facet fixation. Locking plates did not change clinical failure rates but were more stable under cyclic loading.",
+     "cite": [
+      "D28",
+      "D37"
+     ]
+    },
+    {
+     "title": "Medial hardware?",
+     "text": "Medial screws are a tether risk to FHL. Use only as needed, short of the medial cortex.",
+     "cite": [
+      "D65",
+      "D34"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Peroneal tendons and SPR",
+     "when": "Joint depression or lateral wall blowout",
+     "protect": "Test SPR and repair if disrupted, to prevent anterior subluxation over the fibula.",
+     "cite": [
+      "D35",
+      "F8"
+     ]
+    },
+    {
+     "structure": "Subfibular region",
+     "when": "Prominent lateral hardware",
+     "protect": "Check plate profile against the fibula before closing.",
+     "cite": [
+      "D51"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Watch for subfibular impingement from prominent lateral hardware. Ask attending about hardware removal if symptomatic.",
+     "cite": [
+      "D51"
+     ]
+    },
+    {
+     "text": "Hardware failure typically results from weight bearing before fracture healing. Enforce NWB.",
+     "cite": [
+      "D57"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sinus_tarsi_percutaneous",
+   "label": "Simpler pattern: sinus tarsi, early window",
+   "your_case": "Simpler displaced pattern reducible through a small window, operated within about 2 weeks of injury while soft tissue allows.",
+   "match_terms": [
+    "sinus tarsi",
+    "minimally invasive",
+    "percutaneous",
+    "mis",
+    "early",
+    "simple",
+    "small incision"
+   ],
+   "is_default": false,
+   "plan": "Reduce the facet through a sinus tarsi window with direct view, and place percutaneous or small-window screws for lower wound risk.",
+   "approach_name": "Sinus tarsi approach",
+   "approach_notes": [
+    {
+     "text": "Incision runs from fibular tip toward base of fourth metatarsal. Gives direct view of posterior facet, anterolateral fragment and lateral wall.",
+     "cite": [
+      "D20"
+     ]
+    },
+    {
+     "text": "Less invasive options have lower wound and infection rates. Best within first 2 weeks, harder as callus forms.",
+     "cite": [
+      "D38",
+      "D49"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Identify and protect the sural nerve inferiorly during incision.",
+     "check": "Nerve identified and retracted before deepening.",
+     "mistake": "Sural injury gives painful neuroma and lateral foot numbness.",
+     "cite": [
+      "D33",
+      "D55"
+     ]
+    },
+    {
+     "step": "Reduce the facet under direct view through the sinus tarsi.",
+     "check": "Facet anatomic on Broden view. Böhler restored.",
+     "mistake": "Subacute or highly comminuted fracture is hard to reduce; forcing it leads to malreduction.",
+     "cite": [
+      "D20",
+      "D21",
+      "D43"
+     ]
+    },
+    {
+     "step": "Place screws perpendicular to the fracture line, short of the joint.",
+     "check": "Fluoroscopy shows no intra-articular penetration and no medial breach.",
+     "mistake": "Intra-articular screw penetration, reported in up to 20% of calcaneal ORIFs.",
+     "cite": [
+      "D39",
+      "D45"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Convert to extensile?",
+     "text": "If the facet cannot be seen or reduced through the sinus tarsi, switch to extensile. Do not force a small window.",
+     "cite": [
+      "D21",
+      "D20"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Peroneal tendons and SPR",
+     "when": "Lateral wall blowout through the small window",
+     "protect": "Test SPR with an instrument even through a small window.",
+     "cite": [
+      "D46",
+      "D35"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Same NWB and wound protocol as default. Ask attending whether early motion differs after the less invasive approach.",
+     "cite": [
+      "D58",
+      "D38"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sanders_iv_arthrodesis",
+   "label": "Sanders IV: ORIF with primary subtalar arthrodesis",
+   "your_case": "Comminuted posterior facet with four or more fragments, where primary subtalar fusion is added to ORIF.",
+   "match_terms": [
+    "sanders iv",
+    "sanders 4",
+    "comminuted",
+    "arthrodesis",
+    "fusion",
+    "four fragments",
+    "subtalar fusion"
+   ],
+   "is_default": false,
+   "plan": "Restore height, length and alignment, then add primary subtalar arthrodesis rather than relying on anatomic facet rebuild alone.",
+   "approach_name": "",
+   "approach_notes": [
+    {
+     "text": "Extensile lateral exposure gives subtalar access for fusion.",
+     "cite": [
+      "D40",
+      "A10"
+     ]
+    },
+    {
+     "text": "Fusion surface preparation and graft technique are per attending; not detailed in evidence.",
+     "cite": [
+      "K"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Restore height, length and width with Schanz pin before fusion.",
+     "check": "Lateral view Böhler and Gissane restored. Tuberosity varus corrected.",
+     "mistake": "Fusion in malposition gives varus, shortening and impingement.",
+     "cite": [
+      "D24",
+      "D41",
+      "D52",
+      "F4"
+     ]
+    },
+    {
+     "step": "Position the subtalar fusion in neutral hindfoot alignment.",
+     "check": "Hindfoot neutral on Harris view. Fusion surfaces congruent.",
+     "mistake": "Varus or equinus fusion causes shoe wear and malalignment.",
+     "cite": [
+      "D52",
+      "K"
+     ]
+    },
+    {
+     "step": "Place fusion screws, avoiding overlong screws into the constant fragment.",
+     "check": "Screws short of medial cortex. Toe motion checked intraoperatively.",
+     "mistake": "FHL tethered, giving a fixed flexed great toe.",
+     "cite": [
+      "D50",
+      "F16"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Fuse or reconstruct?",
+     "text": "Comminution favors primary subtalar arthrodesis with ORIF. Sanders IV is not treated by facet reconstruction alone.",
+     "cite": [
+      "D3",
+      "D40",
+      "F5"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Flexor hallucis longus",
+     "when": "Overlong screws into sustentaculum or drilling near the posterior facet",
+     "protect": "Measure screw length. Check toe motion pre- and postop.",
+     "cite": [
+      "D34",
+      "D50",
+      "F9"
+     ]
+    }
+   ],
+   "weight_bearing": "Non-weight bearing; duration per attending. General range matches ORIF (about 8-12 weeks).",
+   "postop_notes": [
+    {
+     "text": "Subtalar arthritis is common after treatment and rises with Sanders grade.",
+     "cite": [
+      "D60"
+     ]
+    },
+    {
+     "text": "Later subtalar arthritis with height loss and impingement is treated with distraction bone block arthrodesis.",
+     "cite": [
+      "D82",
+      "F1"
+     ]
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  "No evidence on VTE prophylaxis agent or duration.",
+  "No evidence on drain use or specific closure beyond surgeon preference.",
+  "No evidence on screw diameters, screw counts, or plate type.",
+  "Weight-bearing duration conflicts: Sanders I cast NWB 10-12 weeks (D4) vs ORIF NWB 8-12 weeks (D56). Not resolved; confirm with attending.",
+  "Subtalar arthrodesis technique (decortication, graft, positioning numbers) not in evidence.",
+  "Compartment syndrome monitoring thresholds not in evidence.",
+  "Timing window for minimally invasive fixation: within 2 weeks (D38) vs delay past 7-10 days raises wound risk (D49); confirm local practice."
+ ]
+}

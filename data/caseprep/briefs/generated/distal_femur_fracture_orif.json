@@ -1,0 +1,1494 @@
+{
+ "format_version": 1,
+ "slug": "distal_femur_fracture_orif",
+ "status": "ai_brief",
+ "prompt_version": "brief-v1",
+ "model": "claude-opus-5-5",
+ "generated_at": "2026-12-09T05:02:17Z",
+ "evidence_base": "certified",
+ "approach_ids": [
+  "distal_femur_lateral_anterolateral",
+  "distal_femur_lateral_mipo",
+  "distal_femur_lateral_parapatellar",
+  "distal_femur_medial_parapatellar"
+ ],
+ "evidence": {
+  "D1": {
+   "text": "Displaced or unstable distal-femur fracture requiring restoration of articular congruity, limb length, rotation, and mechanical alignment. Primary structure at risk during exposure: Popliteal vessels and tibial/peroneal nerves (posterior).",
+   "kind": "certified:overview",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D2": {
+   "text": "Distal femur: medial/lateral condyles, trochlea, intercondylar notch. Hoffa (coronal) fragment variant important (often missed, needs fixation). Gastrocnemius deforming force on distal fragment (extension).",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D3": {
+   "text": "Approaches: parapatellar (medial or lateral) for intra-articular; lateral for extra-articular. Protect extensor mechanism and posterior neurovascular (popliteal, tibial/peroneal).",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D4": {
+   "text": "Lateral approach: vastus lateralis elevation, lateral intermuscular septum. Protect perforators, femoral bundle anteromedial, sciatic posterior. Good for lateral plating or extra-articular.",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D5": {
+   "text": "Lateral approach for extra-articular or lateral plating: vastus lateralis elevation, lateral intermuscular septum, protect perforators and femoral bundle. Parapatellar for intra-articular: midline or parapatellar incision, evert/sublux patella, expose notch/condyles/trochlea for reduction (fix Hoffa if present). Protect extensor and posterior neurovascular.",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D6": {
+   "text": "Posterior structures: popliteal vessels, tibial/peroneal nerves at risk with traction, retraction, or posterior condyle work. Use careful technique and position.",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D7": {
+   "text": "Reduction: traction, bumps, clamps for condylar block to shaft. Fix Hoffa if present (screws). Plate lateral or medial depending approach/pattern. Check rotation/alignment with fluoro.",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D8": {
+   "text": "Lateral: patient supine or lateral. Incision lateral thigh to knee. Elevate vastus lateralis, control perforators. Expose lateral condyle/shaft. Protect anteromedial femoral bundle and posterior sciatic/popliteal. Good for extra-articular or lateral plate.",
+   "kind": "certified:surgical_approach_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D9": {
+   "text": "Lateral: incision lateral thigh to knee, elevate vastus lateralis, control perforators, expose lateral condyle/shaft, protect anteromedial femoral bundle and posterior sciatic/popliteal. Parapatellar: midline or parapatellar incision, develop to retinaculum, enter joint, evert/sublux patella, expose trochlea/notch/condyles for intra-articular reduction and fixation (Hoffa screws if needed). Protect patellar tendon in",
+   "kind": "certified:surgical_approach_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D10": {
+   "text": "Intra-articular work: reduce condyles (Hoffa if present), restore articular surface, then align to shaft. Use traction/ bumps for length. Check notch for intercondylar involvement. Posterior structures protected throughout.",
+   "kind": "certified:surgical_approach_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D11": {
+   "text": "Popliteal vessels and tibial/peroneal nerves (posterior)",
+   "kind": "certified:structures_at_risk",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D12": {
+   "text": "Extensor mechanism (quad tendon, patella, patellar tendon)",
+   "kind": "certified:structures_at_risk",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D13": {
+   "text": "Femoral neurovascular bundle (anteromedial)",
+   "kind": "certified:structures_at_risk",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D14": {
+   "text": "Hoffa fragment (coronal plane lateral condyle)",
+   "kind": "certified:structures_at_risk",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D15": {
+   "text": "Adductor tubercle, lateral epicondyle and joint line for plate position and articular reduction.",
+   "kind": "certified:key_landmarks",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D16": {
+   "text": "Essential palpable landmark from approach or reduction content.",
+   "kind": "certified:key_landmarks",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D17": {
+   "text": "Essential palpable landmark from approach or reduction content.",
+   "kind": "certified:key_landmarks",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D18": {
+   "text": "Essential palpable landmark from approach or reduction content.",
+   "kind": "certified:key_landmarks",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D19": {
+   "text": "Essential palpable landmark from approach or reduction content.",
+   "kind": "certified:key_landmarks",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D20": {
+   "text": "Missing Hoffa fragment (coronal split) on imaging or intra-op, leading to malunion or step-off arthritis.",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D21": {
+   "text": "Inadequate posterior protection (popliteal/tibial/peroneal) during traction or posterior condyle work, causing vascular or nerve injury.",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D22": {
+   "text": "Poor handling of the extensor mechanism or retinacula in parapatellar approach, causing extensor lag, patellar maltracking, or need for re-operation.",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D23": {
+   "text": "Ignoring deforming forces (gastroc extension on distal) or failing to assess/correct rotation/alignment, leading to poor function.",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D24": {
+   "text": "Overlooking compartment or neurovascular status pre/post-op in high-energy distal femur fractures.",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D25": {
+   "text": "{\"layer_name\": \"Superficial (skin to vastus lateralis or retinaculum)\", \"what_user_should_know\": \"Lateral: incision lateral thigh to knee, expose vastus lateralis fascia. Parapatellar: midline or parapatellar, develop to retinaculum. Protect sensory branches and plan for eversion or lateral exposure.\", \"key_structures\": [\"Vastus lateralis or retinaculum\", \"Patella (for parapatellar)\", \"Lateral thigh/knee skin\"], \"str",
+   "kind": "certified:surgical_layers",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D26": {
+   "text": "{\"layer_name\": \"Deep (exposure of condyles/shaft, posterior protection)\", \"what_user_should_know\": \"Lateral: elevate vastus lateralis, control perforators, expose lateral condyle/shaft. Parapatellar: enter joint, evert/sublux patella, expose notch/trochlea/condyles. Protect popliteal bundle posteriorly with retractors/position. Reduce condyles (fix Hoffa if present) then to shaft.\", \"key_structures\": [\"Lateral or med",
+   "kind": "certified:surgical_layers",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D27": {
+   "text": "{\"layer_name\": \"Closure, tracking, and alignment check\", \"what_user_should_know\": \"After fixation, assess patellar tracking (parapatellar) or overall alignment/rotation (lateral). Close in layers. Monitor neurovascular and compartments. Post-op protected ROM and weightbearing per stability.\", \"key_structures\": [\"Repaired extensor or fascia\", \"Patella/tracking (if parapatellar)\", \"Overall limb alignment/rotation\"], \"s",
+   "kind": "certified:surgical_layers",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D28": {
+   "text": "Popliteal vessels / tibial-peroneal nerves (posterior): careful traction/retraction, position for relaxation; injury causes ischemia or foot drop/tibial deficit.",
+   "kind": "certified:danger_zones",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D29": {
+   "text": "Extensor mechanism (patellar tendon, retinacula): protect insertion, assess tracking after; poor handling causes lag or maltracking.",
+   "kind": "certified:danger_zones",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D30": {
+   "text": "Femoral neurovascular (anteromedial): stay lateral in lateral approach, careful retraction; injury causes quad weakness/vascular issues.",
+   "kind": "certified:danger_zones",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D31": {
+   "text": "Hoffa fragment: CT, specific screw fixation; missed = malunion/arthritis.",
+   "kind": "certified:danger_zones",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D32": {
+   "text": "Review linked modules and source URLs",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D33": {
+   "text": "Memorize key SAR and landmarks",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D34": {
+   "text": "Practice the 10+ pimp questions",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D35": {
+   "text": "Walk through the night-before checklist",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D36": {
+   "text": "Confirm any case-specific fluoroscopy or approach details",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "A1": {
+   "text": "[Lateral anterolateral approach to the distal femur] corridor: Lateral iliotibial-band incision with distal-to-proximal vastus-lateralis elevation and optional lateral arthrotomy",
+   "kind": "approach:corridor",
+   "source": [
+    "Lateral anterolateral approach to the distal femur"
+   ]
+  },
+  "A2": {
+   "text": "[Lateral anterolateral approach to the distal femur] positioning: Position supine on a radiolucent table with a bump under the ipsilateral hip and the knee flexed enough to relax gastrocnemius and permit lateral imaging.",
+   "kind": "approach:positioning",
+   "source": [
+    "Lateral anterolateral approach to the distal femur"
+   ]
+  },
+  "A3": {
+   "text": "[Lateral anterolateral approach to the distal femur] incision: Begin in the midlateral thigh at the needed proximal level, curve over the lateral condyle, and extend toward Gerdy tubercle when arthrotomy is required; stop just distal to the joint line if it is not.",
+   "kind": "approach:incision",
+   "source": [
+    "Lateral anterolateral approach to the distal femur"
+   ]
+  },
+  "A4": {
+   "text": "[Lateral anterolateral approach to the distal femur] superficial interval: Divide the iliotibial band once in line with its fibers and the incision to preserve clean edges for repair.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Lateral anterolateral approach to the distal femur"
+   ]
+  },
+  "A5": {
+   "text": "[Lateral anterolateral approach to the distal femur] deep interval: Incise vastus-lateralis fascia just anterior to the lateral intermuscular septum, elevate muscle from distal to proximal, ligate perforators, and retract the muscle anteromedially.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Lateral anterolateral approach to the distal femur"
+   ]
+  },
+  "A6": {
+   "text": "[Lateral anterolateral approach to the distal femur] layers: Skin, subcutaneous tissue, iliotibial band, vastus-lateralis fascia, muscle-septum interval and perforators, lateral periosteum, and optional lateral capsule.",
+   "kind": "approach:layers",
+   "source": [
+    "Lateral anterolateral approach to the distal femur"
+   ]
+  },
+  "A7": {
+   "text": "[Lateral anterolateral approach to the distal femur] structures at risk: Profunda femoris perforators, periosteal blood supply, lateral superior genicular vessels, lateral meniscus, patellar tendon, and articular cartilage are at risk.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Lateral anterolateral approach to the distal femur"
+   ]
+  },
+  "A8": {
+   "text": "[Lateral anterolateral approach to the distal femur] danger zones: Identify and ligate perforators during proximal elevation and avoid posterior blind dissection across the septum toward the popliteal neurovascular bundle.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Lateral anterolateral approach to the distal femur"
+   ]
+  },
+  "A9": {
+   "text": "[Lateral anterolateral approach to the distal femur] exposure: Exposes the lateral distal femur for reduction and plate placement; an optional anterior-third lateral arthrotomy visualizes simple articular fractures.",
+   "kind": "approach:exposure",
+   "source": [
+    "Lateral anterolateral approach to the distal femur"
+   ]
+  },
+  "A10": {
+   "text": "[Lateral anterolateral approach to the distal femur] indications: Use for extra-articular fractures and simple lateral articular patterns that can be reduced and plated from the lateral side.",
+   "kind": "approach:indications",
+   "source": [
+    "Lateral anterolateral approach to the distal femur"
+   ]
+  },
+  "A11": {
+   "text": "[Lateral anterolateral approach to the distal femur] closure: Close arthrotomy, repair vastus-lateralis fascia, precisely reapproximate iliotibial band, and close subcutaneous tissue and skin.",
+   "kind": "approach:closure",
+   "source": [
+    "Lateral anterolateral approach to the distal femur"
+   ]
+  },
+  "A12": {
+   "text": "[Lateral MIPO approach to the distal femur] corridor: Short distal lateral window, sub-vastus-lateralis plate tunnel, proximal window, and percutaneous screw portals",
+   "kind": "approach:corridor",
+   "source": [
+    "Lateral MIPO approach to the distal femur"
+   ]
+  },
+  "A13": {
+   "text": "[Lateral MIPO approach to the distal femur] positioning: Position supine on a radiolucent table with the knee flexed enough for reduction and unobstructed full-length AP and lateral imaging.",
+   "kind": "approach:positioning",
+   "source": [
+    "Lateral MIPO approach to the distal femur"
+   ]
+  },
+  "A14": {
+   "text": "[Lateral MIPO approach to the distal femur] incision: Use a shortened distal lateral incision beginning in the metaphyseal region; extend to Gerdy tubercle only when arthrotomy is required, plus a proximal window and 1-1.5 cm screw portals.",
+   "kind": "approach:incision",
+   "source": [
+    "Lateral MIPO approach to the distal femur"
+   ]
+  },
+  "A15": {
+   "text": "[Lateral MIPO approach to the distal femur] superficial interval: Split iliotibial band with its fibers distally and open fascia lata and vastus-lateralis fascia through the proximal window.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Lateral MIPO approach to the distal femur"
+   ]
+  },
+  "A16": {
+   "text": "[Lateral MIPO approach to the distal femur] deep interval: Leave vastus lateralis largely undisturbed, create a submuscular extraperiosteal tunnel, slide the plate along lateral femur, and bluntly split proximal muscle fibers only for plate control.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Lateral MIPO approach to the distal femur"
+   ]
+  },
+  "A17": {
+   "text": "[Lateral MIPO approach to the distal femur] layers: Skin, subcutaneous tissue, iliotibial band or fascia lata, vastus-lateralis fascia and fibers at windows, submuscular plane, then lateral femur.",
+   "kind": "approach:layers",
+   "source": [
+    "Lateral MIPO approach to the distal femur"
+   ]
+  },
+  "A18": {
+   "text": "[Lateral MIPO approach to the distal femur] structures at risk: Superior lateral genicular vessels, profunda perforators proximally, periosteal blood supply, patellar tendon, lateral meniscus, and posterior neurovascular structures are at risk.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Lateral MIPO approach to the distal femur"
+   ]
+  },
+  "A19": {
+   "text": "[Lateral MIPO approach to the distal femur] danger zones: Do not pass the plate, drill, or retractors blindly off bone posteriorly; maintain bony contact and controlled depth throughout tunneling and screw placement.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Lateral MIPO approach to the distal femur"
+   ]
+  },
+  "A20": {
+   "text": "[Lateral MIPO approach to the distal femur] exposure: Provides distal reduction and plate control while preserving the intervening muscle and fracture biology; optional limited arthrotomy visualizes the joint.",
+   "kind": "approach:exposure",
+   "source": [
+    "Lateral MIPO approach to the distal femur"
+   ]
+  },
+  "A21": {
+   "text": "[Lateral MIPO approach to the distal femur] indications: Use for extra-articular, metaphyseal, and selected reconstructed intra-articular distal-femur fractures suited to biological bridge plating.",
+   "kind": "approach:indications",
+   "source": [
+    "Lateral MIPO approach to the distal femur"
+   ]
+  },
+  "A22": {
+   "text": "[Lateral MIPO approach to the distal femur] closure: Repair any arthrotomy and close iliotibial band or fascia at every window, then close subcutaneous tissue and skin.",
+   "kind": "approach:closure",
+   "source": [
+    "Lateral MIPO approach to the distal femur"
+   ]
+  },
+  "A23": {
+   "text": "[Lateral parapatellar approach to the distal femur] corridor: Longitudinal lateral parapatellar retinacular and quadriceps split with medial patellar dislocation",
+   "kind": "approach:corridor",
+   "source": [
+    "Lateral parapatellar approach to the distal femur"
+   ]
+  },
+  "A24": {
+   "text": "[Lateral parapatellar approach to the distal femur] positioning: Position supine on a radiolucent table with a towel roll supporting approximately 20-30 degrees of knee flexion and the entire femur accessible for imaging.",
+   "kind": "approach:positioning",
+   "source": [
+    "Lateral parapatellar approach to the distal femur"
+   ]
+  },
+  "A25": {
+   "text": "[Lateral parapatellar approach to the distal femur] incision: Use a roughly 15-18 cm anterior incision centered at or slightly lateral to midline, extending sufficiently proximal to permit quadriceps release and medial patellar dislocation.",
+   "kind": "approach:incision",
+   "source": [
+    "Lateral parapatellar approach to the distal femur"
+   ]
+  },
+  "A26": {
+   "text": "[Lateral parapatellar approach to the distal femur] superficial interval: Expose both borders of the quadriceps tendon while preserving the extensor retinaculum over the anterior patella.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Lateral parapatellar approach to the distal femur"
+   ]
+  },
+  "A27": {
+   "text": "[Lateral parapatellar approach to the distal femur] deep interval: Divide the lateral retinaculum and quadriceps longitudinally, leaving an 8-10 mm lateral cuff at the patella; carry the split toward the lateral patellar-tendon border and dislocate the patella medially with knee flexion.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Lateral parapatellar approach to the distal femur"
+   ]
+  },
+  "A28": {
+   "text": "[Lateral parapatellar approach to the distal femur] layers: Skin, subcutaneous tissue, lateral retinaculum, quadriceps tendon, capsule and synovium, then distal femoral articular surface.",
+   "kind": "approach:layers",
+   "source": [
+    "Lateral parapatellar approach to the distal femur"
+   ]
+  },
+  "A29": {
+   "text": "[Lateral parapatellar approach to the distal femur] structures at risk: Patellar tendon insertion, articular cartilage, menisci, lateral superior genicular artery, and extensor-mechanism blood supply are at risk.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Lateral parapatellar approach to the distal femur"
+   ]
+  },
+  "A30": {
+   "text": "[Lateral parapatellar approach to the distal femur] danger zones: An incision or quadriceps split that is too short concentrates force at the patellar tendon during medial dislocation and can cause avulsion; lengthen the exposure rather than applying force.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Lateral parapatellar approach to the distal femur"
+   ]
+  },
+  "A31": {
+   "text": "[Lateral parapatellar approach to the distal femur] exposure: Provides broad visualization of the distal femoral articular surface and lateral condyle while supporting lateral submuscular plate insertion.",
+   "kind": "approach:exposure",
+   "source": [
+    "Lateral parapatellar approach to the distal femur"
+   ]
+  },
+  "A32": {
+   "text": "[Lateral parapatellar approach to the distal femur] indications: Use for intra-articular distal femoral fractures requiring direct reconstruction of the articular block and lateral fixation, including selected lateral sagittal or coronal patterns.",
+   "kind": "approach:indications",
+   "source": [
+    "Lateral parapatellar approach to the distal femur"
+   ]
+  },
+  "A33": {
+   "text": "[Lateral parapatellar approach to the distal femur] closure: Repair quadriceps tendon and the retained lateral parapatellar cuff with interrupted heavy sutures, restore retinacular continuity, then close subcutaneous tissue and skin.",
+   "kind": "approach:closure",
+   "source": [
+    "Lateral parapatellar approach to the distal femur"
+   ]
+  },
+  "A34": {
+   "text": "[Medial parapatellar approach to the distal femur] corridor: Medial retinacular and capsular arthrotomy with lateral patellar dislocation and optional quadriceps extension",
+   "kind": "approach:corridor",
+   "source": [
+    "Medial parapatellar approach to the distal femur"
+   ]
+  },
+  "A35": {
+   "text": "[Medial parapatellar approach to the distal femur] positioning: Position supine on a radiolucent table with the knee freely flexed and the patella mobile enough for controlled lateral displacement.",
+   "kind": "approach:positioning",
+   "source": [
+    "Medial parapatellar approach to the distal femur"
+   ]
+  },
+  "A36": {
+   "text": "[Medial parapatellar approach to the distal femur] incision: Make a longitudinal slightly oblique medial parapatellar incision from about 5 cm above the superior patellar pole toward the tibial tubercle without raising broad skin flaps.",
+   "kind": "approach:incision",
+   "source": [
+    "Medial parapatellar approach to the distal femur"
+   ]
+  },
+  "A37": {
+   "text": "[Medial parapatellar approach to the distal femur] superficial interval: Preserve skin perfusion and the long saphenous vein where possible; expect small infrapatellar saphenous branches near the medial and inferior patella.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Medial parapatellar approach to the distal femur"
+   ]
+  },
+  "A38": {
+   "text": "[Medial parapatellar approach to the distal femur] deep interval: Incise the medial patellar retinaculum and capsule, lengthen proximally into quadriceps if needed, and dislocate the patella laterally with controlled knee flexion.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Medial parapatellar approach to the distal femur"
+   ]
+  },
+  "A39": {
+   "text": "[Medial parapatellar approach to the distal femur] layers: Skin, subcutaneous tissue with saphenous branches, medial retinaculum, joint capsule and synovium, then distal femoral articular surface.",
+   "kind": "approach:layers",
+   "source": [
+    "Medial parapatellar approach to the distal femur"
+   ]
+  },
+  "A40": {
+   "text": "[Medial parapatellar approach to the distal femur] structures at risk: Infrapatellar saphenous branches, long saphenous vein, patellar tendon insertion, skin blood supply, menisci, and articular cartilage are at risk.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Medial parapatellar approach to the distal femur"
+   ]
+  },
+  "A41": {
+   "text": "[Medial parapatellar approach to the distal femur] danger zones: Avoid broad skin flaps and forceful lateral patellar dislocation; inadequate release can avulse the patellar tendon from the tibial tubercle.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Medial parapatellar approach to the distal femur"
+   ]
+  },
+  "A42": {
+   "text": "[Medial parapatellar approach to the distal femur] exposure: Provides wide anterior visualization of both femoral condyles and the articular surface for reconstruction and retrograde-nail entry.",
+   "kind": "approach:exposure",
+   "source": [
+    "Medial parapatellar approach to the distal femur"
+   ]
+  },
+  "A43": {
+   "text": "[Medial parapatellar approach to the distal femur] indications: Use for medial femoral-condylar and selected intra-articular distal-femur fractures, and as an access option for retrograde nailing.",
+   "kind": "approach:indications",
+   "source": [
+    "Medial parapatellar approach to the distal femur"
+   ]
+  },
+  "A44": {
+   "text": "[Medial parapatellar approach to the distal femur] closure: Repair capsule and medial retinaculum anatomically, close any quadriceps extension with heavy absorbable suture, then close subcutaneous tissue and skin without strangulating medial flaps.",
+   "kind": "approach:closure",
+   "source": [
+    "Medial parapatellar approach to the distal femur"
+   ]
+  },
+  "F1": {
+   "text": "About 80% of Hoffa fractures involve the lateral femoral condyle. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Lateral femoral condyle is the most common Hoffa site"
+   ]
+  },
+  "F2": {
+   "text": "Weightbearing as tolerated after lateral distal femoral locking plate fixation of extra-articular distal femur fractures is not associated with higher fixation failure or reoperation rates in elderly osteopenic patients. (board fact, tested 2x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Early weightbearing after locked lateral plating is safe in elderly"
+   ]
+  },
+  "F3": {
+   "text": "Varus or valgus deformities during intramedullary nailing are corrected with blocking screws placed in the anteroposterior plane, while recurvatum or procurvatum deformities are corrected with blocking screws placed in the mediolateral plane. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Blocking screw plane depends on deformity type"
+   ]
+  },
+  "F4": {
+   "text": "Anterior femoral half-pin placement has a narrow safe zone, and the safest anterior pin position is about 4 cm distal to the isthmus of the femur. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Anterior femoral half pin safe zone about 4 cm distal to isthmus"
+   ]
+  },
+  "F5": {
+   "text": "Dual plating (lateral locked plate plus medial plate) provides greater axial and torsional stiffness than lateral locked plating alone, retrograde nailing, or a lateral plate combined with nailing in distal femur fixation. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Dual plating or adding medial plate/nail increases construct stiffness"
+   ]
+  },
+  "F6": {
+   "text": "Nail plate combination constructs have a lower rate of unplanned reoperation for reasons other than infection than lateral locked plating for distal femur fractures. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Nail-plate constructs have less unplanned reoperation than lateral plating"
+   ]
+  },
+  "F7": {
+   "text": "Locked plating is indicated for indirect (bridging) reduction of metaphyseal or diaphyseal fractures, including comminuted diaphyseal or metaphyseal fractures and short-segment fixation. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Locked plating indicated for indirect bridging reduction"
+   ]
+  },
+  "F8": {
+   "text": "In otherwise healthy, active patients, comminuted metaphyseal distal femur fractures with an intra-articular split in osteoporotic bone are best treated with lag screw fixation followed by locked plate application. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Comminuted metaphyseal fracture with intra-articular split: lag screws then lock"
+   ]
+  },
+  "F9": {
+   "text": "In elderly patients with extra-articular supracondylar distal femur fractures, locked lateral plating and retrograde intramedullary nailing produce no difference in functional outcomes. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Lateral locked plating and retrograde nailing give equal function in elderly"
+   ]
+  },
+  "F10": {
+   "text": "Hoffa fractures are coronal plane fractures through one or both femoral condyles, most often in the distal femur. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Hoffa fracture is a coronal condylar fracture"
+   ]
+  },
+  "F11": {
+   "text": "Oligotrophic supracondylar femoral nonunions are best treated with open reduction and plating, with revision if prior surgery was performed. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Oligotrophic supracondylar nonunion: plating with revision if prior surgery"
+   ]
+  },
+  "F12": {
+   "text": "After distal femur fixation, an AP view with the leg internally rotated 30° confirms intercondylar screws are contained and correctly sized. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: 30° IR AP view checks intercondylar screws"
+   ]
+  },
+  "F13": {
+   "text": "Isolated medial femoral condyle fractures are best treated with open reduction internal fixation through a medial approach using lag screw and buttress plate fixation. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Isolated medial condyle fractures need medial approach fixation"
+   ]
+  },
+  "F14": {
+   "text": "An ankle-brachial index (ABI) below 0.9 is abnormal and warrants further evaluation for arterial injury with CT angiography. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: ABI below 0.9 is abnormal and needs CT angiography"
+   ]
+  },
+  "F15": {
+   "text": "Locking compression plates allow better control of coronal plane and multi-fragmented distal femur fractures than angled blade plates or dynamic condylar screws. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Locking compression plates control coronal and multifragmented fractures better"
+   ]
+  },
+  "F16": {
+   "text": "Distal femoral replacement may be associated with greater short-term ambulatory independence than ORIF in elderly patients with intraarticular distal femur fractures, based on retrospective evidence. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: DFR may give better short-term ambulation than ORIF"
+   ]
+  },
+  "F17": {
+   "text": "Proximal anterior femoral half pins placed within about 5.8 cm of the lesser trochanter risk injury to branches of the femoral nerve. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Proximal anterior half pins risk femoral nerve branch injury"
+   ]
+  },
+  "F18": {
+   "text": "Distal anterior femoral half pins placed too close to the superior pole of the patella may penetrate the suprapatellar pouch and create an intra-articular infection risk. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Distal anterior half pins near patella risk intra-articular infection"
+   ]
+  },
+  "F19": {
+   "text": "Blocking screws (Poller screws) decrease the width of the articular block and prevent the intramedullary nail from shifting fragments back into a malaligned position during fixation of distal femur fractures. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Blocking screws reduce articular block width and prevent malalignment"
+   ]
+  },
+  "F20": {
+   "text": "The reverse rule of thumb determines blocking screw location by placing the thumbs on the convex side of the deformity near the apex and inserting blocking screws on the side of the nail opposite the thumbs. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Reverse rule of thumb locates blocking screws"
+   ]
+  },
+  "F21": {
+   "text": "Open distal femur fractures are nearly 3 times as likely as closed ones to have an associated Hoffa fracture. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Open distal femur fractures raise Hoffa fracture risk"
+   ]
+  },
+  "F22": {
+   "text": "Locking plates cannot reduce or lag fragments, so displaced articular fractures need anatomic, rigid articular fixation before a locked plate is applied. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Locked plates need anatomic articular fixation first"
+   ]
+  },
+  "F23": {
+   "text": "Locked plates are indicated for diaphyseal/metaphyseal fractures in osteoporotic bone. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Locked plates indicated for diaphyseal fractures in osteoporotic bone"
+   ]
+  },
+  "F24": {
+   "text": "Autologous bone grafting is used with open reduction and plating for oligotrophic supracondylar femoral nonunions to promote union. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Autologous bone graft for oligotrophic supracondylar nonunion"
+   ]
+  },
+  "F25": {
+   "text": "Heterotopic ossification is a recognized but rare complication of large-diameter Steinmann pin placement in the distal femur for skeletal traction, and this risk should be considered when using such pins. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Large Steinmann pins in distal femur can cause quadriceps HO"
+   ]
+  },
+  "F26": {
+   "text": "Distal third femur fractures from civilian ballistic injury carry an increased risk of arterial injury and require careful vascular evaluation. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Distal third femur ballistic injury risks arterial injury"
+   ]
+  },
+  "F27": {
+   "text": "Coronal plane (Hoffa) fractures of the distal femoral condyle are often missed on plain radiographs of supracondylar and intercondylar distal femur fractures. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Hoffa fractures are often missed on plain radiographs"
+   ]
+  },
+  "F28": {
+   "text": "The lateral metaphysis of the distal femur is angulated about 10 degrees from the sagittal plane, and the medial metaphysis about 25 degrees, so a straight AP view can make an overlong distal screw appear to be within bone. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Lateral metaphysis angulation hides overlong screws on AP view"
+   ]
+  },
+  "F29": {
+   "text": "Low-demand patients with highly comminuted distal femur fractures and pre-existing arthritis do better with distal femoral replacement than with plating. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Distal femoral replacement for comminuted fracture with OA"
+   ]
+  }
+ },
+ "common": {
+  "plan": "Restore the articular block, then fix it to the shaft with a lateral locked plate. Restore length, alignment and rotation while protecting the posterior neurovascular bundle and the extensor mechanism.",
+  "indication": [
+   {
+    "text": "Displaced or unstable distal femur fracture needing restoration of articular congruity, length, rotation and mechanical alignment.",
+    "cite": [
+     "D1"
+    ]
+   },
+   {
+    "text": "Displaced articular fractures need anatomic, rigid lag fixation before any locked plate goes on.",
+    "cite": [
+     "F22",
+     "F8"
+    ]
+   },
+   {
+    "text": "In low-demand patients with comminuted fractures and pre-existing arthritis, distal femoral replacement beats plating. Confirm the plan is ORIF.",
+    "cite": [
+     "F29",
+     "F16"
+    ]
+   }
+  ],
+  "setup": [
+   {
+    "text": "Supine on a radiolucent table with a bump under the ipsilateral hip. The whole femur must be imageable in AP and lateral.",
+    "cite": [
+     "A2",
+     "A13",
+     "A24"
+    ]
+   },
+   {
+    "text": "Flex the knee over a bump or triangle to relax the gastrocnemius and permit true lateral imaging.",
+    "cite": [
+     "A2",
+     "A24",
+     "D23"
+    ]
+   },
+   {
+    "text": "C-arm comes from the contralateral side. Drape the entire limb free, including the hip, for rotation and alignment checks.",
+    "cite": [
+     "K"
+    ]
+   },
+   {
+    "text": "Review the preop CT for a Hoffa fragment before incision; plain films often miss it.",
+    "cite": [
+     "D31",
+     "F27"
+    ]
+   },
+   {
+    "text": "Document the preop neurovascular exam and compartments. Get an ABI if pulses are abnormal.",
+    "cite": [
+     "D24",
+     "F14"
+    ]
+   }
+  ],
+  "approach": {
+   "name": "Lateral (anterolateral) approach to the distal femur, open or MIPO",
+   "incision": {
+    "text": "Midlateral thigh at the needed level, curving over the lateral condyle. Extend toward Gerdy's tubercle only if an arthrotomy is needed; otherwise stop just distal to the joint line.",
+    "cite": [
+     "A3",
+     "A14"
+    ]
+   },
+   "intervals": [
+    {
+     "text": "Split the iliotibial band once, in line with its fibers, to leave clean edges for repair.",
+     "cite": [
+      "A4"
+     ]
+    },
+    {
+     "text": "Incise vastus lateralis fascia just anterior to the lateral intermuscular septum. Elevate the muscle distal to proximal and retract it anteromedially.",
+     "cite": [
+      "A5"
+     ]
+    }
+   ],
+   "exposure": [
+    {
+     "text": "Exposes the lateral condyle and shaft for reduction and plating. An optional anterior-third lateral arthrotomy shows simple articular fractures.",
+     "cite": [
+      "A9",
+      "D8"
+     ]
+    },
+    {
+     "text": "Identify and ligate profunda perforators during proximal elevation. Never dissect blindly posterior across the septum.",
+     "cite": [
+      "A8",
+      "D4"
+     ]
+    }
+   ]
+  },
+  "steps": [
+   {
+    "title": "Position and image",
+    "text": "Hip bump and knee flexion bump. Confirm full-length AP and lateral fluoro before prepping.",
+    "cite": [
+     "A2",
+     "A13"
+    ]
+   },
+   {
+    "title": "Superficial exposure",
+    "text": "Make the lateral incision and do a single in-line ITB split.",
+    "cite": [
+     "A3",
+     "A4"
+    ]
+   },
+   {
+    "title": "Deep exposure",
+    "text": "Elevate vastus lateralis off the septum distal to proximal and ligate perforators. Do as little periosteal stripping as possible.",
+    "cite": [
+     "A5",
+     "A7",
+     "A8"
+    ]
+   },
+   {
+    "title": "Articular block first",
+    "text": "Reduce the condyles under direct vision, fix any Hoffa fragment, and lag intercondylar splits. Place screws outside the plate footprint.",
+    "cite": [
+     "D10",
+     "F22",
+     "F8"
+    ]
+   },
+   {
+    "title": "Block to shaft",
+    "text": "Restore length with traction. Correct the gastroc-driven extension of the distal fragment with a bump. Clamp the condylar block to the shaft.",
+    "cite": [
+     "D7",
+     "D23",
+     "D2"
+    ]
+   },
+   {
+    "title": "Seat the plate",
+    "text": "Slide the plate submuscularly. Fit it to the lateral condyle using the joint line and lateral epicondyle, then confirm on AP and lateral.",
+    "cite": [
+     "A16",
+     "D15"
+    ]
+   },
+   {
+    "title": "Distal fixation",
+    "text": "Place distal locking screws. Check length with a 30° internal-rotation AP, because a straight AP hides medial prominence.",
+    "cite": [
+     "F12",
+     "F28"
+    ]
+   },
+   {
+    "title": "Proximal fixation",
+    "text": "Place proximal screws through 1-1.5 cm stab portals. Keep the drill on bone, never off the back.",
+    "cite": [
+     "A14",
+     "A19"
+    ]
+   },
+   {
+    "title": "Final check and close",
+    "text": "Recheck length, alignment and rotation on fluoro. Close any arthrotomy, repair VL fascia, then reapproximate the ITB precisely.",
+    "cite": [
+     "D27",
+     "A11",
+     "D7"
+    ]
+   }
+  ],
+  "decisions": [
+   {
+    "title": "Plate or retrograde nail?",
+    "text": "For elderly extra-articular supracondylar fractures, plate and nail give similar function. A nail-plate combination has fewer unplanned non-infection reoperations than a plate alone.",
+    "cite": [
+     "F9",
+     "F6"
+    ]
+   },
+   {
+    "title": "Medial plate needed?",
+    "text": "Consider a medial plate with medial comminution or poor bone. A dual plate is stiffer axially and torsionally than a lateral plate, a nail, or a nail plus plate.",
+    "cite": [
+     "F5"
+    ]
+   },
+   {
+    "title": "Hoffa present?",
+    "text": "If CT shows a coronal fragment, fix it with dedicated lag screws before plating. A missed Hoffa leads to malunion and arthritis.",
+    "cite": [
+     "D31",
+     "D20"
+    ]
+   },
+   {
+    "title": "Arthroplasty instead?",
+    "text": "An elderly low-demand patient with a comminuted articular fracture and arthritis may be better served by distal femoral replacement.",
+    "cite": [
+     "F29",
+     "F16"
+    ]
+   },
+   {
+    "title": "Vascular workup?",
+    "text": "Get CT angiography if ABI is below 0.9 or with a ballistic distal-third fracture.",
+    "cite": [
+     "F14",
+     "F26"
+    ]
+   }
+  ],
+  "danger": [
+   {
+    "structure": "Popliteal vessels and tibial/peroneal nerves",
+    "when": "Traction, posterior retraction, posterior condyle work, and drilling or plate passage off the back of the bone",
+    "protect": "Flex the knee to relax them. Keep the drill and plate on bone and never dissect blindly across the septum.",
+    "cite": [
+     "D28",
+     "A8",
+     "A19",
+     "D21"
+    ]
+   },
+   {
+    "structure": "Profunda femoris perforators",
+    "when": "Proximal elevation of vastus lateralis",
+    "protect": "Identify and ligate them before they retract behind the septum.",
+    "cite": [
+     "A8",
+     "A7"
+    ]
+   },
+   {
+    "structure": "Femoral neurovascular bundle (anteromedial)",
+    "when": "Anteromedial retraction and medial clamp placement",
+    "protect": "Stay lateral and retract carefully. Injury causes quadriceps weakness or vascular compromise.",
+    "cite": [
+     "D30",
+     "D13"
+    ]
+   },
+   {
+    "structure": "Lateral superior genicular vessels",
+    "when": "Distal exposure and plate seating on the condyle",
+    "protect": "Identify and coagulate or ligate them.",
+    "cite": [
+     "A7",
+     "A18"
+    ]
+   },
+   {
+    "structure": "Lateral meniscus and articular cartilage",
+    "when": "Arthrotomy and distal screw placement",
+    "protect": "Open the capsule above the meniscus. Confirm screws are extra-articular on fluoro.",
+    "cite": [
+     "A7",
+     "A18"
+    ]
+   }
+  ],
+  "postop": {
+   "immobilization": "No rigid immobilization. Start protected early knee motion.",
+   "weight_bearing": "Protected weight bearing set by fixation stability. See variant.",
+   "motion": "Early protected knee ROM, starting immediately after surgery.",
+   "dvt": "Mechanical plus chemical prophylaxis. Confirm agent and duration with attending.",
+   "follow_up": "Wound check and AP/lateral femur films at the first clinic visit, then serial films until union.",
+   "red_flags": [
+    "Escalating thigh or leg pain, or pain with passive stretch (compartment syndrome)",
+    "Diminished pulses or cool foot (popliteal injury)",
+    "Foot drop or plantar numbness (peroneal or tibial nerve)",
+    "Extensor lag or patellar maltracking after an arthrotomy"
+   ],
+   "ask_attending": [
+    "Which DVT agent, and for how long?",
+    "Hinged brace or free ROM?",
+    "When is the first postop visit and films?",
+    "Tourniquet, sterile or none?"
+   ],
+   "cite": [
+    "D27",
+    "D24",
+    "D28",
+    "D22",
+    "K"
+   ]
+  },
+  "must_know": [
+   {
+    "text": "The gastrocnemius pulls the distal fragment into extension. Correct it with knee flexion over a bump.",
+    "cite": [
+     "D2",
+     "D23"
+    ]
+   },
+   {
+    "text": "About 80% of Hoffa fractures involve the lateral condyle.",
+    "cite": [
+     "F1"
+    ]
+   },
+   {
+    "text": "Hoffa fractures are often missed on plain films. Get a CT. Open fractures carry about 3x the risk.",
+    "cite": [
+     "F27",
+     "F21"
+    ]
+   },
+   {
+    "text": "Locking plates cannot reduce or lag fragments. The articular surface must be anatomic and rigid first.",
+    "cite": [
+     "F22"
+    ]
+   },
+   {
+    "text": "A 30° internal-rotation AP view confirms intercondylar screws are contained and correctly sized.",
+    "cite": [
+     "F12"
+    ]
+   },
+   {
+    "text": "The lateral metaphysis is angled about 10° and the medial about 25° from sagittal. Long screws look contained on a straight AP.",
+    "cite": [
+     "F28"
+    ]
+   },
+   {
+    "text": "ABI below 0.9 is abnormal and warrants CT angiography.",
+    "cite": [
+     "F14"
+    ]
+   }
+  ],
+  "oral_questions": [
+   {
+    "q": "Why is the distal fragment extended, and how do you fix it?",
+    "a": "The gastrocnemius pulls it into extension. Flex the knee over a bump to relax it.",
+    "cite": [
+     "D2",
+     "A2",
+     "D23"
+    ]
+   },
+   {
+    "q": "Which condyle does Hoffa usually involve, and how do you find it?",
+    "a": "The lateral condyle in about 80%. Find it on CT, because plain films often miss it.",
+    "cite": [
+     "F1",
+     "F27"
+    ]
+   },
+   {
+    "q": "Your distal screw looks fine on AP. Why might it still be long?",
+    "a": "The medial metaphysis is angled about 25°. Take a 30° internal-rotation AP to check.",
+    "cite": [
+     "F28",
+     "F12"
+    ]
+   },
+   {
+    "q": "Can you lag the condyles with the locking plate?",
+    "a": "No. Locking plates cannot reduce or lag. Lag the articular fragments first, then apply the plate.",
+    "cite": [
+     "F22",
+     "F8"
+    ]
+   },
+   {
+    "q": "What is the stiffest construct?",
+    "a": "A dual lateral locked plate plus a medial plate.",
+    "cite": [
+     "F5"
+    ]
+   },
+   {
+    "q": "Plate or retrograde nail for an elderly extra-articular fracture?",
+    "a": "No difference in functional outcomes.",
+    "cite": [
+     "F9"
+    ]
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "extra_articular",
+   "label": "Extra-articular supracondylar (AO 33A)",
+   "your_case": "Supracondylar or metaphyseal fracture with an intact articular surface, bridged with a lateral locked plate via MIPO.",
+   "match_terms": [
+    "extra-articular",
+    "supracondylar",
+    "33a",
+    "metaphyseal",
+    "mipo",
+    "bridge plating",
+    "osteoporotic",
+    "elderly"
+   ],
+   "is_default": true,
+   "plan": "Indirect reduction and biological bridge plating with a lateral locked plate through MIPO windows.",
+   "approach_name": "Lateral MIPO approach to the distal femur",
+   "approach_notes": [
+    {
+     "text": "Use a short distal lateral window, a proximal window, and 1-1.5 cm screw portals. Leave vastus lateralis largely undisturbed.",
+     "cite": [
+      "A12",
+      "A14",
+      "A16"
+     ]
+    },
+    {
+     "text": "Make a submuscular extraperiosteal tunnel to slide the plate along the lateral femur and preserve fracture biology.",
+     "cite": [
+      "A16",
+      "A20"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Correct distal fragment extension and restore length with traction and a knee bump before fixing the plate.",
+     "check": "Lateral fluoro shows a restored sagittal axis with no recurvatum of the distal fragment.",
+     "mistake": "Leaving the gastroc-driven extension uncorrected locks in a sagittal malunion and poor function.",
+     "cite": [
+      "D23",
+      "D2",
+      "D7"
+     ]
+    },
+    {
+     "step": "Seat the plate on the lateral condyle and centre it on the shaft proximally before any locking screw.",
+     "check": "AP fluoro shows plate fit at the condyle. Lateral fluoro shows the plate centred on the shaft at the proximal end.",
+     "mistake": "Locking a malpositioned plate fixes in malalignment, because locking screws cannot pull bone to plate.",
+     "cite": [
+      "D15",
+      "F22",
+      "A19"
+     ]
+    },
+    {
+     "step": "Check rotation and length against the opposite limb before final proximal screws.",
+     "check": "Fluoro profile of lesser trochanter and condyles, plus clinical rotation, matches the contralateral side.",
+     "mistake": "An unrecognised rotational malreduction gives a poor functional result.",
+     "cite": [
+      "D23",
+      "D7"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Bridge or compress?",
+     "text": "Comminuted metaphyseal or diaphyseal patterns get indirect reduction and locked bridging, especially in osteoporotic bone.",
+     "cite": [
+      "F7",
+      "F23"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Posterior neurovascular structures",
+     "when": "Blind submuscular plate tunnelling and percutaneous drilling",
+     "protect": "Keep the plate and drill in contact with bone and control drill depth.",
+     "cite": [
+      "A19",
+      "A18"
+     ]
+    }
+   ],
+   "weight_bearing": "Weight bearing as tolerated for elderly osteopenic patients after lateral locked plating. It does not raise failure or reoperation.",
+   "postop_notes": [
+    {
+     "text": "Early ROM and WBAT. Confirm with attending for young or high-energy patients.",
+     "cite": [
+      "F2",
+      "D27"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "complete_articular",
+   "label": "Intra-articular intercondylar (AO 33C)",
+   "your_case": "Intercondylar split, with or without metaphyseal comminution. Needs direct articular reconstruction, then lateral plating.",
+   "match_terms": [
+    "intra-articular",
+    "intercondylar",
+    "33c",
+    "t-type",
+    "bicondylar",
+    "articular split",
+    "parapatellar",
+    "comminuted"
+   ],
+   "is_default": false,
+   "plan": "Lateral parapatellar arthrotomy, anatomic articular reduction with lag screws, then a lateral locked plate to the shaft.",
+   "approach_name": "Lateral parapatellar approach to the distal femur",
+   "approach_notes": [
+    {
+     "text": "Use a 15-18 cm anterior incision at or slightly lateral to midline, with the knee at 20-30° on a roll.",
+     "cite": [
+      "A25",
+      "A24"
+     ]
+    },
+    {
+     "text": "Split the lateral retinaculum and quadriceps, leaving an 8-10 mm lateral cuff at the patella. Dislocate the patella medially in flexion.",
+     "cite": [
+      "A27"
+     ]
+    },
+    {
+     "text": "Close with interrupted heavy sutures to the quadriceps and lateral cuff, restoring retinacular continuity.",
+     "cite": [
+      "A33"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Dislocate the patella medially only after the quadriceps split is long enough.",
+     "check": "The patella displaces easily without tension on the patellar tendon insertion.",
+     "mistake": "A short split concentrates force at the tibial tubercle and avulses the patellar tendon. Lengthen the exposure, don't force it.",
+     "cite": [
+      "A30",
+      "D29"
+     ]
+    },
+    {
+     "step": "Reduce the condyles to each other, fix any Hoffa, and lag the intercondylar split outside the plate footprint.",
+     "check": "Direct view shows no step-off at the notch or trochlea. A 30° IR AP shows screws contained.",
+     "mistake": "Relying on the locked plate to reduce the joint leaves a step-off and leads to post-traumatic arthritis.",
+     "cite": [
+      "F22",
+      "F8",
+      "D10",
+      "F12"
+     ]
+    },
+    {
+     "step": "Attach the reconstructed block to the shaft with the lateral plate.",
+     "check": "AP and lateral fluoro show restored axis. Rotation matches the opposite side.",
+     "mistake": "Ignoring gastroc extension or rotation produces malunion and poor function.",
+     "cite": [
+      "D23",
+      "D7"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Add medial plate?",
+     "text": "With medial metaphyseal comminution, a dual plate adds axial and torsional stiffness.",
+     "cite": [
+      "F5"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Patellar tendon insertion and extensor mechanism",
+     "when": "Medial patellar dislocation and retraction",
+     "protect": "Lengthen the split and protect the insertion. Check tracking after closure.",
+     "cite": [
+      "A30",
+      "D29",
+      "D12"
+     ]
+    },
+    {
+     "structure": "Lateral superior genicular artery and extensor blood supply",
+     "when": "Lateral retinacular and quadriceps split",
+     "protect": "Identify and control the artery. Avoid unnecessary peripatellar stripping.",
+     "cite": [
+      "A29"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Check patellar tracking before leaving the room. Watch for extensor lag postop.",
+     "cite": [
+      "D27",
+      "D22"
+     ]
+    },
+    {
+     "text": "Protected weight bearing until healing. Confirm duration with attending.",
+     "cite": [
+      "D27"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "partial_articular",
+   "label": "Unicondylar / Hoffa fracture (AO 33B)",
+   "your_case": "Isolated sagittal condyle fracture or coronal Hoffa fragment, fixed with lag screws, with or without a buttress plate.",
+   "match_terms": [
+    "hoffa",
+    "coronal",
+    "unicondylar",
+    "33b",
+    "medial condyle",
+    "lateral condyle",
+    "partial articular",
+    "condyle fracture"
+   ],
+   "is_default": false,
+   "plan": "Direct open reduction with lag screws, plus a buttress plate for an isolated medial condyle.",
+   "approach_name": "Medial parapatellar (medial condyle) or lateral parapatellar (lateral condyle/Hoffa)",
+   "approach_notes": [
+    {
+     "text": "Medial condyle: oblique medial parapatellar incision from about 5 cm above the patella toward the tubercle. Avoid broad skin flaps.",
+     "cite": [
+      "A36",
+      "A41"
+     ]
+    },
+    {
+     "text": "Medial arthrotomy through retinaculum and capsule. Extend into quadriceps if needed and dislocate the patella laterally with controlled flexion.",
+     "cite": [
+      "A38"
+     ]
+    },
+    {
+     "text": "Lateral Hoffa: use the lateral parapatellar exposure, since about 80% of Hoffa fragments are lateral.",
+     "cite": [
+      "A32",
+      "F1"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Expose the coronal fragment, clean the fracture, and reduce it under direct vision.",
+     "check": "Direct view and lateral fluoro show a congruent posterior condyle without step-off.",
+     "mistake": "A missed or poorly reduced Hoffa causes malunion and step-off arthritis.",
+     "cite": [
+      "D20",
+      "D31",
+      "D14"
+     ]
+    },
+    {
+     "step": "Fix the Hoffa with lag screws perpendicular to the coronal fracture, heads countersunk or kept off cartilage.",
+     "check": "Lateral fluoro shows screws crossing the fracture, with tips short of the posterior cortex.",
+     "mistake": "Overlong posterior screws risk the popliteal bundle.",
+     "cite": [
+      "D7",
+      "D31",
+      "D28",
+      "K"
+     ]
+    },
+    {
+     "step": "For an isolated medial condyle, lag the fragment and add a medial buttress plate.",
+     "check": "AP fluoro shows the condyle reduced with no shear displacement under the buttress.",
+     "mistake": "Screws alone can let a shear fragment displace.",
+     "cite": [
+      "F13"
+     ]
+    }
+   ],
+   "decisions": [],
+   "danger": [
+    {
+     "structure": "Infrapatellar saphenous branches and long saphenous vein",
+     "when": "Medial superficial dissection",
+     "protect": "Preserve them where possible. Avoid undermining skin flaps.",
+     "cite": [
+      "A37",
+      "A40"
+     ]
+    },
+    {
+     "structure": "Patellar tendon insertion",
+     "when": "Lateral patellar dislocation in the medial approach",
+     "protect": "Release adequately rather than dislocating with force.",
+     "cite": [
+      "A41"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Protected weight bearing with early ROM. Confirm duration with attending.",
+     "cite": [
+      "D27"
+     ]
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  "No evidence on non-weight-bearing duration after intra-articular or partial-articular fixation.",
+  "No evidence on DVT agent or duration.",
+  "No evidence on follow-up timing or radiograph schedule.",
+  "No evidence on tourniquet use, antibiotics or drains.",
+  "No evidence on a specific ROM protocol or brace use.",
+  "D16-D19 landmark lines contain no usable content."
+ ]
+}

@@ -1,0 +1,1367 @@
+{
+ "format_version": 1,
+ "slug": "hip_arthroscopy",
+ "status": "ai_brief",
+ "prompt_version": "brief-v1",
+ "model": "claude-haiku-5-5",
+ "generated_at": "2026-12-09T04:53:12Z",
+ "evidence_base": "ai_draft",
+ "approach_ids": [],
+ "evidence": {
+  "D1": {
+   "text": "Initial treatment of symptomatic FAI is nonoperative: activity modification, strengthening-directed physical therapy and NSAIDs. Most patients warrant at least 3 months of nonsurgical care.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: femoroacetabular-impingement-fai — Initial nonoperative management of FAI",
+    "AAOS ROCK: Femoroacetabular Impingement Syndrome (p.22)"
+   ]
+  },
+  "D2": {
+   "text": "Surgery is indicated for symptomatic FAI that has failed physical therapy and injections. It treats the bony lesion (cam or pincer) together with any labral or chondral damage.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: femoroacetabular-impingement-fai — Surgical indication for FAI after failed nonoperative care",
+    "Orthobullets: hip-labral-tear — Hip arthroscopy indication for labral tear after failed conservative care"
+   ]
+  },
+  "D3": {
+   "text": "Earlier surgical treatment may be considered for larger cam lesions (alpha angle >65°).",
+   "kind": "draft:indications",
+   "source": [
+    "AAOS ROCK: Femoroacetabular Impingement Syndrome (p.22)"
+   ]
+  },
+  "D4": {
+   "text": "Level 1 studies show higher iHOT scores with surgical management than with physical therapy alone.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: femoroacetabular-impingement-fai — Outcomes of FAI surgery versus nonsurgical care",
+    "AAOS ROCK: Femoroacetabular Impingement Syndrome (p.35)"
+   ]
+  },
+  "D5": {
+   "text": "Contraindications per consensus guidelines: Tönnis grade 2 or higher arthritis, joint space ≤2 mm, and obesity. Ankylosis and heterotopic ossification that blocks access also preclude arthroscopy.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: hip-arthroscopy — Hip arthroscopy candidacy by Tonnis osteoarthritis grade",
+    "AAOS ROCK: Hip Arthroscopy (p.2)"
+   ]
+  },
+  "D6": {
+   "text": "An acetabular subchondral cyst on radiographs indicates at least Tönnis grade 2 osteoarthritis. Arthroscopy may be viable with Tönnis 1, a well-preserved joint space and mild deformity.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: femoroacetabular-impingement-fai — Acetabular subchondral cyst as preoperative osteoarthritis marker",
+    "Orthobullets: hip-arthroscopy — Hip arthroscopy candidacy by Tonnis osteoarthritis grade"
+   ]
+  },
+  "D7": {
+   "text": "Dysplasia criteria: LCEA <20°, ACEA <20°, or Tönnis angle >10°. Isolated arthroscopy is contraindicated; PAO alone or with arthroscopic labral repair is preferred.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: hip-arthroscopy — Radiographic dysplasia thresholds and PAO management with labral tear",
+    "Orthobullets: hip-arthroscopy — Hip dysplasia as a candidacy factor for hip arthroscopy"
+   ]
+  },
+  "D8": {
+   "text": "The following are not contraindications: age >45, prior corticosteroid injections, a large cam lesion, or a grade 2B subspine. Smoking worsens outcomes but is not an absolute contraindication.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: hip-arthroscopy — Hip arthroscopy candidacy: factors that are not contraindications"
+   ]
+  },
+  "D9": {
+   "text": "Surgical hip dislocation may be preferred for complex deformities: posterior cam, post-SCFE/LCPD deformity, and acetabular protrusio.",
+   "kind": "draft:indications",
+   "source": [
+    "AAOS ROCK: Femoroacetabular Impingement Syndrome (p.22)",
+    "AAOS ROCK: Hip Arthroscopy and Periacetabular Osteotomy: Surgical Techniques (p.3)"
+   ]
+  },
+  "D10": {
+   "text": "Arthroscopy may achieve outcomes equivalent to open surgery in select patients, with less soft-tissue trauma and faster return to activity.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: femoroacetabular-impingement-fai — Arthroscopic versus open FAI surgery",
+    "AAOS ROCK: Femoroacetabular Impingement Syndrome (p.22)"
+   ]
+  },
+  "D11": {
+   "text": "Predictors of poorer outcome: LCEA >35° (overhang hard to modify arthroscopically), subchondral edema or cysts on MRI, elevated BMI, and age >45.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: hip-arthroscopy — Predictors of poorer outcome after hip arthroscopy for femoroacetabular impingement"
+   ]
+  },
+  "D12": {
+   "text": "A labral tear on imaging alone does not establish the pain source. A temporary response to an intra-articular injection supports an intra-articular pain generator.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: hip-labral-tear — Interpreting labral and capsulolabral findings on MRI",
+    "Orthobullets: hip-labral-tear — Intra-articular hip injection in diagnosing labral tear"
+   ]
+  },
+  "D13": {
+   "text": "Position supine or lateral with about 50 lb (22.7 kg) of traction and a well-padded perineal post. Post-less (tractionless) setups avoid post-related pudendal injury.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.316)",
+    "Orthobullets: hip-arthroscopy — Hip arthroscopy traction injury prevention (tractionless setup, traction time, padding)"
+   ]
+  },
+  "D14": {
+   "text": "Give general anesthesia with full muscle relaxation to allow distraction. A regional block is per surgeon and anesthesia preference.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D15": {
+   "text": "Use a traction or fracture table with well-padded foot boots. Abduct the contralateral leg for countertraction. Bring the C-arm in from the contralateral side for AP views of the operative hip.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D16": {
+   "text": "Apply traction only after positioning is complete. Confirm distraction of the joint on fluoroscopy, and note the traction start time.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D17": {
+   "text": "Place the anterolateral portal first, under fluoroscopy, at the anterosuperior corner of the greater trochanter. Use a spinal needle, air or fluid to break the vacuum, then guidewire and cannula; avoid scuffing the labrum and femoral head.",
+   "kind": "draft:approach",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D18": {
+   "text": "Make the anterior portal by nick-and-spread: incise skin only, then dissect bluntly.",
+   "kind": "draft:approach",
+   "source": [
+    "Orthobullets: hip-arthroscopy — Hip arthroscopy anterior portal nick-and-spread technique"
+   ]
+  },
+  "D19": {
+   "text": "A slightly more lateral anterior portal seems beneficial. Overly medial placement endangers the LFCN and femoral vessels and does not improve central compartment visualization.",
+   "kind": "draft:approach",
+   "source": [
+    "Orthobullets: hip-arthroscopy — Hip arthroscopy anterior portal placement and lateral femoral cutaneous nerve injury risk",
+    "Orthobullets: hip-arthroscopy — Medialized arthroscopic portal for hip central compartment visualization"
+   ]
+  },
+  "D20": {
+   "text": "If used, place the posterolateral (posterior peritrochanteric) portal about 2-3 cm posterior to the greater trochanter tip, with the limb internally rotated.",
+   "kind": "draft:approach",
+   "source": [
+    "Orthobullets: hip-arthroscopy — Hip arthroscopy posterior peritrochanteric portal and sciatic nerve injury risk"
+   ]
+  },
+  "D21": {
+   "text": "Make an interportal capsulotomy parallel to the labrum, leaving a capsular cuff on the acetabular side for later closure. Extend to a T-capsulotomy per surgeon preference.",
+   "kind": "draft:approach",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D22": {
+   "text": "Access the central compartment (between the articular cartilage of head and acetabulum) under traction. Reach the peripheral compartment (along the femoral neck and acetabular rim) off traction.",
+   "kind": "draft:approach",
+   "source": [
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.316)",
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.316)"
+   ]
+  },
+  "D23": {
+   "text": "Diagnostic arthroscopy of the central compartment: inspect the anterosuperior labrum (10-2 o'clock) and chondrolabral junction for separation and chondral delamination.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: hip-labral-tear — Anatomic location of hip labral tears",
+    "Orthobullets: femoroacetabular-impingement-fai — Cam FAI mechanism of labral and cartilage damage"
+   ]
+  },
+  "D24": {
+   "text": "Address all acetabular-side lesions: rim trimming for pincer overhang, and decompression of a subspinous or hypertrophic AIIS spur.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: femoroacetabular-impingement-fai — Combined labral and bony FAI treatment at hip arthroscopy",
+    "Orthobullets: femoroacetabular-impingement-fai — AIIS hypertrophy resection in hip impingement"
+   ]
+  },
+  "D25": {
+   "text": "Repair the labrum when it is torn at the chondrolabral junction, which is vascularized from the acetabular margin. Debride intrasubstance tears; reconstruct irreparable labra.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: hip-labral-tear — Hip labral tear repair versus reconstruction by tear type",
+    "Orthobullets: femoroacetabular-impingement-fai — Labral repair versus debridement in young athletes with FAI"
+   ]
+  },
+  "D26": {
+   "text": "Release traction and flex the hip to enter the peripheral compartment. Perform femoral osteoplasty of the anterosuperior head-neck cam to restore offset and sphericity.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: femoroacetabular-impingement-fai — Surgical indication for FAI after failed nonoperative care",
+    "Orthobullets: femoroacetabular-impingement-fai — General FAI mechanism of labral and chondral injury"
+   ]
+  },
+  "D27": {
+   "text": "Assess resection with fluoroscopy and a dynamic hip examination through flexion and internal rotation.",
+   "kind": "draft:key_steps",
+   "source": [
+    "AAOS ROCK: Athletic Hip Injuries (p.44)"
+   ]
+  },
+  "D28": {
+   "text": "Close the capsule after an interportal or T-capsulotomy, then close the portals.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: hip-arthroscopy — Hip arthroscopy capsular deficiency: causes, closure, and presentation"
+   ]
+  },
+  "D29": {
+   "text": "LFCN: lies about 10-15 mm from and medial to the ASIS, passing under the inguinal ligament. It is most at risk from the anterior portal, even when correctly placed.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "Orthobullets: hip-anatomy — Lateral femoral cutaneous nerve course and landmarks",
+    "Orthobullets: hip-arthroscopy — Hip arthroscopy anterior portal placement and lateral femoral cutaneous nerve injury risk"
+   ]
+  },
+  "D30": {
+   "text": "The anterior portal also endangers the femoral neurovascular bundle, especially if placed too medially, and the ascending branch of the lateral femoral circumflex artery.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.316)",
+    "Orthobullets: hip-arthroscopy — Hip arthroscopy anterior portal placement and lateral femoral cutaneous nerve injury risk"
+   ]
+  },
+  "D31": {
+   "text": "The superior gluteal nerve is at risk with the anterolateral portal; it lies about 5 cm proximal to the greater trochanter tip.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "Orthobullets: hip-arthroscopy — Hip arthroscopy anterolateral portal and superior gluteal nerve injury",
+    "Orthobullets: hip-anatomy — Superior gluteal nerve location for the direct lateral approach"
+   ]
+  },
+  "D32": {
+   "text": "The sciatic nerve is at risk with the posterolateral portal. External rotation brings the nerve closer; internal rotation moves it away.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "Orthobullets: hip-arthroscopy — Hip arthroscopy posterior peritrochanteric portal and sciatic nerve injury risk",
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.316)"
+   ]
+  },
+  "D33": {
+   "text": "Traction injures nerves at the points of traction application: pudendal (perineal post) and peroneal (dorsum of foot).",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "Orthobullets: hip-arthroscopy — Hip arthroscopy traction-related nerve injury (pudendal and peroneal)"
+   ]
+  },
+  "D34": {
+   "text": "The medial femoral circumflex artery's posterosuperior and posteroinferior retinacular branches are the main adult femoral head supply.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "Orthobullets: hip-anatomy — Femoral head blood supply by age (pediatric to adult)",
+    "Orthobullets: hip-anatomy — Medial femoral circumflex artery origin, course and surgical risk"
+   ]
+  },
+  "D35": {
+   "text": "Avoid aggressive femoroplasty on the posterosuperior neck, where the lateral retinacular vessels run.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D36": {
+   "text": "Labral repair is preferred over debridement alone: it gives better PROMs and function and has not been shown to increase OA risk.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: hip-labral-tear — Hip labral tear repair versus debridement in symptomatic hip arthroscopy",
+    "Orthobullets: hip-labral-tear — Hip labral repair and hip osteoarthritis risk"
+   ]
+  },
+  "D37": {
+   "text": "Labral repair is done with suture anchors along the rim; looped and pierced suture techniques have been compared. Reconstruction with graft is the choice for irreparable tears.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "AAOS ROCK: Athletic Hip Injuries (p.45)",
+    "Orthobullets: hip-labral-tear — Hip labral tear repair versus reconstruction by tear type"
+   ]
+  },
+  "D38": {
+   "text": "Repairing the labrum preserves its suction seal (negative intra-articular pressure). A hip without a labrum sees higher cartilage loads and less resistance to distraction.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: hip-anatomy — Acetabular labrum sealing function",
+    "Orthobullets: hip-biomechanics — Labrum role in hip joint forces"
+   ]
+  },
+  "D39": {
+   "text": "Close the capsule to prevent deficiency. The iliofemoral ligament, the strongest capsular ligament, restrains extension and external rotation.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: hip-arthroscopy — Hip arthroscopy capsular deficiency: causes, closure, and presentation",
+    "Orthobullets: hip-anatomy — Iliofemoral ligament function"
+   ]
+  },
+  "D40": {
+   "text": "In acetabular dysplasia treated arthroscopically, labral repair plus capsular plication improves function.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: hip-labral-tear — Adult hip dysplasia labral tear arthroscopic repair with capsular plication"
+   ]
+  },
+  "D41": {
+   "text": "Confirm on fluoroscopy and dynamic exam that impingement is cleared and resection is adequate on both femoral and acetabular sides, including the AIIS and subspine.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "AAOS ROCK: Athletic Hip Injuries (p.44)",
+    "Orthobullets: femoroacetabular-impingement-fai — Combined labral and bony FAI treatment at hip arthroscopy"
+   ]
+  },
+  "D42": {
+   "text": "Track traction time and keep it as short as possible; release traction once central compartment work is done.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "Orthobullets: hip-arthroscopy — Hip arthroscopy traction injury prevention (tractionless setup, traction time, padding)"
+   ]
+  },
+  "D43": {
+   "text": "Before final fixation, check that no anchor penetrates the articular cartilage, and view or fluoroscope the drill trajectory relative to the acetabular surface.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D44": {
+   "text": "Residual or unaddressed structural deformity is the most common reason for revision. Leftover AIIS or subspine spur also causes persistent pain.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: femoroacetabular-impingement-fai — Persistent pain after FAI hip arthroscopy and residual impingement",
+    "Orthobullets: hip-arthroscopy — Failed hip arthroscopy: causes and revision options"
+   ]
+  },
+  "D45": {
+   "text": "Iatrogenic chondral and labral injury and traction-related neuropraxia are the commonest complications, though complications overall are rare.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: hip-arthroscopy — Hip arthroscopy complications: overview and most common complication type",
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.316)"
+   ]
+  },
+  "D46": {
+   "text": "Pudendal neuropraxia (perineal or hemiscrotal numbness) is the most common traction nerve injury. Prevent it with a well-padded post and limited traction time.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: hip-arthroscopy — Hip arthroscopy traction-related nerve injury (pudendal and peroneal)",
+    "Orthobullets: hip-arthroscopy — Hip arthroscopy traction injury prevention (tractionless setup, traction time, padding)"
+   ]
+  },
+  "D47": {
+   "text": "Capsular deficiency follows an unrepaired capsule, unaddressed laxity, or failed repair from aggressive rehab or trauma. It presents with new pain, instability, or apprehension in extension and external rotation.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: hip-arthroscopy — Hip arthroscopy capsular deficiency: causes, closure, and presentation"
+   ]
+  },
+  "D48": {
+   "text": "Postoperative dislocation is rare but serious, usually anterior, occurring in extension and external rotation. After reduction, restrict extension and external rotation.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: hip-arthroscopy — Hip arthroscopy postoperative anterior dislocation"
+   ]
+  },
+  "D49": {
+   "text": "Capsular defects are treated by repair or by reconstruction with autograft or allograft.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: hip-anatomy — Postoperative hip capsular defect management"
+   ]
+  },
+  "D50": {
+   "text": "Femoral neck fracture is a reported complication of hip arthroscopy, relevant to cam resection.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "AAOS ROCK: Femoroacetabular Impingement Syndrome (p.35)"
+   ]
+  },
+  "D51": {
+   "text": "Heterotopic ossification can occur; NSAIDs reduce its incidence.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.316)",
+    "AAOS ROCK: Femoroacetabular Impingement Syndrome (p.35)"
+   ]
+  },
+  "D52": {
+   "text": "Protect weight bearing on crutches early. The duration and degree vary with labral repair, osteoplasty and surgeon protocol.",
+   "kind": "draft:postop",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D53": {
+   "text": "Early protected range of motion is started per surgeon preference (stationary bike or CPM). Avoid early forced extension and external rotation that stresses the capsular repair; a brace is per surgeon preference.",
+   "kind": "draft:postop",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D54": {
+   "text": "Avoid overaggressive rehabilitation, which can cause failure of the capsular repair.",
+   "kind": "draft:postop",
+   "source": [
+    "Orthobullets: hip-arthroscopy — Hip arthroscopy capsular deficiency: causes, closure, and presentation"
+   ]
+  },
+  "D55": {
+   "text": "NSAID prophylaxis may be used to reduce heterotopic ossification.",
+   "kind": "draft:postop",
+   "source": [
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.316)",
+    "AAOS ROCK: Femoroacetabular Impingement Syndrome (p.35)"
+   ]
+  },
+  "D56": {
+   "text": "High-level athletes without arthritis generally return to sport. Professionals with no radiographic or MRI OA return to the same level at rates above 85%.",
+   "kind": "draft:postop",
+   "source": [
+    "Orthobullets: femoroacetabular-impingement-fai — Return to sport after FAI surgery"
+   ]
+  },
+  "D57": {
+   "text": "Follow up for wound check at about 2 weeks, then serially through rehab. VTE prophylaxis is per surgeon and institutional protocol.",
+   "kind": "draft:postop",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D58": {
+   "text": "FAI is treated nonoperatively first, and surgery is for failure of at least 3 months of PT, activity modification, NSAIDs and injections.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D59": {
+   "text": "Symptomatic relief generally requires addressing both the labrum and all bony lesions, including cam, pincer and subspinous/AIIS.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D60": {
+   "text": "Tönnis grade 2 or higher arthritis, joint space ≤2 mm, and isolated arthroscopy in dysplasia are contraindications.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D61": {
+   "text": "Labral repair is preferred over debridement because outcomes are better.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D62": {
+   "text": "The anterior portal endangers the LFCN, the anterolateral portal the superior gluteal nerve, and the posterolateral portal the sciatic nerve (worse in external rotation).",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D63": {
+   "text": "Traction causes pudendal and peroneal neuropraxia; pad the post and minimize traction time.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D64": {
+   "text": "Residual deformity is the most common reason for revision hip arthroscopy.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D65": {
+   "text": "Capsular closure helps prevent capsular deficiency and instability, which present with pain or apprehension in extension and external rotation.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D66": {
+   "text": "Q: Describe cam versus pincer FAI and who typically gets each. A: Cam is femoral: an aspherical head-neck junction with decreased offset and a raised alpha angle, typical of young athletic males. Pincer is acetabular: anterosuperior overcoverage, retroversion, profunda or protrusio, more common in active middle-aged women. Mixed type is most common.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D67": {
+   "text": "Q: What damage pattern does each type cause? A: Cam shears the chondrolabral junction, causing anterosuperior cartilage delamination and labral separation. Pincer crushes the labrum at the rim and causes contrecoup posteroinferior chondral damage.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D68": {
+   "text": "Q: Which radiographic signs suggest cam and pincer? A: Pistol-grip deformity and raised alpha angle suggest cam. A crossover sign (acetabular retroversion) suggests pincer. The false profile view assesses anterior head coverage.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D69": {
+   "text": "Q: What alpha angle suggests a cam lesion, and when might you operate earlier? A: Values above about 50-55° are associated with symptomatic cam FAI (lower cutoffs near 42° are also cited). Earlier surgery may be considered when the alpha angle is >65°.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D70": {
+   "text": "Q: What exam maneuver reproduces FAI pain and what motions are limited? A: FADIR (flexion, adduction, internal rotation) reproduces the pain. Flexion and internal rotation are decreased.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D71": {
+   "text": "Q: What is the imaging study of choice for a labral tear? A: MR arthrography, reported >90% sensitive. Labral tears are common in asymptomatic people, so correlate clinically.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D72": {
+   "text": "Q: What Tönnis grade contraindicates arthroscopy? A: Tönnis grade 2 or higher (or joint space ≤2 mm), because of high failure and conversion-to-THA rates.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D73": {
+   "text": "Q: Is dysplasia a contraindication? A: Isolated arthroscopy is contraindicated in dysplasia (LCEA <20°, Tönnis angle >10°). PAO alone or with arthroscopic labral repair is preferred.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D74": {
+   "text": "Q: Which nerve is at risk with each portal? A: Anterior portal: LFCN, plus the femoral bundle if too medial. Anterolateral portal: superior gluteal nerve. Posterolateral portal: sciatic nerve, worse in external rotation.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D75": {
+   "text": "Q: Most common traction nerve injury and how to prevent it? A: Pudendal neuropraxia from the perineal post. Prevent it by padding the post well and limiting traction time, or by using a post-less setup.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D76": {
+   "text": "Q: Repair or debride the labrum? A: Repair when possible, especially chondrolabral junction tears: outcomes are better than debridement. Debride intrasubstance tears and reconstruct irreparable ones.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D77": {
+   "text": "Q: Why close the capsule, and how does capsular deficiency present? A: Closure prevents capsular deficiency. Deficiency presents with pain different from before surgery, instability, or apprehension in extension and external rotation.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D78": {
+   "text": "Q: Most common cause of failed FAI arthroscopy? A: Residual unaddressed deformity, including an incompletely resected AIIS spur. Revision options are repeat arthroscopy, limited open capsulorrhaphy, PAO, surgical hip dislocation, or arthroplasty.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D79": {
+   "text": "Q: Predictors of conversion to THA after arthroscopy? A: Preexisting or higher-grade arthritis, BMI >30, age >60, and low surgeon volume (<40 cases/year).",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D80": {
+   "text": "Q: Main blood supply to the adult femoral head? A: The medial femoral circumflex artery via its posterosuperior and posteroinferior retinacular branches.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "F1": {
+   "text": "Cam-type femoroacetabular impingement is a femoral-sided lesion from an aspherical femoral head/neck contour that causes abnormal contact with the acetabulum. (board fact, tested 6x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Cam FAI is an aspherical femoral head-neck junction"
+   ]
+  },
+  "F2": {
+   "text": "A positive crossover sign on AP hip or pelvis radiograph, where the posterior acetabular wall shadow crosses the anterior wall distally, suggests acetabular retroversion. (board fact, tested 4x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Positive crossover sign on AP radiograph indicates retroversion"
+   ]
+  },
+  "F3": {
+   "text": "Cam lesions are assessed on frog-leg lateral or Dunn radiographs by measuring the alpha angle, where values greater than 50 degrees are diagnostic of a cam deformity. (board fact, tested 4x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Alpha angle above about 42-55 degrees indicates cam FAI"
+   ]
+  },
+  "F4": {
+   "text": "The most common cause of persistent hip pain requiring revision after arthroscopic FAI treatment is residual, unaddressed femoroacetabular impingement. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Residual unaddressed FAI causes persistent pain after arthroscopy"
+   ]
+  },
+  "F5": {
+   "text": "Symptomatic femoroacetabular impingement that has failed conservative management should be treated surgically by addressing the underlying bony lesion (cam or pincer) along with any labral or chondral damage. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Failed nonoperative FAI: osteoplasty plus labral or chondral treatment"
+   ]
+  },
+  "F6": {
+   "text": "Cam-type femoroacetabular impingement from an aspherical femoral head-neck junction typically causes anterosuperior cartilage delamination followed by labral tearing at the chondrolabral junction. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Cam FAI causes chondrolabral separation and anterosuperior damage"
+   ]
+  },
+  "F7": {
+   "text": "Femoroacetabular impingement pain is typically reproduced by flexion-adduction-internal rotation (FADIR), which causes abutment of the femur and acetabulum. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: FADIR and flexion-adduction-internal rotation reproduce FAI pain"
+   ]
+  },
+  "F8": {
+   "text": "Hip labral repair or reconstruction yields better patient-reported outcome measures and function than debridement alone for symptomatic labral tears. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Labral repair preferred over debridement for symptomatic tears"
+   ]
+  },
+  "F9": {
+   "text": "Initial treatment of symptomatic femoroacetabular impingement is nonoperative, including activity modification, strengthening-directed physical therapy, and NSAIDs. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Initial FAI management is nonoperative"
+   ]
+  },
+  "F10": {
+   "text": "Acetabular retroversion is an acetabular-based (pincer-type) cause of femoroacetabular impingement. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Acetabular retroversion is a cause of pincer FAI"
+   ]
+  },
+  "F11": {
+   "text": "In femoroacetabular impingement, the proximal femur abuts the acetabulum during high flexion combined with adduction and internal rotation, causing labral tears and chondral injury. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: FAI pain arises with flexion, adduction, internal rotation"
+   ]
+  },
+  "F12": {
+   "text": "Pincer impingement is an acetabulum-based disorder caused by an overly broad acetabular bone or labral overhang, most often at the anterosuperior quadrant. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Pincer FAI is acetabular over-coverage"
+   ]
+  },
+  "F13": {
+   "text": "Subchondral bone edema or cystic change on MRI is a predictor of poorer outcomes after hip arthroscopy for femoroacetabular impingement. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Subchondral edema on MRI predicts poorer arthroscopy outcomes"
+   ]
+  },
+  "F14": {
+   "text": "Femoroacetabular impingement (FAI) is a syndrome of abnormal acetabular and/or femoral neck morphology, with pincer-type (acetabular over-coverage) and CAM-type (abnormal femoral head-neck junction) subtypes that can occur alone or together. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: FAI has pincer and cam subtypes, alone or combined"
+   ]
+  },
+  "F15": {
+   "text": "The iliofemoral ligament is the strongest ligament of the hip capsule in preventing hip microinstability. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Iliofemoral ligament is the key stabilizer against microinstability"
+   ]
+  },
+  "F16": {
+   "text": "The false profile view is a standing radiograph obtained with the pelvis rotated about 65 degrees from the plane of the cassette, with the affected hip on the cassette. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: False profile view uses about 65-degree rotation, standing"
+   ]
+  },
+  "F17": {
+   "text": "Adolescent athletes undergoing open treatment for femoroacetabular impingement can expect a median return to sports of about 7 months. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Adolescent open FAI surgery return to sport around 7 months"
+   ]
+  },
+  "F18": {
+   "text": "Postoperative capsular deficiency after hip arthroscopy typically presents with features such as pain different from preoperative symptoms, gross instability, or pain or apprehension with hip extension and external rotation. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Capsular deficiency after arthroscopy causes pain and instability"
+   ]
+  },
+  "F19": {
+   "text": "Ischiofemoral impingement occurs when abnormal bony contact between the lesser trochanter and the ischium narrows the ischiofemoral space, causing deep posterior hip pain without antecedent trauma or prior hip surgery. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Ischiofemoral impingement: lesser trochanter contacts ischium"
+   ]
+  },
+  "F20": {
+   "text": "Initial management of hip microinstability is nonoperative physical therapy focused on core and hip stabilizer strengthening. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Microinstability: start physical therapy, surgery only if it fails"
+   ]
+  },
+  "F21": {
+   "text": "Pincer-type femoroacetabular impingement results from abnormal contact between the femoral head-neck junction and the acetabular rim, which can cause labral tearing and chondral damage. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Pincer FAI: head-neck to rim contact causes labral and chondral damage"
+   ]
+  },
+  "F22": {
+   "text": "Decreased native femoral offset may predispose to ischiofemoral impingement. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Decreased femoral offset predisposes to ischiofemoral impingement"
+   ]
+  },
+  "F23": {
+   "text": "Cam-type femoroacetabular impingement classically produces a pistol grip deformity on radiographs due to femoral head/neck asphericity. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Pistol grip deformity is the radiographic sign of cam FAI"
+   ]
+  },
+  "F24": {
+   "text": "Patients with radiographic hip osteoarthritis beyond Tonnis grade 1 have worse outcomes after arthroscopic treatment of femoroacetabular impingement and are more likely to convert to total hip arthroplasty. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Tonnis grade above 1 predicts worse arthroscopy outcomes"
+   ]
+  },
+  "F25": {
+   "text": "Professional athletes with femoroacetabular impingement and no radiographic or MRI evidence of osteoarthritis are expected to return to the same level of play at a rate above 85% after surgical decompression. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Athletes without arthritis return to play above 85% after surgery"
+   ]
+  },
+  "F26": {
+   "text": "Acetabular labral tears at the chondrolabral junction are candidates for repair because the labrum receives its vascular supply from the acetabular margin, whereas intrasubstance tears are generally debrided. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Chondrolabral tears repaired; intrasubstance tears debrided"
+   ]
+  },
+  "F27": {
+   "text": "Pincer-type femoroacetabular impingement from anterolateral acetabular over-coverage causes crushing of the labrum at the acetabular rim (coup injury). (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Pincer FAI causes coup labral and countercoup chondral injury"
+   ]
+  },
+  "F28": {
+   "text": "An acetabular subchondral cyst on hip radiographs indicates hip osteoarthritis, at least Tonnis grade 2. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Acetabular subchondral cyst indicates at least Tonnis grade 2"
+   ]
+  },
+  "F29": {
+   "text": "Symptomatic acetabular labral tears in active patients who have failed conservative management (injections, physical therapy, anti-inflammatories, activity modification) are an indication for hip arthroscopy. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Failed conservative care for labral tear: arthroscopy indicated"
+   ]
+  },
+  "F30": {
+   "text": "The anterosuperior chondrolabral junction is the most common location of hip labral tears. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Anterosuperior chondrolabral junction is most common tear site"
+   ]
+  }
+ },
+ "common": {
+  "plan": "Hip arthroscopy for symptomatic FAI: address the femoral and acetabular bony lesions, repair the labrum, and close the capsule, with traction used only for central compartment work.",
+  "indication": [
+   {
+    "text": "Symptomatic FAI that has failed at least 3 months of PT, activity modification, NSAIDs and injections.",
+    "cite": [
+     "D1",
+     "D2",
+     "F5",
+     "F9"
+    ]
+   },
+   {
+    "text": "Pain reproduced by FADIR supports impingement. A labral tear on MRI alone does not prove the pain source; a temporary response to intra-articular injection supports it.",
+    "cite": [
+     "F7",
+     "D12"
+    ]
+   },
+   {
+    "text": "Contraindications: Tönnis grade 2 or higher arthritis, joint space ≤2 mm, obesity, and isolated arthroscopy for dysplasia (LCEA <20°, ACEA <20°, Tönnis angle >10°).",
+    "cite": [
+     "D5",
+     "D7",
+     "D60",
+     "F24"
+    ]
+   }
+  ],
+  "setup": [
+   {
+    "text": "General anesthesia with full muscle relaxation. Supine or lateral, about 50 lb (22.7 kg) traction, well-padded perineal post, or a post-less setup.",
+    "cite": [
+     "D13",
+     "D14"
+    ]
+   },
+   {
+    "text": "Traction or fracture table with well-padded foot boots. Abduct the contralateral leg for countertraction. C-arm from the contralateral side for AP views.",
+    "cite": [
+     "D15"
+    ]
+   },
+   {
+    "text": "Complete positioning before applying traction. Confirm joint distraction on fluoroscopy and record the traction start time.",
+    "cite": [
+     "D16"
+    ]
+   },
+   {
+    "text": "Check padding at the perineal post and at the dorsum of the foot, where traction injures the pudendal and peroneal nerves.",
+    "cite": [
+     "D33",
+     "D46"
+    ]
+   }
+  ],
+  "approach": {
+   "name": "Three-portal hip arthroscopy: anterolateral, anterior, optional posterolateral, with interportal capsulotomy.",
+   "incision": {
+    "text": "Anterolateral portal first, under fluoroscopy, at the anterosuperior corner of the greater trochanter. Anterior portal by nick-and-spread, slightly lateral.",
+    "cite": [
+     "D17",
+     "D18",
+     "D19"
+    ]
+   },
+   "intervals": [
+    {
+     "text": "Work in the central compartment under traction and the peripheral compartment off traction.",
+     "cite": [
+      "D22"
+     ]
+    },
+    {
+     "text": "Make an interportal capsulotomy parallel to the labrum, leaving a capsular cuff on the acetabular side for closure. Extend to a T if needed.",
+     "cite": [
+      "D21"
+     ]
+    }
+   ],
+   "exposure": [
+    {
+     "text": "Posterolateral portal, if used, sits 2-3 cm posterior to the trochanter tip with the limb internally rotated.",
+     "cite": [
+      "D20",
+      "D32"
+     ]
+    },
+    {
+     "text": "Scope the central compartment before making the anterior portal; confirm each portal under direct vision before dilating.",
+     "cite": [
+      "K"
+     ]
+    }
+   ]
+  },
+  "steps": [
+   {
+    "title": "Anterolateral portal and entry",
+    "text": "Place the anterolateral portal under fluoroscopy using spinal needle, air or fluid, then guidewire and cannula. Avoid scuffing the labrum and head.",
+    "cite": [
+     "D17"
+    ]
+   },
+   {
+    "title": "Central compartment survey",
+    "text": "Inspect the anterosuperior labrum (10-2 o'clock) and the chondrolabral junction for separation and delamination.",
+    "cite": [
+     "D23",
+     "F30"
+    ]
+   },
+   {
+    "title": "Acetabular-side lesions",
+    "text": "Trim rim overhang for pincer deformity and decompress any subspinous or hypertrophic AIIS spur.",
+    "cite": [
+     "D24"
+    ]
+   },
+   {
+    "title": "Labral treatment",
+    "text": "Repair chondrolabral tears with suture anchors along the rim. Debride intrasubstance tears. Reconstruct irreparable labra.",
+    "cite": [
+     "D25",
+     "D37",
+     "F26"
+    ]
+   },
+   {
+    "title": "Release traction and enter peripheral compartment",
+    "text": "Release traction and flex the hip to enter the peripheral compartment. Keep traction time as short as possible.",
+    "cite": [
+     "D26",
+     "D42"
+    ]
+   },
+   {
+    "title": "Femoral osteoplasty",
+    "text": "Resect the anterosuperior head-neck cam to restore offset and sphericity, avoiding aggressive posterosuperior neck work.",
+    "cite": [
+     "D26",
+     "D35"
+    ]
+   },
+   {
+    "title": "Dynamic assessment",
+    "text": "Confirm with fluoroscopy and a dynamic exam in flexion and internal rotation that impingement is cleared on both sides, including AIIS and subspine.",
+    "cite": [
+     "D27",
+     "D41"
+    ]
+   },
+   {
+    "title": "Anchor check and closure",
+    "text": "Check that no anchor penetrates cartilage before final fixation. Close the capsule, then the portals.",
+    "cite": [
+     "D43",
+     "D28",
+     "D39"
+    ]
+   }
+  ],
+  "decisions": [
+   {
+    "title": "Repair or debride the labrum?",
+    "text": "Repair chondrolabral tears when possible, since repair gives better PROMs. Debride intrasubstance tears and reconstruct irreparable ones.",
+    "cite": [
+     "D36",
+     "D61",
+     "F8"
+    ]
+   },
+   {
+    "title": "Traction time vs central work",
+    "text": "Release traction once central compartment work is done. Do not hold traction for peripheral work.",
+    "cite": [
+     "D42",
+     "D16"
+    ]
+   },
+   {
+    "title": "Extent of femoral resection",
+    "text": "Resect to restore offset and sphericity. Confirm with dynamic exam; leftover deformity is the commonest revision cause.",
+    "cite": [
+     "D41",
+     "D44",
+     "F4"
+    ]
+   },
+   {
+    "title": "Complex deformity: convert?",
+    "text": "Consider surgical hip dislocation for posterior cam, post-SCFE/LCPD deformity or protrusio instead of arthroscopy.",
+    "cite": [
+     "D9"
+    ]
+   }
+  ],
+  "danger": [
+   {
+    "structure": "Lateral femoral cutaneous nerve",
+    "when": "Anterior portal, even when correctly placed; worse if placed medially.",
+    "protect": "Place the anterior portal slightly lateral under direct vision.",
+    "cite": [
+     "D29",
+     "D19"
+    ]
+   },
+   {
+    "structure": "Superior gluteal nerve",
+    "when": "Anterolateral portal; it lies about 5 cm proximal to the trochanter tip.",
+    "protect": "Keep the anterolateral portal at the anterosuperior trochanter corner under fluoroscopy.",
+    "cite": [
+     "D31"
+    ]
+   },
+   {
+    "structure": "Sciatic nerve",
+    "when": "Posterolateral portal, worse in external rotation.",
+    "protect": "Internally rotate the limb before placing the posterolateral portal.",
+    "cite": [
+     "D32",
+     "D62"
+    ]
+   },
+   {
+    "structure": "Pudendal nerve",
+    "when": "Perineal post traction; the most common traction nerve injury.",
+    "protect": "Pad the post well, limit traction time, or use a post-less setup.",
+    "cite": [
+     "D46",
+     "D75"
+    ]
+   },
+   {
+    "structure": "Medial femoral circumflex retinacular vessels",
+    "when": "Aggressive femoroplasty on the posterosuperior neck, which carries the lateral retinacular vessels.",
+    "protect": "Limit posterosuperior neck resection; the retinacular branches supply the femoral head.",
+    "cite": [
+     "D34",
+     "D35"
+    ]
+   }
+  ],
+  "postop": {
+   "immobilization": "Per surgeon; brace or no brace is per surgeon preference.",
+   "weight_bearing": "Protected weight bearing on crutches early. Duration varies with labral repair, osteoplasty and protocol.",
+   "motion": "Early protected range of motion per surgeon, such as stationary bike or CPM. Avoid early forced extension and external rotation.",
+   "dvt": "VTE prophylaxis per surgeon and institutional protocol.",
+   "follow_up": "Wound check at about 2 weeks, then serial follow-up through rehabilitation.",
+   "red_flags": [
+    "New pain different from preoperative pain, instability, or apprehension in extension and external rotation (capsular deficiency).",
+    "Perineal or hemiscrotal numbness (pudendal neuropraxia).",
+    "Dislocation, usually anterior in extension and external rotation: reduce, then restrict extension and external rotation."
+   ],
+   "ask_attending": [
+    "Weight bearing duration and degree after labral repair with versus without osteoplasty?",
+    "Brace or no brace, and for how long?",
+    "Use NSAID prophylaxis for heterotopic ossification?",
+    "CPM or stationary bike first, and when to start?"
+   ],
+   "cite": [
+    "D52",
+    "D53",
+    "D54",
+    "D55",
+    "D57",
+    "D47",
+    "D46",
+    "D48"
+   ]
+  },
+  "must_know": [
+   {
+    "text": "Nonoperative care for at least 3 months first; surgery is for failure of PT, activity modification, NSAIDs and injections.",
+    "cite": [
+     "D1",
+     "F9"
+    ]
+   },
+   {
+    "text": "Treat both the labrum and every bony lesion, including cam, pincer and AIIS/subspine. Residual deformity causes most revisions.",
+    "cite": [
+     "D59",
+     "D64",
+     "F4"
+    ]
+   },
+   {
+    "text": "Tönnis ≥2 arthritis, joint space ≤2 mm, and isolated arthroscopy for dysplasia are contraindications.",
+    "cite": [
+     "D60",
+     "D73"
+    ]
+   },
+   {
+    "text": "Repair the labrum over debridement when possible; the chondrolabral junction is repairable from the acetabular margin.",
+    "cite": [
+     "D61",
+     "F26"
+    ]
+   },
+   {
+    "text": "Anterior portal endangers the LFCN; anterolateral the superior gluteal nerve; posterolateral the sciatic nerve (worse in external rotation).",
+    "cite": [
+     "D62"
+    ]
+   },
+   {
+    "text": "Traction causes pudendal and peroneal neuropraxia; pad the post and minimize traction time.",
+    "cite": [
+     "D63",
+     "D46"
+    ]
+   },
+   {
+    "text": "Close the capsule to prevent deficiency, which presents with pain, instability, or apprehension in extension and external rotation.",
+    "cite": [
+     "D65",
+     "D47"
+    ]
+   }
+  ],
+  "oral_questions": [
+   {
+    "q": "What is the most common cause of failed hip arthroscopy?",
+    "a": "Residual unaddressed deformity, including an incompletely resected AIIS spur or subspine.",
+    "cite": [
+     "F4",
+     "D78"
+    ]
+   },
+   {
+    "q": "Which nerve is at risk with the anterior portal, and how do you avoid it?",
+    "a": "LFCN, even when correctly placed. Keep the portal slightly lateral and under direct vision.",
+    "cite": [
+     "D29",
+     "D19"
+    ]
+   },
+   {
+    "q": "What is the most common traction nerve injury and how do you prevent it?",
+    "a": "Pudendal neuropraxia. Pad the perineal post well, limit traction time, or use a post-less setup.",
+    "cite": [
+     "D46",
+     "D75"
+    ]
+   },
+   {
+    "q": "Which Tönnis grade contraindicates arthroscopy?",
+    "a": "Tönnis grade 2 or higher, or joint space ≤2 mm, due to high failure and conversion rates.",
+    "cite": [
+     "D72"
+    ]
+   },
+   {
+    "q": "When do you repair versus debride the labrum?",
+    "a": "Repair chondrolabral tears; debride intrasubstance tears; reconstruct irreparable labra.",
+    "cite": [
+     "D76",
+     "F26"
+    ]
+   },
+   {
+    "q": "How do you know impingement is adequately cleared?",
+    "a": "Fluoroscopy plus dynamic exam through flexion and internal rotation, checking both femoral and acetabular sides and AIIS.",
+    "cite": [
+     "D41",
+     "D27"
+    ]
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "mixed",
+   "label": "Mixed cam plus pincer (most common)",
+   "your_case": "Combined femoral and acetabular lesions with labral tear. Most common FAI pattern.",
+   "match_terms": [
+    "mixed",
+    "cam and pincer",
+    "combined",
+    "both sides",
+    "cam plus pincer",
+    "default"
+   ],
+   "is_default": true,
+   "plan": "Femoral osteoplasty and acetabular rim trim with labral repair, then closure of the capsule.",
+   "approach_name": "",
+   "approach_notes": [],
+   "critical_moments": [
+    {
+     "step": "Acetabular rim trim and AIIS decompression before femoroplasty.",
+     "check": "Rim and AIIS resection confirmed on fluoroscopy and on dynamic exam.",
+     "mistake": "Leftover AIIS or subspine spur causes persistent pain and revision.",
+     "cite": [
+      "D24",
+      "D44"
+     ]
+    },
+    {
+     "step": "Labral repair along the rim with suture anchors, then cam osteoplasty.",
+     "check": "Anchors sit clear of cartilage; anchor trajectory checked on fluoroscopy before final fixation.",
+     "mistake": "Anchor penetration injures articular cartilage.",
+     "cite": [
+      "D43",
+      "D37"
+     ]
+    },
+    {
+     "step": "Femoral osteoplasty after releasing traction.",
+     "check": "Offset and sphericity restored; dynamic FADIR and flexion-internal rotation clear.",
+     "mistake": "Over-resection of posterosuperior neck injures the retinacular vessels.",
+     "cite": [
+      "D26",
+      "D35"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Both sides needed?",
+     "text": "Treat both femoral and acetabular lesions when both are present; treating one side alone leaves impingement.",
+     "cite": [
+      "D59",
+      "D41"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Femoral neck",
+     "when": "Cam resection in the femoroplasty step.",
+     "protect": "Resect incrementally and check with fluoroscopy.",
+     "cite": [
+      "D50"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Protect weight bearing per combined labral repair and osteoplasty protocol.",
+     "cite": [
+      "D52"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cam",
+   "label": "Cam-predominant (femoral osteoplasty)",
+   "your_case": "Aspherical head-neck junction with raised alpha angle and anterosuperior delamination; little acetabular overcoverage.",
+   "match_terms": [
+    "cam",
+    "alpha angle",
+    "pistol grip",
+    "femoroplasty",
+    "femoral osteoplasty",
+    "head neck"
+   ],
+   "is_default": false,
+   "plan": "Anterosuperior femoral osteoplasty with chondrolabral repair; acetabular work limited to what is needed.",
+   "approach_name": "",
+   "approach_notes": [],
+   "critical_moments": [
+    {
+     "step": "Survey anterosuperior chondrolabral junction before femoral work.",
+     "check": "Delamination and labral separation identified and mapped to the 10-2 o'clock zone.",
+     "mistake": "Missing anterosuperior delamination leaves cartilage damage unaddressed.",
+     "cite": [
+      "F6",
+      "D23"
+     ]
+    },
+    {
+     "step": "Femoral osteoplasty after traction release.",
+     "check": "Offset and sphericity restored on fluoroscopy and dynamic exam.",
+     "mistake": "Aggressive posterosuperior resection injures the lateral retinacular vessels.",
+     "cite": [
+      "D26",
+      "D35"
+     ]
+    },
+    {
+     "step": "Repair the chondrolabral junction after osteoplasty.",
+     "check": "Anchors clear cartilage; suture tension confirmed.",
+     "mistake": "Anchor placed through cartilage.",
+     "cite": [
+      "D43",
+      "D25"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Femoroplasty extent",
+     "text": "Resect enough to restore offset and sphericity. Larger alpha angles may warrant earlier surgery.",
+     "cite": [
+      "D3",
+      "F3"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Femoral neck fracture",
+     "when": "Extensive cam resection.",
+     "protect": "Resect in increments; confirm bone stock on fluoroscopy.",
+     "cite": [
+      "D50"
+     ]
+    }
+   ],
+   "weight_bearing": "Protected weight bearing; ask attending about duration after femoroplasty.",
+   "postop_notes": [
+    {
+     "text": "Femoroplasty may warrant a longer protected period; confirm with attending.",
+     "cite": [
+      "D52"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pincer",
+   "label": "Pincer-predominant (rim trimming)",
+   "your_case": "Acetabular overcoverage or retroversion with labral crush at the rim; femoral cam minimal.",
+   "match_terms": [
+    "pincer",
+    "retroversion",
+    "overcoverage",
+    "crossover",
+    "rim trim",
+    "protrusio",
+    "acetabular"
+   ],
+   "is_default": false,
+   "plan": "Acetabular rim trim with AIIS decompression and labral repair; femoral work limited.",
+   "approach_name": "",
+   "approach_notes": [],
+   "critical_moments": [
+    {
+     "step": "Rim trim to resect overhang at the anterosuperior quadrant.",
+     "check": "Resection confirmed on fluoroscopy and dynamic exam, especially at the AIIS and subspine.",
+     "mistake": "Incomplete rim or AIIS resection leaves residual impingement.",
+     "cite": [
+      "D24",
+      "D41",
+      "F12"
+     ]
+    },
+    {
+     "step": "Labral repair after rim trim.",
+     "check": "Labrum reattached to the rim; anchors clear of cartilage.",
+     "mistake": "Crushed labrum left unrepaired.",
+     "cite": [
+      "F27",
+      "D25"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Protrusio or severe deformity?",
+     "text": "Consider surgical hip dislocation for protrusio or complex acetabular deformity.",
+     "cite": [
+      "D9"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Articular cartilage at the rim",
+     "when": "Rim trim or anchor placement.",
+     "protect": "Check anchor trajectory on fluoroscopy before final fixation.",
+     "cite": [
+      "D43"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Capsular closure is important after acetabular work to prevent deficiency.",
+     "cite": [
+      "D39"
+     ]
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  "No numeric weight-bearing duration or brace duration in the evidence.",
+  "No traction time threshold beyond 'as short as possible'.",
+  "No VTE prophylaxis specifics; deferred to institutional protocol.",
+  "No rehabilitation timeline or return-to-activity milestones.",
+  "No anchor count or labral repair technique specifics beyond suture anchors along the rim.",
+  "No intraoperative alpha-angle target for femoroplasty."
+ ]
+}

@@ -1,0 +1,1428 @@
+{
+ "format_version": 1,
+ "slug": "humeral_shaft_fracture_orif",
+ "status": "ai_brief",
+ "prompt_version": "brief-v1",
+ "model": "claude-haiku-5-5",
+ "generated_at": "2026-12-09T04:53:30Z",
+ "evidence_base": "certified",
+ "approach_ids": [
+  "humeral_shaft_antegrade_transdeltoid_entry",
+  "humeral_shaft_extended_deltopectoral",
+  "humeral_shaft_lateral",
+  "humeral_shaft_limited_anterior_mio"
+ ],
+ "evidence": {
+  "D1": {
+   "text": "Plate ORIF of humeral shaft fractures when IM nailing not chosen (distal metaphyseal, radial nerve exploration, open fractures, or specific deformity). Two main approaches: anterolateral distal (brachialis split or lateral to it) and posterior (triceps split). Radial nerve is the dominant structure at risk in both (spiral groove on posterior humerus, exits lateral septum in distal 1/3 - Holstein-Lewis pattern vulnera",
+   "kind": "certified:overview",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D2": {
+   "text": "Radial nerve course: crosses the posterior humerus in the spiral groove (~20 cm proximal to the medial and ~14 cm proximal to the lateral epicondyle), pierces lateral intermuscular septum ~10-12 cm proximal to lateral epicondyle, then lies between brachialis and brachioradialis. Holstein-Lewis fracture (distal 1/3 spiral) has high association with radial nerve injury at the septum exit.",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D3": {
+   "text": "Anterolateral distal approach: interval or split in brachialis (dual innervation: musculocutaneous medial, radial lateral - safe split). Develop between brachialis and brachioradialis distally. Radial nerve identified and protected as it exits the septum laterally. Plate placed on anterolateral or anterior surface.",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D4": {
+   "text": "Posterior triceps-split approach: split long and lateral heads of triceps (or medial/lateral for more distal). Radial nerve and profunda brachii lie in spiral groove on posterior humerus and must be identified, mobilized, and protected (vessel loop) before plate application. Good for posterior plating or radial n. exploration.",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D5": {
+   "text": "Profunda brachii (deep brachial artery) and its branches travel with the radial nerve in the spiral groove; at risk with posterior exposure or fracture displacement. Ligation or repair may be needed if injured.",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D6": {
+   "text": "Brachialis muscle: key anterior landmark; splitting it (or working lateral to it) provides access to the anterior humerus while protecting the radial nerve (which is posterior/lateral). The musculocutaneous nerve (lateral antebrachial cutaneous) is at risk with excessive lateral retraction or proximal dissection.",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D7": {
+   "text": "Fracture reduction and plate: restore length, alignment, rotation. Use 4.5 mm broad or narrow plate with at least 3-4 screws proximal and distal (6-8 cortices). Lag screws for oblique/spiral patterns. Avoid radial nerve entrapment under plate or screws.",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D8": {
+   "text": "Radial nerve (and its motor/sensory branches)",
+   "kind": "certified:structures_at_risk",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D9": {
+   "text": "Profunda brachii artery (and radial collateral branches)",
+   "kind": "certified:structures_at_risk",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D10": {
+   "text": "Musculocutaneous nerve / lateral antebrachial cutaneous nerve (in brachialis)",
+   "kind": "certified:structures_at_risk",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D11": {
+   "text": "Lateral intermuscular septum (radial nerve exit point)",
+   "kind": "certified:structures_at_risk",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D12": {
+   "text": "Lateral epicondyle / supracondylar ridge (distal reference for anterolateral approach and plate)",
+   "kind": "certified:key_landmarks",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D13": {
+   "text": "Spiral groove (posterior humerus - radial n. + profunda location on posterior surface)",
+   "kind": "certified:key_landmarks",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D14": {
+   "text": "Lateral intermuscular septum (radial n. exit point ~10-12 cm proximal to lateral epicondyle)",
+   "kind": "certified:key_landmarks",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D15": {
+   "text": "Brachialis (anterior landmark - split or lateral border for anterolateral exposure)",
+   "kind": "certified:key_landmarks",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D16": {
+   "text": "Triceps (long/lateral heads for posterior split; radial n. in groove deep to it)",
+   "kind": "certified:key_landmarks",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D17": {
+   "text": "Failure to identify and protect the radial nerve at the lateral intermuscular septum (anterolateral) or in the spiral groove (posterior), resulting in iatrogenic palsy",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D18": {
+   "text": "Placing the plate over or entrapping the radial nerve, especially in distal third or Holstein-Lewis patterns",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D19": {
+   "text": "Inadequate proximal/distal screw purchase or failure to use lag screws for spiral patterns leading to loss of reduction",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D20": {
+   "text": "Excessive retraction on brachialis or brachioradialis injuring the radial nerve or its branches (or musculocutaneous terminal branch)",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D21": {
+   "text": "Ignoring the profunda brachii during posterior exposure, leading to bleeding or nerve ischemia",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D22": {
+   "text": "AP and lateral of entire humerus (include shoulder and elbow joints) to confirm length, alignment, rotation, and plate/screw position outside the joint.",
+   "kind": "certified:fluoroscopy_checkpoints",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D23": {
+   "text": "Confirm radial nerve is not under the plate on final images (if explored, document its position relative to plate).",
+   "kind": "certified:fluoroscopy_checkpoints",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D24": {
+   "text": "Check for varus/valgus and flexion/extension deformity on orthogonal views before final fixation.",
+   "kind": "certified:fluoroscopy_checkpoints",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D25": {
+   "text": "{\"layer_name\": \"Anterolateral distal approach (brachialis/brachioradialis interval)\", \"what_user_should_know\": \"Incision along the lateral border of biceps or anterolateral humerus. Develop plane or split brachialis (safe dual innervation). Distally, work between brachialis and brachioradialis. Identify radial nerve exiting the lateral intermuscular septum and protect before distal exposure or plating. Plate on anter",
+   "kind": "certified:surgical_layers",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D26": {
+   "text": "{\"layer_name\": \"Posterior triceps-split approach\", \"what_user_should_know\": \"Patient lateral or prone. Incision midline posterior arm. Split between long and lateral heads of triceps (or more distal heads). Identify the radial nerve and profunda brachii in the spiral groove on the posterior humerus; mobilize gently with a vessel loop before completing the split or applying the plate. Good exposure of the entire poste",
+   "kind": "certified:surgical_layers",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D27": {
+   "text": "{\"layer_name\": \"Deep exposure and nerve protection (common to both)\", \"what_user_should_know\": \"After identifying the radial nerve (and profunda in posterior), the fracture is reduced and a 4.5 mm plate is applied with compression (lag screws) or neutralization. The nerve is inspected, freed of callus if entrapped, and documented to lie free of the plate and screws. Brachialis or triceps is closed over the plate.\", \"",
+   "kind": "certified:surgical_layers",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D28": {
+   "text": "Radial nerve at lateral intermuscular septum exit (anterolateral approach) or in spiral groove (posterior) - identify early, protect with loop; Holstein-Lewis patterns especially dangerous",
+   "kind": "certified:danger_zones",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D29": {
+   "text": "Profunda brachii artery traveling with radial nerve in posterior groove - control during posterior exposure; injury causes bleeding or nerve ischemia",
+   "kind": "certified:danger_zones",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D30": {
+   "text": "Placing plate or screws over or around the radial nerve - always inspect nerve position relative to final construct",
+   "kind": "certified:danger_zones",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D31": {
+   "text": "Excessive retraction on brachioradialis or brachialis - risks radial nerve or its lateral antebrachial cutaneous branch",
+   "kind": "certified:danger_zones",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D32": {
+   "text": "Review OB humeral shaft fractures (1016) and the two approach modules (anterolateral distal + posterior triceps split) for radial n. course, Holstein-Lewis, and protection steps",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D33": {
+   "text": "Memorize: radial n. in spiral groove (posterior) → exits lateral septum (anterolateral danger) → between brachialis/brachioradialis; profunda travels with it",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D34": {
+   "text": "Know approach choice: anterolateral for distal/radial n. exploration; posterior for direct groove access or posterior plating",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D35": {
+   "text": "Review consequences of radial n. injury (wrist drop, finger/thumb extension loss) and documentation requirements",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D36": {
+   "text": "Practice the 5 pimp questions with specific landmarks (septum exit, spiral groove) and protection maneuvers per approach",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D37": {
+   "text": "Confirm case factors: fracture location/pattern, open vs closed, pre-op radial n. function, planned approach and plate type",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "A1": {
+   "text": "[Anterolateral transdeltoid approach for antegrade humeral nailing] corridor: Anterolateral deltoid-splitting window through the supraspinatus tendon to the superior humeral head entry point just posterior to the long head of biceps",
+   "kind": "approach:corridor",
+   "source": [
+    "Anterolateral transdeltoid approach for antegrade humeral nailing"
+   ]
+  },
+  "A2": {
+   "text": "[Anterolateral transdeltoid approach for antegrade humeral nailing] positioning: Position in a beach-chair position with the arm draped free and image intensifier access to the shoulder.",
+   "kind": "approach:positioning",
+   "source": [
+    "Anterolateral transdeltoid approach for antegrade humeral nailing"
+   ]
+  },
+  "A3": {
+   "text": "[Anterolateral transdeltoid approach for antegrade humeral nailing] incision: Make a small skin incision from the anterolateral edge of the acromion running distally toward the deltoid insertion.",
+   "kind": "approach:incision",
+   "source": [
+    "Anterolateral transdeltoid approach for antegrade humeral nailing"
+   ]
+  },
+  "A4": {
+   "text": "[Anterolateral transdeltoid approach for antegrade humeral nailing] superficial interval: Split and retract the deltoid within its raphe, keeping the split limited to protect the axillary nerve on the deep surface of the muscle.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Anterolateral transdeltoid approach for antegrade humeral nailing"
+   ]
+  },
+  "A5": {
+   "text": "[Anterolateral transdeltoid approach for antegrade humeral nailing] deep interval: Incise the supraspinatus tendon in line with its fibers with a pointed blade, retract both borders with sutures, and make the entry on the superior humeral head cartilage just posterior to the long head of biceps and medial to the greater tuberosity.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Anterolateral transdeltoid approach for antegrade humeral nailing"
+   ]
+  },
+  "A6": {
+   "text": "[Anterolateral transdeltoid approach for antegrade humeral nailing] layers: Skin, subcutaneous tissue, deltoid, subacromial bursa, supraspinatus tendon, and the superior humeral head.",
+   "kind": "approach:layers",
+   "source": [
+    "Anterolateral transdeltoid approach for antegrade humeral nailing"
+   ]
+  },
+  "A7": {
+   "text": "[Anterolateral transdeltoid approach for antegrade humeral nailing] structures at risk: The axillary nerve on the deep deltoid surface and the supraspinatus/rotator cuff at the entry point are at risk.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Anterolateral transdeltoid approach for antegrade humeral nailing"
+   ]
+  },
+  "A8": {
+   "text": "[Anterolateral transdeltoid approach for antegrade humeral nailing] danger zones: The rotator cuff entry through the supraspinatus is the danger zone; cuff damage is minimized by a sharp incision and reamer sleeves.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Anterolateral transdeltoid approach for antegrade humeral nailing"
+   ]
+  },
+  "A9": {
+   "text": "[Anterolateral transdeltoid approach for antegrade humeral nailing] exposure: Exposes the superior humeral head entry point for antegrade nail insertion.",
+   "kind": "approach:exposure",
+   "source": [
+    "Anterolateral transdeltoid approach for antegrade humeral nailing"
+   ]
+  },
+  "A10": {
+   "text": "[Anterolateral transdeltoid approach for antegrade humeral nailing] indications: Indicated to establish the entry point for antegrade intramedullary nailing of humeral shaft fractures.",
+   "kind": "approach:indications",
+   "source": [
+    "Anterolateral transdeltoid approach for antegrade humeral nailing"
+   ]
+  },
+  "A11": {
+   "text": "[Anterolateral transdeltoid approach for antegrade humeral nailing] closure: Close the supraspinatus tendon carefully, place a drain in the subacromial space if needed, and close the deltoid fascia and skin.",
+   "kind": "approach:closure",
+   "source": [
+    "Anterolateral transdeltoid approach for antegrade humeral nailing"
+   ]
+  },
+  "A12": {
+   "text": "[Extended deltopectoral approach to the humeral shaft] corridor: Deltopectoral interval extended distally along the lateral biceps to expose the anterior humeral shaft between the musculocutaneous and radial nerve territories",
+   "kind": "approach:corridor",
+   "source": [
+    "Extended deltopectoral approach to the humeral shaft"
+   ]
+  },
+  "A13": {
+   "text": "[Extended deltopectoral approach to the humeral shaft] positioning: Position supine (beach-chair) with the arm draped free and the shoulder to distal humerus accessible.",
+   "kind": "approach:positioning",
+   "source": [
+    "Extended deltopectoral approach to the humeral shaft"
+   ]
+  },
+  "A14": {
+   "text": "[Extended deltopectoral approach to the humeral shaft] incision: Start at the coracoid process and follow the humeral shaft distally toward the lateral epicondyle.",
+   "kind": "approach:incision",
+   "source": [
+    "Extended deltopectoral approach to the humeral shaft"
+   ]
+  },
+  "A15": {
+   "text": "[Extended deltopectoral approach to the humeral shaft] superficial interval: Open the deltopectoral groove, retract the cephalic vein laterally, and develop the plane between deltoid and pectoralis major, incising the clavipectoral fascia lateral to the conjoined tendon.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Extended deltopectoral approach to the humeral shaft"
+   ]
+  },
+  "A16": {
+   "text": "[Extended deltopectoral approach to the humeral shaft] deep interval: Extend distally between the biceps/brachialis and the mobile wad, identify the lateral cutaneous nerve of the forearm, and where needed mobilize the radial nerve as it perforates the lateral intermuscular septum distally.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Extended deltopectoral approach to the humeral shaft"
+   ]
+  },
+  "A17": {
+   "text": "[Extended deltopectoral approach to the humeral shaft] layers: Skin, subcutaneous tissue, the deltopectoral interval with the cephalic vein, clavipectoral fascia, the anterior humerus, and distally the brachialis split.",
+   "kind": "approach:layers",
+   "source": [
+    "Extended deltopectoral approach to the humeral shaft"
+   ]
+  },
+  "A18": {
+   "text": "[Extended deltopectoral approach to the humeral shaft] structures at risk: The axillary nerve under proximal retractors, the musculocutaneous nerve entering coracobrachialis as close as 2.5 cm from the coracoid, the radial nerve in the distal two-fifths, and the cephalic vein are at risk.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Extended deltopectoral approach to the humeral shaft"
+   ]
+  },
+  "A19": {
+   "text": "[Extended deltopectoral approach to the humeral shaft] danger zones: Retractors under the conjoined tendon endanger the musculocutaneous nerve, and Hohmann retractors in the distal two-fifths of the humerus carry a high risk of radial nerve injury.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Extended deltopectoral approach to the humeral shaft"
+   ]
+  },
+  "A20": {
+   "text": "[Extended deltopectoral approach to the humeral shaft] exposure: Exposes almost any humeral shaft fracture involving the proximal four-fifths of the humerus.",
+   "kind": "approach:exposure",
+   "source": [
+    "Extended deltopectoral approach to the humeral shaft"
+   ]
+  },
+  "A21": {
+   "text": "[Extended deltopectoral approach to the humeral shaft] indications: Indicated for plating of proximal and midshaft humeral fractures involving the proximal four-fifths.",
+   "kind": "approach:indications",
+   "source": [
+    "Extended deltopectoral approach to the humeral shaft"
+   ]
+  },
+  "A22": {
+   "text": "[Extended deltopectoral approach to the humeral shaft] closure: Irrigate, optionally place a drain under the deltoid, preserve the cephalic vein, and close in layers.",
+   "kind": "approach:closure",
+   "source": [
+    "Extended deltopectoral approach to the humeral shaft"
+   ]
+  },
+  "A23": {
+   "text": "[Lateral approach to the humeral shaft] corridor: Lateral interval along the lateral intermuscular septum, identifying the radial nerve and following it to expose the distal two-thirds of the humerus",
+   "kind": "approach:corridor",
+   "source": [
+    "Lateral approach to the humeral shaft"
+   ]
+  },
+  "A24": {
+   "text": "[Lateral approach to the humeral shaft] positioning: Position supine or lateral with the arm supported and the whole humerus from deltoid insertion to lateral epicondyle accessible.",
+   "kind": "approach:positioning",
+   "source": [
+    "Lateral approach to the humeral shaft"
+   ]
+  },
+  "A25": {
+   "text": "[Lateral approach to the humeral shaft] incision: Follow a line from the deltoid insertion to the lateral epicondyle, extending proximally along the anterior or posterior deltoid margin as needed.",
+   "kind": "approach:incision",
+   "source": [
+    "Lateral approach to the humeral shaft"
+   ]
+  },
+  "A26": {
+   "text": "[Lateral approach to the humeral shaft] superficial interval: Incise the deep fascia posterior to the lateral intermuscular septum and enter the posterior compartment between triceps and the septum, developing the plane from distal to proximal.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Lateral approach to the humeral shaft"
+   ]
+  },
+  "A27": {
+   "text": "[Lateral approach to the humeral shaft] deep interval: Identify the posterior antebrachial cutaneous nerve and follow it proximally to the radial nerve, find the radial nerve in the fat adjacent to triceps in the middle third, and distally follow it between brachialis and brachioradialis.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Lateral approach to the humeral shaft"
+   ]
+  },
+  "A28": {
+   "text": "[Lateral approach to the humeral shaft] layers: Skin, subcutaneous tissue, deep fascia, the lateral intermuscular septum, the radial nerve, and the humeral shaft.",
+   "kind": "approach:layers",
+   "source": [
+    "Lateral approach to the humeral shaft"
+   ]
+  },
+  "A29": {
+   "text": "[Lateral approach to the humeral shaft] structures at risk: The radial nerve, crossing from posterior to anterior across the mid-humerus, is the principal structure at risk and must be identified and protected.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Lateral approach to the humeral shaft"
+   ]
+  },
+  "A30": {
+   "text": "[Lateral approach to the humeral shaft] danger zones: The mid-humeral segment where the radial nerve crosses is the danger zone; identify the nerve before working on bone there.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Lateral approach to the humeral shaft"
+   ]
+  },
+  "A31": {
+   "text": "[Lateral approach to the humeral shaft] exposure: Exposes the distal two-thirds of the humerus and can extend proximally to the proximal humerus.",
+   "kind": "approach:exposure",
+   "source": [
+    "Lateral approach to the humeral shaft"
+   ]
+  },
+  "A32": {
+   "text": "[Lateral approach to the humeral shaft] indications: Indicated for plating of distal-two-thirds humeral shaft fractures where radial nerve control is required.",
+   "kind": "approach:indications",
+   "source": [
+    "Lateral approach to the humeral shaft"
+   ]
+  },
+  "A33": {
+   "text": "[Lateral approach to the humeral shaft] closure: Ensure the radial nerve lies in a healthy soft-tissue bed and close the incision in layers in the standard manner.",
+   "kind": "approach:closure",
+   "source": [
+    "Lateral approach to the humeral shaft"
+   ]
+  },
+  "A34": {
+   "text": "[Limited approaches for anterior MIO of the humeral shaft] corridor: Proximal deltoid-split or deltobicipital window and a distal window between biceps and brachialis, with a submuscular extraperiosteal tunnel under brachialis for anterior plate passage",
+   "kind": "approach:corridor",
+   "source": [
+    "Limited approaches for anterior MIO of the humeral shaft"
+   ]
+  },
+  "A35": {
+   "text": "[Limited approaches for anterior MIO of the humeral shaft] positioning: Position supine (beach-chair) with the arm draped free and imaging access along the humerus.",
+   "kind": "approach:positioning",
+   "source": [
+    "Limited approaches for anterior MIO of the humeral shaft"
+   ]
+  },
+  "A36": {
+   "text": "[Limited approaches for anterior MIO of the humeral shaft] incision: Use a proximal window by an anterior deltoid split from the anterolateral acromial tip or a deltobicipital interval, and a distal window between biceps and brachialis, starting near the joint crease and extending 5 to 6 cm proximally.",
+   "kind": "approach:incision",
+   "source": [
+    "Limited approaches for anterior MIO of the humeral shaft"
+   ]
+  },
+  "A37": {
+   "text": "[Limited approaches for anterior MIO of the humeral shaft] superficial interval: Proximally split the deltoid raphe finding and protecting the axillary nerve, or use the deltoid-biceps interval protecting the cephalic vein; distally develop the plane between biceps and brachialis and retract the lateral antebrachial cutaneous nerve medially.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Limited approaches for anterior MIO of the humeral shaft"
+   ]
+  },
+  "A38": {
+   "text": "[Limited approaches for anterior MIO of the humeral shaft] deep interval: Split the brachialis longitudinally for extraperiosteal access to the anterior distal humerus, keeping the radial nerve protected within the lateral brachialis, and create a submuscular extraperiosteal tunnel under brachialis to pass the plate from distal to proximal.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Limited approaches for anterior MIO of the humeral shaft"
+   ]
+  },
+  "A39": {
+   "text": "[Limited approaches for anterior MIO of the humeral shaft] layers: Skin, subcutaneous tissue, the deltoid or deltopectoral interval proximally, the biceps-brachialis interval and split brachialis distally, and the anterior humerus.",
+   "kind": "approach:layers",
+   "source": [
+    "Limited approaches for anterior MIO of the humeral shaft"
+   ]
+  },
+  "A40": {
+   "text": "[Limited approaches for anterior MIO of the humeral shaft] structures at risk: The axillary nerve at the proximal portal, the radial nerve laterally under brachialis, the lateral antebrachial cutaneous nerve, and the cephalic vein are at risk.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Limited approaches for anterior MIO of the humeral shaft"
+   ]
+  },
+  "A41": {
+   "text": "[Limited approaches for anterior MIO of the humeral shaft] danger zones: The proximal portal is the danger zone for the axillary nerve and its vessels, especially when working proximally.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Limited approaches for anterior MIO of the humeral shaft"
+   ]
+  },
+  "A42": {
+   "text": "[Limited approaches for anterior MIO of the humeral shaft] exposure: Provides limited proximal and distal anterior windows connected by a submuscular tunnel for bridge plating.",
+   "kind": "approach:exposure",
+   "source": [
+    "Limited approaches for anterior MIO of the humeral shaft"
+   ]
+  },
+  "A43": {
+   "text": "[Limited approaches for anterior MIO of the humeral shaft] indications: Indicated for minimally invasive anterior bridge plating of humeral shaft fractures.",
+   "kind": "approach:indications",
+   "source": [
+    "Limited approaches for anterior MIO of the humeral shaft"
+   ]
+  },
+  "A44": {
+   "text": "[Limited approaches for anterior MIO of the humeral shaft] closure: Close the proximal and distal incisions in layers in the standard manner.",
+   "kind": "approach:closure",
+   "source": [
+    "Limited approaches for anterior MIO of the humeral shaft"
+   ]
+  },
+  "F1": {
+   "text": "Motor recovery after radial nerve palsy proceeds in a proximal-to-distal direction, so more distal muscles recover later. (board fact, tested 4x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Radial nerve recovery order: proximal muscles first, EIP last"
+   ]
+  },
+  "F2": {
+   "text": "Intramedullary nailing of humeral shaft fractures is associated with more restriction of shoulder movement than plate fixation, so increased shoulder range of motion is not an expected advantage of nailing. (board fact, tested 4x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Nailing has more shoulder problems than plating"
+   ]
+  },
+  "F3": {
+   "text": "Radial nerve palsy associated with a closed humeral shaft fracture recovers spontaneously in most cases, typically over 3-6 months. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Radial palsy after humerus fracture usually recovers spontaneously in 3-6 months"
+   ]
+  },
+  "F4": {
+   "text": "In a cadaveric study, with humeral intramedullary nailing, distal anterior-to-posterior interlocking screws placed the musculocutaneous nerve at high risk of injury. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Distal IM nail screws: anterior-posterior risks musculocutaneous nerve"
+   ]
+  },
+  "F5": {
+   "text": "The anterior approach to the humerus is an intramuscular approach that splits the brachialis muscle, which is dually innervated by the musculocutaneous and radial nerves, so the split is an internervous plane. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Anterior approach splits brachialis, internervous plane"
+   ]
+  },
+  "F6": {
+   "text": "In radial nerve palsy with open humerus fracture, exploration of the radial nerve is recommended, in contrast to observation for radial nerve palsy with closed humerus fracture. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Open humerus fracture with radial palsy: explore nerve"
+   ]
+  },
+  "F7": {
+   "text": "In nonoperatively treated humeral shaft fractures, absence of callus and gross motion at the fracture site at 6 weeks from injury predicts nonunion. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Nonunion predictors: no callus and motion at 6 weeks"
+   ]
+  },
+  "F8": {
+   "text": "Closed humeral shaft fractures with acceptable alignment are typically treated nonoperatively with a functional brace, which has high union rates. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Closed acceptable humerus fractures managed with functional brace"
+   ]
+  },
+  "F9": {
+   "text": "A floating elbow is an ipsilateral both-bone forearm fracture occurring with a humeral shaft fracture and is an absolute indication for surgical fixation of the humerus. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Floating elbow is absolute surgical indication"
+   ]
+  },
+  "F10": {
+   "text": "Absolute operative indications for humeral shaft fractures include ipsilateral vascular injury, severe soft-tissue injury, open fracture, compartment syndrome, and ipsilateral forearm fracture (floating elbow). (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Absolute operative indications for humerus shaft fracture"
+   ]
+  },
+  "F11": {
+   "text": "In persistent radial nerve palsy after a humeral shaft fracture, EMG/NCS documents the extent of nerve damage, establishes a baseline of function, and monitors recovery. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: EMG/NCS timing and role in radial palsy"
+   ]
+  },
+  "F12": {
+   "text": "The posterior antebrachial cutaneous nerve branches from the radial nerve in the axilla, just distal to the posterior brachial cutaneous nerve. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Posterior antebrachial cutaneous nerve leaves radial in axilla"
+   ]
+  },
+  "F13": {
+   "text": "The radial nerve on average passes from the posterior compartment of the arm into the anterior compartment through the intercompartmental fascia about 10 cm proximal to the radiocapitellar joint. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Radial nerve passes to anterior arm about 10 cm above elbow"
+   ]
+  },
+  "F14": {
+   "text": "Absolute indications for operative management of humeral shaft fractures include open fracture with severe soft tissue injury, vascular injury requiring repair, and coexisting brachial plexus injury. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Absolute humeral shaft ORIF: open, vascular, brachial plexus injury"
+   ]
+  },
+  "F15": {
+   "text": "In polytrauma patients with humeral shaft fractures, operative fixation is a strong relative indication because it allows early weight-bearing and mobilization with crutches when a concomitant lower extremity injury is present. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Polytrauma: fixation allows early mobilization"
+   ]
+  },
+  "F16": {
+   "text": "Closed mid-diaphyseal humerus fractures with radial nerve palsy on presentation are not a contraindication to functional bracing. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Radial palsy in closed midshaft humerus fracture allows bracing"
+   ]
+  },
+  "F17": {
+   "text": "The brachioradialis inserts onto the radial styloid. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Brachioradialis inserts onto radial styloid"
+   ]
+  },
+  "F18": {
+   "text": "The posterior antebrachial cutaneous nerve can be traced proximally to identify the radial nerve during posterior approach ORIF of the humerus. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Posterior antebrachial cutaneous nerve traces to radial nerve"
+   ]
+  },
+  "F19": {
+   "text": "Most patients with a Holstein-Lewis spiral fracture of the distal humeral shaft and radial nerve palsy treated with observation and functional bracing show clinical signs of recovery by about 7 weeks. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Holstein-Lewis radial nerve palsy: recovery signs by about 7 weeks"
+   ]
+  },
+  "F20": {
+   "text": "Proximal one-third humeral shaft fractures, fracture-site distraction, and transverse patterns are more prone to nonunion with nonoperative treatment. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Nonunion risk: proximal third, distraction, transverse fractures"
+   ]
+  },
+  "F21": {
+   "text": "The radial nerve supplies motor function to the extensor carpi radialis longus and brevis, extensor digitorum, extensor pollicis longus and brevis, and extensor indicis proprius. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Radial nerve innervates wrist and finger extensors"
+   ]
+  },
+  "F22": {
+   "text": "Brachial plexus injury is one of six absolute indications for ORIF of a humeral shaft fracture. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Humeral shaft ORIF indication: brachial plexus injury"
+   ]
+  },
+  "F23": {
+   "text": "Compression plating and intramedullary nailing of humeral shaft fractures show no significant difference in iatrogenic radial nerve palsy, nonunion, or elbow impingement. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Plating vs nailing humeral shaft: similar palsy, nonunion, impingement"
+   ]
+  },
+  "F24": {
+   "text": "Radial nerve palsy associated with an open humerus fracture is most often due to laceration or interposition of the nerve, i.e., neurotmesis, rather than neurapraxia or axonotmesis. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Radial palsy with open humerus fracture is usually neurotmesis"
+   ]
+  },
+  "F25": {
+   "text": "On EMG, fasciculations indicate nerve recovery and favor continued observation, whereas fibrillations indicate denervation and surgical exploration should be considered. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Fasciculations versus fibrillations on EMG"
+   ]
+  },
+  "F26": {
+   "text": "Patients with brachial plexus injury treated nonoperatively for humeral shaft fracture are more likely to develop nonunion because the lack of muscular support fails to control fragments. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Brachial plexus injury causes nonunion nonoperatively"
+   ]
+  },
+  "F27": {
+   "text": "Intramedullary nailing of humeral shaft fractures is associated with a higher revision and reoperation rate than plate fixation. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Humeral nailing has higher revision and reoperation rates than plating"
+   ]
+  },
+  "F28": {
+   "text": "If a radial nerve palsy shows no clinical or EMG recovery by about 3.5–4 months, exploration is reasonable. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Radial palsy exploration timing around 3.5-4 months"
+   ]
+  },
+  "F29": {
+   "text": "Intramedullary nailing and plate fixation can achieve similar fracture union rates for humeral shaft fractures. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Nailing and plating union rates similar"
+   ]
+  },
+  "F30": {
+   "text": "An ipsilateral brachial plexus injury is a contraindication to closed functional bracing of humeral shaft fractures. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Ipsilateral brachial plexus injury contraindicates functional bracing"
+   ]
+  }
+ },
+ "common": {
+  "plan": "Plate fixation of the humeral shaft with the radial nerve identified and protected before plate application. Approach is chosen by fracture location and nerve status: anterolateral distal (default) or posterior triceps split.",
+  "indication": [
+   {
+    "text": "Absolute indications include ipsilateral vascular injury, severe soft-tissue injury, open fracture, compartment syndrome, and floating elbow.",
+    "cite": [
+     "F10"
+    ]
+   },
+   {
+    "text": "Floating elbow (ipsilateral both-bone forearm fracture) is an absolute indication for humerus fixation.",
+    "cite": [
+     "F9"
+    ]
+   },
+   {
+    "text": "Plating is used when nailing is not chosen: distal metaphyseal fracture, radial nerve exploration, open fracture, or specific deformity.",
+    "cite": [
+     "D1"
+    ]
+   },
+   {
+    "text": "Open fracture with radial palsy: explore the radial nerve. Closed radial palsy: observation is the usual course.",
+    "cite": [
+     "F6"
+    ]
+   },
+   {
+    "text": "Proximal-third, distracted, or transverse fractures nonunion more often with nonoperative care.",
+    "cite": [
+     "F20"
+    ]
+   },
+   {
+    "text": "Brachial plexus injury is an absolute indication for ORIF; an ipsilateral plexus injury is a contraindication to closed functional bracing.",
+    "cite": [
+     "F22",
+     "F30"
+    ]
+   },
+   {
+    "text": "Polytrauma with a concomitant lower extremity injury: fixation is a strong relative indication for early mobilization.",
+    "cite": [
+     "F15"
+    ]
+   }
+  ],
+  "setup": [
+   {
+    "text": "Confirm fracture location and pattern, open vs closed, pre-op radial nerve function, planned approach, and plate type.",
+    "cite": [
+     "D37"
+    ]
+   },
+   {
+    "text": "Document pre-op wrist, finger, and thumb extension before incision. Radial palsy with open fracture needs nerve exploration, so baseline matters.",
+    "cite": [
+     "D35",
+     "F6"
+    ]
+   },
+   {
+    "text": "Supine with the arm on a hand table, draped free for full humeral access. Image intensifier from the opposite side.",
+    "cite": [
+     "K"
+    ]
+   },
+   {
+    "text": "Fluoroscopy AP and lateral of the entire humerus, including shoulder and elbow, before final prep.",
+    "cite": [
+     "D22"
+    ]
+   },
+   {
+    "text": "Implant: 4.5 mm broad or narrow plate, standard screws, and lag screws available.",
+    "cite": [
+     "D7"
+    ]
+   },
+   {
+    "text": "Standard sterile prep and drape. Tourniquet use per attending.",
+    "cite": [
+     "K"
+    ]
+   }
+  ],
+  "approach": {
+   "name": "See variant: anterolateral distal (default) or posterior triceps split",
+   "incision": {
+    "text": "Anterolateral incision along lateral biceps or anterolateral humerus for the distal approach. Midline posterior incision for the triceps split.",
+    "cite": [
+     "D25",
+     "D26"
+    ]
+   },
+   "intervals": [
+    {
+     "text": "Anterolateral: split brachialis (dually innervated, internervous plane); distally develop between brachialis and brachioradialis.",
+     "cite": [
+      "D3",
+      "F5"
+     ]
+    },
+    {
+     "text": "Posterior: split between long and lateral heads of triceps; radial nerve and profunda lie in the spiral groove beneath.",
+     "cite": [
+      "D4"
+     ]
+    }
+   ],
+   "exposure": [
+    {
+     "text": "Expose the humeral shaft with the radial nerve identified and mobilized before the plate goes on.",
+     "cite": [
+      "D27"
+     ]
+    },
+    {
+     "text": "Retract gently. Excessive retraction on brachialis or brachioradialis injures the radial nerve or its branches.",
+     "cite": [
+      "D20",
+      "D31"
+     ]
+    }
+   ]
+  },
+  "steps": [
+   {
+    "title": "Identify the radial nerve first",
+    "text": "Find the radial nerve before working on bone. Use a vessel loop; do not stretch it.",
+    "cite": [
+     "D27",
+     "D17"
+    ]
+   },
+   {
+    "title": "Protect profunda and branches",
+    "text": "Posterior exposure: control the profunda brachii with the nerve and protect it before completing the split.",
+    "cite": [
+     "D5",
+     "D21"
+    ]
+   },
+   {
+    "title": "Reduce the fracture",
+    "text": "Restore length, alignment, and rotation before fixation.",
+    "cite": [
+     "D7"
+    ]
+   },
+   {
+    "title": "Apply the plate",
+    "text": "4.5 mm plate with at least 3-4 screws proximal and distal (6-8 cortices) each side.",
+    "cite": [
+     "D7"
+    ]
+   },
+   {
+    "title": "Lag screws for oblique or spiral patterns",
+    "text": "Use lag screws across oblique or spiral fracture lines to hold reduction.",
+    "cite": [
+     "D7",
+     "D19"
+    ]
+   },
+   {
+    "title": "Inspect the nerve",
+    "text": "Confirm the radial nerve is free of plate, screws, and entrapping callus. Release if entrapped.",
+    "cite": [
+     "D27",
+     "D18",
+     "D30"
+    ]
+   },
+   {
+    "title": "Fluoroscopic check",
+    "text": "AP and lateral of the whole humerus with shoulder and elbow: length, alignment, rotation, varus/valgus, flexion/extension, and screws outside the joint.",
+    "cite": [
+     "D22",
+     "D24"
+    ]
+   },
+   {
+    "title": "Close in layers",
+    "text": "Close brachialis or triceps over the plate. Record nerve position relative to the construct.",
+    "cite": [
+     "D27",
+     "D23"
+    ]
+   }
+  ],
+  "decisions": [
+   {
+    "title": "Explore the radial nerve?",
+    "text": "Open fracture or pre-op radial palsy: explore. Closed palsy without other indication: observation with serial exam and EMG.",
+    "cite": [
+     "F6",
+     "F3",
+     "F11"
+    ]
+   },
+   {
+    "title": "Anterolateral vs posterior?",
+    "text": "Anterolateral for distal fractures and radial nerve exploration. Posterior for direct groove access or posterior plating.",
+    "cite": [
+     "D34",
+     "D1"
+    ]
+   },
+   {
+    "title": "Lag screw or neutralization?",
+    "text": "Lag screws for oblique or spiral patterns. Otherwise neutralization with plate.",
+    "cite": [
+     "D7",
+     "D19"
+    ]
+   },
+   {
+    "title": "Callus or entrapment at nerve",
+    "text": "If the nerve is entrapped by callus, free it and document. Do not place plate or screws over it.",
+    "cite": [
+     "D27",
+     "D18"
+    ]
+   }
+  ],
+  "danger": [
+   {
+    "structure": "Radial nerve",
+    "when": "Lateral septum exit (anterolateral) or spiral groove (posterior); distal third and Holstein-Lewis patterns carry highest risk",
+    "protect": "Identify early, vessel loop, and confirm free of plate and screws on final films",
+    "cite": [
+     "D8",
+     "D28",
+     "D2"
+    ]
+   },
+   {
+    "structure": "Profunda brachii artery",
+    "when": "Posterior exposure; travels with radial nerve in the spiral groove",
+    "protect": "Control before dissection; ligate or repair if injured",
+    "cite": [
+     "D5",
+     "D29"
+    ]
+   },
+   {
+    "structure": "Musculocutaneous nerve and lateral antebrachial cutaneous nerve",
+    "when": "Excessive retraction on brachialis or proximal dissection",
+    "protect": "Gentle retraction; avoid overdissection proximally",
+    "cite": [
+     "D10",
+     "D20"
+    ]
+   },
+   {
+    "structure": "Plate or screws over the radial nerve",
+    "when": "Distal third or Holstein-Lewis fracture",
+    "protect": "Inspect nerve position on final construct",
+    "cite": [
+     "D30",
+     "D18"
+    ]
+   }
+  ],
+  "postop": {
+   "immobilization": "Sling for comfort; duration per attending protocol.",
+   "weight_bearing": "Upper extremity use as tolerated per attending protocol.",
+   "motion": "Early shoulder and elbow motion per protocol. Plating causes less shoulder restriction than nailing.",
+   "dvt": "DVT prophylaxis per attending protocol.",
+   "follow_up": "Serial radiographs. If radial palsy persists, EMG/NCS for baseline and recovery. Radial recovery is proximal to distal.",
+   "red_flags": [
+    "New wrist drop or loss of finger or thumb extension",
+    "Fibrillations on EMG",
+    "Loss of reduction or hardware failure",
+    "Hand ischemia or bleeding from profunda"
+   ],
+   "ask_attending": [
+    "Sling duration and weight-bearing restrictions?",
+    "Radial palsy follow-up interval and exploration trigger?",
+    "DVT prophylaxis plan?"
+   ],
+   "cite": [
+    "D35",
+    "F1",
+    "F25",
+    "D19",
+    "F28"
+   ]
+  },
+  "must_know": [
+   {
+    "text": "Radial nerve: spiral groove posterior, exits lateral septum distally (~10-12 cm above lateral epicondyle), then runs between brachialis and brachioradialis.",
+    "cite": [
+     "D2",
+     "D14"
+    ]
+   },
+   {
+    "text": "Profunda brachii travels with the radial nerve in the spiral groove.",
+    "cite": [
+     "D5",
+     "D13"
+    ]
+   },
+   {
+    "text": "Brachialis split is internervous (musculocutaneous medial, radial lateral).",
+    "cite": [
+     "F5",
+     "D6"
+    ]
+   },
+   {
+    "text": "Plate: 4.5 mm with 3-4 screws each side, 6-8 cortices. Lag screws for spiral or oblique.",
+    "cite": [
+     "D7"
+    ]
+   },
+   {
+    "text": "Radial palsy with open fracture: explore. Closed radial palsy: usually recovers in 3-6 months.",
+    "cite": [
+     "F6",
+     "F3"
+    ]
+   },
+   {
+    "text": "Verify final construct with AP and lateral of the entire humerus, shoulder and elbow included.",
+    "cite": [
+     "D22",
+     "D23"
+    ]
+   },
+   {
+    "text": "Holstein-Lewis distal spiral fracture carries high radial nerve risk at septum exit.",
+    "cite": [
+     "D28",
+     "D2"
+    ]
+   }
+  ],
+  "oral_questions": [
+   {
+    "q": "Where is the radial nerve at risk in an anterolateral approach?",
+    "a": "Lateral intermuscular septum exit, about 10-12 cm above the lateral epicondyle. Identify it before distal exposure.",
+    "cite": [
+     "D14",
+     "D28"
+    ]
+   },
+   {
+    "q": "What is the internervous plane in the anterior approach?",
+    "a": "Split brachialis: musculocutaneous medial, radial lateral.",
+    "cite": [
+     "F5",
+     "D6"
+    ]
+   },
+   {
+    "q": "How do you protect the radial nerve in the posterior approach?",
+    "a": "Find it in the spiral groove, control the profunda with it, and place a vessel loop before the split is completed or plate applied.",
+    "cite": [
+     "D4",
+     "D5"
+    ]
+   },
+   {
+    "q": "What do you check on the final fluoroscopy?",
+    "a": "AP and lateral of the entire humerus including shoulder and elbow. Confirm radial nerve is not under plate or screws.",
+    "cite": [
+     "D22",
+     "D23"
+    ]
+   },
+   {
+    "q": "When does radial palsy after an open fracture need exploration?",
+    "a": "Open fracture with radial palsy: explore. Closed palsy is usually observed.",
+    "cite": [
+     "F6"
+    ]
+   }
+  ],
+  "_": null
+ },
+ "variants": [
+  {
+   "id": "anterolateral_distal",
+   "label": "Anterolateral distal plating (brachialis/brachioradialis interval)",
+   "your_case": "Distal or Holstein-Lewis fracture, radial nerve exploration, or open fracture needing nerve access.",
+   "match_terms": [
+    "anterolateral",
+    "lateral",
+    "brachialis",
+    "distal",
+    "holstein-lewis",
+    "distal third",
+    "radial nerve exploration",
+    "anterior plate"
+   ],
+   "is_default": true,
+   "plan": "Anterolateral approach, split brachialis, find the radial nerve at septum exit, and plate anterolaterally with the nerve verified free.",
+   "approach_name": "Anterolateral distal (brachialis split or interval)",
+   "approach_notes": [
+    {
+     "text": "Incision along lateral biceps or anterolateral humerus.",
+     "cite": [
+      "D25"
+     ]
+    },
+    {
+     "text": "Split brachialis (internervous). Distally, develop between brachialis and brachioradialis.",
+     "cite": [
+      "D3",
+      "F5"
+     ]
+    },
+    {
+     "text": "Radial nerve identified and protected as it exits the septum laterally before distal exposure.",
+     "cite": [
+      "D3",
+      "A16"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Identify the radial nerve at the lateral septum exit. Work proximal to distal.",
+     "check": "Nerve visualized in the brachialis-brachioradialis interval before plate placement.",
+     "mistake": "Missed nerve at septum exit gives iatrogenic radial palsy.",
+     "cite": [
+      "D2",
+      "D14",
+      "D28",
+      "D17"
+     ]
+    },
+    {
+     "step": "Split brachialis; retract without overstretch.",
+     "check": "Musculocutaneous and lateral antebrachial cutaneous branches preserved.",
+     "mistake": "Over-retraction injures radial nerve branches or the musculocutaneous terminal branch.",
+     "cite": [
+      "D6",
+      "D10",
+      "D20",
+      "F5"
+     ]
+    },
+    {
+     "step": "Place plate on anterior or lateral surface; confirm nerve free.",
+     "check": "Radial nerve seen free of plate and screws on final fluoro and direct inspection.",
+     "mistake": "Plate or screw entraps the nerve, especially in the distal third or Holstein-Lewis pattern.",
+     "cite": [
+      "D18",
+      "D23",
+      "D30"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Plate anterior or lateral?",
+     "text": "Plate on anterolateral or anterior surface, as described for this approach.",
+     "cite": [
+      "D3"
+     ]
+    },
+    {
+     "title": "Holstein-Lewis pattern?",
+     "text": "Spiral distal third fracture: highest radial nerve risk at septum exit. Identify nerve before any reduction maneuver.",
+     "cite": [
+      "D28",
+      "D2"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Radial nerve at lateral septum",
+     "when": "Distal exposure, septum exit about 10-12 cm above lateral epicondyle",
+     "protect": "Identify early and protect with vessel loop",
+     "cite": [
+      "D14",
+      "D28"
+     ]
+    },
+    {
+     "structure": "Lateral antebrachial cutaneous nerve",
+     "when": "Retraction at brachialis or brachioradialis",
+     "protect": "Gentle retraction",
+     "cite": [
+      "D31",
+      "A40"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Document radial nerve position relative to plate in the op note.",
+     "cite": [
+      "D23"
+     ]
+    },
+    {
+     "text": "If radial nerve explored and palsy persists, EMG/NCS baseline; recovery proximal to distal.",
+     "cite": [
+      "F11",
+      "F1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "posterior_triceps_split",
+   "label": "Posterior triceps-split plating (spiral groove)",
+   "your_case": "Posterior plating, direct spiral groove access, or fracture requiring posterior exposure.",
+   "match_terms": [
+    "posterior",
+    "triceps",
+    "triceps split",
+    "spiral groove",
+    "posterior plate",
+    "profunda"
+   ],
+   "is_default": false,
+   "plan": "Split triceps, identify the radial nerve and profunda in the spiral groove, protect both with vessel loops, then plate posteriorly.",
+   "approach_name": "Posterior triceps split (long and lateral heads)",
+   "approach_notes": [
+    {
+     "text": "Patient lateral or prone. Midline posterior incision.",
+     "cite": [
+      "D26"
+     ]
+    },
+    {
+     "text": "Split between long and lateral heads of triceps.",
+     "cite": [
+      "D4"
+     ]
+    },
+    {
+     "text": "Trace posterior antebrachial cutaneous nerve proximally to identify the radial nerve.",
+     "cite": [
+      "F18",
+      "F12"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Find the radial nerve in the spiral groove using the posterior antebrachial cutaneous nerve as a guide.",
+     "check": "Radial nerve identified and looped before the split is completed.",
+     "mistake": "Missed nerve in the spiral groove causes iatrogenic palsy.",
+     "cite": [
+      "F18",
+      "D26",
+      "D4",
+      "D13"
+     ]
+    },
+    {
+     "step": "Control the profunda brachii alongside the nerve.",
+     "check": "Profunda controlled before further dissection.",
+     "mistake": "Bleeding or nerve ischemia from unprotected profunda.",
+     "cite": [
+      "D21",
+      "D29",
+      "D5"
+     ]
+    },
+    {
+     "step": "Plate on the posterior surface and verify nerve free.",
+     "check": "Radial nerve confirmed free of plate and screws on fluoro and direct view.",
+     "mistake": "Plate placed under or over the nerve.",
+     "cite": [
+      "D30",
+      "D23",
+      "D18"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Posterior vs anterolateral?",
+     "text": "Posterior for direct groove access or posterior plating. Anterolateral for distal fractures and nerve exploration.",
+     "cite": [
+      "D34"
+     ]
+    },
+    {
+     "title": "Profunda injured?",
+     "text": "Ligate or repair the profunda if injured, per the injury.",
+     "cite": [
+      "D5"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Radial nerve in spiral groove",
+     "when": "Posterior exposure and split",
+     "protect": "Identify, loop, and verify on final construct",
+     "cite": [
+      "D4",
+      "D13"
+     ]
+    },
+    {
+     "structure": "Profunda brachii artery",
+     "when": "Posterior exposure with nerve",
+     "protect": "Control before dissection",
+     "cite": [
+      "D5",
+      "D29"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Document radial nerve and profunda position relative to plate.",
+     "cite": [
+      "D23",
+      "D5"
+     ]
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  "No evidence on immobilization duration, weight-bearing restrictions, or DVT prophylaxis for humeral plating.",
+  "No evidence on tourniquet use, drain placement, or closing technique for the anterolateral or posterior approach beyond layer lists.",
+  "No evidence on nerve grafting, nerve transfer, or timing of exploration thresholds beyond F28.",
+  "Evidence packet A-lines describe antegrade nailing and minimally invasive anterior bridge plating; not used for this procedure except where cited."
+ ]
+}

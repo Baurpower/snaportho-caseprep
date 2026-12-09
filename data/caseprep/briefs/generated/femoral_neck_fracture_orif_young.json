@@ -1,0 +1,1759 @@
+{
+ "format_version": 1,
+ "slug": "femoral_neck_fracture_orif_young",
+ "status": "ai_brief",
+ "prompt_version": "brief-v1",
+ "model": "claude-haiku-5-5",
+ "generated_at": "2026-12-09T04:52:02Z",
+ "evidence_base": "ai_draft",
+ "approach_ids": [
+  "hip_anterior_smith_petersen",
+  "hip_anterolateral_watson_jones",
+  "femoral_neck_percutaneous_screw_fixation",
+  "proximal_femur_lateral_trochanteric_flip"
+ ],
+ "evidence": {
+  "D1": {
+   "text": "In physiologically young patients (typically under 50 years), anatomic reduction and internal fixation is the preferred treatment for femoral neck fractures, and ORIF is indicated for most displaced fractures.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: femoral-neck-fractures — Young adult displaced femoral neck fracture: ORIF as definitive treatment and age threshold"
+   ]
+  },
+  "D2": {
+   "text": "Internal fixation is indicated for both stable and unstable femoral neck fractures in young or physiologically young patients.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: femoral-neck-fractures — Elderly nondisplaced or valgus-impacted femoral neck fracture: fixation indications"
+   ]
+  },
+  "D3": {
+   "text": "Displaced fractures in young adults should get urgent anatomic open reduction and internal fixation. If closed reduction on a traction table fails, open reduction is done before fixation.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: femoral-neck-fractures — Displaced femoral neck fracture in young adults: when open reduction is required"
+   ]
+  },
+  "D4": {
+   "text": "These fractures are treated urgently because femoral head blood supply is at risk. Resuscitation of life-threatening injuries takes precedence, so fixation may be delayed until the patient is stable.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: femoral-neck-fractures — Young adult femoral neck fracture: urgency and polytrauma delay"
+   ]
+  },
+  "D5": {
+   "text": "Arthroplasty is not ideal in young patients because of high activity and functional demands. THA is considered a salvage procedure in young adults.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: femoral-neck-fractures — Young adult femoral neck fracture: arthroplasty role and limits",
+    "Orthobullets: femoral-neck-fractures — Patient criteria favouring THA over hemiarthroplasty by activity and arthritis"
+   ]
+  },
+  "D6": {
+   "text": "Exam: the limb is typically shortened and externally rotated, often abducted. Patients hold the hip flexed and externally rotated, the position of lowest intracapsular pressure.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: femoral-neck-fractures — Clinical presentation of femoral neck fracture limb deformity",
+    "Orthobullets: femoral-neck-fractures — Hip resting position producing lowest intracapsular pressure after femoral neck fracture"
+   ]
+  },
+  "D7": {
+   "text": "A traction AP with the leg internally rotated about 15° helps classify the fracture and separate a displaced neck fracture from an intertrochanteric fracture.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: femoral-neck-fractures — Traction views for classifying femoral neck versus intertrochanteric fractures"
+   ]
+  },
+  "D8": {
+   "text": "Garden classification: I incomplete/valgus-impacted, II complete nondisplaced, III partially displaced, IV fully displaced. Types I-II are considered stable and III-IV unstable.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: femoral-neck-fractures — Garden classification types I-IV for femoral neck fractures",
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.755)"
+   ]
+  },
+  "D9": {
+   "text": "Pauwels classification (fracture-line angle from horizontal on AP): I <30°, II 30-50°, III >50°. Type III is the most unstable, and vertical patterns are associated with nonunion and AVN.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: femoral-neck-fractures — Pauwels classification angle cutoffs and instability of femoral neck fractures",
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.755)"
+   ]
+  },
+  "D10": {
+   "text": "By location, fractures are subcapital, transcervical or basicervical. Subcapital fractures carry a higher risk of nonunion or AVN than more distal fractures.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: femoral-neck-fractures — Femoral neck fracture anatomic location classification",
+    "Orthobullets: femoral-neck-fractures — Subcapital vs distal femoral neck fracture complication risk"
+   ]
+  },
+  "D11": {
+   "text": "In a young patient with ipsilateral neck and shaft fractures, the neck is fixed operatively and first, to avoid early arthroplasty.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: femoral-neck-fractures — Ipsilateral femoral neck and shaft fracture: fixation strategy and sequencing",
+    "Pocket Pimped"
+   ]
+  },
+  "D12": {
+   "text": "Salvage when fixation fails: proximal femoral osteotomy for varus collapse with a viable head; bone grafting for loss of posterior bone stock; THA after these fail.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: femoral-neck-fractures — Femoral neck fixation failure: salvage management"
+   ]
+  },
+  "D13": {
+   "text": "Revision fixation is more appropriate in physiologically younger patients. THA for nonunion or AVN should generally be avoided in relatively young patients.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: femoral-neck-fracture-nonunion — Arthroplasty versus revision fixation by age and activity in femoral neck fracture nonunion"
+   ]
+  },
+  "D14": {
+   "text": "General or neuraxial anesthesia, per anesthesia and surgeon preference. Give preoperative antibiotics. No tourniquet.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D15": {
+   "text": "Supine, either on a fracture table (well-padded perineal post, contralateral leg in hemilithotomy or scissored) or on a radiolucent flat-top table with a bump when open reduction is planned, per surgeon preference.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D16": {
+   "text": "C-arm comes in from the contralateral side. Confirm true AP and lateral views of the femoral head and neck before prepping.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D17": {
+   "text": "Hip traction increases intracapsular pressure, which can diminish femoral head perfusion. Use only the traction needed for reduction.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "Orthobullets: femoral-neck-fractures — Consequences of raised intracapsular hip pressure after femoral neck fracture"
+   ]
+  },
+  "D18": {
+   "text": "For open reduction, use an anterior (modified Smith-Petersen) or anterolateral (Watson-Jones) approach, per surgeon preference. A separate lateral incision is used for implant insertion.",
+   "kind": "draft:approach",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D19": {
+   "text": "Anterior-based hip approaches avoid disrupting the medial femoral circumflex artery, the main femoral head blood supply. The posterior approach risks it.",
+   "kind": "draft:approach",
+   "source": [
+    "Orthobullets: femoral-head-fractures — Femoral head fixation approach selection and avascular necrosis risk"
+   ]
+  },
+  "D20": {
+   "text": "Smith-Petersen superficial interval: sartorius (femoral n.) and TFL (superior gluteal n.). Deep interval: rectus femoris and gluteus medius. Watson-Jones uses the TFL-gluteus medius interval.",
+   "kind": "draft:approach",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D21": {
+   "text": "Make a T- or H-shaped capsulotomy along the anterior neck axis. Avoid dissection of the posterosuperior neck and its retinacular vessels.",
+   "kind": "draft:approach",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D22": {
+   "text": "Attempt closed reduction on the traction table. If it is not acceptable, proceed to open reduction before fixation.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: femoral-neck-fractures — Displaced femoral neck fracture in young adults: when open reduction is required"
+   ]
+  },
+  "D23": {
+   "text": "Open the capsule and evacuate the hematoma. Decompressing the intracapsular hematoma is thought to reduce AVN risk, but this is unproven and controversial.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.755)"
+   ]
+  },
+  "D24": {
+   "text": "Reduce directly under vision using a joystick (Schanz pin or K-wire) in the head and pointed clamps across the anterior neck. Correct varus and rotation, then hold with provisional K-wires.",
+   "kind": "draft:key_steps",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D25": {
+   "text": "Through the lateral incision, place guidewires in an inverted triangle in this order: (1) inferior along the calcar, (2) posterior-superior, (3) anterior-superior.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: femoral-neck-fracture-nonunion — Cannulated screw fixation configuration and nonunion risk in femoral neck fracture",
+    "Orthobullets: femoral-neck-fractures — Inverted triangle versus standard triangle cannulated screw configuration for femoral neck fractures"
+   ]
+  },
+  "D26": {
+   "text": "Position screws so their shafts abut the inferior and posterior neck cortex to resist displacement. The neck lacks substantial cancellous bone, so the fracture settles until screws contact cortex.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.755)"
+   ]
+  },
+  "D27": {
+   "text": "Remove provisional wires once definitive fixation is in. Irrigate and close in layers; capsular repair is per surgeon preference.",
+   "kind": "draft:key_steps",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D28": {
+   "text": "The medial femoral circumflex artery, via its posterosuperior and posteroinferior retinacular branches, is the main adult femoral head supply. Displacement disrupts these vessels and raises intracapsular pressure.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "Orthobullets: hip-anatomy — Femoral head blood supply by age (pediatric to adult)",
+    "Orthobullets: femoral-neck-fractures — Femoral neck fracture osteonecrosis mechanism in displaced fractures"
+   ]
+  },
+  "D29": {
+   "text": "The MFCA passes posteriorly between the psoas tendon and pectineus to reach the posterior femoral neck. It is at risk with posterior or medial dissection.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "Orthobullets: hip-anatomy — Medial femoral circumflex artery origin, course and surgical risk"
+   ]
+  },
+  "D30": {
+   "text": "A posterior-cranial screw risks iatrogenic injury to the femoral head blood supply. Some surgeons deliberately avoid the posterior-cranial neck.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "AAOS ROCK: Proximal Third Femur Fractures (p.18)"
+   ]
+  },
+  "D31": {
+   "text": "The lateral femoral cutaneous nerve lies medial to the ASIS, most commonly about 10-15 mm from it. It is at risk in the superficial anterior interval.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "Orthobullets: hip-anatomy — Lateral femoral cutaneous nerve course and landmarks"
+   ]
+  },
+  "D32": {
+   "text": "The ascending branch of the lateral femoral circumflex artery crosses the deep anterior interval. Identify it and ligate or coagulate it.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D33": {
+   "text": "The superior gluteal nerve lies about 5 cm proximal to the greater trochanter tip. Limit proximal splitting of the gluteus medius.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "Orthobullets: hip-anatomy — Superior gluteal nerve location for the direct lateral approach"
+   ]
+  },
+  "D34": {
+   "text": "The femoral neurovascular bundle lies medial to the iliopsoas. Keep medial retractors on bone around the neck.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D35": {
+   "text": "Multiple parallel cannulated screws and/or a sliding hip screw are the most common implants. The literature does not support superiority of any device; choose by fracture pattern, bone quality and associated injuries.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "AAOS ROCK: Femoral Neck Fractures in Young Adults (p.13)",
+    "Pocket Pimped"
+   ]
+  },
+  "D36": {
+   "text": "The inverted triangle has a higher ultimate load to failure and higher union rates than a standard triangle. Its single inferior screw sits adjacent to the calcar.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: femoral-neck-fractures — Inverted triangle versus standard triangle cannulated screw configuration for femoral neck fractures"
+   ]
+  },
+  "D37": {
+   "text": "Screws adjacent to the calcar give better stability, load, stiffness and resistance to displacement than central screws. The posterior-inferior neck is the strongest bone.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: femoral-neck-fractures — Calcar-adjacent screw position in cannulated fixation of femoral neck fractures"
+   ]
+  },
+  "D38": {
+   "text": "A sliding hip screw plus derotation screw is indicated for basicervical and vertically oriented fractures.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.755)"
+   ]
+  },
+  "D39": {
+   "text": "Vertical fracture planes put shear across the construct and make compression difficult, which predisposes to hardware failure.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: femoral-neck-fractures — Implant cut-out risk and prevention in femoral neck fixation",
+    "Orthobullets: femoral-neck-fracture-nonunion — Valgus intertrochanteric (Pauwels) osteotomy biomechanics in femoral neck nonunion"
+   ]
+  },
+  "D40": {
+   "text": "FAITH: overall reoperation and union did not differ between sliding hip screw and cannulated screws. In subgroups (displaced, basicervical, current smokers), the sliding hip screw had lower reoperation.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: femoral-neck-fractures — Femoral neck fracture sliding hip screw vs cannulated screws: overall FAITH results versus subgroups"
+   ]
+  },
+  "D41": {
+   "text": "FAITH found a higher rate of femoral head AVN with sliding hip screws than with cannulated screws.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: femoral-neck-fractures — FAITH trial: osteonecrosis after sliding hip screw vs cannulated screw fixation"
+   ]
+  },
+  "D42": {
+   "text": "Femoral neck-specific implants combining fixed-angle and sliding features have been introduced, with mixed results.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "AAOS ROCK: Femoral Neck Fractures in Young Adults (p.13)"
+   ]
+  },
+  "D43": {
+   "text": "A reduction with >10° malangulation (varus/valgus or ante/retroversion) or ≥5 mm displacement in any view is unacceptable and warrants open reduction.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "Orthobullets: femoral-neck-fractures — Closed reduction acceptability thresholds and reduction-quality assessment in femoral neck fractures"
+   ]
+  },
+  "D44": {
+   "text": "Fluoroscopy may underestimate residual displacement. Confirm the reduction with tangential imaging or direct visualization.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "Orthobullets: femoral-neck-fractures — Closed reduction acceptability thresholds and reduction-quality assessment in femoral neck fractures"
+   ]
+  },
+  "D45": {
+   "text": "Avoid varus: varus malreduction correlates closely with fixation failure. The average native neck-shaft angle is 125°.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "Orthobullets: femoral-neck-fractures — Varus malreduction and failure of cannulated screw fixation of femoral neck fractures",
+    "Orthobullets: hip-anatomy — Native femoral neck-shaft angle"
+   ]
+  },
+  "D46": {
+   "text": "Keep the inferior screw on the calcar. Screws placed more than 3 mm from the calcar are associated with nonunion.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "Orthobullets: femoral-neck-fractures — Femoral neck nonunion presentation and screw-position risk"
+   ]
+  },
+  "D47": {
+   "text": "With a sliding hip screw, check tip-apex distance (sum of tip-to-apex distances on AP and lateral) as the indicator of deep, central lag screw position.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "Orthobullets: femoral-head-fractures — Tip-to-apex distance (TAD) as a screw position measure",
+    "Orthobullets: femoral-neck-fractures — Tip-apex distance as an intraoperative lag screw check in femoral head fixation"
+   ]
+  },
+  "D48": {
+   "text": "Use live fluoroscopy, rolling the hip through rotation, to confirm no guidewire or screw has penetrated the femoral head articular surface.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D49": {
+   "text": "With a femoral shaft fracture, obtain an intraoperative lateral fluoroscopic view of the neck before fixation, and postoperative AP and lateral radiographs.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "Pocket Pimped"
+   ]
+  },
+  "D50": {
+   "text": "AVN is the most common complication after displaced fractures in young patients, reported at about 15-30%. Nonunion occurs in about 10%.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: femoral-neck-fractures — Young-adult femoral neck fracture osteonecrosis vs nonunion incidence"
+   ]
+  },
+  "D51": {
+   "text": "Femoral neck shortening and varus collapse are the most common complications of fixation in young patients.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: femoral-neck-fractures — Femoral neck fixation failure: salvage management"
+   ]
+  },
+  "D52": {
+   "text": "A starting point distal to the lesser trochanter creates a stress riser for peri-implant subtrochanteric fracture. Always start above the lesser trochanter.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Pocket Pimped",
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.755)"
+   ]
+  },
+  "D53": {
+   "text": "Triangle (rather than inverted triangle) configuration, displaced fracture, and borderline or unacceptable reduction are risk factors for nonunion after cannulated screw fixation.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: femoral-neck-fracture-nonunion — Cannulated screw fixation configuration and nonunion risk in femoral neck fracture"
+   ]
+  },
+  "D54": {
+   "text": "An ipsilateral neck fracture with a femoral shaft fracture is missed in up to 50% of cases. A comminuted midshaft fracture from axial loading should raise suspicion.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.786)",
+    "Orthobullets: femoral-neck-fractures — Midshaft femoral fracture: recognizing associated femoral neck fracture"
+   ]
+  },
+  "D55": {
+   "text": "In neck-shaft injuries, a cephalomedullary nail for both is associated with neck malreduction and AVN. Fix the neck with screws or a sliding hip screw, then nail the shaft.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.759)",
+    "Orthobullets: femoral-neck-fractures — Ipsilateral femoral neck and shaft fracture: fixation strategy and sequencing"
+   ]
+  },
+  "D56": {
+   "text": "Femoral neck fractures associated with shaft fractures typically have a high (vertical) Pauwels angle.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: femoral-neck-fractures — Management of displaced femoral neck fracture with ipsilateral femoral shaft fracture"
+   ]
+  },
+  "D57": {
+   "text": "With delayed presentation (more than two days from fracture to hospital), evaluate for DVT preoperatively.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: femoral-neck-fractures — Delayed presentation and DVT evaluation in hip fracture patients"
+   ]
+  },
+  "D58": {
+   "text": "Protected (touch-down to partial) weight bearing, advanced with radiographic healing; duration per surgeon preference.",
+   "kind": "draft:postop",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D59": {
+   "text": "VTE chemoprophylaxis per institutional protocol.",
+   "kind": "draft:postop",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D60": {
+   "text": "Serial radiographs for at least the first year to monitor for collapse, nonunion and osteonecrosis.",
+   "kind": "draft:postop",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D61": {
+   "text": "Nonunion can present as new varus collapse and shortening on radiographs after an initially anatomic reduction.",
+   "kind": "draft:postop",
+   "source": [
+    "Orthobullets: femoral-neck-fractures — Femoral neck nonunion presentation and screw-position risk"
+   ]
+  },
+  "D62": {
+   "text": "Smoking impairs fracture healing; counsel cessation.",
+   "kind": "draft:postop",
+   "source": [
+    "Orthobullets: fracture-healing — Patient factors that impair fracture healing"
+   ]
+  },
+  "D63": {
+   "text": "Prolonged NSAID exposure is associated with delayed union or nonunion. Low-dose, short-duration use was not.",
+   "kind": "draft:postop",
+   "source": [
+    "Orthobullets: fracture-healing — NSAID exposure duration and delayed union risk"
+   ]
+  },
+  "D64": {
+   "text": "After right lower-extremity fixation, brake travel time stays significantly increased until 6 weeks after weight bearing begins. Counsel on driving.",
+   "kind": "draft:postop",
+   "source": [
+    "Orthobullets: fracture-healing — Brake travel time after weight-bearing following lower extremity operative fixation"
+   ]
+  },
+  "D65": {
+   "text": "Displaced femoral neck fractures in young adults (typically <50) are treated urgently with anatomic reduction and internal fixation; arthroplasty is a salvage option.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D66": {
+   "text": "Reduction quality is the most important determinant of outcome, more than implant choice or timing.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D67": {
+   "text": "Reduction is unacceptable with >10° malangulation or ≥5 mm displacement in any view, and fluoroscopy may underestimate displacement.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D68": {
+   "text": "Varus malreduction correlates closely with fixation failure and nonunion.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D69": {
+   "text": "Inverted triangle screws go inferior on the calcar first, then posterior-superior and anterior-superior, starting above the lesser trochanter.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D70": {
+   "text": "The MFCA retinacular branches supply the adult head and are disrupted by displacement, making AVN (about 15-30%) the most common complication, ahead of nonunion (about 10%).",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D71": {
+   "text": "A sliding hip screw with derotation screw is favored for basicervical and vertical (Pauwels III) patterns.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D72": {
+   "text": "Varus nonunion with a viable head in a young patient is salvaged with a valgus intertrochanteric osteotomy.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D73": {
+   "text": "Q: What is the main blood supply to the adult femoral head? A: The medial femoral circumflex artery, via its posterosuperior and posteroinferior retinacular branches. The inferior gluteal artery dominates in a minority of hips.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D74": {
+   "text": "Q: What is the single most important factor in preventing AVN and nonunion in a young patient's femoral neck fracture? A: Quality of reduction. Anatomic reduction matters more than implant choice or surgical timing.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D75": {
+   "text": "Q: When is a closed reduction unacceptable? A: Malangulation >10° (varus/valgus or ante/retroversion) or ≥5 mm displacement in any view. Then open reduction is warranted.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D76": {
+   "text": "Q: In what order do you place inverted triangle screws? A: Inferior along the calcar first, then posterior-superior, then anterior-superior.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D77": {
+   "text": "Q: Why must the starting point be above the lesser trochanter? A: A starting point distal to it creates a stress riser for subtrochanteric fracture.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D78": {
+   "text": "Q: Describe the Pauwels classification and its significance. A: Fracture-line angle from horizontal: I <30°, II 30-50°, III >50°. Type III has the most shear, is the most unstable, and is associated with nonunion and AVN.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D79": {
+   "text": "Q: What implant would you consider for a vertical or basicervical fracture? A: A sliding hip screw plus derotation screw.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D80": {
+   "text": "Q: What did the FAITH trial show? A: No overall difference in reoperation or union between sliding hip screw and cannulated screws. Lower reoperation with sliding hip screw in displaced, basicervical and smoker subgroups. Higher AVN with sliding hip screw.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D81": {
+   "text": "Q: What are the most common complications and their rates in young displaced fractures? A: Osteonecrosis is most common at about 15-30%. Nonunion is about 10%.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D82": {
+   "text": "Q: Why are femoral neck fractures at higher risk of nonunion than other hip fractures? A: They are intracapsular. Nonunion is also associated with initial displacement and varus malreduction.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D83": {
+   "text": "Q: In ipsilateral neck and shaft fractures, which do you fix first and why? A: The femoral neck first, because of AVN risk. Use screws or a sliding hip screw, then fix the shaft.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D84": {
+   "text": "Q: A young patient develops varus nonunion with a viable, well-preserved head. What do you do? A: Valgus intertrochanteric osteotomy with blade plate. It converts shear across a vertical fracture line into compression. Reported union is roughly 80-90%.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D85": {
+   "text": "Q: How do you choose the side-plate angle for a valgization osteotomy with a DHS? A: Plate angle equals guide pin insertion angle plus osteotomy wedge angle. For example, a 130° trajectory plus a 20° wedge needs a 150° plate.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D86": {
+   "text": "Q: Why use an anterior rather than posterior approach for open reduction? A: Anterior-based approaches avoid the MFCA. The posterior approach risks disrupting it and causing AVN.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D87": {
+   "text": "Q: What does absolute stability require, and how does the fracture heal? A: Anatomic reduction, compression and strain below 2%. Healing is primary, by Haversian remodeling via cutting cones, without callus.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "A1": {
+   "text": "[Anterior hip approach (Smith-Petersen)] corridor: Superficial interval between sartorius and tensor fasciae latae; deep interval between rectus femoris and gluteus medius",
+   "kind": "approach:corridor",
+   "source": [
+    "Anterior hip approach (Smith-Petersen)"
+   ]
+  },
+  "A2": {
+   "text": "[Anterior hip approach (Smith-Petersen)] positioning: Position the patient supine on a radiolucent table; the setup should permit imaging and manipulation of the operative leg.",
+   "kind": "approach:positioning",
+   "source": [
+    "Anterior hip approach (Smith-Petersen)"
+   ]
+  },
+  "A3": {
+   "text": "[Anterior hip approach (Smith-Petersen)] incision: Begin just distal and lateral to the anterior superior iliac spine and extend distally in line with the tensor fasciae latae.",
+   "kind": "approach:incision",
+   "source": [
+    "Anterior hip approach (Smith-Petersen)"
+   ]
+  },
+  "A4": {
+   "text": "[Anterior hip approach (Smith-Petersen)] superficial interval: Develop the internervous interval between sartorius (femoral nerve) medially and tensor fasciae latae (superior gluteal nerve) laterally.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Anterior hip approach (Smith-Petersen)"
+   ]
+  },
+  "A5": {
+   "text": "[Anterior hip approach (Smith-Petersen)] deep interval: Continue between rectus femoris medially and gluteus medius laterally to reach the anterior capsule.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Anterior hip approach (Smith-Petersen)"
+   ]
+  },
+  "A6": {
+   "text": "[Anterior hip approach (Smith-Petersen)] layers: Skin and subcutaneous tissue, tensor fascia, sartorius–tensor interval, rectus–gluteus interval, then anterior hip capsule.",
+   "kind": "approach:layers",
+   "source": [
+    "Anterior hip approach (Smith-Petersen)"
+   ]
+  },
+  "A7": {
+   "text": "[Anterior hip approach (Smith-Petersen)] structures at risk: The lateral femoral cutaneous nerve is vulnerable near the anterior superior iliac spine and medial edge of the tensor fasciae latae.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Anterior hip approach (Smith-Petersen)"
+   ]
+  },
+  "A8": {
+   "text": "[Anterior hip approach (Smith-Petersen)] structures at risk: The femoral nerve and vessels are endangered by deep or medially directed instrumentation and retractors.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Anterior hip approach (Smith-Petersen)"
+   ]
+  },
+  "A9": {
+   "text": "[Anterior hip approach (Smith-Petersen)] danger zones: Keep the initial fascial opening lateral and protect the lateral femoral cutaneous nerve by avoiding aggressive medial subcutaneous dissection.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Anterior hip approach (Smith-Petersen)"
+   ]
+  },
+  "A10": {
+   "text": "[Anterior hip approach (Smith-Petersen)] exposure: Provides direct anterior access to the hip capsule, femoral head and neck, and adjacent ilium; distal extension can increase access to the proximal femur.",
+   "kind": "approach:exposure",
+   "source": [
+    "Anterior hip approach (Smith-Petersen)"
+   ]
+  },
+  "A11": {
+   "text": "[Anterior hip approach (Smith-Petersen)] indications: Useful for anterior hip arthroplasty, open reduction requiring anterior capsular access, biopsy, drainage, and selected reconstructive procedures.",
+   "kind": "approach:indications",
+   "source": [
+    "Anterior hip approach (Smith-Petersen)"
+   ]
+  },
+  "A12": {
+   "text": "[Anterior hip approach (Smith-Petersen)] closure: Repair the capsule when indicated, restore any released rectus origin, and close tensor fascia without entrapping the lateral femoral cutaneous nerve.",
+   "kind": "approach:closure",
+   "source": [
+    "Anterior hip approach (Smith-Petersen)"
+   ]
+  },
+  "A13": {
+   "text": "[Anterolateral hip approach (Watson-Jones)] corridor: Interval between tensor fasciae latae anteriorly and gluteus medius posteriorly",
+   "kind": "approach:corridor",
+   "source": [
+    "Anterolateral hip approach (Watson-Jones)"
+   ]
+  },
+  "A14": {
+   "text": "[Anterolateral hip approach (Watson-Jones)] positioning: Position supine or lateral according to the planned procedure, with the greater trochanter and anterior superior iliac spine accessible.",
+   "kind": "approach:positioning",
+   "source": [
+    "Anterolateral hip approach (Watson-Jones)"
+   ]
+  },
+  "A15": {
+   "text": "[Anterolateral hip approach (Watson-Jones)] incision: Center the incision over the anterolateral greater trochanter, extending proximally toward the anterior superior iliac spine and distally along the femur as needed.",
+   "kind": "approach:incision",
+   "source": [
+    "Anterolateral hip approach (Watson-Jones)"
+   ]
+  },
+  "A16": {
+   "text": "[Anterolateral hip approach (Watson-Jones)] superficial interval: Open fascia lata and develop the interval between tensor fasciae latae anteriorly and gluteus medius posteriorly.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Anterolateral hip approach (Watson-Jones)"
+   ]
+  },
+  "A17": {
+   "text": "[Anterolateral hip approach (Watson-Jones)] deep interval: Expose the anterior capsule while protecting the abductors; limited release of anterior vastus lateralis or abductor insertion may be required by the procedure.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Anterolateral hip approach (Watson-Jones)"
+   ]
+  },
+  "A18": {
+   "text": "[Anterolateral hip approach (Watson-Jones)] layers: Skin, subcutaneous tissue, fascia lata, tensor–gluteus medius interval, pericapsular tissue, then anterior hip capsule.",
+   "kind": "approach:layers",
+   "source": [
+    "Anterolateral hip approach (Watson-Jones)"
+   ]
+  },
+  "A19": {
+   "text": "[Anterolateral hip approach (Watson-Jones)] structures at risk: The superior gluteal nerve and vessels limit proximal dissection, and femoral neurovascular structures are at risk from anterior retractor placement.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Anterolateral hip approach (Watson-Jones)"
+   ]
+  },
+  "A20": {
+   "text": "[Anterolateral hip approach (Watson-Jones)] danger zones: Do not extend the gluteus medius dissection proximally without accounting for the superior gluteal neurovascular bundle.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Anterolateral hip approach (Watson-Jones)"
+   ]
+  },
+  "A21": {
+   "text": "[Anterolateral hip approach (Watson-Jones)] exposure: Provides access to the anterior hip capsule, acetabular rim, femoral neck, and lateral proximal femur.",
+   "kind": "approach:exposure",
+   "source": [
+    "Anterolateral hip approach (Watson-Jones)"
+   ]
+  },
+  "A22": {
+   "text": "[Anterolateral hip approach (Watson-Jones)] indications: Applicable to total hip arthroplasty, hemiarthroplasty, selected femoral-neck fracture procedures, and proximal-femoral exposure.",
+   "kind": "approach:indications",
+   "source": [
+    "Anterolateral hip approach (Watson-Jones)"
+   ]
+  },
+  "A23": {
+   "text": "[Anterolateral hip approach (Watson-Jones)] closure: Repair the capsule and any released abductor or vastus lateralis attachment, then close fascia lata securely.",
+   "kind": "approach:closure",
+   "source": [
+    "Anterolateral hip approach (Watson-Jones)"
+   ]
+  },
+  "A24": {
+   "text": "[Percutaneous screw fixation of the femoral neck] corridor: Percutaneous fixation corridor",
+   "kind": "approach:corridor",
+   "source": [
+    "Percutaneous screw fixation of the femoral neck"
+   ]
+  },
+  "A25": {
+   "text": "[Percutaneous screw fixation of the femoral neck] indications: Preserve this route when percutaneous fixation is the explicitly planned treatment and an open reduction exposure is not requested.",
+   "kind": "approach:indications",
+   "source": [
+    "Percutaneous screw fixation of the femoral neck"
+   ]
+  },
+  "A26": {
+   "text": "[Lateral approach via trochanteric flip to the proximal femur] corridor: Lateral trochanteric flip osteotomy with abductors and vastus lateralis attached, mobilized anteriorly with obturator externus kept intact to protect the medial femoral circumflex artery, exposing the anterolateral femoral head and neck without full dislocation",
+   "kind": "approach:corridor",
+   "source": [
+    "Lateral approach via trochanteric flip to the proximal femur"
+   ]
+  },
+  "A27": {
+   "text": "[Lateral approach via trochanteric flip to the proximal femur] positioning: Position in lateral decubitus with OR-table support for safe access to the trochanter and hip.",
+   "kind": "approach:positioning",
+   "source": [
+    "Lateral approach via trochanteric flip to the proximal femur"
+   ]
+  },
+  "A28": {
+   "text": "[Lateral approach via trochanteric flip to the proximal femur] incision: Use a lateral incision over the trochanter through the fascia lata to the Gibson interval.",
+   "kind": "approach:incision",
+   "source": [
+    "Lateral approach via trochanteric flip to the proximal femur"
+   ]
+  },
+  "A29": {
+   "text": "[Lateral approach via trochanteric flip to the proximal femur] superficial interval: Make a trochanteric flip osteotomy about 1.5 cm thick leaving a 5 mm posterior gluteus medius cuff on the shaft, keeping the abductors and vastus lateralis on the fragment.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Lateral approach via trochanteric flip to the proximal femur"
+   ]
+  },
+  "A30": {
+   "text": "[Lateral approach via trochanteric flip to the proximal femur] deep interval: Move the trochanter anteriorly in continuity with the abductors, keep dissection cranial to piriformis with obturator externus intact to protect the medial femoral circumflex artery, and use an inside-out technique to release remaining periosteum, then a Z-capsulotomy to see the anterolateral head and neck.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Lateral approach via trochanteric flip to the proximal femur"
+   ]
+  },
+  "A31": {
+   "text": "[Lateral approach via trochanteric flip to the proximal femur] layers: Skin, fascia lata, the trochanteric flip with abductors and vastus lateralis, the short external rotators and obturator externus, and the hip capsule.",
+   "kind": "approach:layers",
+   "source": [
+    "Lateral approach via trochanteric flip to the proximal femur"
+   ]
+  },
+  "A32": {
+   "text": "[Lateral approach via trochanteric flip to the proximal femur] structures at risk: The medial femoral circumflex artery is the primary structure at risk, threatened by an inadequate or too-deep osteotomy or detachment of obturator externus.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Lateral approach via trochanteric flip to the proximal femur"
+   ]
+  },
+  "A33": {
+   "text": "[Lateral approach via trochanteric flip to the proximal femur] danger zones: The zone between gemellus superior and piriformis where the medial femoral circumflex artery enters the capsule is the danger zone.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Lateral approach via trochanteric flip to the proximal femur"
+   ]
+  },
+  "A34": {
+   "text": "[Lateral approach via trochanteric flip to the proximal femur] exposure: Exposes the anterior and lateral aspect of the femoral head and the labrum without full dislocation.",
+   "kind": "approach:exposure",
+   "source": [
+    "Lateral approach via trochanteric flip to the proximal femur"
+   ]
+  },
+  "A35": {
+   "text": "[Lateral approach via trochanteric flip to the proximal femur] indications: Indicated for intracapsular fractures when a full surgical dislocation is not appropriate.",
+   "kind": "approach:indications",
+   "source": [
+    "Lateral approach via trochanteric flip to the proximal femur"
+   ]
+  },
+  "A36": {
+   "text": "[Lateral approach via trochanteric flip to the proximal femur] closure: Fix the trochanter with two 3.5 mm cortex screws perpendicular to the osteotomy, close the capsule loosely, and repair the bursa.",
+   "kind": "approach:closure",
+   "source": [
+    "Lateral approach via trochanteric flip to the proximal femur"
+   ]
+  },
+  "F1": {
+   "text": "Displaced femoral neck fractures in elderly patients are best treated with arthroplasty rather than internal fixation because of the high rate of nonunion and revision after fixation. (board fact, tested 7x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Elderly displaced FNF: arthroplasty over internal fixation"
+   ]
+  },
+  "F2": {
+   "text": "Active older patients with displaced femoral neck fractures should be treated with total hip arthroplasty (THA). (board fact, tested 6x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Active elderly displaced FNF: THA over hemiarthroplasty"
+   ]
+  },
+  "F3": {
+   "text": "Total hip arthroplasty (THA) has a higher dislocation rate than hemiarthroplasty (HA) for displaced femoral neck fractures. (board fact, tested 4x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: THA has higher dislocation risk than hemiarthroplasty"
+   ]
+  },
+  "F4": {
+   "text": "Femoral neck nonunion after fixation is treated with valgus intertrochanteric osteotomy, which converts shear force of a vertical fracture line into horizontal compressive force. (board fact, tested 4x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Valgus osteotomy treats young nonunion by converting shear to compression"
+   ]
+  },
+  "F5": {
+   "text": "Quality of reduction, particularly anatomic reduction, is the most important predictor of healing after internal fixation of femoral neck fractures. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Reduction quality, especially anatomic, drives young ORIF outcomes"
+   ]
+  },
+  "F6": {
+   "text": "Cemented femoral stem fixation is associated with a reduced incidence of short-term postoperative periprosthetic femur fracture compared with uncemented fixation. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Cemented stems lower periprosthetic fracture than uncemented"
+   ]
+  },
+  "F7": {
+   "text": "In young patients with displaced femoral neck fractures, osteonecrosis is the most common complication, with a reported rate near 27% versus about 10% for nonunion. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Young FNF: osteonecrosis is most common complication"
+   ]
+  },
+  "F8": {
+   "text": "A Timed Up and Go score measured about 3 weeks after hemiarthroplasty for hip fracture can predict ambulatory aid use two years after fracture. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Timed Up and Go predicts walking aid need"
+   ]
+  },
+  "F9": {
+   "text": "Hemiarthroplasty is generally favored for non-ambulatory, multiple-comorbidity patients with short life expectancy, whereas healthy, functionally independent community ambulators are generally treated with total hip arthroplasty. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Hemiarthroplasty for non-ambulatory or minimally ambulatory elderly"
+   ]
+  },
+  "F10": {
+   "text": "Femoral neck fracture carries an estimated one-year mortality of 20% or more and an estimated 50% rate of loss of independence in older adults. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: One-year mortality after hip fracture about 20-30%"
+   ]
+  },
+  "F11": {
+   "text": "Surgical treatment of hip fractures within 24 hours of admission is associated with decreased mortality and complication rates. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Surgery within 24 hours of admission lowers mortality"
+   ]
+  },
+  "F12": {
+   "text": "Preoperative ambulation without an assistive device is associated with independent living at 1 year after femoral neck fracture treatment. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Preoperative ambulation predicts independent living at one year"
+   ]
+  },
+  "F13": {
+   "text": "In femoral neck fractures treated with internal fixation, the FAITH randomized trial found a higher rate of femoral head avascular necrosis with sliding hip screws than with cannulated screws. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: FAITH trial: sliding hip screw more AVN than cannulated screws"
+   ]
+  },
+  "F14": {
+   "text": "Total hip arthroplasty may provide improved hip function, pain relief, and outcome scores compared with hemiarthroplasty for displaced femoral neck fractures in elderly patients without dementia. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: THA may outperform hemiarthroplasty in elderly without dementia"
+   ]
+  },
+  "F15": {
+   "text": "Cemented hemiarthroplasty is associated with improved short- and medium-term mobility compared with uncemented hemiarthroplasty for displaced femoral neck fractures in elderly patients. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Cemented hemiarthroplasty improves short-term mobility"
+   ]
+  },
+  "F16": {
+   "text": "In patients on direct oral anticoagulants with hip fractures, expeditious surgery within 24-48 hours of injury is associated with shorter length of stay, reduced mortality risk, and fewer perioperative medical complications. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: DOAC patients: surgery within 24-48 hours"
+   ]
+  },
+  "F17": {
+   "text": "The posterior approach to hemiarthroplasty for femoral neck fracture is associated with increased rates of postoperative dislocation. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Posterior approach increases hemiarthroplasty dislocation"
+   ]
+  },
+  "F18": {
+   "text": "In femoral neck fractures, sliding hip screw fixation has lower reoperation rates than multiple cannulated screw fixation in displaced, basicervical, and current-smoker subgroups. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Sliding hip screw has lower reoperation in subgroups"
+   ]
+  },
+  "F19": {
+   "text": "In suspected occult hip fracture with negative initial radiographs, MRI is the advanced imaging of choice for diagnosis. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: MRI is most sensitive for occult hip fracture"
+   ]
+  },
+  "F20": {
+   "text": "After a femoral neck fracture, the position of flexion, abduction, and external rotation produces the lowest intracapsular hip pressure. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Hip flexion, abduction, external rotation gives lowest intracapsular pressure"
+   ]
+  },
+  "F21": {
+   "text": "In geriatric hip fracture patients, postoperative delirium is associated with longer hospital length of stay. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Postoperative delirium prolongs hospital stay"
+   ]
+  },
+  "F22": {
+   "text": "In hip fracture surgery, delaying fixation more than 4 days is associated with significantly increased mortality compared with earlier surgery. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Delay beyond four days raises mortality"
+   ]
+  },
+  "F23": {
+   "text": "In hip fracture patients, poor pre-injury cognitive function is associated with increased mortality. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Pre-injury cognitive impairment increases mortality"
+   ]
+  },
+  "F24": {
+   "text": "In hip fracture patients, ASA physical status class predicts mortality after surgery. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: ASA class predicts post-surgical mortality"
+   ]
+  },
+  "F25": {
+   "text": "Femoral neck fractures in elderly patients carry substantial mortality, with in-hospital mortality of approximately 6% in current practice. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: In-hospital mortality about 6% for elderly femoral neck fractures"
+   ]
+  },
+  "F26": {
+   "text": "In a randomized trial of patients older than 60 with intracapsular femoral neck fractures, cemented hemiarthroplasty produced higher health-related quality of life at 4 months postoperatively than cementless hemiarthroplasty. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Cemented hemiarthroplasty improves quality of life"
+   ]
+  },
+  "F27": {
+   "text": "For displaced femoral neck fractures in patients over 50, THA gives modestly better function scores than hemiarthroplasty. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: THA modestly beats hemi for displaced neck fracture"
+   ]
+  },
+  "F28": {
+   "text": "Cemented femoral stem fixation is associated with lower aseptic revision rates than uncemented fixation after hemiarthroplasty for femoral neck fracture. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Cemented stems lower aseptic revision than uncemented"
+   ]
+  },
+  "F29": {
+   "text": "Posterior acetabular wall insufficiency is a structural risk factor for dislocation after hemiarthroplasty performed through the posterior approach. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Posterior acetabular wall insufficiency predisposes to dislocation"
+   ]
+  },
+  "F30": {
+   "text": "Said et al. recommended valgus intertrochanteric osteotomy for relatively young patients with femoral neck nonunion. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Said et al: valgus intertrochanteric osteotomy for young neck nonunion"
+   ]
+  }
+ },
+ "common": {
+  "plan": "Urgent anatomic reduction and internal fixation of a displaced femoral neck fracture in a young adult, with the reduction quality checked before fixation is finalized.",
+  "indication": [
+   {
+    "text": "Displaced femoral neck fracture in a physiologically young adult (typically under 50) is treated with anatomic reduction and internal fixation.",
+    "cite": [
+     "D1",
+     "D65"
+    ]
+   },
+   {
+    "text": "Fixation is indicated for both stable and unstable young-patient fractures; Garden III-IV are unstable.",
+    "cite": [
+     "D2",
+     "D8"
+    ]
+   },
+   {
+    "text": "Pauwels III (>50°) and vertical patterns carry the most shear and highest nonunion and AVN risk.",
+    "cite": [
+     "D9",
+     "D78"
+    ]
+   },
+   {
+    "text": "Arthroplasty is a salvage option only; THA is poorly suited to high-demand young patients.",
+    "cite": [
+     "D5",
+     "D13"
+    ]
+   },
+   {
+    "text": "Fixation is urgent because head blood supply is at risk; resuscitation takes precedence. Surgery within 24 hours is associated with lower mortality and complications.",
+    "cite": [
+     "D4",
+     "F11"
+    ]
+   }
+  ],
+  "setup": [
+   {
+    "text": "General or neuraxial anesthesia; give preoperative antibiotics; no tourniquet.",
+    "cite": [
+     "D14"
+    ]
+   },
+   {
+    "text": "Supine on a fracture table (well-padded perineal post, contralateral leg hemilithotomy or scissored) or a radiolucent flat-top table with a bump if open reduction is planned.",
+    "cite": [
+     "D15"
+    ]
+   },
+   {
+    "text": "C-arm from the contralateral side. Confirm true AP and lateral views of the head and neck before prepping.",
+    "cite": [
+     "D16"
+    ]
+   },
+   {
+    "text": "Use only the hip traction needed for reduction; traction raises intracapsular pressure and can reduce head perfusion.",
+    "cite": [
+     "D17"
+    ]
+   },
+   {
+    "text": "Limb is typically shortened and externally rotated; the flexed, externally rotated position is the one of lowest intracapsular pressure.",
+    "cite": [
+     "D6",
+     "F20"
+    ]
+   },
+   {
+    "text": "If the fracture has ipsilateral shaft involvement, confirm the neck on lateral fluoroscopy before fixing the neck first.",
+    "cite": [
+     "D49",
+     "D11"
+    ]
+   }
+  ],
+  "approach": {
+   "name": "Percutaneous lateral screw fixation after traction-table reduction",
+   "incision": {
+    "text": "Small stab incisions over the lateral proximal femur for guidewires and cannulated screws; the implant incision is separate from any anterior exposure.",
+    "cite": [
+     "D25",
+     "D18"
+    ]
+   },
+   "intervals": [
+    {
+     "text": "No capsular exposure in the default percutaneous route; fixation is through the lateral corridor.",
+     "cite": [
+      "A24",
+      "A25"
+     ]
+    }
+   ],
+   "exposure": [
+    {
+     "text": "Fluoroscopic guidance only; open exposure of the neck is reserved for failed closed reduction.",
+     "cite": [
+      "D22",
+      "A25"
+     ]
+    }
+   ]
+  },
+  "steps": [
+   {
+    "title": "Closed reduction on traction table",
+    "text": "Reduce on the traction table, controlling traction, correcting varus and rotation.",
+    "cite": [
+     "D22",
+     "D17",
+     "D45"
+    ]
+   },
+   {
+    "title": "Confirm reduction",
+    "text": "Check AP and lateral views; use tangential imaging because fluoroscopy can underestimate displacement.",
+    "cite": [
+     "D43",
+     "D44"
+    ]
+   },
+   {
+    "title": "Provisional fixation",
+    "text": "Hold the reduction with provisional K-wires before placing definitive screws.",
+    "cite": [
+     "D24"
+    ]
+   },
+   {
+    "title": "Inferior calcar wire first",
+    "text": "Place the first guidewire inferiorly along the calcar, starting above the lesser trochanter.",
+    "cite": [
+     "D25",
+     "D69",
+     "D52"
+    ]
+   },
+   {
+    "title": "Posterior-superior wire",
+    "text": "Place the second wire posterior-superior in the inverted triangle.",
+    "cite": [
+     "D25",
+     "D76"
+    ]
+   },
+   {
+    "title": "Anterior-superior wire",
+    "text": "Place the third wire anterior-superior to complete the inverted triangle.",
+    "cite": [
+     "D25",
+     "D36"
+    ]
+   },
+   {
+    "title": "Screw placement and cortex contact",
+    "text": "Drill and place screws so shafts abut the inferior and posterior neck cortex; the fracture settles until screws contact cortex.",
+    "cite": [
+     "D26",
+     "D36"
+    ]
+   },
+   {
+    "title": "Verify and finish",
+    "text": "Confirm no head penetration with live rotation, remove provisional wires, irrigate and close in layers.",
+    "cite": [
+     "D48",
+     "D27"
+    ]
+   }
+  ],
+  "decisions": [
+   {
+    "title": "Closed or open reduction",
+    "text": "Accept closed reduction only if malangulation is ≤10° and displacement is <5 mm in every view; otherwise go to open reduction.",
+    "cite": [
+     "D43",
+     "D22",
+     "D3"
+    ]
+   },
+   {
+    "title": "Cannulated screws or SHS",
+    "text": "Cannulated screws are the default; SHS is chosen for basicervical or vertical patterns, and the literature does not show superiority of either overall.",
+    "cite": [
+     "D35",
+     "D38",
+     "D40"
+    ]
+   },
+   {
+    "title": "Ipsilateral shaft fracture",
+    "text": "Fix the neck with screws or SHS first, then the shaft; avoid a cephalomedullary nail for both.",
+    "cite": [
+     "D11",
+     "D55",
+     "D83"
+    ]
+   },
+   {
+    "title": "Timing",
+    "text": "Fixation within 24 hours; delay beyond 4 days is associated with higher mortality, so do not defer without reason.",
+    "cite": [
+     "F11",
+     "F22",
+     "D4"
+    ]
+   }
+  ],
+  "danger": [
+   {
+    "structure": "Medial femoral circumflex artery and retinacular branches",
+    "when": "Displacement disrupts them; posterior or medial dissection risks them further.",
+    "protect": "Keep reduction gentle, avoid posterior dissection, and keep retractors on bone around the neck.",
+    "cite": [
+     "D28",
+     "D29",
+     "D34"
+    ]
+   },
+   {
+    "structure": "Posterior-cranial neck and head blood supply",
+    "when": "A posterior-cranial screw can injure the head supply.",
+    "protect": "Place screws along the calcar and inferior-posterior neck; avoid the posterior-cranial neck.",
+    "cite": [
+     "D30",
+     "D37"
+    ]
+   },
+   {
+    "structure": "Proximal femoral cortex at the starting point",
+    "when": "A starting point distal to the lesser trochanter creates a subtrochanteric stress riser.",
+    "protect": "Always start above the lesser trochanter.",
+    "cite": [
+     "D52"
+    ]
+   },
+   {
+    "structure": "Femoral head articular surface",
+    "when": "Guidewire or screw penetrates the head.",
+    "protect": "Roll the hip through rotation under live fluoroscopy before final screw seating.",
+    "cite": [
+     "D48"
+    ]
+   }
+  ],
+  "postop": {
+   "immobilization": "No hip brace; standard postoperative care per protocol.",
+   "weight_bearing": "Protected (touch-down to partial) weight bearing, advanced with radiographic healing.",
+   "motion": "Hip range of motion per protocol; no hip precautions for internal fixation.",
+   "dvt": "VTE chemoprophylaxis per protocol; if presentation was more than two days after injury, evaluate for DVT preoperatively.",
+   "follow_up": "Serial radiographs for at least the first year for collapse, nonunion and osteonecrosis.",
+   "red_flags": [
+    "New varus collapse or shortening on radiographs suggests nonunion.",
+    "Persistent or new hip pain, especially with reduced motion, suggests osteonecrosis.",
+    "Calf swelling or dyspnea: evaluate for DVT or PE.",
+    "Wound drainage or fever: evaluate for infection."
+   ],
+   "ask_attending": [
+    "Protected weight bearing for how many weeks before advancing?",
+    "Will you allow partial weight bearing at the first visit?",
+    "Imaging interval after discharge: at what intervals should radiographs be taken?"
+   ],
+   "cite": [
+    "D58",
+    "D59",
+    "D57",
+    "D60",
+    "D61",
+    "D50",
+    "D64"
+   ]
+  },
+  "must_know": [
+   {
+    "text": "Reduction quality is the most important determinant of outcome, more than implant choice or timing.",
+    "cite": [
+     "D66",
+     "F5"
+    ]
+   },
+   {
+    "text": "Unacceptable reduction is >10° malangulation or ≥5 mm displacement in any view; fluoroscopy can underestimate displacement.",
+    "cite": [
+     "D67",
+     "D43",
+     "D44"
+    ]
+   },
+   {
+    "text": "Varus malreduction correlates closely with fixation failure and nonunion; avoid varus.",
+    "cite": [
+     "D68",
+     "D45"
+    ]
+   },
+   {
+    "text": "Inverted triangle order: inferior on the calcar first, then posterior-superior, then anterior-superior, starting above the lesser trochanter.",
+    "cite": [
+     "D69",
+     "D52"
+    ]
+   },
+   {
+    "text": "AVN (about 15-30%) is the most common complication, ahead of nonunion (about 10%).",
+    "cite": [
+     "D70",
+     "F7"
+    ]
+   },
+   {
+    "text": "Ipsilateral neck and shaft: fix the neck first with screws or SHS, then nail or plate the shaft.",
+    "cite": [
+     "D11",
+     "D55"
+    ]
+   }
+  ],
+  "oral_questions": [
+   {
+    "q": "What is the main blood supply to the adult femoral head?",
+    "a": "The medial femoral circumflex artery via posterosuperior and posteroinferior retinacular branches; displacement disrupts it.",
+    "cite": [
+     "D73",
+     "D28"
+    ]
+   },
+   {
+    "q": "When is closed reduction unacceptable?",
+    "a": "Malangulation >10° in any plane or ≥5 mm displacement in any view; then open reduction is warranted.",
+    "cite": [
+     "D75",
+     "D43"
+    ]
+   },
+   {
+    "q": "In what order do you place inverted triangle screws?",
+    "a": "Inferior along the calcar first, then posterior-superior, then anterior-superior.",
+    "cite": [
+     "D76",
+     "D25"
+    ]
+   },
+   {
+    "q": "Why start above the lesser trochanter?",
+    "a": "A starting point distal to it creates a stress riser for subtrochanteric fracture.",
+    "cite": [
+     "D77",
+     "D52"
+    ]
+   },
+   {
+    "q": "What is the most common complication in young displaced fractures and its rate?",
+    "a": "Osteonecrosis at about 15-30%; nonunion about 10%.",
+    "cite": [
+     "D81",
+     "F7"
+    ]
+   }
+  ],
+  "gaps": []
+ },
+ "variants": [
+  {
+   "id": "cr_cannulated",
+   "label": "Acceptable closed reduction, cannulated screws (default)",
+   "your_case": "Garden I-IV, subcapital or transcervical, closed reduction on traction table is within tolerance; fixation with three inverted-triangle cannulated screws.",
+   "match_terms": [
+    "closed reduction",
+    "cannulated",
+    "inverted triangle",
+    "subcapital",
+    "garden",
+    "three screws",
+    "percutaneous"
+   ],
+   "is_default": true,
+   "plan": "Reduce on traction table, confirm, then place three cannulated screws in an inverted triangle through lateral stab incisions.",
+   "approach_name": "",
+   "approach_notes": [
+    {
+     "text": "Percutaneous lateral corridor; no open capsular exposure is requested for this route.",
+     "cite": [
+      "A24",
+      "A25"
+     ]
+    },
+    {
+     "text": "Start above the lesser trochanter and keep the inferior screw on the calcar.",
+     "cite": [
+      "D52",
+      "D46"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Closed reduction on traction table with varus and rotation corrected.",
+     "check": "AP and lateral views show ≤10° malangulation and <5 mm displacement, confirmed tangentially.",
+     "mistake": "Accepting an unacceptable reduction leads to varus collapse, fixation failure and nonunion.",
+     "cite": [
+      "D22",
+      "D43",
+      "D44",
+      "D45"
+     ]
+    },
+    {
+     "step": "Place the first guidewire inferiorly along the calcar, then posterior-superior, then anterior-superior.",
+     "check": "Inferior wire sits on the calcar, within 3 mm of it, and the triangle is inverted.",
+     "mistake": "A screw more than 3 mm from the calcar, or a standard triangle, is associated with nonunion.",
+     "cite": [
+      "D25",
+      "D46",
+      "D53"
+     ]
+    },
+    {
+     "step": "Seat screws so shafts abut inferior and posterior cortex; confirm with rolling fluoroscopy.",
+     "check": "No head penetration on rotation views; screws touch inferior and posterior cortex.",
+     "mistake": "Head penetration or posterior-cranial placement threatens the femoral head supply and articular surface.",
+     "cite": [
+      "D26",
+      "D48",
+      "D30"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Triangle configuration",
+     "text": "Use the inverted triangle; it has higher ultimate load and union rates than a standard triangle.",
+     "cite": [
+      "D36",
+      "D53"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Posterior-cranial neck",
+     "when": "Screw placed in the posterior-cranial neck.",
+     "protect": "Keep screws calcar-based and posterior-inferior.",
+     "cite": [
+      "D30",
+      "D37"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Protected weight bearing; advance with healing on serial radiographs.",
+     "cite": [
+      "D58",
+      "D60"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "open_reduction",
+   "label": "Closed reduction unacceptable: open reduction then screws",
+   "your_case": "Closed reduction on traction table is unacceptable (>10° malangulation or ≥5 mm displacement); open anterior reduction under vision, then inverted-triangle screws.",
+   "match_terms": [
+    "open reduction",
+    "unacceptable reduction",
+    "malreduction",
+    "anterior approach",
+    "smith-petersen",
+    "anterolateral",
+    "joystick"
+   ],
+   "is_default": false,
+   "plan": "Open anterior reduction under direct vision with a joystick, provisional K-wires, then inverted-triangle screws through a separate lateral incision.",
+   "approach_name": "Modified Smith-Petersen anterior approach with separate lateral implant incision",
+   "approach_notes": [
+    {
+     "text": "Superficial interval sartorius (femoral n.) and TFL (superior gluteal n.); deep interval rectus femoris and gluteus medius.",
+     "cite": [
+      "D20",
+      "A4",
+      "A5"
+     ]
+    },
+    {
+     "text": "Make a T- or H-shaped capsulotomy along the anterior neck axis; avoid the posterosuperior neck and retinacular vessels.",
+     "cite": [
+      "D21"
+     ]
+    },
+    {
+     "text": "Anterior approach avoids the MFCA; posterior approach risks it and is not used.",
+     "cite": [
+      "D19",
+      "D86"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Open the capsule, evacuate hematoma, and expose the anterior neck.",
+     "check": "Anterior neck and fracture line visible under direct vision; posterosuperior retinacular vessels preserved.",
+     "mistake": "Dissection of the posterosuperior neck disrupts the retinacular supply and raises AVN risk.",
+     "cite": [
+      "D21",
+      "D23",
+      "D28"
+     ]
+    },
+    {
+     "step": "Reduce under vision with a joystick in the head and pointed clamps across the anterior neck; hold with provisional K-wires.",
+     "check": "Varus and rotation corrected; malangulation ≤10° and displacement <5 mm on AP and lateral, confirmed tangentially.",
+     "mistake": "Fluoroscopy underestimates residual displacement; an incomplete reduction leads to varus collapse.",
+     "cite": [
+      "D24",
+      "D44",
+      "D43"
+     ]
+    },
+    {
+     "step": "Place guidewires through the lateral incision in inferior, posterior-superior, anterior-superior order, then screws.",
+     "check": "Inferior wire on calcar; no head penetration on rotation views.",
+     "mistake": "Wrong wire order or a starting point below the lesser trochanter risks failure and subtrochanteric fracture.",
+     "cite": [
+      "D25",
+      "D52",
+      "D48"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Anterior or anterolateral open reduction",
+     "text": "Anterior (Smith-Petersen) or anterolateral (Watson-Jones) approach is per surgeon preference; both allow anterior capsular access.",
+     "cite": [
+      "D18",
+      "A13"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Lateral femoral cutaneous nerve",
+     "when": "Near the ASIS and medial edge of TFL during the superficial interval.",
+     "protect": "Keep the fascial opening lateral and avoid aggressive medial subcutaneous dissection.",
+     "cite": [
+      "D31",
+      "A7",
+      "A9"
+     ]
+    },
+    {
+     "structure": "Femoral neurovascular bundle",
+     "when": "Deep or medially directed retractors and instruments.",
+     "protect": "Keep medial retractors on bone around the neck.",
+     "cite": [
+      "D34",
+      "A8"
+     ]
+    },
+    {
+     "structure": "Ascending branch of lateral femoral circumflex artery",
+     "when": "It crosses the deep anterior interval.",
+     "protect": "Identify it and ligate or coagulate it.",
+     "cite": [
+      "D32"
+     ]
+    },
+    {
+     "structure": "Superior gluteal nerve",
+     "when": "Proximal splitting of gluteus medius.",
+     "protect": "Limit proximal splitting; the nerve lies about 5 cm proximal to the trochanter tip.",
+     "cite": [
+      "D33"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Close capsule when indicated and close TFL without entrapping the lateral femoral cutaneous nerve.",
+     "cite": [
+      "A12",
+      "A7"
+     ]
+    },
+    {
+     "text": "Remove provisional K-wires once definitive fixation is in.",
+     "cite": [
+      "D27"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "basicervical_vertical",
+   "label": "Basicervical or vertical (Pauwels III): SHS plus derotation screw",
+   "your_case": "Basicervical or vertically oriented fracture (Pauwels III, >50°) where shear makes compression difficult; treated with sliding hip screw plus derotation screw.",
+   "match_terms": [
+    "basicervical",
+    "vertical",
+    "pauwels iii",
+    "sliding hip screw",
+    "dhs",
+    "shs",
+    "derotation screw"
+   ],
+   "is_default": false,
+   "plan": "Achieve and confirm reduction, then place a sliding hip screw with a derotation screw.",
+   "approach_name": "Lateral incision for sliding hip screw insertion",
+   "approach_notes": [
+    {
+     "text": "Separate lateral incision for implant insertion.",
+     "cite": [
+      "D18"
+     ]
+    },
+    {
+     "text": "Specific lateral SHS exposure details are not in the evidence; use the surgeon's standard lateral approach.",
+     "cite": [
+      "K"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Confirm reduction with tangential imaging before placing the implant.",
+     "check": "Malangulation ≤10° and displacement <5 mm on all views.",
+     "mistake": "Vertical fractures do not compress well; residual shear causes hardware failure.",
+     "cite": [
+      "D43",
+      "D44",
+      "D39"
+     ]
+    },
+    {
+     "step": "Place the lag screw and check its depth and position.",
+     "check": "Tip-apex distance (sum of AP and lateral tip-to-apex) indicates deep central position.",
+     "mistake": "A superficial lag screw loses fixation; check TAD before final seating.",
+     "cite": [
+      "D47",
+      "D38"
+     ]
+    },
+    {
+     "step": "Place the derotation screw to control rotation.",
+     "check": "Derotation screw placed to resist rotation, confirmed on AP and lateral views.",
+     "mistake": "Without a derotation screw, rotation at the fracture recurs and the construct fails.",
+     "cite": [
+      "D38",
+      "D71"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "SHS versus cannulated screws",
+     "text": "SHS plus derotation screw is favored for basicervical and vertical patterns; FAITH showed lower reoperation in these subgroups but higher AVN.",
+     "cite": [
+      "D38",
+      "D71",
+      "D40",
+      "D41",
+      "F13"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Femoral head blood supply",
+     "when": "SHS has higher AVN in FAITH than cannulated screws.",
+     "protect": "Accept the trade-off; document and counsel on AVN risk and follow closely.",
+     "cite": [
+      "D41",
+      "F13",
+      "D50"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Serial radiographs for at least one year to monitor for collapse, nonunion and AVN.",
+     "cite": [
+      "D60",
+      "D50"
+     ]
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  "No evidence for number of cannulated screws, screw diameter or thread specifics; the default uses three screws per the inverted triangle.",
+  "No tip-apex distance threshold in evidence; check TAD against the implant's stated target.",
+  "Immobilization, motion protocol and weight-bearing durations are not in evidence; asked of attending.",
+  "Lateral trochanteric flip approach (A26-A36) is not used for these variants and is not described here.",
+  "Bone-healing and specific gait outcomes for SHS versus cannulated screws in this patient group are only partially covered."
+ ]
+}

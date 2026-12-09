@@ -1,0 +1,1586 @@
+{
+ "format_version": 1,
+ "slug": "distal_radius_fracture_orif",
+ "status": "ai_brief",
+ "prompt_version": "brief-v1",
+ "model": "claude-opus-5-5",
+ "generated_at": "2026-12-09T04:46:10Z",
+ "evidence_base": "certified",
+ "approach_ids": [
+  "distal_radius_dorsal_spanning_plate",
+  "distal_radius_modified_henry",
+  "distal_radius_radial_styloid_direct",
+  "distal_radius_ulnar_palmar"
+ ],
+ "evidence": {
+  "D1": {
+   "text": "Acute distal-radius fracture in a non-geriatric adult with unacceptable post-reduction alignment, including radial shortening greater than 3 mm, dorsal tilt greater than 10 degrees, or intra-articular displacement or step-off greater than 2 mm. Primary structure at risk during exposure: Palmar cutaneous branch of median nerve.",
+   "kind": "certified:overview",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D2": {
+   "text": "Distal radius responsible for 80% of axial load through wrist. Articulates with scaphoid via scaphoid fossa, lunate via lunate fossa, distal ulna via ulnar/sigm",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D3": {
+   "text": "Lister's tubercle on dorsal surface ~1 cm proximal to articular surface; EPL tendon lies just ulnar to it before sharp turn into thumb. Important landmark to av",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D4": {
+   "text": "Watershed line: most volar and prominent aspect of distal radius (lunate portion most prominent with short radiolunate ligament attachment). Critical region to",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D5": {
+   "text": "FCR (modified Henry) approach works through the FCR sheath, between FCR ulnarly and the radial artery radially; the classic Henry internervous plane is brachioradialis (radial n.) and FCR (median n.).",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D6": {
+   "text": "Volar wrist capsule ligaments",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D7": {
+   "text": "FCR tendon sheath",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D8": {
+   "text": "Lister's tubercle",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D9": {
+   "text": "Volar FCR approach: incision along FCR tendon sheath (ulnar/radial curve at crease), develop plane, retract FCR ulnarly, incise FCR sheath dorsally, retract FPL",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D10": {
+   "text": "FCR (modified Henry) approach works through the FCR sheath, between FCR ulnarly and the radial artery radially; the classic Henry internervous plane is brachioradialis (radial n.) and FCR (median n.).",
+   "kind": "certified:surgical_approach_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D11": {
+   "text": "Volar FCR approach: incision along FCR tendon sheath (ulnar/radial curve at crease), develop plane, retract FCR ulnarly, incise FCR sheath dorsally, retract FPL",
+   "kind": "certified:surgical_approach_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D12": {
+   "text": "Palmar cutaneous branch of median nerve",
+   "kind": "certified:structures_at_risk",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D13": {
+   "text": "Posterior interosseous nerve (PIN)",
+   "kind": "certified:structures_at_risk",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D14": {
+   "text": "Superficial radial nerve",
+   "kind": "certified:structures_at_risk",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D15": {
+   "text": "Flexor pollicis longus (FPL) and flexor tendons; EPL (dorsal reference)",
+   "kind": "certified:structures_at_risk",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D16": {
+   "text": "Lister's tubercle on dorsal surface ~1 cm proximal to articular surface; EPL tendon lies just ulnar to it",
+   "kind": "certified:key_landmarks",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D17": {
+   "text": "Radial styloid and watershed line for plate position.",
+   "kind": "certified:key_landmarks",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D18": {
+   "text": "Lister's tubercle on dorsal surface ~1 cm proximal to articular surface; EPL ten",
+   "kind": "certified:key_landmarks",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D19": {
+   "text": "Lister's tubercle on dorsal surface ~1 cm proximal to articular su",
+   "kind": "certified:key_landmarks",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D20": {
+   "text": "Lateral approach standard for ORIF/plating: patient lateral or sup",
+   "kind": "certified:key_landmarks",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D21": {
+   "text": "Inadequate identification of structures at risk leading to iatrogenic injury",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D22": {
+   "text": "Missing key landmarks resulting in malpositioned hardware",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D23": {
+   "text": "Ignoring deforming forces causing loss of reduction",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D24": {
+   "text": "Poor fluoroscopic confirmation of starting point or trajectory",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D25": {
+   "text": "Incomplete release or exposure leading to inadequate decompression or fixation",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D26": {
+   "text": "{\"layer_name\": \"Superficial interval (skin to FCR sheath)\", \"what_user_should_know\": \"Incision along the FCR tendon, usually slightly ulnar to the tendon or following its radial border with a curve at the wrist crease. Develop subcutaneous plane; identify and protect the palmar cutaneous branch of the median nerve (usually ulnar to FCR or in the interval). The radial artery is radial to the FCR and should be protecte",
+   "kind": "certified:surgical_layers",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D27": {
+   "text": "{\"layer_name\": \"Deep muscular plane (FCR sheath to PQ)\", \"what_user_should_know\": \"Incise the FCR tendon sheath on its dorsal/radial side (ulnar retraction of FCR protects the median nerve). Retract FPL ulnarly (AIN). Identify and incise the radial and ulnar borders of pronator quadratus (PQ) and elevate it subperiosteally from the volar radius. The watershed line (most volar prominent aspect, especially lunate facet",
+   "kind": "certified:surgical_layers",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D28": {
+   "text": "{\"layer_name\": \"Volar radius exposure and deep retraction\", \"what_user_should_know\": \"After PQ elevation, the volar radius, fracture, and joint are exposed. Use Hohmann or other retractors carefully; radial artery is protected radially, median nerve/FPL ulnarly. For intra-articular work or extension, identify Lister's tubercle dorsally for reference (EPL ulnar to it). Confirm plate position proximal to watershed and ",
+   "kind": "certified:surgical_layers",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D29": {
+   "text": "Palmar cutaneous branch of median nerve in FCR interval - identify before fascial incision; injury causes thenar numbness or neuroma.",
+   "kind": "certified:danger_zones",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D30": {
+   "text": "PIN in Henry/supinator - supinate fully and detach supinator from its radial insertion; injury causes finger/thumb extension loss (wrist extension spared).",
+   "kind": "certified:danger_zones",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D31": {
+   "text": "Superficial radial nerve in radial/dorsal work - protect under BR fascia; injury causes dorsal radial hand numbness/neuroma.",
+   "kind": "certified:danger_zones",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D32": {
+   "text": "FPL/EPL from plate position or screw penetration - plate proximal to watershed, confirm lengths with skyline/23deg lateral; late tendon rupture requires reconstruction.",
+   "kind": "certified:danger_zones",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D33": {
+   "text": "Review linked modules and source URLs",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D34": {
+   "text": "Memorize key SAR and landmarks",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D35": {
+   "text": "Practice the 10+ pimp questions",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D36": {
+   "text": "Walk through the night-before checklist",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D37": {
+   "text": "Confirm any case-specific fluoroscopy or approach details",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "A1": {
+   "text": "[Dorsal approach for wrist-spanning bridge plate] corridor: Third extensor-compartment release with radial EPL transposition and subperiosteal elevation of the intact fourth compartment",
+   "kind": "approach:corridor",
+   "source": [
+    "Dorsal approach for wrist-spanning bridge plate"
+   ]
+  },
+  "A2": {
+   "text": "[Dorsal approach for wrist-spanning bridge plate] positioning: Position supine with arm on a radiolucent hand table, forearm pronated, and elbow and shoulder accessible for traction and imaging.",
+   "kind": "approach:positioning",
+   "source": [
+    "Dorsal approach for wrist-spanning bridge plate"
+   ]
+  },
+  "A3": {
+   "text": "[Dorsal approach for wrist-spanning bridge plate] incision: Use aligned dorsal windows over distal radius and third metacarpal, extending the central exposure as needed for third-compartment release.",
+   "kind": "approach:incision",
+   "source": [
+    "Dorsal approach for wrist-spanning bridge plate"
+   ]
+  },
+  "A4": {
+   "text": "[Dorsal approach for wrist-spanning bridge plate] superficial interval: Mobilize flaps carefully to protect superficial radial nerve branches and identify extensor compartments before tunneling.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Dorsal approach for wrist-spanning bridge plate"
+   ]
+  },
+  "A5": {
+   "text": "[Dorsal approach for wrist-spanning bridge plate] deep interval: Open the third compartment in line with EPL without cutting it, transpose EPL radially, and elevate the intact fourth compartment subperiosteally toward the third metacarpal.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Dorsal approach for wrist-spanning bridge plate"
+   ]
+  },
+  "A6": {
+   "text": "[Dorsal approach for wrist-spanning bridge plate] layers: Skin, subcutaneous nerve plane, extensor retinaculum, third-compartment sheath, subperiosteal fourth-compartment plane, then radius and third metacarpal.",
+   "kind": "approach:layers",
+   "source": [
+    "Dorsal approach for wrist-spanning bridge plate"
+   ]
+  },
+  "A7": {
+   "text": "[Dorsal approach for wrist-spanning bridge plate] structures at risk: EPL and other extensor tendons, superficial radial nerve, posterior interosseous nerve distally, dorsal sensory branches, and articular surfaces are at risk.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Dorsal approach for wrist-spanning bridge plate"
+   ]
+  },
+  "A8": {
+   "text": "[Dorsal approach for wrist-spanning bridge plate] danger zones: Confirm the plate lies deep to tendons without trapping EPL or fourth-compartment tendons and avoid blind passage off bone.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Dorsal approach for wrist-spanning bridge plate"
+   ]
+  },
+  "A9": {
+   "text": "[Dorsal approach for wrist-spanning bridge plate] exposure: Provides a dorsal internal-fixator corridor from radial shaft across wrist to third metacarpal and can expose the intermediate column.",
+   "kind": "approach:exposure",
+   "source": [
+    "Dorsal approach for wrist-spanning bridge plate"
+   ]
+  },
+  "A10": {
+   "text": "[Dorsal approach for wrist-spanning bridge plate] indications: Use for severely comminuted intra-articular fractures, poor distal fixation stock, selected polytrauma load-bearing needs, or wrist fusion.",
+   "kind": "approach:indications",
+   "source": [
+    "Dorsal approach for wrist-spanning bridge plate"
+   ]
+  },
+  "A11": {
+   "text": "[Dorsal approach for wrist-spanning bridge plate] closure: Verify tendon glide and plate coverage, leave EPL safely transposed as planned, repair retinacular intervals without constriction, and close in layers.",
+   "kind": "approach:closure",
+   "source": [
+    "Dorsal approach for wrist-spanning bridge plate"
+   ]
+  },
+  "A12": {
+   "text": "[Modified Henry volar approach to the distal radius] corridor: Through FCR sheath, ulnar to radial artery, then between FPL and radial artery to pronator quadratus",
+   "kind": "approach:corridor",
+   "source": [
+    "Modified Henry volar approach to the distal radius"
+   ]
+  },
+  "A13": {
+   "text": "[Modified Henry volar approach to the distal radius] positioning: Position supine with arm on radiolucent hand table, forearm supinated, and wrist extended over a small support.",
+   "kind": "approach:positioning",
+   "source": [
+    "Modified Henry volar approach to the distal radius"
+   ]
+  },
+  "A14": {
+   "text": "[Modified Henry volar approach to the distal radius] incision: Incise longitudinally along the radial border of FCR, tailored to fracture and plate length.",
+   "kind": "approach:incision",
+   "source": [
+    "Modified Henry volar approach to the distal radius"
+   ]
+  },
+  "A15": {
+   "text": "[Modified Henry volar approach to the distal radius] superficial interval: Open FCR sheath and retract tendon ulnarly while protecting the palmar cutaneous median-nerve branch on the ulnar side.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Modified Henry volar approach to the distal radius"
+   ]
+  },
+  "A16": {
+   "text": "[Modified Henry volar approach to the distal radius] deep interval: Develop between FPL and radial artery, sweep FPL ulnarly, and elevate pronator quadratus with an L-shaped incision whose distal limb stays near the watershed line.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Modified Henry volar approach to the distal radius"
+   ]
+  },
+  "A17": {
+   "text": "[Modified Henry volar approach to the distal radius] layers: Skin, subcutaneous palmar-cutaneous nerve plane, FCR sheath, FPL-radial artery interval, pronator quadratus and periosteum, then volar radius.",
+   "kind": "approach:layers",
+   "source": [
+    "Modified Henry volar approach to the distal radius"
+   ]
+  },
+  "A18": {
+   "text": "[Modified Henry volar approach to the distal radius] structures at risk: Palmar cutaneous median-nerve branch, median nerve proximally, radial artery, FPL, flexor tendons, and radiocarpal capsule are at risk.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Modified Henry volar approach to the distal radius"
+   ]
+  },
+  "A19": {
+   "text": "[Modified Henry volar approach to the distal radius] danger zones: The palmar cutaneous branch is most vulnerable distally and median nerve proximity increases proximally; remain in the defined FCR-based interval.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Modified Henry volar approach to the distal radius"
+   ]
+  },
+  "A20": {
+   "text": "[Modified Henry volar approach to the distal radius] exposure: Exposes most volar distal-radius fractures and supports volar plate placement; it does not directly decompress the carpal tunnel.",
+   "kind": "approach:exposure",
+   "source": [
+    "Modified Henry volar approach to the distal radius"
+   ]
+  },
+  "A21": {
+   "text": "[Modified Henry volar approach to the distal radius] indications: Use for most operatively treated distal-radius fractures amenable to volar reduction and plating.",
+   "kind": "approach:indications",
+   "source": [
+    "Modified Henry volar approach to the distal radius"
+   ]
+  },
+  "A22": {
+   "text": "[Modified Henry volar approach to the distal radius] closure: Reapproximate pronator quadratus over the plate when feasible, close FCR sheath only without trapping the palmar cutaneous nerve, then close skin.",
+   "kind": "approach:closure",
+   "source": [
+    "Modified Henry volar approach to the distal radius"
+   ]
+  },
+  "A23": {
+   "text": "[Direct dorsal-radial approach to the radial styloid] corridor: Anatomic-snuffbox exposure between the first and second extensor compartments",
+   "kind": "approach:corridor",
+   "source": [
+    "Direct dorsal-radial approach to the radial styloid"
+   ]
+  },
+  "A24": {
+   "text": "[Direct dorsal-radial approach to the radial styloid] positioning: Position supine with the arm on a radiolucent hand table, forearm pronated or neutral, and wrist freely imageable.",
+   "kind": "approach:positioning",
+   "source": [
+    "Direct dorsal-radial approach to the radial styloid"
+   ]
+  },
+  "A25": {
+   "text": "[Direct dorsal-radial approach to the radial styloid] incision: Make a straight incision centered over the anatomic snuffbox and extend proximally or distally only as fracture access requires.",
+   "kind": "approach:incision",
+   "source": [
+    "Direct dorsal-radial approach to the radial styloid"
+   ]
+  },
+  "A26": {
+   "text": "[Direct dorsal-radial approach to the radial styloid] superficial interval: Raise skin-subcutaneous flaps bluntly from retinaculum while identifying and protecting every superficial radial nerve branch.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Direct dorsal-radial approach to the radial styloid"
+   ]
+  },
+  "A27": {
+   "text": "[Direct dorsal-radial approach to the radial styloid] deep interval: Protect the radial artery across the snuffbox floor, then sharply expose the styloid and elevate first or second compartments only as necessary.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Direct dorsal-radial approach to the radial styloid"
+   ]
+  },
+  "A28": {
+   "text": "[Direct dorsal-radial approach to the radial styloid] layers: Skin, subcutaneous sensory-nerve plane, extensor retinaculum and compartment interval, periosteum, then radial styloid.",
+   "kind": "approach:layers",
+   "source": [
+    "Direct dorsal-radial approach to the radial styloid"
+   ]
+  },
+  "A29": {
+   "text": "[Direct dorsal-radial approach to the radial styloid] structures at risk: Superficial radial nerve, radial artery, first- and second-compartment tendons, scapholunate structures, and articular cartilage are at risk.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Direct dorsal-radial approach to the radial styloid"
+   ]
+  },
+  "A30": {
+   "text": "[Direct dorsal-radial approach to the radial styloid] danger zones: The radial artery crosses the snuffbox floor and sensory branches cross unpredictably in the superficial plane; neither may be treated as a fixed landmark.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Direct dorsal-radial approach to the radial styloid"
+   ]
+  },
+  "A31": {
+   "text": "[Direct dorsal-radial approach to the radial styloid] exposure: Provides direct access to the radial styloid and radial column for reduction, lag screws, or fragment-specific plating.",
+   "kind": "approach:exposure",
+   "source": [
+    "Direct dorsal-radial approach to the radial styloid"
+   ]
+  },
+  "A32": {
+   "text": "[Direct dorsal-radial approach to the radial styloid] indications: Use for isolated radial-styloid and radial-column fractures needing direct fragment-specific control.",
+   "kind": "approach:indications",
+   "source": [
+    "Direct dorsal-radial approach to the radial styloid"
+   ]
+  },
+  "A33": {
+   "text": "[Direct dorsal-radial approach to the radial styloid] closure: Confirm artery flow and tendon glide, repair retinacular tissue as needed, and close without trapping superficial radial nerve branches.",
+   "kind": "approach:closure",
+   "source": [
+    "Direct dorsal-radial approach to the radial styloid"
+   ]
+  },
+  "A34": {
+   "text": "[Ulnar-palmar approach to the distal radius] corridor: Between ulnar neurovascular bundle and flexor tendons, with flexors and median nerve retracted radially",
+   "kind": "approach:corridor",
+   "source": [
+    "Ulnar-palmar approach to the distal radius"
+   ]
+  },
+  "A35": {
+   "text": "[Ulnar-palmar approach to the distal radius] positioning: Position supine with the arm on a hand table and forearm supinated for ulnar-volar access.",
+   "kind": "approach:positioning",
+   "source": [
+    "Ulnar-palmar approach to the distal radius"
+   ]
+  },
+  "A36": {
+   "text": "[Ulnar-palmar approach to the distal radius] incision: Begin at the wrist crease parallel to the ulna and extend proximally; extend across the crease into palm when carpal-tunnel or radiocarpal access is required.",
+   "kind": "approach:incision",
+   "source": [
+    "Ulnar-palmar approach to the distal radius"
+   ]
+  },
+  "A37": {
+   "text": "[Ulnar-palmar approach to the distal radius] superficial interval: Identify the ulnar artery and nerve and develop the plane between them and the flexor tendons.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Ulnar-palmar approach to the distal radius"
+   ]
+  },
+  "A38": {
+   "text": "[Ulnar-palmar approach to the distal radius] deep interval: Retract flexor tendons and median nerve radially, expose pronator quadratus, and elevate only the ulnar portion required to reach distal radius.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Ulnar-palmar approach to the distal radius"
+   ]
+  },
+  "A39": {
+   "text": "[Ulnar-palmar approach to the distal radius] layers: Skin, palmar fascia, ulnar bundle-flexor interval, flexor layer with median nerve, pronator quadratus, then volar-ulnar radius.",
+   "kind": "approach:layers",
+   "source": [
+    "Ulnar-palmar approach to the distal radius"
+   ]
+  },
+  "A40": {
+   "text": "[Ulnar-palmar approach to the distal radius] structures at risk: Ulnar artery and nerve, median nerve and palmar cutaneous branch, flexor tendons, palmar radiocarpal ligaments, TFCC, and DRUJ cartilage are at risk.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Ulnar-palmar approach to the distal radius"
+   ]
+  },
+  "A41": {
+   "text": "[Ulnar-palmar approach to the distal radius] danger zones: Keep the ulnar bundle continuously identified and do not confuse an extensile distal continuation with a complete carpal-tunnel release unless decompression is intended.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Ulnar-palmar approach to the distal radius"
+   ]
+  },
+  "A42": {
+   "text": "[Ulnar-palmar approach to the distal radius] exposure: Exposes lunate facet, sigmoid notch, palmar capsule, DRUJ, distal ulna, and carpal tunnel when extended.",
+   "kind": "approach:exposure",
+   "source": [
+    "Ulnar-palmar approach to the distal radius"
+   ]
+  },
+  "A43": {
+   "text": "[Ulnar-palmar approach to the distal radius] indications: Use for isolated lunate-facet and volar-ulnar fragments, sigmoid-notch/DRUJ injuries, and selected high-energy fractures requiring extensile ulnar access.",
+   "kind": "approach:indications",
+   "source": [
+    "Ulnar-palmar approach to the distal radius"
+   ]
+  },
+  "A44": {
+   "text": "[Ulnar-palmar approach to the distal radius] closure: Repair pronator quadratus when possible, verify flexor glide and ulnar/median nerve function, and close without constricting the bundle.",
+   "kind": "approach:closure",
+   "source": [
+    "Ulnar-palmar approach to the distal radius"
+   ]
+  },
+  "F1": {
+   "text": "The extensor indicis proprius is the most commonly used donor tendon for reconstruction of attritional extensor pollicis longus rupture. (board fact, tested 4x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: EIP is donor tendon for attritional EPL reconstruction"
+   ]
+  },
+  "F2": {
+   "text": "Acute carpal tunnel syndrome with progressive neurologic deficit after distal radius fracture is a surgical emergency requiring prompt carpal tunnel release to prevent permanent median nerve dysfunction. (board fact, tested 4x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Acute carpal tunnel after fracture: urgent release"
+   ]
+  },
+  "F3": {
+   "text": "A volar locking plate placed distal to the watershed (Soong) line, extending volar to the distal radius rim, is at higher risk for flexor tendon injury. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Distal volar plate causes FPL attritional rupture"
+   ]
+  },
+  "F4": {
+   "text": "Vitamin C supplementation has been shown to lower the incidence of postoperative complex regional pain syndrome (CRPS) after distal radius fracture fixation and foot or ankle surgery. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Vitamin C reduces postoperative CRPS after fracture or foot/ankle surgery"
+   ]
+  },
+  "F5": {
+   "text": "Late inability to extend the thumb after a nondisplaced distal radius fracture treated nonoperatively suggests extensor pollicis longus rupture rather than an acute nerve palsy. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Late thumb extension loss suggests EPL rupture not nerve palsy"
+   ]
+  },
+  "F6": {
+   "text": "Rupture of EPL tendon is most common following nonoperative management of a distal radius fracture. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: EPL rupture after nonoperative distal radius fracture care"
+   ]
+  },
+  "F7": {
+   "text": "Failure to reduce, buttress, and secure the volar lunate facet of the distal radius can lead to radiocarpal instability and volar carpal subluxation after ORIF. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Volar lunate facet fixation prevents carpal subluxation"
+   ]
+  },
+  "F8": {
+   "text": "A 22-degree radial inclination (anatomic tilt) lateral view best demonstrates radiocarpal screw penetration after volar plate fixation of distal radius fractures. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Dorsal-free lateral view checks screw penetration at 22 or 23 degrees"
+   ]
+  },
+  "F9": {
+   "text": "Vitamin C supplementation is associated with a lower risk of complex regional pain syndrome (CRPS, formerly reflex sympathetic dystrophy) after wrist fractures. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Vitamin C reduces CRPS after wrist fracture"
+   ]
+  },
+  "F10": {
+   "text": "Attritional EPL ruptures are usually irreparable by primary repair due to tendon shortening and poor tissue quality, so tendon transfer is typically needed. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Primary repair fails for attritional EPL rupture"
+   ]
+  },
+  "F11": {
+   "text": "Extensor pollicis longus rupture is a recognized late complication of nondisplaced distal radius fractures treated nonoperatively, occurring in roughly 3-5% of cases. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Nonoperative EPL rupture occurs in 3-5 percent"
+   ]
+  },
+  "F12": {
+   "text": "Attritional extensor pollicis longus rupture after volar locked plating of distal radius fractures is commonly caused by a prominent dorsal screw. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Attritional EPL rupture after dorsal screw or osteophyte"
+   ]
+  },
+  "F13": {
+   "text": "The extensor indicis proprius lies in the fourth dorsal compartment with the extensor digitorum communis tendons and the posterior interosseous nerve. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: EIP lies in fourth dorsal compartment"
+   ]
+  },
+  "F14": {
+   "text": "Crutch-assisted ambulation transmits roughly 50% of body weight to the wrist, a load that dorsal bridge plate constructs may fail to tolerate in the immediate postoperative period. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Crutch use loads wrist ~50% body weight; bridge plates may fail"
+   ]
+  },
+  "F15": {
+   "text": "The extensor pollicis longus is innervated by the posterior interosseous nerve, not the anterior interosseous nerve. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: EPL is innervated by PIN, not AIN"
+   ]
+  },
+  "F16": {
+   "text": "Flexor pollicis longus rupture is a recognized late complication after volar locked plating of distal radius fractures. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: FPL rupture is late complication of volar plating"
+   ]
+  },
+  "F17": {
+   "text": "In patients aged 60 and older with unstable distal radius fractures, meta-analyses report no difference in functional outcomes between closed treatment and operative treatment. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Age 60+ unstable fractures: closed equals operative outcomes"
+   ]
+  },
+  "F18": {
+   "text": "A displaced intra-articular fracture with a volar-ulnar corner fragment can result in volar translation of the carpus. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Volar ulnar corner fragment causes volar carpal translation"
+   ]
+  },
+  "F19": {
+   "text": "An ulnar styloid fracture accompanying a distal radius fracture that is stably fixed generally has no apparent adverse effect on wrist function or distal radioulnar joint stability when the ulnar styloid is left unfixed. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Unfixed ulnar styloid fracture spares wrist function and DRUJ"
+   ]
+  },
+  "F20": {
+   "text": "Closed reduction with rigid immobilization is indicated for distal radius fractures that are extra-articular, with less than 5 mm of radial shortening and less than 5 degrees of dorsal angulation. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Closed reduction for extra-articular stable fractures criteria"
+   ]
+  },
+  "F21": {
+   "text": "Elderly walker-dependent patients may use a walker as tolerated immediately after dorsal bridge plate fixation, but should not bear full weight with crutches in the immediate postoperative period. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Dorsal bridge plate allows immediate weight bearing with walker"
+   ]
+  },
+  "F22": {
+   "text": "A 3.5 mm dorsal bridge plate without central holes resisted axial loads over 22% body weight, the level of front-wheel walker tripod ambulation, in cadaveric load-to-failure testing. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Dorsal bridge plate withstands 22% body weight"
+   ]
+  },
+  "F23": {
+   "text": "Rupture of the flexor pollicis longus tendon causes inability to flex the thumb interphalangeal joint. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: FPL rupture causes loss of thumb IP flexion"
+   ]
+  },
+  "F24": {
+   "text": "Delayed extensor pollicis longus rupture after distal radius fracture is thought to occur at a relatively hypovascular zone of the tendon, with healing callus potentially aggravating the area and leading to degenerative tearing. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Hypovascular zone explains delayed EPL rupture"
+   ]
+  },
+  "F25": {
+   "text": "The short volar radiolunate ligament originates from the volar rim of the lunate facet of the distal radius. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Short volar radiolunate ligament originates from volar lunate facet rim"
+   ]
+  },
+  "F26": {
+   "text": "Fixation of the volar lunate facet fragment is integral to preventing volar subluxation of the carpus in distal radius fractures involving the critical corner. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Volar lunate facet fragment fixation prevents volar carpal subluxation"
+   ]
+  },
+  "F27": {
+   "text": "Greater initial displacement of a distal radius fracture, particularly radial shortening, is associated with redisplacement after closed manipulation. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Initial displacement predicts redisplacement after manipulation"
+   ]
+  },
+  "F28": {
+   "text": "Volar translation of the lunate (carpus) applied with external fixator traction achieves multiplanar ligamentotaxis and helps restore volar tilt in distal radius fractures. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Volar translation with external fixator ligamentotaxis"
+   ]
+  },
+  "F29": {
+   "text": "A true lateral wrist radiograph cannot reliably show whether volar plate screws penetrate the distal radius joint surface because of radial inclination. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: True lateral misses volar plate screw joint penetration"
+   ]
+  },
+  "F30": {
+   "text": "Rigid immobilization is the recommended immobilization for nonoperatively treated distal radius fractures, rather than a removable soft splint. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Rigid immobilization preferred over removable splint"
+   ]
+  }
+ },
+ "common": {
+  "plan": "Open reduction through the modified Henry (FCR) approach and volar locking plate. Restore length, inclination, volar tilt and the joint surface. Keep the plate proximal to the watershed and confirm screw lengths on a 22-degree lateral and a dorsal tangential view.",
+  "indication": [
+   {
+    "text": "Non-geriatric adult with unacceptable post-reduction alignment: radial shortening >3 mm, dorsal tilt >10 degrees, or intra-articular step-off >2 mm.",
+    "cite": [
+     "D1"
+    ]
+   },
+   {
+    "text": "Greater initial displacement, especially radial shortening, predicts redisplacement after closed manipulation.",
+    "cite": [
+     "F27"
+    ]
+   },
+   {
+    "text": "Age 60 or older: meta-analyses show no functional difference between closed and operative treatment of unstable fractures, so operate selectively.",
+    "cite": [
+     "F17"
+    ]
+   }
+  ],
+  "setup": [
+   {
+    "text": "Supine, arm on a radiolucent hand table, forearm supinated, wrist extended over a small bump.",
+    "cite": [
+     "A13"
+    ]
+   },
+   {
+    "text": "Upper-arm tourniquet. C-arm or mini C-arm from the end of the hand table.",
+    "cite": [
+     "K"
+    ]
+   },
+   {
+    "text": "Before prepping, confirm you can get PA, true lateral and tilted lateral images.",
+    "cite": [
+     "K",
+     "F8"
+    ]
+   },
+   {
+    "text": "Have ready: volar locking plate set, K-wires, pointed reduction clamps and a freer for joint reduction.",
+    "cite": [
+     "K"
+    ]
+   },
+   {
+    "text": "Ask whether bridge-plate or fragment-specific implants should be in the room for comminuted or rim fractures.",
+    "cite": [
+     "A10",
+     "A43"
+    ]
+   }
+  ],
+  "approach": {
+   "name": "Modified Henry (FCR) volar approach",
+   "incision": {
+    "text": "Longitudinal incision along the radial border of the FCR, length tailored to the plate. Angle it at the wrist crease rather than crossing it straight.",
+    "cite": [
+     "A14",
+     "D9"
+    ]
+   },
+   "intervals": [
+    {
+     "text": "Work through the FCR sheath, between the FCR ulnarly and the radial artery radially.",
+     "cite": [
+      "D5",
+      "A12"
+     ]
+    },
+    {
+     "text": "The classic Henry internervous plane is brachioradialis (radial nerve) and FCR (median nerve).",
+     "cite": [
+      "D10"
+     ]
+    },
+    {
+     "text": "Incise the floor of the FCR sheath and develop the plane between FPL and the radial artery. Sweep FPL ulnarly.",
+     "cite": [
+      "A16",
+      "D27"
+     ]
+    }
+   ],
+   "exposure": [
+    {
+     "text": "Retract the FCR ulnarly. This shields the median nerve and its palmar cutaneous branch on the ulnar side.",
+     "cite": [
+      "A15",
+      "D27"
+     ]
+    },
+    {
+     "text": "Raise an L-shaped pronator quadratus flap: distal limb near the watershed line, radial limb along the radial border. Elevate it subperiosteally toward the ulna.",
+     "cite": [
+      "A16",
+      "D27"
+     ]
+    },
+    {
+     "text": "Place deep retractors with the radial artery protected radially and the median nerve and FPL ulnarly.",
+     "cite": [
+      "D28"
+     ]
+    },
+    {
+     "text": "If the radial column will not come out to length, release the brachioradialis insertion off the styloid. Protect the first dorsal compartment.",
+     "cite": [
+      "K"
+     ]
+    }
+   ]
+  },
+  "steps": [
+   {
+    "title": "Expose",
+    "text": "Use the FCR approach and elevate the PQ to see the fracture and the volar rim. Do not open the volar capsule.",
+    "cite": [
+     "A17",
+     "D28"
+    ]
+   },
+   {
+    "title": "Clean fracture",
+    "text": "Clear hematoma and early callus from the fracture lines so the reduction can seat.",
+    "cite": [
+     "K"
+    ]
+   },
+   {
+    "title": "Reduce",
+    "text": "Use longitudinal traction plus flexion and ulnar deviation. Hold the radial styloid with a provisional K-wire. Plan against the deforming forces.",
+    "cite": [
+     "K",
+     "D23"
+    ]
+   },
+   {
+    "title": "Volar rim first",
+    "text": "If there is a volar lunate facet fragment, reduce and control it before anything else.",
+    "cite": [
+     "F7",
+     "F26"
+    ]
+   },
+   {
+    "title": "Position plate",
+    "text": "Place the plate proximal to the watershed and centered on the shaft. Fix it with one screw in the oblong hole so the height can still be adjusted.",
+    "cite": [
+     "D32",
+     "F3",
+     "K"
+    ]
+   },
+   {
+    "title": "Distal fixation",
+    "text": "Place distal locking screws parallel to the joint. Then lag the plate to the shaft to restore volar tilt.",
+    "cite": [
+     "K"
+    ]
+   },
+   {
+    "title": "Verify screws",
+    "text": "Check joint penetration on a 22-degree tilted lateral. Check dorsal prominence on a dorsal tangential (skyline) view. Downsize any long dorsal screw.",
+    "cite": [
+     "F8",
+     "F29",
+     "D32",
+     "F12"
+    ]
+   },
+   {
+    "title": "Check DRUJ",
+    "text": "Ballot the DRUJ in supination, neutral and pronation. Leave an ulnar styloid fracture unfixed if the DRUJ is stable.",
+    "cite": [
+     "F19",
+     "K"
+    ]
+   },
+   {
+    "title": "Close",
+    "text": "Repair the PQ over the plate when feasible. Close the FCR sheath without trapping the palmar cutaneous branch, then close skin.",
+    "cite": [
+     "A22"
+    ]
+   }
+  ],
+  "decisions": [
+   {
+    "title": "Operate or cast?",
+    "text": "Operate for shortening >3 mm, dorsal tilt >10 degrees or step-off >2 mm. In age 60 or older, outcomes are equivalent to closed treatment.",
+    "cite": [
+     "D1",
+     "F17",
+     "F20"
+    ]
+   },
+   {
+    "title": "Lunate facet captured?",
+    "text": "A volar-ulnar corner fragment must be buttressed. If the plate cannot capture it, add fragment-specific fixation or use an ulnar-palmar approach.",
+    "cite": [
+     "F7",
+     "F18",
+     "F26",
+     "A43"
+    ]
+   },
+   {
+    "title": "Bridge plate instead?",
+    "text": "Choose a dorsal bridge plate for severe articular comminution, poor distal bone stock, or a polytrauma patient who needs to load the arm.",
+    "cite": [
+     "A10"
+    ]
+   },
+   {
+    "title": "Fix ulnar styloid?",
+    "text": "No, if the radius is stably fixed and the DRUJ is stable.",
+    "cite": [
+     "F19"
+    ]
+   },
+   {
+    "title": "Carpal tunnel release?",
+    "text": "Release if median nerve symptoms are acute and progressive. The volar FCR approach does not decompress the carpal tunnel.",
+    "cite": [
+     "F2",
+     "A20"
+    ]
+   }
+  ],
+  "danger": [
+   {
+    "structure": "Palmar cutaneous branch of median nerve",
+    "when": "Superficial dissection, most vulnerable distally near the crease",
+    "protect": "Stay on the radial side of the FCR and retract the FCR ulnarly. Identify the branch before incising fascia.",
+    "cite": [
+     "D29",
+     "A15",
+     "A19"
+    ]
+   },
+   {
+    "structure": "Radial artery",
+    "when": "Opening the deep interval and placing radial retractors",
+    "protect": "Keep it radial and retract gently. Never dissect radial to the artery.",
+    "cite": [
+     "D26",
+     "A18"
+    ]
+   },
+   {
+    "structure": "Median nerve",
+    "when": "Proximal dissection and ulnar retraction",
+    "protect": "Stay inside the FCR sheath. Retracting the FCR ulnarly protects the nerve.",
+    "cite": [
+     "A19",
+     "D27"
+    ]
+   },
+   {
+    "structure": "FPL and flexor tendons",
+    "when": "Plate positioning",
+    "protect": "Keep the plate proximal to the watershed. A plate distal to the watershed risks late FPL rupture.",
+    "cite": [
+     "F3",
+     "F16",
+     "D32"
+    ]
+   },
+   {
+    "structure": "EPL and dorsal extensors",
+    "when": "Drilling and choosing distal screw lengths",
+    "protect": "Use short dorsal screws and check them on a skyline view. EPL lies just ulnar to Lister's tubercle.",
+    "cite": [
+     "F12",
+     "D32",
+     "D16"
+    ]
+   },
+   {
+    "structure": "Superficial radial nerve",
+    "when": "Radial styloid K-wires and radial-column work",
+    "protect": "Use a small incision and spread down to bone. Protect the nerve under the brachioradialis fascia.",
+    "cite": [
+     "D31"
+    ]
+   }
+  ],
+  "postop": {
+   "immobilization": "Well-padded volar resting splint, wrist neutral, applied in the OR. Change to a removable splint at the first visit.",
+   "weight_bearing": "No weight bearing or lifting through the operative hand; light hand use only until union.",
+   "motion": "Active finger, elbow and shoulder motion immediately. Start wrist motion when the attending clears it.",
+   "dvt": "Early ambulation. No routine chemoprophylaxis for an isolated wrist fracture unless other risk factors.",
+   "follow_up": "First visit for wound check, splint change and PA, lateral and tilted lateral radiographs. Then serial radiographs to union.",
+   "red_flags": [
+    "Progressive median nerve numbness or pain (acute carpal tunnel): emergent release.",
+    "Late loss of thumb IP flexion: FPL rupture.",
+    "Loss of thumb extension: EPL rupture from a prominent dorsal screw.",
+    "Pain, swelling and stiffness out of proportion to the injury: suspect CRPS."
+   ],
+   "ask_attending": [
+    "Vitamin C for CRPS prophylaxis: what dose and for how long?",
+    "Removable splint at the first visit, or keep the splint longer?",
+    "When do we start wrist range of motion and formal therapy?",
+    "When can they start strengthening and weight bearing through the hand?",
+    "For bridge plates, when is the plate removed?"
+   ],
+   "cite": [
+    "F2",
+    "F4",
+    "F9",
+    "F12",
+    "F16",
+    "F23",
+    "F21"
+   ]
+  },
+  "must_know": [
+   {
+    "text": "Watershed line is the most volar-prominent ridge, highest at the lunate facet. A plate distal to it risks flexor tendon injury, especially FPL.",
+    "cite": [
+     "D4",
+     "F3",
+     "F16"
+    ]
+   },
+   {
+    "text": "A true lateral cannot reliably show intra-articular screws. Use the 22-degree tilted lateral.",
+    "cite": [
+     "F8",
+     "F29"
+    ]
+   },
+   {
+    "text": "Late EPL rupture after volar plating is usually from a prominent dorsal screw. Reconstruct with an EIP transfer because primary repair rarely works.",
+    "cite": [
+     "F12",
+     "F1",
+     "F10"
+    ]
+   },
+   {
+    "text": "The short radiolunate ligament arises from the volar lunate facet. An unfixed lunate facet fragment leads to volar carpal subluxation.",
+    "cite": [
+     "F25",
+     "F7",
+     "F26"
+    ]
+   },
+   {
+    "text": "Acute carpal tunnel with progressive deficit is a surgical emergency requiring prompt release.",
+    "cite": [
+     "F2"
+    ]
+   },
+   {
+    "text": "Vitamin C lowers the incidence of CRPS after distal radius fracture.",
+    "cite": [
+     "F4",
+     "F9"
+    ]
+   },
+   {
+    "text": "Lister's tubercle sits about 1 cm proximal to the articular surface. EPL runs just ulnar to it.",
+    "cite": [
+     "D3",
+     "D16"
+    ]
+   }
+  ],
+  "oral_questions": [
+   {
+    "q": "Which view tells you a distal screw is in the joint?",
+    "a": "The 22-degree tilted lateral. Radial inclination hides penetration on a true lateral.",
+    "cite": [
+     "F8",
+     "F29"
+    ]
+   },
+   {
+    "q": "What is the interval in the modified Henry?",
+    "a": "Through the FCR sheath, between FCR and radial artery, then FPL swept ulnarly. Classic Henry is brachioradialis (radial n.) versus FCR (median n.).",
+    "cite": [
+     "D5",
+     "A12",
+     "A16"
+    ]
+   },
+   {
+    "q": "Six months out she cannot flex her thumb IP joint. Why?",
+    "a": "FPL rupture, classically from a plate seated distal to the watershed line.",
+    "cite": [
+     "F23",
+     "F3",
+     "F16"
+    ]
+   },
+   {
+    "q": "Thumb extension lost after volar plating: cause and treatment?",
+    "a": "Attritional EPL rupture from a long dorsal screw. Treat with EIP to EPL transfer; primary repair rarely works.",
+    "cite": [
+     "F12",
+     "F1",
+     "F10"
+    ]
+   },
+   {
+    "q": "Do you fix this ulnar styloid fracture?",
+    "a": "No, if the radius is stably fixed and the DRUJ is stable.",
+    "cite": [
+     "F19"
+    ]
+   },
+   {
+    "q": "Why worry about a small volar-ulnar fragment?",
+    "a": "It carries the short radiolunate ligament. Leaving it unfixed lets the carpus sublux volarly.",
+    "cite": [
+     "F25",
+     "F7",
+     "F18"
+    ]
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "volar_locking_plate",
+   "label": "Volar locking plate (extra-articular or simple intra-articular)",
+   "your_case": "Dorsally displaced distal radius fracture, extra-articular or simple articular split, fixed with a volar locking plate through the FCR approach.",
+   "match_terms": [
+    "volar plate",
+    "volar locking",
+    "colles",
+    "extra-articular",
+    "dorsally displaced",
+    "dorsal tilt",
+    "simple intra-articular",
+    "fcr approach",
+    "modified henry"
+   ],
+   "is_default": true,
+   "plan": "FCR approach, reduce length and tilt, apply the volar locking plate proximal to the watershed, and verify screws on tilted lateral and skyline views.",
+   "approach_name": "",
+   "approach_notes": [],
+   "critical_moments": [
+    {
+     "step": "Set plate height on the volar radius before committing distal screws.",
+     "check": "Lateral fluoro shows the plate sitting proximal to the watershed and not proud of the volar rim.",
+     "mistake": "A plate seated distal to the watershed abrades the flexors, causing late FPL rupture.",
+     "cite": [
+      "F3",
+      "D32",
+      "F16"
+     ]
+    },
+    {
+     "step": "Restore length, inclination and volar tilt, holding the styloid with a K-wire, before final shaft fixation.",
+     "check": "PA shows restored radial length and inclination. Lateral shows dorsal tilt corrected.",
+     "mistake": "Accepting residual dorsal tilt or shortening leads to loss of reduction under the deforming forces.",
+     "cite": [
+      "D23",
+      "D24",
+      "K"
+     ]
+    },
+    {
+     "step": "Choose distal locking screw lengths.",
+     "check": "The 22-degree tilted lateral shows no joint penetration. The skyline view shows no dorsal prominence.",
+     "mistake": "A joint-penetrating screw damages cartilage. A long dorsal screw ruptures the EPL.",
+     "cite": [
+      "F8",
+      "F12",
+      "D32"
+     ]
+    }
+   ],
+   "decisions": [],
+   "danger": [],
+   "weight_bearing": "",
+   "postop_notes": []
+  },
+  {
+   "id": "volar_ulnar_lunate_facet",
+   "label": "Volar lunate facet / volar-ulnar corner fragment",
+   "your_case": "Intra-articular fracture with a volar-ulnar (critical corner) lunate facet fragment that must be buttressed to prevent carpal subluxation.",
+   "match_terms": [
+    "lunate facet",
+    "volar ulnar",
+    "volar rim",
+    "critical corner",
+    "volar shear",
+    "volar barton",
+    "sigmoid notch",
+    "ulnar palmar"
+   ],
+   "is_default": false,
+   "plan": "Expose and buttress the volar lunate facet, through an extended FCR or ulnar-palmar approach, before fixing the rest of the radius.",
+   "approach_name": "Modified Henry, or ulnar-palmar approach for an isolated or very small volar-ulnar fragment",
+   "approach_notes": [
+    {
+     "text": "Ulnar-palmar interval: between the ulnar neurovascular bundle and the flexor tendons, with flexors and median nerve retracted radially.",
+     "cite": [
+      "A34",
+      "A37",
+      "A38"
+     ]
+    },
+    {
+     "text": "This approach exposes the lunate facet, sigmoid notch, DRUJ and palmar capsule. Extending it into the palm gives carpal tunnel access.",
+     "cite": [
+      "A42",
+      "A36"
+     ]
+    },
+    {
+     "text": "Elevate only the ulnar part of the PQ needed to reach the fragment.",
+     "cite": [
+      "A38"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Reduce the volar lunate facet fragment and buttress it first.",
+     "check": "Lateral shows a congruent volar rim and the lunate centered, not translated volarly.",
+     "mistake": "An uncaptured fragment allows volar carpal subluxation and radiocarpal instability.",
+     "cite": [
+      "F7",
+      "F26",
+      "F18"
+     ]
+    },
+    {
+     "step": "If the plate cannot capture a small distal fragment, add fragment-specific fixation.",
+     "check": "Fluoro and direct view show the rim fragment held without the plate sitting proud distal to the watershed.",
+     "mistake": "Pushing the plate distal to grab the fragment puts the flexor tendons at risk.",
+     "cite": [
+      "F3",
+      "F26",
+      "A43"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Which volar approach?",
+     "text": "Use the ulnar-palmar approach for isolated lunate facet or sigmoid notch injuries. Use FCR for combined patterns where the facet is reachable.",
+     "cite": [
+      "A43",
+      "A21"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Ulnar artery and nerve",
+     "when": "Ulnar-palmar superficial interval and retraction",
+     "protect": "Keep the ulnar bundle continuously identified. Close without constricting it.",
+     "cite": [
+      "A41",
+      "A44"
+     ]
+    },
+    {
+     "structure": "Palmar radiocarpal ligaments, TFCC, DRUJ cartilage",
+     "when": "Deep exposure of the volar-ulnar corner",
+     "protect": "Stay extracapsular and do not strip the short radiolunate ligament from the fragment.",
+     "cite": [
+      "A40",
+      "F25"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Check postop films specifically for volar carpal translation on the lateral.",
+     "cite": [
+      "F7",
+      "F18"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dorsal_bridge_plate",
+   "label": "Dorsal wrist-spanning bridge plate",
+   "your_case": "Severely comminuted intra-articular fracture with poor distal bone stock, or a polytrauma patient, treated with a dorsal radius-to-third-metacarpal bridge plate.",
+   "match_terms": [
+    "bridge plate",
+    "spanning plate",
+    "dorsal spanning",
+    "internal fixator",
+    "comminuted",
+    "polytrauma",
+    "distraction plate"
+   ],
+   "is_default": false,
+   "plan": "Span from the radial shaft to the third metacarpal deep to the fourth compartment, using ligamentotaxis to restore length. Remove the plate after union.",
+   "approach_name": "Dorsal approach for wrist-spanning bridge plate",
+   "approach_notes": [
+    {
+     "text": "Forearm pronated on the hand table. Use aligned dorsal windows over the distal radius and the third metacarpal.",
+     "cite": [
+      "A2",
+      "A3"
+     ]
+    },
+    {
+     "text": "Open the third compartment in line with EPL and transpose EPL radially. Elevate the intact fourth compartment subperiosteally.",
+     "cite": [
+      "A1",
+      "A5"
+     ]
+    },
+    {
+     "text": "Raise the skin flaps carefully to protect superficial radial nerve branches.",
+     "cite": [
+      "A4"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Tunnel the plate from the third metacarpal to the radial shaft deep to the fourth compartment, staying on bone.",
+     "check": "Tendons glide freely over the plate. Fluoro shows the plate flush on the third metacarpal and radius.",
+     "mistake": "Blind passage off bone traps EPL or fourth-compartment tendons.",
+     "cite": [
+      "A8",
+      "A11"
+     ]
+    },
+    {
+     "step": "Apply traction through the plate to restore radial length, adding volar translation of the carpus.",
+     "check": "PA shows radial length restored. Lateral shows improved volar tilt.",
+     "mistake": "Fixing the plate short leaves radial shortening and an incongruent joint.",
+     "cite": [
+      "F28",
+      "D23"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Supplemental articular fixation?",
+     "text": "Use the dorsal window to reduce and pin the intermediate column if fragments are displaced.",
+     "cite": [
+      "A9"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "EPL and extensor tendons",
+     "when": "Third-compartment release and plate tunneling",
+     "protect": "Open the sheath in line without cutting EPL. Leave it transposed radially at closure.",
+     "cite": [
+      "A5",
+      "A7",
+      "A11"
+     ]
+    },
+    {
+     "structure": "Posterior interosseous nerve and dorsal sensory branches",
+     "when": "Distal dorsal radius work and flap mobilization",
+     "protect": "Stay subperiosteal under the fourth compartment and handle flaps carefully.",
+     "cite": [
+      "A7",
+      "F13"
+     ]
+    }
+   ],
+   "weight_bearing": "Walker-dependent patients may bear weight through a walker immediately. No full weight bearing on crutches early.",
+   "postop_notes": [
+    {
+     "text": "Crutch ambulation transmits about 50% of body weight to the wrist, which may fail the construct.",
+     "cite": [
+      "F14"
+     ]
+    },
+    {
+     "text": "In cadaveric testing, a 3.5 mm plate without central holes resisted loads above 22% body weight, about front-wheel walker tripod ambulation.",
+     "cite": [
+      "F22"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "radial_styloid",
+   "label": "Radial styloid / radial column fragment",
+   "your_case": "Isolated radial styloid (chauffeur) or radial-column fracture needing direct fragment-specific fixation.",
+   "match_terms": [
+    "radial styloid",
+    "chauffeur",
+    "radial column",
+    "styloid",
+    "snuffbox",
+    "fragment specific"
+   ],
+   "is_default": false,
+   "plan": "Dorsal-radial snuffbox approach to reduce the styloid anatomically and fix it with lag screws or a fragment-specific plate.",
+   "approach_name": "Direct dorsal-radial approach to the radial styloid",
+   "approach_notes": [
+    {
+     "text": "Forearm pronated or neutral. Straight incision centered over the anatomic snuffbox, extended only as needed.",
+     "cite": [
+      "A24",
+      "A25"
+     ]
+    },
+    {
+     "text": "Work between the first and second extensor compartments. Raise flaps bluntly off the retinaculum.",
+     "cite": [
+      "A23",
+      "A26"
+     ]
+    },
+    {
+     "text": "Elevate the first or second compartment only as far as needed to see the styloid.",
+     "cite": [
+      "A27"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Reduce the styloid articular surface and hold it with a K-wire, then lag screw or plate it.",
+     "check": "PA fluoro shows a congruent scaphoid fossa without step-off.",
+     "mistake": "A residual step-off leaves an incongruent scaphoid fossa.",
+     "cite": [
+      "D1",
+      "A31"
+     ]
+    },
+    {
+     "step": "Before closure, confirm radial artery flow and tendon glide.",
+     "check": "Palpable or Doppler radial pulse and free first and second compartment glide.",
+     "mistake": "An unrecognized arterial injury, or tendons trapped under hardware.",
+     "cite": [
+      "A33",
+      "A30"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Scapholunate injury?",
+     "text": "Styloid fractures can accompany scapholunate injury. Check the scapholunate interval on fluoro after fixation.",
+     "cite": [
+      "A29",
+      "K"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Superficial radial nerve branches",
+     "when": "Superficial dissection over the snuffbox",
+     "protect": "Identify every branch. Their course is unpredictable. Close without trapping them.",
+     "cite": [
+      "A26",
+      "A30",
+      "A33"
+     ]
+    },
+    {
+     "structure": "Radial artery",
+     "when": "Deep dissection across the snuffbox floor",
+     "protect": "Identify and retract it before exposing the styloid.",
+     "cite": [
+      "A27",
+      "A30"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": []
+  }
+ ],
+ "gaps": [
+  "Conflicting thresholds: D1 operates for shortening >3 mm or tilt >10 degrees. F20 lists closed treatment for <5 mm shortening and <5 degrees angulation. Gray zone needs attending judgment.",
+  "D32 cites a 23-degree lateral; F8 (preferred) cites 22 degrees.",
+  "No evidence supplied for splint duration, timing of wrist motion, return to loading, or follow-up intervals. These were written generically and placed in ask_attending.",
+  "No evidence on DVT prophylaxis or vitamin C dosing.",
+  "No evidence on bridge plate removal timing or union expectations.",
+  "No evidence on intraoperative DRUJ instability management beyond leaving the ulnar styloid unfixed when stable.",
+  "D30 (PIN at the supinator) applies to the proximal Henry approach, not the distal FCR approach. D20 (lateral approach) appears unrelated."
+ ]
+}

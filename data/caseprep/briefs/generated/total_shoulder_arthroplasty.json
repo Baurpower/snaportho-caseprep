@@ -1,0 +1,1121 @@
+{
+ "format_version": 1,
+ "slug": "total_shoulder_arthroplasty",
+ "status": "ai_brief",
+ "prompt_version": "brief-v1",
+ "model": "claude-haiku-5-5",
+ "generated_at": "2026-12-09T04:59:45Z",
+ "evidence_base": "certified",
+ "approach_ids": [],
+ "evidence": {
+  "D1": {
+   "text": "Anatomic total shoulder arthroplasty via deltopectoral approach. Standard anterior approach that can be extended. Key anatomy: deltopectoral interval (cephalic vein), subscapularis (tenotomy 1 cm medial to insertion or peel from lesser tuberosity - critical for post-op stability and rehab), axillary nerve (inferior border of subscapularis, 5-7 cm below acromion on deep deltoid surface - protect with arm abduction/ext",
+   "kind": "certified:overview",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D2": {
+   "text": "Deltopectoral is the standard approach for anatomic TSA. Superficial interval between deltoid (axillary nerve on its deep surface) laterally and pectoralis major (medial and lateral pectoral nerves) medially. Cephalic vein lies in the groove and is typically taken laterally with the deltoid.",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D3": {
+   "text": "Subscapularis is the anterior gatekeeper: tenotomy ~1 cm medial to its insertion on lesser tuberosity or full peel from the tuberosity. Repair is critical for anterior stability and to allow early passive external rotation rehab. Inadequate repair or overstuffing leads to instability or stiffness.",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D4": {
+   "text": "Axillary nerve: courses on the deep surface of deltoid ~5-7 cm below the acromion. At the inferior border of subscapularis it is vulnerable during inferior capsular release or glenoid exposure. Arm abduction and external rotation relaxes the nerve and increases the safe zone.",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D5": {
+   "text": "Conjoint tendon (coracobrachialis + short head of biceps): lies medial to the interval. The musculocutaneous nerve (lateral cord) pierces or runs on its deep surface 5-8 cm below the coracoid tip. Excessive medial retraction or conjoint release risks nerve injury (biceps weakness, lateral forearm numbness).",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D6": {
+   "text": "Deforming forces relevant to exposure or proximal humerus pathology: pectoralis major displaces the shaft anteriorly and medially; deltoid displaces the proximal fragment laterally; supraspinatus and infraspinatus contribute to superior/posterior pull on the head. These must be understood for releases and implant positioning.",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D7": {
+   "text": "For glenoid and humeral preparation: the long head of biceps (in bicipital groove) is often tenodesed or released. The rotator interval and capsule are managed for exposure while preserving or reconstructing the subscapularis for stability.",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D8": {
+   "text": "Axillary nerve (on deep surface of deltoid and inferior to subscapularis)",
+   "kind": "certified:structures_at_risk",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D9": {
+   "text": "Musculocutaneous nerve (lateral cord, to coracobrachialis/biceps/brachialis)",
+   "kind": "certified:structures_at_risk",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D10": {
+   "text": "Subscapularis tendon (and its repair)",
+   "kind": "certified:structures_at_risk",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D11": {
+   "text": "Cephalic vein (in deltopectoral groove) and pectoral nerves",
+   "kind": "certified:structures_at_risk",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D12": {
+   "text": "Deltopectoral groove and cephalic vein (interval landmark)",
+   "kind": "certified:key_landmarks",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D13": {
+   "text": "Coracoid process (medial boundary; conjoint tendon attachment)",
+   "kind": "certified:key_landmarks",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D14": {
+   "text": "Lesser tuberosity (subscapularis insertion - for tenotomy or peel planning)",
+   "kind": "certified:key_landmarks",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D15": {
+   "text": "Bicipital groove (long head biceps - often tenodesed/released)",
+   "kind": "certified:key_landmarks",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D16": {
+   "text": "Inferior border of subscapularis (axillary nerve landmark)",
+   "kind": "certified:key_landmarks",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D17": {
+   "text": "Injury to axillary nerve during inferior capsular release or glenoid exposure (failure to abduct/ER the arm or identify the nerve)",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D18": {
+   "text": "Musculocutaneous nerve injury from prolonged or forceful medial retraction of the conjoint tendon without identifying the nerve entry point",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D19": {
+   "text": "Poor subscapularis repair (insufficient tissue, overtension, or poor fixation) leading to anterior instability or loss of ER",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D20": {
+   "text": "Excessive pectoralis major release causing internal rotation weakness or cosmetic deformity",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D21": {
+   "text": "Confusing deltopectoral anatomy with superior or lateral approaches used for RSA or cuff repair",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D22": {
+   "text": "{\"layer_name\": \"Superficial deltopectoral interval (skin to cephalic vein)\", \"what_user_should_know\": \"Incision from coracoid tip toward deltoid insertion (lateral). Develop the deltopectoral groove; cephalic vein is the key landmark (usually retracted laterally with deltoid to preserve venous drainage of the deltoid). Pectoralis major is medial.\", \"key_structures\": [\"Cephalic vein (deltopectoral groove)\", \"Deltoid (",
+   "kind": "certified:surgical_layers",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D23": {
+   "text": "{\"layer_name\": \"Deep interval to conjoint tendon and subscapularis\", \"what_user_should_know\": \"After developing the groove and releasing the upper 1-2 cm of pec major insertion if needed for exposure, identify the coracoid and conjoint tendon medially. The subscapularis is the anterior rotator cuff structure covering the joint; it is tenotomized or peeled for access.\", \"key_structures\": [\"Conjoint tendon (coracobrach",
+   "kind": "certified:surgical_layers",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D24": {
+   "text": "{\"layer_name\": \"Inferior subscapularis / capsular exposure (axillary nerve protection)\", \"what_user_should_know\": \"At the inferior border of subscapularis (after tenotomy/peel), the axillary nerve is identified by palpation or visualization on the deep deltoid surface. Inferior capsular release and glenoid exposure occur here. Arm abduction + external rotation relaxes the nerve.\", \"key_structures\": [\"Axillary nerve (",
+   "kind": "certified:surgical_layers",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D25": {
+   "text": "Axillary nerve at inferior subscapularis border and deep deltoid (5-7 cm below acromion) - abduct/ER arm, identify early, limit inferior release",
+   "kind": "certified:danger_zones",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D26": {
+   "text": "Musculocutaneous nerve deep to conjoint tendon (5-8 cm below coracoid) - limit medial retraction force/duration, identify before conjoint release",
+   "kind": "certified:danger_zones",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D27": {
+   "text": "Subscapularis repair failure (anterior instability, poor ER rehab) - plan adequate tissue for repair, repair in slight ER, use strong fixation",
+   "kind": "certified:danger_zones",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D28": {
+   "text": "Cephalic vein injury in deltopectoral groove (hematoma) - identify and protect (retract laterally with deltoid)",
+   "kind": "certified:danger_zones",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D29": {
+   "text": "Review the deltopectoral shoulder approach OB page (12061) and linked modules for interval, subscap management, and axillary/musculocutaneous nerve locations",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D30": {
+   "text": "Memorize: cephalic vein in groove (protect, usually lateral), subscap tenotomy/peel 1cm medial or from tuberosity, axillary at 5-7cm on deltoid deep + inferior subscap border, musculo 5-8cm on conjoint deep surface",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D31": {
+   "text": "Know arm abduction + ER position to relax and protect axillary during inferior work",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D32": {
+   "text": "Review subscap repair importance for anterior stability and rehab protocol",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D33": {
+   "text": "Practice the 5 pimp questions focused on deltopectoral-specific risks and subscap handling",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D34": {
+   "text": "Confirm case is anatomic TSA (deltopectoral standard) vs RSA (may use superior/lateral in some hands) - do not mix content",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "F1": {
+   "text": "After anatomic total shoulder arthroplasty through a deltopectoral approach, the subscapularis repair must be protected in the early postoperative period. (board fact, tested 5x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Early postoperative subscapularis protection restricts motion and strengthening"
+   ]
+  },
+  "F2": {
+   "text": "After total shoulder arthroplasty, subscapularis insufficiency from failed repair is clinically assessed with the bear hug test, belly press (abdominal compression) test, and internal rotation lag sign. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Subscapularis insufficiency diagnosed by bear hug, belly press, lag"
+   ]
+  },
+  "F3": {
+   "text": "Subscapularis failure after anatomic total shoulder arthroplasty causes loss of the anterior-posterior force couple at the glenohumeral joint, which can lead to anterior humeral subluxation or dislocation seen on axillary radiograph. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Subscapularis failure causes anterior humeral subluxation on axillary view"
+   ]
+  },
+  "F4": {
+   "text": "Preoperative glenoid morphology abnormalities such as biconcavity (Walch B2) and excessive retroversion increase the risk of glenoid loosening after aTSA. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Walch B2 biconcavity and retroversion raise glenoid loosening risk"
+   ]
+  },
+  "F5": {
+   "text": "An irreparable rotator cuff tear is a contraindication to anatomic total shoulder arthroplasty. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Irreparable cuff tear contraindicates aTSA"
+   ]
+  },
+  "F6": {
+   "text": "No subscapularis management technique (lesser tuberosity osteotomy, peel, tenotomy, or partial tenotomy) has been established as superior in total shoulder arthroplasty. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: No subscapularis takedown technique proven superior"
+   ]
+  },
+  "F7": {
+   "text": "Eccentric glenoid reaming is most commonly used to correct glenoid retroversion of less than 10-15 degrees during anatomic total shoulder arthroplasty. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Eccentric reaming corrects retroversion under 10-15 degrees"
+   ]
+  },
+  "F8": {
+   "text": "Preoperative posterior glenoid bone wear is a risk factor for glenoid component loosening after total shoulder arthroplasty. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Posterior glenoid wear risks glenoid component loosening"
+   ]
+  },
+  "F9": {
+   "text": "Inadequate glenoid bone stock, such as wear to the level of the coracoid, is a contraindication to anatomic total shoulder arthroplasty and favors hemiarthroplasty. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Inadequate glenoid stock contraindicates aTSA, favors hemiarthroplasty"
+   ]
+  },
+  "F10": {
+   "text": "Brachial plexopathy is a contraindication to anatomic total shoulder arthroplasty because it causes substantial motor and sensory deficits. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Brachial plexus injury contraindicates aTSA"
+   ]
+  },
+  "F11": {
+   "text": "Risk of glenoid loosening after anatomic total shoulder arthroplasty is increased with questionable rotator cuff deficiency or poor glenoid bone stock with glenoid deformity. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Poor cuff and glenoid bone stock increase glenoid loosening risk"
+   ]
+  },
+  "F12": {
+   "text": "Eccentric glenoid reaming is not appropriate for glenoid retroversion greater than 15 degrees in anatomic total shoulder arthroplasty, because the reaming needed for correction would compromise glenoid bone stock and risk glenoid vault penetration. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Eccentric reaming contraindicated above 15 degrees retroversion"
+   ]
+  },
+  "F13": {
+   "text": "Glenoid loosening is the most common mode of failure after anatomic total shoulder arthroplasty, accounting for roughly 30% of revision total shoulder arthroplasty. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Glenoid loosening is most common aTSA failure mode"
+   ]
+  },
+  "F14": {
+   "text": "P. acnes is an important cause of clinical implant failure after shoulder arthroplasty. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: P. acnes is a key cause of shoulder implant failure"
+   ]
+  },
+  "F15": {
+   "text": "Preoperative infraspinatus atrophy or fatty infiltration on MRI is an independent risk factor for postoperative superior rotator cuff tear or secondary rotator cuff dysfunction after anatomic total shoulder arthroplasty. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Infraspinatus fatty infiltration predicts superior cuff tear"
+   ]
+  },
+  "F16": {
+   "text": "Elevating the biceps tendon from the groove during shoulder arthroplasty can cause bleeding from injury to the arcuate artery. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Biceps elevation can injure arcuate artery causing bleeding"
+   ]
+  },
+  "F17": {
+   "text": "Excessive bone removal at the humeral neck osteotomy during total shoulder arthroplasty is the technical error most likely to place rotator cuff tendons at risk of injury. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Excess humeral neck resection endangers rotator cuff tendons"
+   ]
+  },
+  "F18": {
+   "text": "Anatomic total shoulder arthroplasty relies on an intact rotator cuff for function, and a rotator cuff tear after TSA compromises prosthetic function and predisposes to glenoid loosening. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Rotator cuff tear compromises aTSA and predisposes to loosening"
+   ]
+  },
+  "F19": {
+   "text": "A positive bear hug test is defined as at least 20% weakness compared with the unaffected side, and it reflects subscapularis dysfunction. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Positive bear hug test defined as 20% weakness"
+   ]
+  },
+  "F20": {
+   "text": "Propionibacterium acnes infections after shoulder arthroplasty often present subtly, with traditional signs of infection such as fever, erythema, and severe pain frequently absent. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: P. acnes causes subtle infection often without classic signs"
+   ]
+  },
+  "F21": {
+   "text": "After a Magnuson-Stack procedure, the subscapularis no longer lies over the bicipital groove, so it may be lacerated during biceps release on the deltopectoral approach in total shoulder arthroplasty. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Magnuson-Stack subscapularis at risk during biceps release"
+   ]
+  },
+  "F22": {
+   "text": "The Magnuson-Stack procedure transfers the subscapularis (with part of the lesser tuberosity) lateral to the bicipital groove to restrict external rotation and treat anterior instability. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Magnuson-Stack transfers subscapularis lateral to bicipital groove"
+   ]
+  },
+  "F23": {
+   "text": "When total shoulder arthroplasty with a glenoid component is planned in the presence of significant glenoid retroversion and bone loss, posterior glenoid bone grafting should be performed to address the deficiency. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Glenoid retroversion with bone loss: posterior glenoid grafting"
+   ]
+  },
+  "F24": {
+   "text": "Superior escape of the humeral head on radiograph is a sign of rotator cuff insufficiency after shoulder arthroplasty. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Superior escape of humeral head signals cuff insufficiency"
+   ]
+  },
+  "F25": {
+   "text": "After deltopectoral total shoulder arthroplasty, the strength of the subscapularis repair has the greatest influence on early postoperative motion restrictions. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Subscapularis repair strength sets early motion limits"
+   ]
+  },
+  "F26": {
+   "text": "In Wirth and Rockwood's series, subscapularis rupture was present in all cases of anterior dislocation following total shoulder arthroplasty. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Subscapularis rupture seen in all anterior dislocations after TSA"
+   ]
+  },
+  "F27": {
+   "text": "Lesser tuberosity nonunion after total shoulder arthroplasty can cause pain, weakness, and instability, and often leads to poor outcomes and revision, including reverse total shoulder arthroplasty. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Lesser tuberosity nonunion leads to poor outcomes and revision"
+   ]
+  },
+  "F28": {
+   "text": "Anatomic total shoulder arthroplasty is indicated for primary glenohumeral osteoarthritis with debilitating pain and an intact rotator cuff. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: aTSA indicated for osteoarthritis with intact rotator cuff"
+   ]
+  },
+  "F29": {
+   "text": "The belly press test assesses subscapularis function, and weakness on this test indicates functional subscapularis deficiency. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Belly press test assesses subscapularis function"
+   ]
+  },
+  "F30": {
+   "text": "Combined supraspinatus tears after total shoulder arthroplasty can result from overstuffing the glenohumeral joint with oversized implants. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Oversized implants overstuff joint causing cuff tears"
+   ]
+  }
+ },
+ "common": {
+  "plan": "Anatomic total shoulder arthroplasty through a deltopectoral approach for primary glenohumeral arthritis with an intact, reparable rotator cuff and adequate glenoid bone stock.",
+  "indication": [
+   {
+    "text": "Primary glenohumeral osteoarthritis with debilitating pain and an intact rotator cuff is the indication for anatomic TSA.",
+    "cite": [
+     "F28"
+    ]
+   },
+   {
+    "text": "Irreparable rotator cuff tear is a contraindication to anatomic TSA.",
+    "cite": [
+     "F5"
+    ]
+   },
+   {
+    "text": "Glenoid wear to the coracoid level or brachial plexopathy is a contraindication to anatomic TSA; hemiarthroplasty or other options then apply.",
+    "cite": [
+     "F9",
+     "F10"
+    ]
+   }
+  ],
+  "setup": [
+   {
+    "text": "Confirm the case is anatomic TSA, not reverse TSA, before scrubbing; reverse cases use a different approach.",
+    "cite": [
+     "D34",
+     "D21"
+    ]
+   },
+   {
+    "text": "Beach-chair or modified position with a bump under the scapula, arm free to abduct and externally rotate, fluoroscopy available from the contralateral side.",
+    "cite": [
+     "K"
+    ]
+   },
+   {
+    "text": "Have the glenoid and humeral templates, reamers, cement or press-fit options, and a subscapularis repair set (suture, drill, or anchors) open before incision.",
+    "cite": [
+     "K"
+    ]
+   },
+   {
+    "text": "Review preoperative glenoid CT or axillary imaging for retroversion and posterior wear before choosing the glenoid plan.",
+    "cite": [
+     "F4",
+     "F8"
+    ]
+   }
+  ],
+  "approach": {
+   "name": "Deltopectoral approach",
+   "incision": {
+    "text": "Incision from the coracoid tip running lateral toward the deltoid insertion.",
+    "cite": [
+     "D22",
+     "D1"
+    ]
+   },
+   "intervals": [
+    {
+     "text": "Develop the deltopectoral interval, protecting the cephalic vein in the groove and retracting it laterally with the deltoid.",
+     "cite": [
+      "D2",
+      "D12",
+      "D28"
+     ]
+    },
+    {
+     "text": "Identify the coracoid and conjoint tendon medially; the conjoint tendon sits medial to the interval.",
+     "cite": [
+      "D13",
+      "D5"
+     ]
+    }
+   ],
+   "exposure": [
+    {
+     "text": "Tenotomy about 1 cm medial to the subscapularis insertion or full peel from the lesser tuberosity, per attending.",
+     "cite": [
+      "D3",
+      "D14",
+      "F6"
+     ]
+    },
+    {
+     "text": "Release the upper 1-2 cm of pectoralis major insertion only if needed for exposure; excessive release causes weakness.",
+     "cite": [
+      "D20",
+      "D23"
+     ]
+    },
+    {
+     "text": "Inferior capsular release and glenoid exposure at the inferior subscapularis border with the arm abducted and externally rotated.",
+     "cite": [
+      "D24",
+      "D16",
+      "D31"
+     ]
+    }
+   ]
+  },
+  "steps": [
+   {
+    "title": "Expose the interval",
+    "text": "Make the incision, develop the deltopectoral interval, and retract the cephalic vein laterally with the deltoid.",
+    "cite": [
+     "D22",
+     "D28"
+    ]
+   },
+   {
+    "title": "Identify conjoint and coracoid",
+    "text": "Find the coracoid and conjoint tendon; keep medial retraction gentle and brief.",
+    "cite": [
+     "D13",
+     "D18"
+    ]
+   },
+   {
+    "title": "Manage the subscapularis",
+    "text": "Tenotomize or peel the subscapularis with a tag stitch for later repair; avoid losing tissue length.",
+    "cite": [
+     "D3",
+     "D10"
+    ]
+   },
+   {
+    "title": "Manage the biceps",
+    "text": "Tenodese or release the long head of biceps from the groove per attending; elevating it from the groove risks arcuate bleeding.",
+    "cite": [
+     "D15",
+     "D7",
+     "F16"
+    ]
+   },
+   {
+    "title": "Release and expose the glenoid",
+    "text": "Arm abducted and externally rotated, identify the axillary nerve, then perform the inferior capsular release.",
+    "cite": [
+     "D31",
+     "D25",
+     "D4"
+    ]
+   },
+   {
+    "title": "Prepare the humerus",
+    "text": "Make the humeral neck cut to the planned height and version without excessive bone removal, which threatens cuff tendons.",
+    "cite": [
+     "F17",
+     "K"
+    ]
+   },
+   {
+    "title": "Prepare the glenoid",
+    "text": "Ream the glenoid per the preoperative plan, then cement or press-fit the component.",
+    "cite": [
+     "F7",
+     "K"
+    ]
+   },
+   {
+    "title": "Trial and stability",
+    "text": "Place the trial head, reduce, and check motion; avoid overstuffing the joint.",
+    "cite": [
+     "F30",
+     "K"
+    ]
+   },
+   {
+    "title": "Repair the subscapularis",
+    "text": "Repair the subscapularis in slight external rotation with strong fixation and adequate tension.",
+    "cite": [
+     "D27",
+     "D19",
+     "F1",
+     "K"
+    ]
+   },
+   {
+    "title": "Close",
+    "text": "Confirm the axillary nerve, subscapularis repair, and cephalic vein are intact before layered closure.",
+    "cite": [
+     "D30",
+     "K"
+    ]
+   }
+  ],
+  "decisions": [
+   {
+    "title": "Biceps management",
+    "text": "Tenodesis or tenotomy of the long head of biceps, chosen per attending.",
+    "cite": [
+     "D15",
+     "D7"
+    ]
+   },
+   {
+    "title": "Subscapularis technique",
+    "text": "Tenotomy versus lesser tuberosity peel; no technique is established as superior, so follow attending preference.",
+    "cite": [
+     "F6",
+     "D3"
+    ]
+   },
+   {
+    "title": "Glenoid reaming",
+    "text": "Eccentric reaming only for retroversion under about 10-15 degrees; greater retroversion needs a different plan.",
+    "cite": [
+     "F7",
+     "F12"
+    ]
+   },
+   {
+    "title": "Head size",
+    "text": "Avoid overstuffing with an oversized head, which can cause combined supraspinatus tears.",
+    "cite": [
+     "F30"
+    ]
+   }
+  ],
+  "danger": [
+   {
+    "structure": "Axillary nerve",
+    "when": "Inferior capsular release or glenoid exposure at the inferior subscapularis border.",
+    "protect": "Abduct and externally rotate the arm; identify the nerve early and limit the inferior release.",
+    "cite": [
+     "D25",
+     "D4",
+     "D17"
+    ]
+   },
+   {
+    "structure": "Musculocutaneous nerve",
+    "when": "Prolonged or forceful medial retraction of the conjoint tendon.",
+    "protect": "Identify the nerve before conjoint release; keep retraction brief and gentle.",
+    "cite": [
+     "D26",
+     "D18"
+    ]
+   },
+   {
+    "structure": "Subscapularis repair",
+    "when": "Inadequate tissue, overtension, or poor fixation.",
+    "protect": "Repair in slight external rotation with strong fixation; avoid overstuffing.",
+    "cite": [
+     "D27",
+     "D19",
+     "F3"
+    ]
+   },
+   {
+    "structure": "Cephalic vein",
+    "when": "Dissection in the deltopectoral groove.",
+    "protect": "Identify it and retract laterally with the deltoid to avoid hematoma.",
+    "cite": [
+     "D28",
+     "D11"
+    ]
+   },
+   {
+    "structure": "Pectoralis major",
+    "when": "Excessive release of its insertion.",
+    "protect": "Limit release to the upper 1-2 cm; excess release weakens internal rotation.",
+    "cite": [
+     "D20"
+    ]
+   }
+  ],
+  "postop": {
+   "immobilization": "Sling for protection of the subscapularis repair; duration per attending protocol.",
+   "weight_bearing": "Not applicable to isolated shoulder arthroplasty; use the arm-use restrictions set by the attending.",
+   "motion": "Early passive motion protecting the subscapularis repair; external rotation limits per attending protocol.",
+   "dvt": "DVT prophylaxis per institutional protocol; not covered by the evidence provided.",
+   "follow_up": "Radiographs and clinical review per attending; check for anterior subluxation on axillary view.",
+   "red_flags": [
+    "Loss of external rotation or new anterior instability.",
+    "Positive bear hug, belly press, or internal rotation lag sign.",
+    "Superior escape of the humeral head on radiograph.",
+    "Persistent pain or weakness suggesting infection."
+   ],
+   "ask_attending": [
+    "Sling duration and whether to use an abduction pillow?",
+    "How much external rotation is allowed in the first 6 weeks?",
+    "Which DVT prophylaxis and duration do you want?",
+    "Do you want routine axillary radiographs at the first visit?"
+   ],
+   "cite": [
+    "F1",
+    "F25",
+    "F3",
+    "F24",
+    "F20"
+   ]
+  },
+  "must_know": [
+   {
+    "text": "The subscapularis is the anterior gatekeeper; its repair protects against anterior instability and allows early passive external rotation.",
+    "cite": [
+     "D3",
+     "F1"
+    ]
+   },
+   {
+    "text": "The axillary nerve lies on the deep deltoid about 5-7 cm below the acromion and is at risk at the inferior subscapularis border.",
+    "cite": [
+     "D4",
+     "D25"
+    ]
+   },
+   {
+    "text": "The musculocutaneous nerve lies deep to the conjoint tendon, about 5-8 cm below the coracoid tip.",
+    "cite": [
+     "D5",
+     "D26"
+    ]
+   },
+   {
+    "text": "Anatomic TSA depends on an intact rotator cuff; a cuff tear after TSA compromises function and predisposes to glenoid loosening.",
+    "cite": [
+     "F18",
+     "F11"
+    ]
+   },
+   {
+    "text": "Glenoid loosening is the most common failure mode, accounting for roughly 30% of revision TSA.",
+    "cite": [
+     "F13"
+    ]
+   },
+   {
+    "text": "Eccentric reaming corrects retroversion under about 10-15 degrees; more than 15 degrees is not appropriate for eccentric reaming.",
+    "cite": [
+     "F7",
+     "F12"
+    ]
+   },
+   {
+    "text": "No subscapularis technique has been shown to be superior; the repair quality matters most.",
+    "cite": [
+     "F6",
+     "F25"
+    ]
+   }
+  ],
+  "oral_questions": [
+   {
+    "q": "What are the two nerves you must protect in this approach, and where are they?",
+    "a": "Axillary nerve on the deep deltoid about 5-7 cm below the acromion, at risk at the inferior subscapularis border. Musculocutaneous nerve deep to the conjoint tendon about 5-8 cm below the coracoid.",
+    "cite": [
+     "D4",
+     "D5",
+     "D25",
+     "D26"
+    ]
+   },
+   {
+    "q": "How do you protect the axillary nerve during the inferior capsular release?",
+    "a": "Abduct and externally rotate the arm, identify the nerve early, and limit the inferior release.",
+    "cite": [
+     "D31",
+     "D25"
+    ]
+   },
+   {
+    "q": "What is the main determinant of early motion after this approach?",
+    "a": "The strength of the subscapularis repair; it governs early motion restrictions.",
+    "cite": [
+     "F25",
+     "F1"
+    ]
+   },
+   {
+    "q": "How do you test for subscapularis failure after TSA?",
+    "a": "Bear hug test, belly press test, and internal rotation lag sign.",
+    "cite": [
+     "F2",
+     "F29"
+    ]
+   },
+   {
+    "q": "When is eccentric glenoid reaming appropriate?",
+    "a": "For retroversion under about 10-15 degrees; not for retroversion greater than 15 degrees.",
+    "cite": [
+     "F7",
+     "F12"
+    ]
+   },
+   {
+    "q": "What is the typical radiographic sign of rotator cuff insufficiency after TSA?",
+    "a": "Superior escape of the humeral head.",
+    "cite": [
+     "F24"
+    ]
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "primary_oa_intact_cuff",
+   "label": "Primary OA, intact cuff, standard glenoid",
+   "your_case": "Primary glenohumeral OA with intact, reparable cuff and adequate glenoid stock; standard anatomic TSA.",
+   "match_terms": [
+    "primary oa",
+    "intact cuff",
+    "standard tsa",
+    "anatomic tsa",
+    "default",
+    "osteoarthritis"
+   ],
+   "is_default": true,
+   "plan": "Standard anatomic TSA through the deltopectoral approach with routine glenoid preparation and subscapularis repair.",
+   "approach_name": "",
+   "approach_notes": [
+    {
+     "text": "Use the common deltopectoral approach; no variant-specific exposure change is needed.",
+     "cite": [
+      "D1"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Repair the subscapularis in slight external rotation with strong fixation.",
+     "check": "Repair holds the tuberosity footprint with adequate tension and restores external rotation without overtension.",
+     "mistake": "Overtension or overstuffing loses external rotation and causes anterior instability.",
+     "cite": [
+      "D27",
+      "D19",
+      "F30"
+     ]
+    },
+    {
+     "step": "Inferior capsular release with the arm abducted and externally rotated.",
+     "check": "Axillary nerve identified on the deep deltoid surface before the inferior release.",
+     "mistake": "Blind inferior release injures the axillary nerve.",
+     "cite": [
+      "D31",
+      "D25",
+      "D17"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Biceps tenodesis or tenotomy",
+     "text": "Choose per attending; elevating the biceps from the groove can cause arcuate artery bleeding.",
+     "cite": [
+      "D15",
+      "F16"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Arcuate artery",
+     "when": "Elevating the biceps tendon from the groove.",
+     "protect": "Control bleeding early; limit aggressive elevation.",
+     "cite": [
+      "F16"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Protect the subscapularis repair in the early period; passive motion limits per attending protocol.",
+     "cite": [
+      "F1",
+      "F25"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "retroversion_or_posterior_bone_loss",
+   "label": "Glenoid retroversion or posterior bone loss",
+   "your_case": "Significant glenoid retroversion or posterior glenoid wear that changes the glenoid plan.",
+   "match_terms": [
+    "retroversion",
+    "walch b2",
+    "biconcave",
+    "posterior wear",
+    "bone graft",
+    "eccentric ream",
+    "glenoid deformity"
+   ],
+   "is_default": false,
+   "plan": "Correct the glenoid with eccentric reaming or posterior bone graft, depending on retroversion and bone loss, while avoiding vault penetration.",
+   "approach_name": "",
+   "approach_notes": [
+    {
+     "text": "Expose the posterior glenoid fully to judge retroversion and wear before reaming.",
+     "cite": [
+      "F4",
+      "F8",
+      "K"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Measure glenoid retroversion and posterior wear before reaming.",
+     "check": "Retroversion is under about 10-15 degrees and posterior wear is judged on the exposed glenoid.",
+     "mistake": "Eccentric reaming at retroversion above 15 degrees compromises bone stock and risks vault penetration.",
+     "cite": [
+      "F7",
+      "F12",
+      "F8"
+     ]
+    },
+    {
+     "step": "Address posterior bone deficiency with graft when retroversion and bone loss are significant.",
+     "check": "Graft is seated and the glenoid component has adequate support.",
+     "mistake": "Unaddressed deficiency increases glenoid loosening risk.",
+     "cite": [
+      "F23",
+      "F11"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Reaming or graft",
+     "text": "Eccentric reaming only for mild retroversion; posterior graft for significant retroversion with bone loss.",
+     "cite": [
+      "F7",
+      "F23",
+      "F12"
+     ]
+    },
+    {
+     "title": "Hemiarthroplasty instead",
+     "text": "Wear to the level of the coracoid favors hemiarthroplasty over anatomic TSA.",
+     "cite": [
+      "F9"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Glenoid vault",
+     "when": "Aggressive reaming for retroversion above 15 degrees or excessive posterior bone removal.",
+     "protect": "Limit reaming, plan graft or alternative, and check bone stock before implanting.",
+     "cite": [
+      "F12",
+      "F8"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Track glenoid loosening risk on follow-up radiographs given preexisting deformity.",
+     "cite": [
+      "F11",
+      "F13"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "prior_magnuson_stack_or_lesser_tuberosity_transfer",
+   "label": "Prior Magnuson-Stack or altered subscapularis anatomy",
+   "your_case": "Subscapularis already transferred lateral to the bicipital groove (Magnuson-Stack) or altered by prior lesser tuberosity surgery.",
+   "match_terms": [
+    "magnuson",
+    "stack",
+    "prior subscap",
+    "lesser tuberosity osteotomy",
+    "revision",
+    "altered subscap"
+   ],
+   "is_default": false,
+   "plan": "Identify the transferred subscapularis before any biceps work, then manage the lesser tuberosity to avoid nonunion and subscapularis injury.",
+   "approach_name": "Deltopectoral with altered subscapularis anatomy",
+   "approach_notes": [
+    {
+     "text": "After Magnuson-Stack, the subscapularis lies lateral to the bicipital groove, not over it.",
+     "cite": [
+      "F21",
+      "F22"
+     ]
+    },
+    {
+     "text": "Identify the transferred subscapularis and the lesser tuberosity before releasing the biceps.",
+     "cite": [
+      "F21",
+      "K"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Identify the transferred subscapularis and its position relative to the bicipital groove before any biceps release.",
+     "check": "Subscapularis tendon confirmed lateral to the groove before biceps dissection.",
+     "mistake": "Biceps release lacerates the subscapularis.",
+     "cite": [
+      "F21",
+      "F22"
+     ]
+    },
+    {
+     "step": "Manage the lesser tuberosity and subscapularis with the altered anatomy.",
+     "check": "Tuberosity and subscapularis secure with stable fixation.",
+     "mistake": "Lesser tuberosity nonunion causes pain, weakness, instability, and often revision.",
+     "cite": [
+      "F27",
+      "F6"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Subscapularis management",
+     "text": "No technique is established as superior; choose repair or fixation per attending given altered anatomy.",
+     "cite": [
+      "F6"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Transferred subscapularis",
+     "when": "Biceps release or lesser tuberosity dissection.",
+     "protect": "Identify the tendon position first and dissect away from it.",
+     "cite": [
+      "F21"
+     ]
+    },
+    {
+     "structure": "Lesser tuberosity",
+     "when": "Osteotomy or fixation of the tuberosity.",
+     "protect": "Secure fixation to prevent nonunion.",
+     "cite": [
+      "F27"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Monitor the lesser tuberosity and subscapularis for nonunion or failure on radiographs.",
+     "cite": [
+      "F27",
+      "F22"
+     ]
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  "Numeric postoperative protocol (sling duration, motion timing, weight-bearing, follow-up intervals) is not in the evidence; these are flagged for attending.",
+  "Implant, cement, and sizing data are not in the evidence.",
+  "Positioning and step order are standard technique (K), not sourced from the evidence.",
+  "DVT prophylaxis evidence is not provided.",
+  "Evidence lines D1, D22, D23, and D24 are truncated; full text was not available.",
+  "No outcome or complication-rate data is included; none is stated here.",
+  "Retroversion thresholds are given only as 10-15 degrees and >15 degrees; no evidence on intermediate management."
+ ]
+}

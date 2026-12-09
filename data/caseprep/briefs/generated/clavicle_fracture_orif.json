@@ -1,0 +1,1811 @@
+{
+ "format_version": 1,
+ "slug": "clavicle_fracture_orif",
+ "status": "ai_brief",
+ "prompt_version": "brief-v1",
+ "model": "claude-opus-5-5",
+ "generated_at": "2026-12-09T05:02:17Z",
+ "evidence_base": "ai_draft",
+ "approach_ids": [
+  "clavicle_anterior_mipo",
+  "clavicle_anterior_open",
+  "clavicle_intramedullary_nailing",
+  "clavicle_superior_open"
+ ],
+ "evidence": {
+  "D1": {
+   "text": "Operative indications for clavicle fracture: open fracture, skin tenting, neurovascular injury, Z-deformity, floating shoulder, >2 cm shortening and 100% displacement.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: clavicle-fractures-midshaft — Operative indications for midshaft clavicle fracture fixation (open, neurovascular, skin, polytrauma and similar)",
+    "Pocket Pimped"
+   ]
+  },
+  "D2": {
+   "text": "Relative indications for midshaft fixation include >100% displacement without bony contact, highly comminuted fractures and polytrauma.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: clavicle-fractures-midshaft — Relative indications and shortening thresholds for surgical fixation of midshaft clavicle fracture"
+   ]
+  },
+  "D3": {
+   "text": "Most midshaft fractures can be managed nonoperatively. Fractures displaced <100% with <2 cm shortening have traditionally been treated nonoperatively.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: clavicle-fractures-midshaft — Midshaft clavicle nonoperative candidacy"
+   ]
+  },
+  "D4": {
+   "text": "Choosing operative or nonoperative treatment for displaced fractures depends on activity and functional demands, plus the degree of displacement, shortening and comminution.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: clavicle-fractures-midshaft — Functional outcomes of operative versus nonoperative treatment for displaced midshaft clavicle fracture"
+   ]
+  },
+  "D5": {
+   "text": "Ipsilateral disruption of the superior shoulder suspensory complex (most commonly scapular neck plus clavicle fracture, a floating shoulder) may cause instability and may require fixation.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: clavicle-fractures-midshaft — Floating shoulder and superior shoulder suspensory complex disruption as operative indication"
+   ]
+  },
+  "D6": {
+   "text": "Nonunion risk factors with nonoperative care: >100% displacement, >2 cm shortening, comminution, advanced age and female sex. Displacement is the most predictive.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: clavicle-fractures-midshaft — Factors associated with midshaft clavicle fracture nonunion (list of 5)",
+    "Orthobullets: clavicle-fractures-midshaft — Midshaft clavicle nonoperative nonunion risk: displacement"
+   ]
+  },
+  "D7": {
+   "text": "Operative fixation of displaced, shortened midshaft fractures lowers nonunion and symptomatic malunion rates compared with nonoperative care.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: clavicle-fractures-midshaft — Operative vs nonoperative nonunion for displaced midshaft clavicle fractures",
+    "Orthobullets: clavicle-fractures-midshaft — Symptomatic midshaft clavicle malunion: operative vs nonoperative"
+   ]
+  },
+  "D8": {
+   "text": "Symptomatic nonunion after failed nonoperative care is generally treated operatively with ORIF and plating. An asymptomatic atrophic nonunion without neurovascular symptoms can be observed.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: clavicle-fractures-midshaft — Symptomatic clavicular nonunion management: observation vs operative"
+   ]
+  },
+  "D9": {
+   "text": "Before offering surgery, confirm the patient will comply with postoperative restrictions.",
+   "kind": "draft:indications",
+   "source": [
+    "AAOS ROCK: Clavicular Fractures (p.27)"
+   ]
+  },
+  "D10": {
+   "text": "Use the beach-chair or semi-sitting position, on a beach-chair table or a reversed regular table. A bump may be placed under the ipsilateral scapula.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "AAOS ROCK: Clavicular Fractures (p.25)",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Open anterior approach to the clavicle"
+   ]
+  },
+  "D11": {
+   "text": "Before draping, confirm a free drill trajectory and unobstructed fluoroscopic imaging of the entire clavicle.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "AAOS ROCK: Clavicular Fractures (p.25)",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Open anterior approach to the clavicle"
+   ]
+  },
+  "D12": {
+   "text": "Prep the neck, shoulder and arm, leaving the shoulder free so the lateral fragment can be manipulated during reduction.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Open anterior approach to the clavicle",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Open superior approach to the clavicle"
+   ]
+  },
+  "D13": {
+   "text": "General anesthesia, with or without a regional block, per anesthesia and surgeon preference. Give preoperative IV antibiotics. No tourniquet is used.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D14": {
+   "text": "Turn the head slightly away from the operative side and pad pressure points.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D15": {
+   "text": "Mark the SC and AC joints, the clavicular borders, the fracture and the planned plate span.",
+   "kind": "draft:approach",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Open anterior approach to the clavicle",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Open superior approach to the clavicle"
+   ]
+  },
+  "D16": {
+   "text": "Make an oblique 8-10 cm incision centred on the fracture: just inferior to the clavicle for an anteroinferior plate, or directly over it for a superior plate.",
+   "kind": "draft:approach",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Open anterior approach to the clavicle",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Open superior approach to the clavicle"
+   ]
+  },
+  "D17": {
+   "text": "There is no true internervous plane. Split the platysma and identify the supraclavicular nerve branches.",
+   "kind": "draft:approach",
+   "source": [
+    "Orthobullets: clavicle-fractures-midshaft — Surgical approach to the clavicle",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Open anterior approach to the clavicle"
+   ]
+  },
+  "D18": {
+   "text": "Raise only limited subcutaneous flaps, then open the clavipectoral fascia and periosteum.",
+   "kind": "draft:approach",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Open anterior approach to the clavicle",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Open superior approach to the clavicle"
+   ]
+  },
+  "D19": {
+   "text": "Deep exposure lies between pectoralis major (anterior/inferior) and trapezius (posterior). Lateral superior plating may require reflecting part of the deltoid as a repairable sheet.",
+   "kind": "draft:approach",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Open anterior approach to the clavicle",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Open superior approach to the clavicle"
+   ]
+  },
+  "D20": {
+   "text": "Extend medially or laterally along the clavicle as fixation requires, preserving ligament and muscle attachments not needed for reduction.",
+   "kind": "draft:approach",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Open anterior approach to the clavicle",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Open superior approach to the clavicle"
+   ]
+  },
+  "D21": {
+   "text": "Expose the fracture ends with minimal soft-tissue stripping. Leave periosteal and muscle attachments on comminuted fragments.",
+   "kind": "draft:key_steps",
+   "source": [
+    "AAOS ROCK: Clavicular Fractures (p.27)",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Open anterior approach to the clavicle"
+   ]
+  },
+  "D22": {
+   "text": "Clear hematoma and interposed soft tissue from the fracture ends.",
+   "kind": "draft:key_steps",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D23": {
+   "text": "Reduce by counteracting the deforming forces: SCM pulls the medial fragment posterosuperiorly; pectoralis major pulls the lateral fragment inferomedially. Elevate and lateralize the lateral fragment.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: clavicle-fractures-midshaft — Deforming forces on fragments in middle-third clavicle fracture",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Open superior approach to the clavicle"
+   ]
+  },
+  "D24": {
+   "text": "Hold the reduction with pointed reduction clamps, restoring length, alignment and rotation. Add an interfragmentary lag screw when the fracture pattern allows.",
+   "kind": "draft:key_steps",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D25": {
+   "text": "Apply a precontoured 3.5-mm plate superiorly or anteroinferiorly. Avoid one-third tubular and 3.5-mm reconstruction plates.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: clavicle-fractures-midshaft — Plate positions for ORIF of clavicle fracture",
+    "AAOS ROCK: Clavicular Fractures (p.27)"
+   ]
+  },
+  "D26": {
+   "text": "Drill with a guard or drill stop and direct control of the far cortex. Never plunge, especially medially.",
+   "kind": "draft:key_steps",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Open superior approach to the clavicle",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Open anterior approach to the clavicle"
+   ]
+  },
+  "D27": {
+   "text": "Commonly place about three bicortical screws on each side of the fracture; final construct per surgeon preference.",
+   "kind": "draft:key_steps",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D28": {
+   "text": "Close in layers: myofascial layer over the plate, then platysma, then skin.",
+   "kind": "draft:key_steps",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D29": {
+   "text": "Subclavian vein: may be adherent to the posterior middle third of the clavicle. Dissect subperiosteally there.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "AAOS ROCK: Clavicular Fractures (p.27)"
+   ]
+  },
+  "D30": {
+   "text": "Subclavian vessels, brachial plexus and pleura lie deep to the medial-middle junction. Use extra care drilling anterior-to-posterior medially and superior-to-inferior in the middle third.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "AAOS ROCK: Clavicular Fractures (p.27)",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Open anterior approach to the clavicle"
+   ]
+  },
+  "D31": {
+   "text": "Supraclavicular nerves run in the superficial layer. Preserve them to limit chest-wall numbness, and avoid tensioning them with retractors.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "Orthobullets: clavicle-fractures-distal — Supraclavicular nerve preservation in clavicle surgical approach",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Open anterior approach to the clavicle"
+   ]
+  },
+  "D32": {
+   "text": "Do not place fixed or unprotected deep retractors beneath the clavicle. Enlarge the exposure rather than increase deep pressure.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Open anterior approach to the clavicle",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Open superior approach to the clavicle"
+   ]
+  },
+  "D33": {
+   "text": "Fragment blood supply is at risk if comminuted fragments are stripped, compromising fracture-site vascularity.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Open anterior approach to the clavicle",
+    "Orthobullets: clavicle-fractures-midshaft — Clavicle plate fixation nonunion biologic causes"
+   ]
+  },
+  "D34": {
+   "text": "Superior plating carries a slightly increased neurovascular injury incidence.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "AAOS ROCK: Clavicular Fractures (p.27)"
+   ]
+  },
+  "D35": {
+   "text": "Plate positions are superior and anterior (anteroinferior). Superior plating is the biomechanically stronger construct.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: clavicle-fractures-midshaft — Plate positions for ORIF of clavicle fracture",
+    "Pocket Pimped"
+   ]
+  },
+  "D36": {
+   "text": "Superior implants can be prominent beneath thin skin. Neither plating surface has a universal union or functional advantage.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Open superior approach to the clavicle",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Open anterior approach to the clavicle"
+   ]
+  },
+  "D37": {
+   "text": "Dual mini-fragment plating has not been shown to improve union over a single plate. It has lower rates of hardware prominence, removal and reoperation, but usually costs more.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: clavicle-fractures-midshaft — Single versus dual plate fixation for midshaft clavicle fracture"
+   ]
+  },
+  "D38": {
+   "text": "Intramedullary fixation (closed reduction with a screw or elastic nail) is an alternative to plate ORIF. Randomized evidence to guide the choice is still needed.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: clavicle-fractures-midshaft — Surgical fixation options for midshaft clavicle fracture (plating versus intramedullary)",
+    "AAOS ROCK: Clavicular Fractures (p.25)"
+   ]
+  },
+  "D39": {
+   "text": "Plate-and-screw constructs have yielded the lowest nonunion and symptomatic malunion rates for displaced, shortened fractures.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: clavicle-fractures-midshaft — Operative vs nonoperative nonunion for displaced midshaft clavicle fractures"
+   ]
+  },
+  "D40": {
+   "text": "Atrophic nonunion: compression plating with cancellous autograft is effective. Local and iliac crest graft give similar union, and iliac crest harvest carries well-known morbidity.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: clavicle-fractures-midshaft — Atrophic clavicular nonunion repair techniques and outcomes",
+    "Orthobullets: clavicle-fractures-midshaft — Iliac crest autograft harvest morbidity"
+   ]
+  },
+  "D41": {
+   "text": "Intramedullary fixation of a nonunion is difficult through thin atrophic ends near neurovascular structures. Percutaneous pinning may distract the fracture, and K-wire migration is common.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: clavicle-fractures-midshaft — Atrophic clavicular nonunion repair techniques and outcomes"
+   ]
+  },
+  "D42": {
+   "text": "On fluoroscopy, confirm restored length, alignment and rotation, plate position, and screw lengths across the whole clavicle.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D43": {
+   "text": "Check that no screw is prominent beyond the far cortex in the medial two-thirds. All reported arterial injuries came from prominent screws there and presented late.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "AAOS ROCK: Clavicular Fractures (p.27)"
+   ]
+  },
+  "D44": {
+   "text": "Before closure, palpate the plate and screw heads and confirm adequate soft-tissue coverage over the implant.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D45": {
+   "text": "Hardware removal is the most common reason for repeat intervention after ORIF. Hardware complications are more frequent than with nonoperative care.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: clavicle-fractures-midshaft — Complications of operative fixation of midshaft clavicle fracture",
+    "Orthobullets: clavicle-fractures-midshaft — Midshaft clavicle operative fixation hardware complications"
+   ]
+  },
+  "D46": {
+   "text": "Lower BMI raises the risk of hardware irritation because there is less soft tissue over the plate.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: clavicle-fractures-midshaft — Lower body mass index and hardware irritation after clavicle plate fixation"
+   ]
+  },
+  "D47": {
+   "text": "If nonunion follows ORIF, suspect infection, especially Cutibacterium acnes. Minimize soft-tissue stripping to protect fracture biology.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "AAOS ROCK: Clavicular Fractures (p.27)",
+    "Orthobullets: clavicle-fractures-midshaft — Clavicle plate fixation nonunion biologic causes"
+   ]
+  },
+  "D48": {
+   "text": "Smoking may be one of the few identifiable risk factors for failure of clavicle osteosynthesis.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "AAOS ROCK: Nonunions (p.51)"
+   ]
+  },
+  "D49": {
+   "text": "Surgical complications include neurovascular injury, subclavian thrombosis, pneumothorax, supraclavicular nerve injury, hardware prominence, infection, nonunion and death.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "AAOS ROCK: Clavicular Fractures (p.34)"
+   ]
+  },
+  "D50": {
+   "text": "Catastrophic neurovascular injury occurs mainly in delayed surgery for nonunion or malunion. Take particular care in these cases.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "AAOS ROCK: Clavicular Fractures (p.27)"
+   ]
+  },
+  "D51": {
+   "text": "There is considerable refracture risk after plate removal.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "AAOS ROCK: Nonunions (p.51)"
+   ]
+  },
+  "D52": {
+   "text": "Nonunion still occurs after ORIF. Even when a nonunion repair unites, patients may remain functionally impaired.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: clavicle-fractures-midshaft — Symptomatic nonunion as complication of midshaft clavicle fracture management",
+    "Orthobullets: clavicle-fractures-midshaft — Atrophic clavicular nonunion repair techniques and outcomes"
+   ]
+  },
+  "D53": {
+   "text": "Obtain a chest x-ray in PACU to evaluate for pneumothorax.",
+   "kind": "draft:postop",
+   "source": [
+    "Orthobullets: clavicle-fractures-midshaft — Postoperative imaging after ORIF of clavicle fracture",
+    "Pocket Pimped"
+   ]
+  },
+  "D54": {
+   "text": "Rehabilitation after surgical fixation typically begins immediately postoperatively.",
+   "kind": "draft:postop",
+   "source": [
+    "AAOS ROCK: Clavicular Fractures (p.34)"
+   ]
+  },
+  "D55": {
+   "text": "Use a sling for comfort, with early range of motion. Delay heavy lifting and strengthening until radiographic healing, typically around 6 weeks, per surgeon preference.",
+   "kind": "draft:postop",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D56": {
+   "text": "Wound check at about 2 weeks, then serial radiographs until union.",
+   "kind": "draft:postop",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D57": {
+   "text": "SCM pulls the medial fragment posterosuperiorly and pectoralis major pulls the lateral fragment inferomedially; reduction reverses these forces.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D58": {
+   "text": "Operative indications include open fracture, skin tenting, neurovascular injury, Z-deformity, floating shoulder, >2 cm shortening and 100% displacement.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D59": {
+   "text": "Nonunion runs up to about 15% with nonoperative care vs about 1-5% with operative care, and fixation also lowers symptomatic malunion.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D60": {
+   "text": "Superior plating is biomechanically stronger, but single superior plates carry more hardware prominence and removal than dual mini-fragment plating.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D61": {
+   "text": "Split the platysma and preserve the supraclavicular nerves during the approach.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D62": {
+   "text": "The subclavian vein may adhere to the posterior middle third, and prominent medial screws have caused delayed arterial injury, so dissect subperiosteally and control drilling.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D63": {
+   "text": "Obtain a chest x-ray in PACU to rule out pneumothorax.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D64": {
+   "text": "Hardware removal is the most common reason for repeat intervention after clavicle ORIF.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D65": {
+   "text": "Q: What are the deforming forces on a midshaft clavicle fracture? A: SCM pulls the medial fragment posterior and superior. Pectoralis major pulls the lateral fragment inferior and medial.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D66": {
+   "text": "Q: Why does the clavicle usually break in the middle third? A: Middle-third fractures are about 80% of clavicle fractures. Midshaft fractures occur at the junction of the middle and outer thirds, the thinnest segment and the only one not reinforced by muscle or ligament attachments.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D67": {
+   "text": "Q: What are the two plate positions, and which is biomechanically stronger? A: Superior and anterior. Superior is biomechanically stronger.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D68": {
+   "text": "Q: Which muscle do you split and which nerves do you try to preserve? A: Split the platysma and preserve the supraclavicular nerves.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D69": {
+   "text": "Q: Where may the subclavian vein be adherent to the clavicle, and how do you protect it? A: Posterior to the middle third. Dissect subperiosteally there and drill carefully, anterior-to-posterior medially and superior-to-inferior in the middle third.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D70": {
+   "text": "Q: What radiograph do you get in PACU and why? A: A chest x-ray, to evaluate for pneumothorax.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D71": {
+   "text": "Q: What are the operative indications for a clavicle fracture? A: Open fracture, skin tenting, neurovascular injury, Z-deformity, floating shoulder, >2 cm shortening and 100% displacement.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D72": {
+   "text": "Q: Name the five factors associated with midshaft nonunion. A: Comminution, female sex, >100% displacement, advanced age and >2 cm shortening.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D73": {
+   "text": "Q: Nonunion rate with nonoperative vs operative treatment? A: Nonoperative: up to about 15%. Operative: about 1-5%.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D74": {
+   "text": "Q: Does fixation improve function? A: In an RCT it improved Constant and DASH scores at 1 year. Meta-analyses show lower nonunion without a clinically relevant advantage in final function. Range of motion is similar, but nonoperative care leaves strength deficits.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D75": {
+   "text": "Q: What is the most common reason for reoperation after clavicle ORIF? A: Hardware removal.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D76": {
+   "text": "Q: Single 3.5-mm superior plate vs dual mini-fragment plating? A: Union is not improved with dual plating. Single superior plating has more hardware prominence, removal and reoperation. Dual plating generally costs more.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D77": {
+   "text": "Q: Which plates should be avoided for clavicle fixation? A: One-third tubular and 3.5-mm reconstruction plates, because of mechanical failure.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D78": {
+   "text": "Q: A patient with a displaced midshaft fracture treated nonoperatively has a painful nonunion at 9 months. Next step? A: ORIF with plating, adding cancellous autograft for an atrophic nonunion.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D79": {
+   "text": "Q: Which associated rib fractures predict later displacement of a nonoperatively treated fracture? A: Ipsilateral ribs 1-4 significantly increase the odds of displacement beyond 100%. Ribs 5-12 do not.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "A1": {
+   "text": "[Minimally invasive plate osteosynthesis approach to the clavicle] corridor: Two short end incisions joined by a blunt epiperiosteal tunnel for anterior or superior bridge plating",
+   "kind": "approach:corridor",
+   "source": [
+    "Minimally invasive plate osteosynthesis approach to the clavicle"
+   ]
+  },
+  "A2": {
+   "text": "[Minimally invasive plate osteosynthesis approach to the clavicle] positioning: Position beach-chair or supine with the scapula supported and the arm mobile to restore clavicular length and alignment indirectly.",
+   "kind": "approach:positioning",
+   "source": [
+    "Minimally invasive plate osteosynthesis approach to the clavicle"
+   ]
+  },
+  "A3": {
+   "text": "[Minimally invasive plate osteosynthesis approach to the clavicle] incision: Make separate medial and lateral incisions approximately 2–3 cm long over the planned plate ends, adding only targeted stab incisions for screws or reduction tools.",
+   "kind": "approach:incision",
+   "source": [
+    "Minimally invasive plate osteosynthesis approach to the clavicle"
+   ]
+  },
+  "A4": {
+   "text": "[Minimally invasive plate osteosynthesis approach to the clavicle] superficial interval: Protect visible supraclavicular branches, open fascia locally, and create a blunt subcutaneous or epiperiosteal tunnel connecting the end windows.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Minimally invasive plate osteosynthesis approach to the clavicle"
+   ]
+  },
+  "A5": {
+   "text": "[Minimally invasive plate osteosynthesis approach to the clavicle] deep interval: Pass the plate through the prepared tunnel without stripping the fracture zone, using a small direct fracture window only if indirect reduction fails.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Minimally invasive plate osteosynthesis approach to the clavicle"
+   ]
+  },
+  "A6": {
+   "text": "[Minimally invasive plate osteosynthesis approach to the clavicle] layers: Skin and subcutaneous tissue at two windows, supraclavicular nerve branches, local fascia and periosteum, blunt tunnel, then main clavicular fragments.",
+   "kind": "approach:layers",
+   "source": [
+    "Minimally invasive plate osteosynthesis approach to the clavicle"
+   ]
+  },
+  "A7": {
+   "text": "[Minimally invasive plate osteosynthesis approach to the clavicle] structures at risk: Supraclavicular nerves, subclavian vessels, brachial plexus, pleura, and skin over the tunneled plate are at risk.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Minimally invasive plate osteosynthesis approach to the clavicle"
+   ]
+  },
+  "A8": {
+   "text": "[Minimally invasive plate osteosynthesis approach to the clavicle] danger zones: Tunnel and drill under controlled contact with bone; never pass instruments blindly deep to the clavicle or across the medial-middle junction.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Minimally invasive plate osteosynthesis approach to the clavicle"
+   ]
+  },
+  "A9": {
+   "text": "[Minimally invasive plate osteosynthesis approach to the clavicle] exposure: Exposes the main fragments and plate endpoints while preserving fracture hematoma and soft-tissue attachments around comminution.",
+   "kind": "approach:exposure",
+   "source": [
+    "Minimally invasive plate osteosynthesis approach to the clavicle"
+   ]
+  },
+  "A10": {
+   "text": "[Minimally invasive plate osteosynthesis approach to the clavicle] indications: Best suited to selected multifragmentary midshaft fractures where relative stability and biologic preservation are desired; some simple patterns may qualify when soft-tissue considerations favor MIPO.",
+   "kind": "approach:indications",
+   "source": [
+    "Minimally invasive plate osteosynthesis approach to the clavicle"
+   ]
+  },
+  "A11": {
+   "text": "[Minimally invasive plate osteosynthesis approach to the clavicle] closure: Close each fascial window securely over the plate, incorporating preserved periosteum when possible, then close skin without tension.",
+   "kind": "approach:closure",
+   "source": [
+    "Minimally invasive plate osteosynthesis approach to the clavicle"
+   ]
+  },
+  "A12": {
+   "text": "[Open anterior approach to the clavicle] corridor: Subclavicular incision through platysma and clavipectoral fascia to the anterior or anteroinferior clavicle",
+   "kind": "approach:corridor",
+   "source": [
+    "Open anterior approach to the clavicle"
+   ]
+  },
+  "A13": {
+   "text": "[Open anterior approach to the clavicle] positioning: Position beach-chair or supine on a radiolucent table with the scapula supported and the shoulder freely mobile for reduction of the lateral fragment.",
+   "kind": "approach:positioning",
+   "source": [
+    "Open anterior approach to the clavicle"
+   ]
+  },
+  "A14": {
+   "text": "[Open anterior approach to the clavicle] incision: Make an oblique incision approximately 8–10 cm long just inferior to and centered on the fracture, curving as needed for medial fixation.",
+   "kind": "approach:incision",
+   "source": [
+    "Open anterior approach to the clavicle"
+   ]
+  },
+  "A15": {
+   "text": "[Open anterior approach to the clavicle] superficial interval: Divide and tag platysma, identify and preserve supraclavicular nerve branches, then open clavipectoral fascia with minimal flap elevation.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Open anterior approach to the clavicle"
+   ]
+  },
+  "A16": {
+   "text": "[Open anterior approach to the clavicle] deep interval: Expose the anterior clavicle between pectoralis major anteriorly and trapezius posteriorly, preserving periosteal and muscular attachments on comminuted fragments.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Open anterior approach to the clavicle"
+   ]
+  },
+  "A17": {
+   "text": "[Open anterior approach to the clavicle] layers: Skin, subcutaneous tissue, platysma, supraclavicular sensory branches, clavipectoral fascia and periosteum, then clavicle.",
+   "kind": "approach:layers",
+   "source": [
+    "Open anterior approach to the clavicle"
+   ]
+  },
+  "A18": {
+   "text": "[Open anterior approach to the clavicle] structures at risk: Supraclavicular sensory nerves, subclavian vessels, brachial plexus, pleura, and fragment blood supply are at risk.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Open anterior approach to the clavicle"
+   ]
+  },
+  "A19": {
+   "text": "[Open anterior approach to the clavicle] danger zones: At the medial-middle junction, keep sharp instruments and drill tips controlled against the far cortex; do not sweep blindly beneath the clavicle.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Open anterior approach to the clavicle"
+   ]
+  },
+  "A20": {
+   "text": "[Open anterior approach to the clavicle] exposure: Provides broad visualization of shaft morphology and permits either anterior or superior plate placement through the same general exposure.",
+   "kind": "approach:exposure",
+   "source": [
+    "Open anterior approach to the clavicle"
+   ]
+  },
+  "A21": {
+   "text": "[Open anterior approach to the clavicle] indications: Applicable to most clavicular shaft fractures selected for open fixation and to selected medial patterns requiring direct reduction.",
+   "kind": "approach:indications",
+   "source": [
+    "Open anterior approach to the clavicle"
+   ]
+  },
+  "A22": {
+   "text": "[Open anterior approach to the clavicle] closure: Cover the plate with a secure clavipectoral fascial-periosteal repair, precisely reapproximate platysma, and close skin without tension.",
+   "kind": "approach:closure",
+   "source": [
+    "Open anterior approach to the clavicle"
+   ]
+  },
+  "A23": {
+   "text": "[Medial-entry intramedullary nailing approach to the clavicle] corridor: Small anterior medial-clavicle window into the intramedullary canal for lateral nail passage",
+   "kind": "approach:corridor",
+   "source": [
+    "Medial-entry intramedullary nailing approach to the clavicle"
+   ]
+  },
+  "A24": {
+   "text": "[Medial-entry intramedullary nailing approach to the clavicle] positioning: Position beach-chair or supine with the shoulder supported, medial clavicle accessible, and arm mobile for indirect reduction.",
+   "kind": "approach:positioning",
+   "source": [
+    "Medial-entry intramedullary nailing approach to the clavicle"
+   ]
+  },
+  "A25": {
+   "text": "[Medial-entry intramedullary nailing approach to the clavicle] incision: Make a 1–2 cm anterior incision just lateral to the sternoclavicular joint over the medial clavicular entry point.",
+   "kind": "approach:incision",
+   "source": [
+    "Medial-entry intramedullary nailing approach to the clavicle"
+   ]
+  },
+  "A26": {
+   "text": "[Medial-entry intramedullary nailing approach to the clavicle] superficial interval: Bluntly dissect to bone, protecting supraclavicular sensory branches and maintaining direct contact with the anterior clavicle.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Medial-entry intramedullary nailing approach to the clavicle"
+   ]
+  },
+  "A27": {
+   "text": "[Medial-entry intramedullary nailing approach to the clavicle] deep interval: Create the medial canal entry under direct and fluoroscopic control, then advance the flexible nail along the S-shaped canal without perforating cortex.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Medial-entry intramedullary nailing approach to the clavicle"
+   ]
+  },
+  "A28": {
+   "text": "[Medial-entry intramedullary nailing approach to the clavicle] layers: Skin, subcutaneous tissue and supraclavicular branches, fascia and periosteum, medial clavicular cortex, then intramedullary canal.",
+   "kind": "approach:layers",
+   "source": [
+    "Medial-entry intramedullary nailing approach to the clavicle"
+   ]
+  },
+  "A29": {
+   "text": "[Medial-entry intramedullary nailing approach to the clavicle] structures at risk: Supraclavicular nerves, sternoclavicular joint, subclavian vessels, brachial plexus, pleura, and skin at the medial nail end are at risk.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Medial-entry intramedullary nailing approach to the clavicle"
+   ]
+  },
+  "A30": {
+   "text": "[Medial-entry intramedullary nailing approach to the clavicle] danger zones: Do not direct the entry tool or nail posteriorly beyond the far cortex; avoid medial migration toward the sternoclavicular region and intrathoracic structures.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Medial-entry intramedullary nailing approach to the clavicle"
+   ]
+  },
+  "A31": {
+   "text": "[Medial-entry intramedullary nailing approach to the clavicle] exposure: Provides limited medial canal access with indirect fracture reduction and little fracture-site stripping.",
+   "kind": "approach:exposure",
+   "source": [
+    "Medial-entry intramedullary nailing approach to the clavicle"
+   ]
+  },
+  "A32": {
+   "text": "[Medial-entry intramedullary nailing approach to the clavicle] indications: Use for selected displaced midshaft fractures with a canal and pattern suitable for intramedullary fixation; technique choice remains patient- and fracture-specific.",
+   "kind": "approach:indications",
+   "source": [
+    "Medial-entry intramedullary nailing approach to the clavicle"
+   ]
+  },
+  "A33": {
+   "text": "[Medial-entry intramedullary nailing approach to the clavicle] closure: Irrigate, verify the nail end is not prominent beneath skin, close fascia and skin in layers, and protect the medial entry wound.",
+   "kind": "approach:closure",
+   "source": [
+    "Medial-entry intramedullary nailing approach to the clavicle"
+   ]
+  },
+  "A34": {
+   "text": "[Open superior approach to the clavicle] corridor: Supraclavicular incision through platysma and clavipectoral fascia to the superior clavicle",
+   "kind": "approach:corridor",
+   "source": [
+    "Open superior approach to the clavicle"
+   ]
+  },
+  "A35": {
+   "text": "[Open superior approach to the clavicle] positioning: Position beach-chair or supine with scapular support and free shoulder motion to elevate the lateral fragment during reduction.",
+   "kind": "approach:positioning",
+   "source": [
+    "Open superior approach to the clavicle"
+   ]
+  },
+  "A36": {
+   "text": "[Open superior approach to the clavicle] incision: Make an oblique 8–10 cm incision directly superior to and centered on the fracture, extending as needed for medial or lateral patterns.",
+   "kind": "approach:incision",
+   "source": [
+    "Open superior approach to the clavicle"
+   ]
+  },
+  "A37": {
+   "text": "[Open superior approach to the clavicle] superficial interval: Raise limited anterior and posterior subcutaneous flaps, identify and preserve supraclavicular sensory branches, and open clavipectoral fascia.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Open superior approach to the clavicle"
+   ]
+  },
+  "A38": {
+   "text": "[Open superior approach to the clavicle] deep interval: Reflect only the pectoralis or deltoid attachment required for plate seating, keeping lateral deltoid as a contiguous repairable sheet and preserving fragment soft tissues.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Open superior approach to the clavicle"
+   ]
+  },
+  "A39": {
+   "text": "[Open superior approach to the clavicle] layers: Skin, subcutaneous tissue, platysma and supraclavicular nerves, clavipectoral fascia and periosteum, deltoid or pectoral attachment as required, then superior clavicle.",
+   "kind": "approach:layers",
+   "source": [
+    "Open superior approach to the clavicle"
+   ]
+  },
+  "A40": {
+   "text": "[Open superior approach to the clavicle] structures at risk: Supraclavicular sensory branches, subclavian vessels, brachial plexus, pleura, deltoid attachment, and fragment perfusion are at risk.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Open superior approach to the clavicle"
+   ]
+  },
+  "A41": {
+   "text": "[Open superior approach to the clavicle] danger zones: Superior-to-inferior drilling points toward critical infraclavicular structures; maintain direct far-cortex control and avoid deep plunging, especially medially.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Open superior approach to the clavicle"
+   ]
+  },
+  "A42": {
+   "text": "[Open superior approach to the clavicle] exposure: Provides direct access across lateral, shaft, and medial clavicle and a straight view for superior plate contouring and application.",
+   "kind": "approach:exposure",
+   "source": [
+    "Open superior approach to the clavicle"
+   ]
+  },
+  "A43": {
+   "text": "[Open superior approach to the clavicle] indications: Applicable to lateral, diaphyseal, and medial clavicle fractures selected for open reduction, with superior plating especially common for lateral patterns.",
+   "kind": "approach:indications",
+   "source": [
+    "Open superior approach to the clavicle"
+   ]
+  },
+  "A44": {
+   "text": "[Open superior approach to the clavicle] closure: Repair reflected deltoid or pectoral attachments, cover the plate with clavipectoral fascia and periosteum, precisely reapproximate platysma, and close skin without tension.",
+   "kind": "approach:closure",
+   "source": [
+    "Open superior approach to the clavicle"
+   ]
+  },
+  "F1": {
+   "text": "For completely displaced midshaft clavicle fractures in healthy adults, primary ORIF leads to a lower nonunion rate than nonoperative sling treatment. (board fact, tested 6x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Operative fixation lowers nonunion vs nonoperative care for displaced fractures"
+   ]
+  },
+  "F2": {
+   "text": "Displacement is the most predictive factor for nonunion of midshaft clavicle fractures treated nonoperatively. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Displacement is the main predictor of nonunion after nonoperative care"
+   ]
+  },
+  "F3": {
+   "text": "Nonunion risk after nonoperative midshaft clavicle fracture treatment is increased by shortening greater than 2 cm, comminution, female sex, and advanced age. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Female sex, advanced age, and shortening raise nonunion risk"
+   ]
+  },
+  "F4": {
+   "text": "Displaced middle-third clavicle fractures treated nonoperatively have a nonunion rate of roughly 15%, a higher estimate than earlier studies reported. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Nonoperative nonunion rate roughly 15% for displaced fractures"
+   ]
+  },
+  "F5": {
+   "text": "For midshaft clavicle fractures, figure-of-eight bracing and simple sling immobilization show no differences in healing time, healing rate, or alignment at final follow-up. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Sling and figure-of-eight bracing show no outcome difference"
+   ]
+  },
+  "F6": {
+   "text": "Operative fixation of displaced midshaft clavicle fractures is associated with greater functional outcome scores than nonoperative management up to 1 year after injury. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: ORIF improves Constant and DASH scores versus nonoperative care"
+   ]
+  },
+  "F7": {
+   "text": "Open reduction with compression plating and cancellous autograft is an effective treatment for atrophic clavicular nonunion. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Atrophic nonunion treated with compression plating and cancellous graft"
+   ]
+  },
+  "F8": {
+   "text": "Clavicle fracture fixation indications: open fracture, neurovascular injury, or tented skin with impending open fracture. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Surgery indicated for open fracture or neurovascular injury"
+   ]
+  },
+  "F9": {
+   "text": "Symptomatic clavicular nonunion after failed nonoperative treatment is generally treated operatively rather than observed. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Symptomatic clavicular nonunion after failed nonoperative care needs surgery"
+   ]
+  },
+  "F10": {
+   "text": "Relative indications for surgical fixation of midshaft clavicle fractures include greater than 15 mm of shortening, greater than 100% displacement without bony contact, highly comminuted fractures, and polytrauma. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Relative surgical indications: shortening, displacement, comminution, polytrauma"
+   ]
+  },
+  "F11": {
+   "text": "Shoulder range of motion is generally preserved after nonoperative treatment of midshaft clavicle fractures. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Shoulder range of motion preserved after nonoperative treatment"
+   ]
+  },
+  "F12": {
+   "text": "Primary ORIF of displaced midshaft clavicle fractures is more costly than nonoperative sling treatment, with costs including complication and reoperation or delayed surgery expenses. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Primary ORIF costs more than nonoperative sling treatment"
+   ]
+  },
+  "F13": {
+   "text": "Operative fixation with plate and screw constructs has been shown to yield the least nonunion and symptomatic malunion for displaced, shortened midshaft clavicle fractures. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Plate and screw constructs least nonunion for displaced shortened fractures"
+   ]
+  },
+  "F14": {
+   "text": "For midshaft clavicle fractures, a single superior 3.5-mm plate causes more hardware prominence and reoperation than dual mini-fragment plates. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Single superior plate has more hardware problems than dual plates"
+   ]
+  },
+  "F15": {
+   "text": "Ipsilateral first through fourth rib fractures significantly increase the odds that a non-operatively treated midshaft clavicle fracture displaces beyond 100% on early follow-up. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Ipsilateral rib fractures predict displacement after nonoperative care"
+   ]
+  },
+  "F16": {
+   "text": "Clavicle nonunion repair augmented with local bone autograft or distant iliac crest autograft achieves similar union rates. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Autograft nonunion repair gives similar union rates"
+   ]
+  },
+  "F17": {
+   "text": "After nonoperative treatment of displaced midshaft clavicle fractures, patients have persistent deficits in shoulder strength and endurance at one year, to about 80% of the contralateral side. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Persistent shoulder strength deficit after nonoperative care"
+   ]
+  },
+  "F18": {
+   "text": "Lower body mass index is associated with a higher risk of hardware irritation after operative clavicle fixation, likely due to less subcutaneous soft tissue coverage over plates. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Lower BMI raises hardware irritation after clavicle fixation"
+   ]
+  },
+  "F19": {
+   "text": "Nonunion is the most likely complication of nonoperative treatment of displaced, shortened midshaft clavicle fractures. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Nonunion is the most likely complication of nonoperative treatment"
+   ]
+  },
+  "F20": {
+   "text": "The conoid ligament attaches approximately 4.5 cm medial to the distal end of the clavicle and connects the clavicle to the coracoid process. (board fact, tested 2x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Conoid ligament attachment about 4-4.5 cm medial to lateral clavicle"
+   ]
+  },
+  "F21": {
+   "text": "Neer type II distal clavicle fractures with superior displacement of the medial fragment indicate coracoclavicular ligament disruption and are recognized by this displacement pattern on AP radiograph. (board fact, tested 2x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Neer II superior medial fragment displacement signals CC ligament disruption"
+   ]
+  },
+  "F22": {
+   "text": "Hook plate fixation of distal clavicle fractures commonly requires a secondary procedure for plate removal to prevent acromial osteolysis. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Hook plate requires removal to prevent acromial osteolysis"
+   ]
+  },
+  "F23": {
+   "text": "Coracoclavicular screw fixation of distal clavicle fractures routinely requires a second procedure to remove the screw. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Coracoclavicular screw requires second procedure for removal"
+   ]
+  },
+  "F24": {
+   "text": "For a displaced distal clavicle fracture in a patient who wishes to avoid a second procedure, open reduction and internal fixation with a small fragment plate, with possible coracoclavicular ligament reconstruction, is the most appropriate surgical treatment. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Patient avoiding second operation: small fragment plate fixation preferred"
+   ]
+  },
+  "F25": {
+   "text": "Type II distal clavicle fractures with displacement are unstable and carry a high nonunion risk with nonoperative management, which can be as high as 45% for Type IIB. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Displaced Neer II fractures have high nonunion risk nonoperatively"
+   ]
+  },
+  "F26": {
+   "text": "The conoid ligament attaches to the clavicle posteromedial to the trapezoid ligament. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Conoid ligament lies posteromedial to trapezoid ligament"
+   ]
+  },
+  "F27": {
+   "text": "Four absolute indications for distal clavicle fracture ORIF: open fracture, subclavian vessel injury, floating shoulder, and symptomatic nonunion. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Four absolute indications for ORIF of distal clavicle fracture"
+   ]
+  },
+  "F28": {
+   "text": "Unstable distal clavicle fracture patterns (Neer Type IIA, IIB, V) are a relative indication for operative treatment, whereas stable types (I, III, IV) are generally managed nonoperatively. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Unstable distal clavicle fracture: surgery is relative indication"
+   ]
+  },
+  "F29": {
+   "text": "The conoid ligament is the most important coracoclavicular ligament for resisting superior displacement (vertical stability) of the clavicle relative to the coracoid. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Conoid ligament resists superior displacement most importantly"
+   ]
+  },
+  "F30": {
+   "text": "Unstable distal clavicle fractures with coracoclavicular ligament disruption typically require surgical fixation to mitigate nonunion risk. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Unstable distal clavicle fractures with CC disruption need fixation"
+   ]
+  }
+ },
+ "common": {
+  "plan": "Open reduction and plate fixation of a displaced clavicle fracture in the beach chair, with fluoroscopy and a PACU chest x-ray.",
+  "indication": [
+   {
+    "text": "Absolute indications: open fracture, neurovascular injury, or tented skin with an impending open fracture. Floating shoulder is also commonly listed.",
+    "cite": [
+     "F8",
+     "D1",
+     "D5"
+    ]
+   },
+   {
+    "text": "Relative midshaft indications: >15 mm shortening, >100% displacement without bony contact, high comminution, or polytrauma. Weigh these against activity and functional demands.",
+    "cite": [
+     "F10",
+     "D4"
+    ]
+   },
+   {
+    "text": "Before offering surgery, confirm the patient will comply with postoperative restrictions.",
+    "cite": [
+     "D9"
+    ]
+   }
+  ],
+  "setup": [
+   {
+    "text": "Beach-chair or semi-sitting position, using a beach-chair table or a reversed regular table. Place a bump under the ipsilateral scapula.",
+    "cite": [
+     "D10"
+    ]
+   },
+   {
+    "text": "Turn the head slightly away from the operative side and pad all pressure points.",
+    "cite": [
+     "D14"
+    ]
+   },
+   {
+    "text": "Prep the neck, shoulder and arm. Leave the shoulder free so you can manipulate the lateral fragment during reduction.",
+    "cite": [
+     "D12",
+     "A13"
+    ]
+   },
+   {
+    "text": "Before draping, check that the drill trajectory is free and that fluoroscopy shows the whole clavicle.",
+    "cite": [
+     "D11"
+    ]
+   },
+   {
+    "text": "General anesthesia, with or without a block. Give preoperative IV antibiotics. No tourniquet.",
+    "cite": [
+     "D13"
+    ]
+   }
+  ],
+  "approach": {
+   "name": "Open superior or anterior (anteroinferior) approach to the clavicle",
+   "incision": {
+    "text": "Oblique 8-10 cm incision centred on the fracture. Place it just inferior to the clavicle for an anteroinferior plate, or directly over the bone for a superior plate.",
+    "cite": [
+     "D16",
+     "A14",
+     "A36"
+    ]
+   },
+   "intervals": [
+    {
+     "text": "There is no true internervous plane. Split the platysma and identify the supraclavicular nerve branches.",
+     "cite": [
+      "D17",
+      "A15"
+     ]
+    },
+    {
+     "text": "Deep exposure lies between pectoralis major (anterior/inferior) and trapezius (posterior).",
+     "cite": [
+      "D19",
+      "A16"
+     ]
+    }
+   ],
+   "exposure": [
+    {
+     "text": "Raise only limited subcutaneous flaps, then open the clavipectoral fascia and periosteum.",
+     "cite": [
+      "D18"
+     ]
+    },
+    {
+     "text": "Lateral superior plating may require reflecting part of the deltoid as a repairable sheet.",
+     "cite": [
+      "D19",
+      "A38"
+     ]
+    },
+    {
+     "text": "Extend medially or laterally as fixation requires. Preserve ligament and muscle attachments not needed for reduction.",
+     "cite": [
+      "D20"
+     ]
+    }
+   ]
+  },
+  "steps": [
+   {
+    "title": "Mark landmarks",
+    "text": "Mark the SC joint, AC joint, clavicular borders, fracture and planned plate span.",
+    "cite": [
+     "D15"
+    ]
+   },
+   {
+    "title": "Superficial dissection",
+    "text": "Incise skin, split and tag the platysma, and find the supraclavicular nerves. Retract them gently and never put them under tension.",
+    "cite": [
+     "D17",
+     "D31",
+     "A15"
+    ]
+   },
+   {
+    "title": "Expose fracture",
+    "text": "Open the fascia and periosteum. Leave periosteal and muscle attachments on comminuted fragments.",
+    "cite": [
+     "D18",
+     "D21"
+    ]
+   },
+   {
+    "title": "Clean fracture ends",
+    "text": "Clear hematoma and interposed soft tissue from the fracture ends.",
+    "cite": [
+     "D22"
+    ]
+   },
+   {
+    "title": "Reduce",
+    "text": "Elevate and lateralize the lateral fragment against the pull of SCM and pectoralis major. Hold with pointed clamps, restoring length, alignment and rotation.",
+    "cite": [
+     "D23",
+     "D24"
+    ]
+   },
+   {
+    "title": "Lag screw",
+    "text": "Add an interfragmentary lag screw when the fracture pattern allows.",
+    "cite": [
+     "D24"
+    ]
+   },
+   {
+    "title": "Plate",
+    "text": "Apply a precontoured 3.5-mm plate superiorly or anteroinferiorly. Commonly about three bicortical screws per side.",
+    "cite": [
+     "D25",
+     "D27"
+    ]
+   },
+   {
+    "title": "Fluoro check",
+    "text": "Image the whole clavicle. Confirm length, alignment, rotation, plate position, and that no screw is long beyond the far cortex.",
+    "cite": [
+     "D42",
+     "D43"
+    ]
+   },
+   {
+    "title": "Close",
+    "text": "Palpate the plate for coverage. Close the myofascial layer over the plate, then platysma, then skin without tension.",
+    "cite": [
+     "D44",
+     "D28",
+     "A22"
+    ]
+   }
+  ],
+  "decisions": [
+   {
+    "title": "Superior vs anteroinferior plate",
+    "text": "Superior is biomechanically stronger but more prominent and slightly riskier neurovascularly. Neither surface has a universal union or functional advantage.",
+    "cite": [
+     "D35",
+     "D36",
+     "D34"
+    ]
+   },
+   {
+    "title": "Single vs dual plating",
+    "text": "Dual mini-fragment plating does not improve union. It reduces prominence, removal and reoperation but usually costs more.",
+    "cite": [
+     "D37",
+     "F14"
+    ]
+   },
+   {
+    "title": "Plate type",
+    "text": "Use a precontoured 3.5-mm plate. Avoid one-third tubular and 3.5-mm reconstruction plates because they fail mechanically.",
+    "cite": [
+     "D25",
+     "D77"
+    ]
+   },
+   {
+    "title": "Thin patient",
+    "text": "Low BMI raises the risk of hardware irritation. Favor the low-profile anteroinferior position and get a robust fascial closure.",
+    "cite": [
+     "F18",
+     "D36",
+     "D44"
+    ]
+   },
+   {
+    "title": "Plate vs intramedullary",
+    "text": "Intramedullary fixation is an alternative for selected patterns. Plate-and-screw constructs have the lowest nonunion and symptomatic malunion rates.",
+    "cite": [
+     "D38",
+     "F13",
+     "A32"
+    ]
+   }
+  ],
+  "danger": [
+   {
+    "structure": "Supraclavicular nerves",
+    "when": "Superficial dissection and retractor placement",
+    "protect": "Identify branches after splitting the platysma. Do not tension them with retractors. Injury leaves chest-wall numbness.",
+    "cite": [
+     "D31",
+     "D61"
+    ]
+   },
+   {
+    "structure": "Subclavian vein",
+    "when": "Posterior exposure of the middle third, where it may be adherent",
+    "protect": "Dissect subperiosteally posteriorly. Never place fixed or unprotected retractors beneath the clavicle.",
+    "cite": [
+     "D29",
+     "D32"
+    ]
+   },
+   {
+    "structure": "Subclavian artery, brachial plexus, pleura",
+    "when": "Drilling and screw placement at the medial-middle junction",
+    "protect": "Use a drill guard or stop and control the far cortex. Avoid long screws in the medial two-thirds; prominent screws there caused delayed arterial injury.",
+    "cite": [
+     "D30",
+     "D26",
+     "D43"
+    ]
+   },
+   {
+    "structure": "Fragment blood supply",
+    "when": "Exposing comminuted fragments",
+    "protect": "Leave periosteum and muscle on fragments to protect union and infection resistance.",
+    "cite": [
+     "D33",
+     "D21",
+     "D47"
+    ]
+   },
+   {
+    "structure": "Skin over plate",
+    "when": "Closure, especially with superior plates or low BMI",
+    "protect": "Get a secure fascial-periosteal layer over the plate and close skin without tension.",
+    "cite": [
+     "D36",
+     "D44",
+     "A22"
+    ]
+   }
+  ],
+  "postop": {
+   "immobilization": "Sling for comfort only. Discontinue as pain allows.",
+   "weight_bearing": "No heavy lifting or strengthening until radiographic healing, typically around 6 weeks.",
+   "motion": "Begin shoulder range of motion immediately postoperatively.",
+   "dvt": "Early mobilization. Chemoprophylaxis is not addressed by the evidence; ask the attending.",
+   "follow_up": "Wound check at about 2 weeks, then serial radiographs until union. PACU chest x-ray to rule out pneumothorax.",
+   "red_flags": [
+    "Dyspnea, chest pain or hypoxia (pneumothorax)",
+    "New arm swelling or venous distension (subclavian thrombosis)",
+    "Hand ischemia, pulse change or bleeding, even weeks later (prominent screw arterial injury)",
+    "Wound drainage, erythema or fever (infection)",
+    "Skin breakdown over the plate"
+   ],
+   "ask_attending": [
+    "Lifting restriction until 6 weeks or until radiographic union?",
+    "Any chemical DVT prophylaxis, or mobilization only?",
+    "Block or no block for this case?"
+   ],
+   "cite": [
+    "D53",
+    "D54",
+    "D55",
+    "D56",
+    "D49",
+    "D43"
+   ]
+  },
+  "must_know": [
+   {
+    "text": "Deforming forces: SCM pulls the medial fragment posterosuperiorly; pectoralis major pulls the lateral fragment inferomedially.",
+    "cite": [
+     "D57",
+     "D65"
+    ]
+   },
+   {
+    "text": "Nonoperative nonunion is about 15% for displaced midshaft fractures vs about 1-5% with ORIF. Displacement is the strongest predictor.",
+    "cite": [
+     "F4",
+     "D59",
+     "F2"
+    ]
+   },
+   {
+    "text": "Nonunion risk factors: >100% displacement, >2 cm shortening, comminution, female sex, advanced age.",
+    "cite": [
+     "D6",
+     "F3"
+    ]
+   },
+   {
+    "text": "The subclavian vein may adhere to the posterior middle third. Dissect subperiosteally and control drilling.",
+    "cite": [
+     "D62",
+     "D29"
+    ]
+   },
+   {
+    "text": "Superior plating is biomechanically stronger but more prominent than anteroinferior or dual mini-fragment plating.",
+    "cite": [
+     "D60",
+     "F14"
+    ]
+   },
+   {
+    "text": "Hardware removal is the most common reason for reoperation after clavicle ORIF.",
+    "cite": [
+     "D64",
+     "D45"
+    ]
+   },
+   {
+    "text": "Get a PACU chest x-ray to rule out pneumothorax.",
+    "cite": [
+     "D63"
+    ]
+   }
+  ],
+  "oral_questions": [
+   {
+    "q": "What are the deforming forces?",
+    "a": "SCM pulls the medial fragment posterosuperiorly. Pectoralis major pulls the lateral fragment inferomedially.",
+    "cite": [
+     "D65"
+    ]
+   },
+   {
+    "q": "Why does the midshaft break?",
+    "a": "The middle-outer third junction is the thinnest segment and the only one without muscle or ligament reinforcement. Middle-third fractures are about 80% of clavicle fractures.",
+    "cite": [
+     "D66"
+    ]
+   },
+   {
+    "q": "Which muscle do you split and which nerves do you save?",
+    "a": "Split the platysma and preserve the supraclavicular nerves.",
+    "cite": [
+     "D68"
+    ]
+   },
+   {
+    "q": "Which plate surface is stronger, and what is the trade-off?",
+    "a": "Superior is stronger, but it is more prominent and has more removal and reoperation than dual mini-fragment plating.",
+    "cite": [
+     "D67",
+     "D76"
+    ]
+   },
+   {
+    "q": "Which plates do you avoid?",
+    "a": "One-third tubular and 3.5-mm reconstruction plates, because they fail mechanically.",
+    "cite": [
+     "D77"
+    ]
+   },
+   {
+    "q": "Does ORIF improve function?",
+    "a": "In an RCT, scores improved up to 1 year. Meta-analyses show lower nonunion but no clinically relevant final functional advantage. Nonoperative care leaves strength deficits of about 80% of the other side.",
+    "cite": [
+     "F6",
+     "D74",
+     "F17"
+    ]
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "midshaft_plate",
+   "label": "Acute displaced midshaft fracture, plate ORIF",
+   "your_case": "Displaced, shortened middle-third fracture fixed with a precontoured 3.5-mm plate.",
+   "match_terms": [
+    "midshaft",
+    "middle third",
+    "displaced",
+    "shortened",
+    "superior plate",
+    "anteroinferior",
+    "z-deformity",
+    "diaphyseal"
+   ],
+   "is_default": true,
+   "plan": "Open reduction with a lag screw if possible, then a precontoured superior or anteroinferior 3.5-mm plate.",
+   "approach_name": "",
+   "approach_notes": [],
+   "critical_moments": [
+    {
+     "step": "Elevate and lateralize the lateral fragment, then clamp with pointed reduction clamps.",
+     "check": "Cortical read across the fracture, restored length, and fragments aligned on fluoro of the whole clavicle.",
+     "mistake": "Leaving the clavicle short or malrotated causes symptomatic malunion and a poor plate fit.",
+     "cite": [
+      "D23",
+      "D24",
+      "D42"
+     ]
+    },
+    {
+     "step": "Drill bicortical holes in the medial and middle thirds.",
+     "check": "Drill guard or stop in place, far cortex felt, and the depth gauge reading matches fluoro.",
+     "mistake": "Plunging or a long screw injures the subclavian vessels, plexus or pleura, sometimes as a delayed arterial bleed.",
+     "cite": [
+      "D26",
+      "D30",
+      "D43"
+     ]
+    },
+    {
+     "step": "Final fluoro and palpation before closure.",
+     "check": "Plate seated, about three bicortical screws per side, no screw beyond the far cortex, plate covered by fascia.",
+     "mistake": "A prominent screw or poor coverage leads to a vascular event or hardware irritation and removal.",
+     "cite": [
+      "D27",
+      "D43",
+      "D44"
+     ]
+    }
+   ],
+   "decisions": [],
+   "danger": [],
+   "weight_bearing": "",
+   "postop_notes": []
+  },
+  {
+   "id": "midshaft_mipo",
+   "label": "Comminuted midshaft, MIPO bridge plating",
+   "your_case": "Multifragmentary midshaft fracture bridged through two small windows to preserve biology.",
+   "match_terms": [
+    "comminuted",
+    "mipo",
+    "minimally invasive",
+    "bridge plate",
+    "multifragmentary",
+    "butterfly"
+   ],
+   "is_default": false,
+   "plan": "Indirect reduction and a tunneled bridge plate through medial and lateral windows, leaving the fracture zone undisturbed.",
+   "approach_name": "Minimally invasive plate osteosynthesis approach to the clavicle",
+   "approach_notes": [
+    {
+     "text": "Make 2-3 cm medial and lateral incisions over the plate ends, plus stab incisions for screws or reduction tools.",
+     "cite": [
+      "A3"
+     ]
+    },
+    {
+     "text": "Create a blunt epiperiosteal tunnel between the windows and pass the plate without stripping the fracture zone.",
+     "cite": [
+      "A4",
+      "A5"
+     ]
+    },
+    {
+     "text": "Open a small direct fracture window only if indirect reduction fails.",
+     "cite": [
+      "A5"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Tunnel bluntly on bone from window to window.",
+     "check": "The instrument stays in contact with the clavicle throughout.",
+     "mistake": "Blind passage deep to the clavicle or across the medial-middle junction risks the subclavian vessels and pleura.",
+     "cite": [
+      "A8"
+     ]
+    },
+    {
+     "step": "Restore length and alignment indirectly through arm manipulation before fixing the plate ends.",
+     "check": "Fluoro shows the clavicle length and alignment matching expectation across the whole bone.",
+     "mistake": "Bridging a shortened clavicle locks in malunion.",
+     "cite": [
+      "A2",
+      "D42"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Convert to open?",
+     "text": "If indirect reduction fails, add a small direct fracture window rather than strip the entire zone.",
+     "cite": [
+      "A5",
+      "D33"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Skin over the tunneled plate",
+     "when": "Plate passage and closure",
+     "protect": "Close each fascial window securely over the plate, incorporating periosteum where possible.",
+     "cite": [
+      "A7",
+      "A11"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": []
+  },
+  {
+   "id": "distal_clavicle",
+   "label": "Unstable distal clavicle (Neer II) ORIF",
+   "your_case": "Displaced distal clavicle fracture with CC ligament disruption and superior displacement of the medial fragment.",
+   "match_terms": [
+    "distal",
+    "lateral clavicle",
+    "neer ii",
+    "neer 2",
+    "type iib",
+    "coracoclavicular",
+    "hook plate",
+    "cc ligament"
+   ],
+   "is_default": false,
+   "plan": "Superior small-fragment or precontoured lateral plate, with possible coracoclavicular ligament reconstruction, avoiding implants that mandate removal.",
+   "approach_name": "Open superior approach to the clavicle",
+   "approach_notes": [
+    {
+     "text": "The superior approach gives direct lateral access and is the common route for lateral patterns.",
+     "cite": [
+      "A42",
+      "A43"
+     ]
+    },
+    {
+     "text": "Reflect only the deltoid needed for plate seating, kept as a contiguous repairable sheet.",
+     "cite": [
+      "A38",
+      "A44"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Reduce the superiorly displaced medial fragment down to the lateral fragment.",
+     "check": "On fluoro, the medial fragment is no longer riding superior and the CC interval is restored.",
+     "mistake": "Accepting superior displacement leaves CC instability and a high nonunion risk.",
+     "cite": [
+      "F21",
+      "F25",
+      "F30"
+     ]
+    },
+    {
+     "step": "Fix the lateral fragment with a superior plate, adding CC reconstruction if fixation is tenuous.",
+     "check": "Multiple screws in the small lateral fragment, AC joint not violated, construct stable on fluoro.",
+     "mistake": "Using a hook plate or CC screw commits the patient to a second procedure for removal.",
+     "cite": [
+      "F24",
+      "F22",
+      "F23"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Operate on type?",
+     "text": "Types IIA, IIB and V are unstable and a relative indication. Types I, III and IV are generally nonoperative.",
+     "cite": [
+      "F28",
+      "F25"
+     ]
+    },
+    {
+     "title": "Hook plate?",
+     "text": "Hook plates usually need removal to prevent acromial osteolysis. Choose a small-fragment plate if the patient wants one operation.",
+     "cite": [
+      "F22",
+      "F24"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Coracoclavicular ligaments (conoid)",
+     "when": "Medial dissection around the lateral fragment",
+     "protect": "The conoid inserts about 4.5 cm from the distal end, posteromedial to the trapezoid, and is the key vertical stabilizer.",
+     "cite": [
+      "F20",
+      "F26",
+      "F29"
+     ]
+    },
+    {
+     "structure": "Deltoid attachment",
+     "when": "Superior plate seating",
+     "protect": "Reflect it as a repairable sheet and repair it at closure.",
+     "cite": [
+      "A38",
+      "A44"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "If a hook plate or CC screw is used, plan a second procedure for removal.",
+     "cite": [
+      "F22",
+      "F23"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nonunion",
+   "label": "Symptomatic midshaft nonunion",
+   "your_case": "Painful clavicle nonunion after failed nonoperative or operative care.",
+   "match_terms": [
+    "nonunion",
+    "atrophic",
+    "failed nonoperative",
+    "malunion",
+    "revision",
+    "bone graft",
+    "autograft"
+   ],
+   "is_default": false,
+   "plan": "Take down the nonunion, restore length, apply compression plating and add cancellous autograft for atrophic ends.",
+   "approach_name": "",
+   "approach_notes": [
+    {
+     "text": "Expect scarred, distorted anatomy. Catastrophic neurovascular injury occurs mainly in delayed nonunion or malunion surgery.",
+     "cite": [
+      "D50"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Debride the nonunion ends to healthy bone and open the canals.",
+     "check": "Bleeding bone on both ends.",
+     "mistake": "Leaving sclerotic ends removes the biology needed to unite.",
+     "cite": [
+      "F7",
+      "K"
+     ]
+    },
+    {
+     "step": "Restore length, then compression plate and pack the cancellous autograft.",
+     "check": "Fluoro shows length restored, compression achieved, and no screw prominent beyond the far cortex.",
+     "mistake": "Drilling through scar near adherent vessels without far-cortex control causes catastrophic bleeding.",
+     "cite": [
+      "F7",
+      "D40",
+      "D43",
+      "D50"
+     ]
+    },
+    {
+     "step": "In a nonunion after prior ORIF, send deep cultures.",
+     "check": "Multiple tissue specimens sent before antibiotics are given, if the attending agrees.",
+     "mistake": "Missing a C. acnes infection leads to repeat failure.",
+     "cite": [
+      "D47"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Graft source?",
+     "text": "Local and iliac crest autograft give similar union. Iliac crest harvest adds donor-site morbidity.",
+     "cite": [
+      "F16",
+      "D40"
+     ]
+    },
+    {
+     "title": "Avoid IM fixation",
+     "text": "IM fixation is hard through thin atrophic ends. Percutaneous pins distract the fracture and K-wires migrate.",
+     "cite": [
+      "D41"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Subclavian vessels and plexus",
+     "when": "Dissection through nonunion scar posteriorly and inferiorly",
+     "protect": "Stay subperiosteal, avoid deep retractors, and enlarge the exposure rather than increase pressure.",
+     "cite": [
+      "D50",
+      "D29",
+      "D32"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Counsel that function may remain impaired even when the nonunion unites.",
+     "cite": [
+      "D52"
+     ]
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  "Shortening threshold conflict: drafts say >2 cm, board fact F10 says >15 mm (relative indication); F10 used.",
+  "Absolute vs relative status of 100% displacement differs between D1 and D2/F10; treated as relative per F10.",
+  "No evidence on DVT chemoprophylaxis after clavicle ORIF.",
+  "No evidence on specific distal clavicle plate type (precontoured lateral locking) or CC reconstruction technique.",
+  "No evidence on specific return-to-sport timing or lifting weight limits."
+ ]
+}

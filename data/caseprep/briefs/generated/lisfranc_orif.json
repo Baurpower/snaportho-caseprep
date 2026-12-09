@@ -1,0 +1,1636 @@
+{
+ "format_version": 1,
+ "slug": "lisfranc_orif",
+ "status": "ai_brief",
+ "prompt_version": "brief-v1",
+ "model": "claude-haiku-5-5",
+ "generated_at": "2026-12-09T05:03:26Z",
+ "evidence_base": "ai_draft",
+ "approach_ids": [
+  "midfoot_cuboid_dorsolateral",
+  "midfoot_navicular_cuneiform_dorsomedial",
+  "midfoot_navicular_cuneiform_medial_utility",
+  "midfoot_navicular_percutaneous"
+ ],
+ "evidence": {
+  "D1": {
+   "text": "More than 2 mm of displacement or diastasis between the 1st and 2nd metatarsals, or TMT shift, on weight-bearing radiographs indicates instability and is an indication for anatomic reduction and internal fixation.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: lisfranc-injury — Lisfranc injury: displacement threshold indicating ORIF"
+   ]
+  },
+  "D2": {
+   "text": "Unstable or displaced TMT injuries generally need surgery, either ORIF or primary arthrodesis; treatment of Lisfranc injuries is almost always surgical.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: lisfranc-injury — Operative fixation indications for unstable or displaced Lisfranc injury",
+    "Orthobullets: lisfranc-injury — Lisfranc surgical options overview: ORIF or primary arthrodesis"
+   ]
+  },
+  "D3": {
+   "text": "ORIF is favored for acute fracture-dislocations with significant bony involvement; the joint surfaces are preserved.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: lisfranc-injury — Lisfranc ORIF indication for displaced bony or fracture-dislocation injury",
+    "Orthobullets: lisfranc-injury — Lisfranc arthrodesis versus ORIF by timing of presentation (delayed or chronic)"
+   ]
+  },
+  "D4": {
+   "text": "Primary arthrodesis is favored for purely ligamentous injuries, delayed treatment, chronic deformity and severe intra-articular comminution, because bony healing is more reliable than ligament healing under rigid fixation.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: lisfranc-injury — Lisfranc arthrodesis versus ORIF by timing of presentation (delayed or chronic)",
+    "Orthobullets: lisfranc-injury — Lisfranc primary arthrodesis indication for purely ligamentous injury"
+   ]
+  },
+  "D5": {
+   "text": "Open reduction and primary arthrodesis is most appropriate when an injury presents more than 6 months out with continued instability and arch collapse.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: lisfranc-injury — Lisfranc arthrodesis versus ORIF by timing of presentation (delayed or chronic)"
+   ]
+  },
+  "D6": {
+   "text": "Closed reduction and casting, CAM walker, or in situ percutaneous pinning do not adequately reduce fracture-dislocations and risk delayed arthritis and joint incongruity.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: lisfranc-injury — Lisfranc fracture-dislocation: inadequacy of closed reduction, casting, and pinning"
+   ]
+  },
+  "D7": {
+   "text": "Stable injuries without subluxation on weight-bearing imaging (for example an intact plantar ligament on MRI) may be treated nonoperatively, for example in a non-weight-bearing cast for 6 weeks.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: lisfranc-injury — Lisfranc injury without subluxation: six-week non-weight-bearing cast protocol",
+    "Orthobullets: lisfranc-injury — Lisfranc injury: nonoperative treatment of stable injuries by immobilization"
+   ]
+  },
+  "D8": {
+   "text": "Nonoperative care of unstable injuries is reserved for patients with minimal ambulation, insensate feet (e.g., insensate diabetics), pre-existing inflammatory arthritis, or medical unfitness for surgery.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: lisfranc-injury — Lisfranc injury: restricting nonoperative management to patients unfit or unable for surgery"
+   ]
+  },
+  "D9": {
+   "text": "Salvage: midfoot arthrodesis is the treatment for chronic or missed injuries with progressive flatfoot and midfoot arthritis, and is the preferred choice for failed fixation.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: lisfranc-injury — Midfoot arthrodesis as salvage for chronic Lisfranc injury",
+    "Orthobullets: lisfranc-injury — Lisfranc salvage arthrodesis after failed fixation, nonoperative failure, or post-traumatic arthritis"
+   ]
+  },
+  "D10": {
+   "text": "Post-traumatic midfoot arthritis is first managed with shoe modifications or inserts and NSAIDs; arthrodesis of the affected joints is the treatment of choice when these fail.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: lisfranc-injury — Chronic posttraumatic midfoot arthritis after Lisfranc injury: initial nonoperative management",
+    "Orthobullets: lisfranc-injury — Lisfranc salvage arthrodesis after failed fixation, nonoperative failure, or post-traumatic arthritis"
+   ]
+  },
+  "D11": {
+   "text": "Position supine with the foot at the end of the table under tourniquet control.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Dorsal approach to multiple metatarsals"
+   ]
+  },
+  "D12": {
+   "text": "General or regional anesthesia, often with a popliteal or ankle block for postoperative analgesia, per surgeon and anesthesia preference; place a bump under the ipsilateral hip so the foot points to the ceiling.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D13": {
+   "text": "Bring fluoroscopy (large or mini C-arm) from the opposite side and confirm before draping that true AP, 30° oblique and lateral foot views can be obtained.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D14": {
+   "text": "Temporary percutaneous pinning is an immediate option when the injury has significant soft-tissue swelling.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "Orthobullets: lisfranc-injury — Lisfranc fracture-dislocation: inadequacy of closed reduction, casting, and pinning"
+   ]
+  },
+  "D15": {
+   "text": "Tenting of the skin requires urgent reduction to reduce the risk of compartment syndrome.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.533)"
+   ]
+  },
+  "D16": {
+   "text": "Definitive open surgery is usually delayed until swelling settles and skin wrinkles return, with elevation in a well-padded splint meanwhile.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D17": {
+   "text": "Dorsomedial longitudinal incision centered over the 1st-2nd TMT interval at the Lisfranc joint. This exposes the 1st TMT, the medial cuneiform-2nd metatarsal base interval and the 2nd TMT.",
+   "kind": "draft:approach",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D18": {
+   "text": "Add a second dorsal incision in line with the 3rd-4th metatarsal bases when the 3rd or lateral TMT joints need exposure. Avoid more than two close parallel incisions so the skin bridge survives.",
+   "kind": "draft:approach",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Dorsal approach to multiple metatarsals",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Dorsal approach to multiple metatarsals"
+   ]
+  },
+  "D19": {
+   "text": "Work deep through the interval along the EHL and EHB tendons. Identify the dorsalis pedis/deep peroneal neurovascular bundle and mobilize and retract it, not divide it, to reach the 2nd TMT.",
+   "kind": "draft:approach",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D20": {
+   "text": "Preserve the longitudinal dorsal veins, protect the deep peroneal nerve branches, and avoid undermining the skin bridges.",
+   "kind": "draft:approach",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Dorsal approach to multiple metatarsals",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Dorsal approach to multiple metatarsals"
+   ]
+  },
+  "D21": {
+   "text": "Open the joints and clear interposed soft tissue and loose osteochondral fragments; this visualization is why open reduction is preferred over closed reduction.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: lisfranc-injury — Lisfranc open versus closed reduction"
+   ]
+  },
+  "D22": {
+   "text": "Reduce the 2nd metatarsal base into its mortise against the medial cuneiform, commonly with a pointed reduction clamp, and hold with provisional K-wires. Reduce the medial column (1st TMT) as part of this.",
+   "kind": "draft:key_steps",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D23": {
+   "text": "Place fixation in general from proximal to distal and from medial to lateral.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: lisfranc-injury — Fixation direction in Lisfranc surgery"
+   ]
+  },
+  "D24": {
+   "text": "Rigidly stabilize the 1st, 2nd and 3rd TMT joints with screws or joint-spanning plates.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: lisfranc-injury — Medial column (1st to 3rd TMT) rigid fixation in Lisfranc injury",
+    "Orthobullets: lisfranc-injury — Operative fixation indications for unstable or displaced Lisfranc injury"
+   ]
+  },
+  "D25": {
+   "text": "Restore the Lisfranc interval with a 'Lisfranc screw' from the medial cuneiform into the 2nd metatarsal base; add intercuneiform fixation when that joint is unstable.",
+   "kind": "draft:key_steps",
+   "source": [
+    "AAOS ROCK: Ankle and Foot Disorders in Athletes (p.42)",
+    "AAOS ROCK: Ankle and Foot Disorders in Athletes (p.41)"
+   ]
+  },
+  "D26": {
+   "text": "When the lateral column is also injured, as in homolateral dislocations, pin the 4th and 5th TMT joints with K-wires rather than rigid fixation.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: lisfranc-injury — K-wire fixation of the 4th and 5th TMT joints in Lisfranc injury"
+   ]
+  },
+  "D27": {
+   "text": "For primary arthrodesis, remove the cartilage from the involved medial TMT joint surfaces to allow fusion, then compress and fix the joints.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: lisfranc-injury — Lisfranc primary arthrodesis indication for purely ligamentous injury",
+    "Pocket Pimped"
+   ]
+  },
+  "D28": {
+   "text": "Prepare fusion surfaces down to bleeding subchondral bone, for example by drilling or fenestration, before compression fixation; graft use is per surgeon preference.",
+   "kind": "draft:key_steps",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D29": {
+   "text": "Close in layers and finish with nylon skin sutures.",
+   "kind": "draft:key_steps",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Dorsal approach to multiple metatarsals"
+   ]
+  },
+  "D30": {
+   "text": "The dorsalis pedis artery and deep peroneal nerve run in the 1st intermetatarsal space near the 2nd metatarsal base. They are at risk in the dorsomedial incision, clamp placement and Lisfranc screw insertion; identify and retract them.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D31": {
+   "text": "The intermetatarsal branches of the deep peroneal nerve and the crossing superficial veins are at risk. The skin bridges may necrose if incisions are too close.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Dorsal approach to multiple metatarsals"
+   ]
+  },
+  "D32": {
+   "text": "Branches of the superficial peroneal nerve cross the dorsal midfoot and are at risk in either incision; identify them and retract them gently.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D33": {
+   "text": "Cortical screw ORIF gives a more rigid construct than casting or K-wires. Percutaneous pins are inferior because ligament healing needs longer fixation.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: lisfranc-injury — Lisfranc fixation construct selection"
+   ]
+  },
+  "D34": {
+   "text": "In a cadaver study, five cortical screws gave more rigid, stable fixation than four K-wires alone.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: lisfranc-injury — Multiple cortical screw fixation: stiffness versus posttraumatic arthrosis"
+   ]
+  },
+  "D35": {
+   "text": "Bridge (dorsal spanning) plating is gaining favor because it preserves articular cartilage, with less iatrogenic articular damage than transarticular screws. Screws and plates show no biomechanical difference.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "AAOS ROCK: Ankle and Foot Disorders in Athletes (p.42)",
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.507)"
+   ]
+  },
+  "D36": {
+   "text": "Suture button fixation may have a role in isolated Lisfranc ligament injuries and does not require removal, but clinical evidence is limited. Complete dislocations require rigid fixation or arthrodesis.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: lisfranc-injury — Lisfranc fixation construct selection",
+    "AAOS ROCK: Ankle and Foot Disorders in Athletes (p.42)"
+   ]
+  },
+  "D37": {
+   "text": "Avoid rigid fixation of the mobile lateral column (4th/5th TMT); fusing it is generally reserved for select patients with moderate-to-severe arthritis.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: lisfranc-injury — Lisfranc injury: rigid fixation of the lateral column (4th and 5th TMT)",
+    "Orthobullets: midfoot-arthritis — 4th and 5th TMT (lateral column) arthrodesis indication"
+   ]
+  },
+  "D38": {
+   "text": "Injuries without lateral column instability can be treated with ORIF of the medial two columns alone.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: lisfranc-injury — Medial two-column ORIF in Lisfranc injury without lateral instability"
+   ]
+  },
+  "D39": {
+   "text": "In a retrospective series of TMT fusions, autograft use significantly decreased the risk of nonunion.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: midfoot-arthritis — Bone graft (autograft) use in midfoot arthrodesis"
+   ]
+  },
+  "D40": {
+   "text": "AP view: the medial border of the 2nd metatarsal base should line up with the medial middle cuneiform. Oblique view: the medial 4th metatarsal base should line up with the medial cuboid.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "AAOS ROCK: Imaging of the Lower Extremity (p.22)"
+   ]
+  },
+  "D41": {
+   "text": "Lateral view: the 1st and 2nd TMT joints should be concentric, and the dorsal cortex of the metatarsal bases should not sit above the cuneiforms.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "AAOS ROCK: Imaging of the Lower Extremity (p.22)",
+    "AAOS ROCK: Midfoot Fractures: Tarsometatarsal (Lisfranc) Fracture-Dislocations (p.8)"
+   ]
+  },
+  "D42": {
+   "text": "Confirm an intact medial column line (navicular-medial cuneiform-1st metatarsal base) and no residual 1st-2nd diastasis.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "Orthobullets: lisfranc-injury — Lisfranc injury radiographic signs",
+    "AAOS ROCK: Imaging of the Lower Extremity (p.22)"
+   ]
+  },
+  "D43": {
+   "text": "Percutaneous fixation is appropriate only when the joints are anatomically reduced.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "Orthobullets: lisfranc-injury — Closed reduction and percutaneous fixation for reducible acute Lisfranc injury"
+   ]
+  },
+  "D44": {
+   "text": "After fixation, stress the midfoot under fluoroscopy (abduction and dorsal stress) to confirm there is no residual instability of the fixed and adjacent joints.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D45": {
+   "text": "Nonanatomic reduction is associated with post-traumatic midfoot arthritis and chronic pain; post-traumatic arthritis is the most common complication.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: lisfranc-injury — Lisfranc injury complications after treatment"
+   ]
+  },
+  "D46": {
+   "text": "Post-traumatic arthritis exceeding 25% has been reported even after anatomic reduction, so counsel patients accordingly.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: lisfranc-injury — Lisfranc salvage arthrodesis after failed fixation, nonoperative failure, or post-traumatic arthritis"
+   ]
+  },
+  "D47": {
+   "text": "Avoid stiff immobilization of all five TMT joints because of poor functional outcomes.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: lisfranc-injury — K-wire fixation of the 4th and 5th TMT joints in Lisfranc injury"
+   ]
+  },
+  "D48": {
+   "text": "Approach complications include skin bridge necrosis, dorsal cutaneous nerve injury and extensor tendon adhesions.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Dorsal approach to multiple metatarsals"
+   ]
+  },
+  "D49": {
+   "text": "Hardware or fixation failure, infection needing surgery, and revision rates are equivalent between ORIF and primary arthrodesis.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: lisfranc-injury — Lisfranc ORIF versus primary arthrodesis complications: fixation failure, infection, revision"
+   ]
+  },
+  "D50": {
+   "text": "Lisfranc injuries are missed in up to 20% of initial encounters. Left untreated, they often lead to painful arthritis and arch collapse.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: lisfranc-injury — Missed Lisfranc injury: consequences and need for early recognition"
+   ]
+  },
+  "D51": {
+   "text": "Place a well-padded splint and keep the patient non-weight-bearing and elevated. Convert to a cast or boot at the wound check; non-weight-bearing typically lasts about 6-8 weeks, per surgeon preference.",
+   "kind": "draft:postop",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D52": {
+   "text": "Remove lateral column K-wires at about 6 weeks.",
+   "kind": "draft:postop",
+   "source": [
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.507)"
+   ]
+  },
+  "D53": {
+   "text": "Medial transarticular fixation after ORIF is commonly removed after about 4 months, to reduce the risk of hardware failure and restore joint mechanics.",
+   "kind": "draft:postop",
+   "source": [
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.507)"
+   ]
+  },
+  "D54": {
+   "text": "Then progress weight bearing in a boot with physical therapy, followed by transition to a supportive shoe; timelines vary by construct and surgeon.",
+   "kind": "draft:postop",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D55": {
+   "text": "More than 2 mm of 1st-2nd metatarsal diastasis or TMT shift on weight-bearing films indicates instability and an operative injury.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D56": {
+   "text": "Weight-bearing radiographs of both feet are the key study because Lisfranc injuries are often missed on non-weight-bearing films.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D57": {
+   "text": "Outcome depends directly on accurate anatomic reduction and its maintenance through healing.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D58": {
+   "text": "Standard fixation is rigid stabilization of the 1st-3rd TMT joints with temporary K-wires for an injured 4th/5th TMT, avoiding rigid fixation of all five.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D59": {
+   "text": "ORIF is favored for bony fracture-dislocations; primary arthrodesis is favored for purely ligamentous, delayed or chronic injuries.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D60": {
+   "text": "Overall functional outcomes are similar between ORIF and primary arthrodesis, but ORIF has a much higher hardware removal rate.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D61": {
+   "text": "Post-traumatic arthritis is the most common complication, and midfoot arthrodesis is the salvage for chronic deformity and arthritis.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D62": {
+   "text": "The Lisfranc ligament runs from the medial cuneiform to the 2nd metatarsal base, and the recessed 2nd metatarsal is the keystone of the midfoot.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D63": {
+   "text": "Q: What is the Lisfranc ligament and which part is strongest? A: An interosseous ligament from the medial cuneiform to the base of the 2nd metatarsal. It is the strongest ligament stabilizing the midfoot, and its interosseous component is the strongest; the dorsal component is the weakest.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D64": {
+   "text": "Q: Why is the TMT complex inherently stable? A: The 2nd metatarsal base is recessed in a mortise formed by the more proximal middle cuneiform, the keystone of the transverse arch. Strong ligaments add further stability.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D65": {
+   "text": "Q: What displacement threshold defines instability? A: More than 2 mm of displacement between the 1st and 2nd metatarsals, or TMT shift, on weight-bearing radiographs.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D66": {
+   "text": "Q: Initial imaging for a suspected Lisfranc injury? A: Weight-bearing radiographs of both feet. Stress views are added if non-weight-bearing films are non-diagnostic. CT helps find subtle fractures, and MRI helps evaluate purely ligamentous injury.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D67": {
+   "text": "Q: What radiographic signs suggest a Lisfranc injury? A: Fleck sign (avulsion from the 2nd metatarsal base in the 1st intermetatarsal space), 1st-2nd diastasis, disrupted medial column line, a 4th metatarsal-cuboid line break, and dorsal displacement of metatarsal bases on the lateral view.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D68": {
+   "text": "Q: What exam findings raise suspicion? A: Plantar (medial) ecchymosis, midfoot swelling, and hypermobility on the piano key test.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D69": {
+   "text": "Q: Typical mechanism and direction of displacement? A: Axial load or rotation through a hyperplantarflexed forefoot. Displacement is most commonly dorsal or dorsolateral because the dorsal ligaments are weaker.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D70": {
+   "text": "Q: Which ligaments must fail to produce transverse instability? A: Both the Lisfranc ligament and the plantar ligament from the 1st cuneiform to the 2nd/3rd metatarsals. In cadavers, sectioning the Lisfranc ligament alone produced a positive stress abduction view in only one specimen.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D71": {
+   "text": "Q: ORIF or primary arthrodesis for a purely ligamentous injury? A: Primary arthrodesis of the medial two or three rays is favored. One Level 1 study showed better short- and medium-term outcomes than ORIF, because ligament healing under rigid fixation is unreliable.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D72": {
+   "text": "Q: How do overall outcomes and reoperations compare between ORIF and primary arthrodesis? A: Functional outcomes and reduction quality do not differ significantly overall. ORIF has more hardware removal (nearly 80% vs 15% in one Level 1 study). Excluding planned removal, reoperation rates did not differ.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D73": {
+   "text": "Q: Why not fuse the 4th and 5th TMT joints? A: They are more mobile and accommodate the foot on uneven terrain. They are usually held temporarily with K-wires that are later removed.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D74": {
+   "text": "Q: What is the role of suture button fixation? A: It may have a role in isolated Lisfranc ligament injuries and avoids removal, but evidence is limited. Complete dislocations need rigid fixation or arthrodesis.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D75": {
+   "text": "Q: How does a missed chronic Lisfranc injury present, and what is the salvage? A: Progressive planovalgus deformity with forefoot abduction ('too many toes') and midfoot arthritis. Salvage is midfoot realignment arthrodesis.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D76": {
+   "text": "Q: Why does malunion pain occur at push-off, and what is the nonoperative fix? A: Load transfers from the hindfoot to the forefoot in terminal stance. A cushioned heel with a rocker sole reduces the TMT bending moment.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "A1": {
+   "text": "[Dorsolateral approach to the cuboid] corridor: Dorsolateral incision along the fourth metatarsal axis in the interval between extensor digitorum brevis and the peroneal tendons, protecting the sural and superficial peroneal cutaneous branches, to reach the cuboid and lateral column",
+   "kind": "approach:corridor",
+   "source": [
+    "Dorsolateral approach to the cuboid"
+   ]
+  },
+  "A2": {
+   "text": "[Dorsolateral approach to the cuboid] positioning: Position supine with a bump under the ipsilateral hip so the foot is neutral, under tourniquet control.",
+   "kind": "approach:positioning",
+   "source": [
+    "Dorsolateral approach to the cuboid"
+   ]
+  },
+  "A3": {
+   "text": "[Dorsolateral approach to the cuboid] incision: Center the incision over the cuboid along the fourth metatarsal axis, extending proximally toward the tip of the fibula and distally to the 4th metatarsal base as needed.",
+   "kind": "approach:incision",
+   "source": [
+    "Dorsolateral approach to the cuboid"
+   ]
+  },
+  "A4": {
+   "text": "[Dorsolateral approach to the cuboid] superficial interval: Take care not to harm the dorsolateral or lateral sural nerve branches and the superficial peroneal nerve, raising a full-thickness flap without undermining.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Dorsolateral approach to the cuboid"
+   ]
+  },
+  "A5": {
+   "text": "[Dorsolateral approach to the cuboid] deep interval: Reflect the extensor digitorum brevis dorsomedially and retract the peroneal tendons plantarward, exposing the cuboid, lateral cuneiform, and 3rd-5th metatarsal bases in the plane between EDB and the peroneals.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Dorsolateral approach to the cuboid"
+   ]
+  },
+  "A6": {
+   "text": "[Dorsolateral approach to the cuboid] layers: Skin, subcutaneous tissue with sural and superficial peroneal branches, extensor digitorum brevis, the peroneal tendons, and the cuboid.",
+   "kind": "approach:layers",
+   "source": [
+    "Dorsolateral approach to the cuboid"
+   ]
+  },
+  "A7": {
+   "text": "[Dorsolateral approach to the cuboid] structures at risk: The sural nerve branches and the superficial peroneal nerve are at risk, and the peroneal tendons must be protected.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Dorsolateral approach to the cuboid"
+   ]
+  },
+  "A8": {
+   "text": "[Dorsolateral approach to the cuboid] danger zones: The subcutaneous dorsolateral foot is the danger zone for the sural and superficial peroneal cutaneous branches.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Dorsolateral approach to the cuboid"
+   ]
+  },
+  "A9": {
+   "text": "[Dorsolateral approach to the cuboid] exposure: Exposes the cuboid, calcaneocuboid and cuboid-metatarsal joints, and lateral column.",
+   "kind": "approach:exposure",
+   "source": [
+    "Dorsolateral approach to the cuboid"
+   ]
+  },
+  "A10": {
+   "text": "[Dorsolateral approach to the cuboid] indications: Indicated for fractures of the lateral column centered on the cuboid.",
+   "kind": "approach:indications",
+   "source": [
+    "Dorsolateral approach to the cuboid"
+   ]
+  },
+  "A11": {
+   "text": "[Dorsolateral approach to the cuboid] closure: Close the wound in layers taking care to prevent skin tension.",
+   "kind": "approach:closure",
+   "source": [
+    "Dorsolateral approach to the cuboid"
+   ]
+  },
+  "A12": {
+   "text": "[Dorsomedial approach to the navicular and cuneiform] corridor: Dorsomedial incision in the interval between tibialis anterior and extensor hallucis longus, protecting the anterior tibial neurovascular bundle, giving medial and lateral planes to the navicular, cuneiforms, and first two TMT joints",
+   "kind": "approach:corridor",
+   "source": [
+    "Dorsomedial approach to the navicular and cuneiform"
+   ]
+  },
+  "A13": {
+   "text": "[Dorsomedial approach to the navicular and cuneiform] positioning: Position supine with the foot at the end of the table under tourniquet control.",
+   "kind": "approach:positioning",
+   "source": [
+    "Dorsomedial approach to the navicular and cuneiform"
+   ]
+  },
+  "A14": {
+   "text": "[Dorsomedial approach to the navicular and cuneiform] incision: Center the incision over the fracture in the interval between tibialis anterior and extensor hallucis longus, raising a full-thickness flap without undermining.",
+   "kind": "approach:incision",
+   "source": [
+    "Dorsomedial approach to the navicular and cuneiform"
+   ]
+  },
+  "A15": {
+   "text": "[Dorsomedial approach to the navicular and cuneiform] superficial interval: Protect the anterior tibial neurovascular bundle, and develop a medial plane for the navicular and medial cuneiform or a lateral plane for the 1st-2nd TMT joints and middle cuneiform.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Dorsomedial approach to the navicular and cuneiform"
+   ]
+  },
+  "A16": {
+   "text": "[Dorsomedial approach to the navicular and cuneiform] deep interval: Expose the target bones subperiosteally through the chosen plane, keeping soft-tissue stripping minimal to protect the navicular blood supply.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Dorsomedial approach to the navicular and cuneiform"
+   ]
+  },
+  "A17": {
+   "text": "[Dorsomedial approach to the navicular and cuneiform] layers: Skin, subcutaneous tissue, the tibialis anterior and extensor hallucis longus tendons, the anterior tibial neurovascular bundle, and the navicular and cuneiforms.",
+   "kind": "approach:layers",
+   "source": [
+    "Dorsomedial approach to the navicular and cuneiform"
+   ]
+  },
+  "A18": {
+   "text": "[Dorsomedial approach to the navicular and cuneiform] structures at risk: The anterior tibial neurovascular bundle (dorsalis pedis and deep peroneal nerve) is the principal structure at risk.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Dorsomedial approach to the navicular and cuneiform"
+   ]
+  },
+  "A19": {
+   "text": "[Dorsomedial approach to the navicular and cuneiform] danger zones: The lateral edge of the interval near the anterior tibial neurovascular bundle is the danger zone.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Dorsomedial approach to the navicular and cuneiform"
+   ]
+  },
+  "A20": {
+   "text": "[Dorsomedial approach to the navicular and cuneiform] exposure: Exposes the navicular, medial and middle cuneiforms, and the first and second TMT joints and proximal metatarsals.",
+   "kind": "approach:exposure",
+   "source": [
+    "Dorsomedial approach to the navicular and cuneiform"
+   ]
+  },
+  "A21": {
+   "text": "[Dorsomedial approach to the navicular and cuneiform] indications: Indicated for fractures of the navicular and cuneiforms and medial-column tarsometatarsal injuries.",
+   "kind": "approach:indications",
+   "source": [
+    "Dorsomedial approach to the navicular and cuneiform"
+   ]
+  },
+  "A22": {
+   "text": "[Dorsomedial approach to the navicular and cuneiform] closure: Close the wound in layers taking care to prevent skin tension.",
+   "kind": "approach:closure",
+   "source": [
+    "Dorsomedial approach to the navicular and cuneiform"
+   ]
+  },
+  "A23": {
+   "text": "[Medial utility incision to the navicular and cuneiform] corridor: Extensile medial incision in the internervous plane between tibialis anterior and tibialis posterior, with essentially no major neurovascular structures, exposing the whole medial column",
+   "kind": "approach:corridor",
+   "source": [
+    "Medial utility incision to the navicular and cuneiform"
+   ]
+  },
+  "A24": {
+   "text": "[Medial utility incision to the navicular and cuneiform] positioning: Position supine with the foot externally rotated so the medial border is accessible, under tourniquet control.",
+   "kind": "approach:positioning",
+   "source": [
+    "Medial utility incision to the navicular and cuneiform"
+   ]
+  },
+  "A25": {
+   "text": "[Medial utility incision to the navicular and cuneiform] incision: Make the medial utility incision over the navicular, extendable proximally to the talonavicular joint or distally to the cuneiforms and first metatarsal base, full thickness with no undermining.",
+   "kind": "approach:incision",
+   "source": [
+    "Medial utility incision to the navicular and cuneiform"
+   ]
+  },
+  "A26": {
+   "text": "[Medial utility incision to the navicular and cuneiform] superficial interval: Use the safe plane between tibialis posterior and tibialis anterior, cauterizing only small superficial veins since there are no major neurovascular structures in this region.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Medial utility incision to the navicular and cuneiform"
+   ]
+  },
+  "A27": {
+   "text": "[Medial utility incision to the navicular and cuneiform] deep interval: Expose the medial column subperiosteally, keeping soft-tissue stripping minimal to protect the navicular blood supply, and add a dorsomedial incision only if needed for articular reduction with at least a 5 cm skin bridge.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Medial utility incision to the navicular and cuneiform"
+   ]
+  },
+  "A28": {
+   "text": "[Medial utility incision to the navicular and cuneiform] layers: Skin, subcutaneous tissue with small veins, the tibialis anterior and posterior tendon interval, and the medial navicular, cuneiform, and first metatarsal.",
+   "kind": "approach:layers",
+   "source": [
+    "Medial utility incision to the navicular and cuneiform"
+   ]
+  },
+  "A29": {
+   "text": "[Medial utility incision to the navicular and cuneiform] structures at risk: There are no major neurovascular structures in this plane, but the navicular blood supply and the skin bridge to any second incision are at risk.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Medial utility incision to the navicular and cuneiform"
+   ]
+  },
+  "A30": {
+   "text": "[Medial utility incision to the navicular and cuneiform] danger zones: Over-stripping the navicular and a narrow skin bridge to a second incision are the danger zones.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Medial utility incision to the navicular and cuneiform"
+   ]
+  },
+  "A31": {
+   "text": "[Medial utility incision to the navicular and cuneiform] exposure: Exposes the whole medial first metatarsal, medial cuneiform, medial navicular, and head of the talus.",
+   "kind": "approach:exposure",
+   "source": [
+    "Medial utility incision to the navicular and cuneiform"
+   ]
+  },
+  "A32": {
+   "text": "[Medial utility incision to the navicular and cuneiform] indications: Indicated for navicular, cuneiform, and first metatarsal base fractures and medial column reconstruction.",
+   "kind": "approach:indications",
+   "source": [
+    "Medial utility incision to the navicular and cuneiform"
+   ]
+  },
+  "A33": {
+   "text": "[Medial utility incision to the navicular and cuneiform] closure: Close the incision in layers.",
+   "kind": "approach:closure",
+   "source": [
+    "Medial utility incision to the navicular and cuneiform"
+   ]
+  },
+  "A34": {
+   "text": "[Percutaneous approach to the navicular] corridor: Full-thickness dorsomedial window between tibialis anterior and extensor hallucis longus straight to periosteum, with optional dorsomedial and dorsolateral stab incisions for clamps and a medial utility-line portal for lag screws",
+   "kind": "approach:corridor",
+   "source": [
+    "Percutaneous approach to the navicular"
+   ]
+  },
+  "A35": {
+   "text": "[Percutaneous approach to the navicular] positioning: Position so the dorsomedial midfoot can be imaged and the tibialis anterior–EHL interval palpated.",
+   "kind": "approach:positioning",
+   "source": [
+    "Percutaneous approach to the navicular"
+   ]
+  },
+  "A36": {
+   "text": "[Percutaneous approach to the navicular] incision: Make a full-thickness cut in the tibialis anterior–EHL interval directly over the fracture, without raising flaps. Add small dorsomedial and dorsolateral stabs for pointed reduction clamps if needed, and a medial stab in the line of the medial utility incision for lag screws.",
+   "kind": "approach:incision",
+   "source": [
+    "Percutaneous approach to the navicular"
+   ]
+  },
+  "A37": {
+   "text": "[Percutaneous approach to the navicular] superficial interval: Go straight from skin to periosteum in the tibialis anterior–EHL interval; do not undermine flaps.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Percutaneous approach to the navicular"
+   ]
+  },
+  "A38": {
+   "text": "[Percutaneous approach to the navicular] deep interval: Enter the fracture under image intensification. For a non-healing stress fracture, freshen the surfaces by curettage or drilling and fill a small cavity with bone graft if present.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Percutaneous approach to the navicular"
+   ]
+  },
+  "A39": {
+   "text": "[Percutaneous approach to the navicular] layers: Skin, immediate periosteum of the navicular in the tibialis anterior–EHL interval, then the navicular body.",
+   "kind": "approach:layers",
+   "source": [
+    "Percutaneous approach to the navicular"
+   ]
+  },
+  "A40": {
+   "text": "[Percutaneous approach to the navicular] structures at risk: The dorsalis pedis artery should lie lateral to extensor hallucis longus; avoid or cauterize small branches. Unnecessary flap elevation threatens the dorsal skin.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Percutaneous approach to the navicular"
+   ]
+  },
+  "A41": {
+   "text": "[Percutaneous approach to the navicular] danger zones: Do not stray lateral to extensor hallucis longus toward the dorsalis pedis bundle, and do not raise flaps.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Percutaneous approach to the navicular"
+   ]
+  },
+  "A42": {
+   "text": "[Percutaneous approach to the navicular] exposure: Gives limited access for screw fixation of a simple non-displaced or minimally displaced navicular body or stress fracture.",
+   "kind": "approach:exposure",
+   "source": [
+    "Percutaneous approach to the navicular"
+   ]
+  },
+  "A43": {
+   "text": "[Percutaneous approach to the navicular] indications: Used for screw fixation of non-displaced or minimally displaced simple navicular fractures, including mid-body stress fractures.",
+   "kind": "approach:indications",
+   "source": [
+    "Percutaneous approach to the navicular"
+   ]
+  },
+  "A44": {
+   "text": "[Percutaneous approach to the navicular] closure: Close skin without tension using a running everting absorbable suture; nylon may be used when multiple adjacent dorsal incisions are present.",
+   "kind": "approach:closure",
+   "source": [
+    "Percutaneous approach to the navicular"
+   ]
+  },
+  "F1": {
+   "text": "Lisfranc injuries with more than 2 mm of displacement or diastasis indicate instability and are an indication for open reduction and internal fixation. (board fact, tested 5x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Greater than 2 mm diastasis or instability requires ORIF"
+   ]
+  },
+  "F2": {
+   "text": "The Lisfranc ligament extends from the medial cuneiform to the base of the 2nd metatarsal on the plantar surface. (board fact, tested 4x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Lisfranc ligament runs medial cuneiform to 2nd metatarsal base"
+   ]
+  },
+  "F3": {
+   "text": "Open reduction and internal fixation with rigid implants for ligamentous Lisfranc injury has a markedly higher rate of hardware removal than primary arthrodesis of the medial midfoot columns. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Primary arthrodesis cuts hardware removal and reoperations versus ORIF"
+   ]
+  },
+  "F4": {
+   "text": "Plantar ecchymosis physical exam finding heightens your suspicion of a Lisfranc injury. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Plantar ecchymosis heightens suspicion of Lisfranc injury"
+   ]
+  },
+  "F5": {
+   "text": "Primary arthrodesis is indicated for Lisfranc injuries with delayed treatment or chronic deformity. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Delayed or chronic injury: primary arthrodesis over ORIF"
+   ]
+  },
+  "F6": {
+   "text": "Lisfranc fracture dislocation of the forefoot requires open reduction and internal fixation to anatomically restore foot function. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Acute fracture-dislocation: ORIF or spanning fixation"
+   ]
+  },
+  "F7": {
+   "text": "Primary arthrodesis with screw fixation has superior results compared to open reduction and internal fixation with screw fixation for purely ligamentous Lisfranc injuries. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Purely ligamentous injuries: primary arthrodesis preferred over ORIF"
+   ]
+  },
+  "F8": {
+   "text": "Weight-bearing radiographs are recommended to detect Lisfranc injuries when non-weight-bearing films are inconclusive and the patient can tolerate them. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Weight-bearing imaging unmasks missed Lisfranc diastasis"
+   ]
+  },
+  "F9": {
+   "text": "Lateral column (4th and 5th tarsometatarsal) joints are highly mobile and are typically stabilized with temporary k-wires rather than arthrodesed when partial arthrodesis is performed for Lisfranc injury. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Lateral column joints stabilized with K-wires, not arthrodesed"
+   ]
+  },
+  "F10": {
+   "text": "When nonoperative treatment fails for posttraumatic arthritis after Lisfranc injury, arthrodesis of the affected joints is the treatment of choice. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Posttraumatic arthritis after failed nonoperative care: arthrodesis"
+   ]
+  },
+  "F11": {
+   "text": "Lisfranc injury: traumatic disruption between the medial cuneiform and the 2nd metatarsal base. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Lisfranc injury is disruption of medial cuneiform to 2nd metatarsal joint"
+   ]
+  },
+  "F12": {
+   "text": "Stable tarsometatarsal injuries are treated with immobilization and protected weight-bearing. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Stable Lisfranc injuries managed nonoperatively"
+   ]
+  },
+  "F13": {
+   "text": "Lisfranc injuries with instability are treated with rigid fixation of the involved tarsometatarsal joints using screws or joint-spanning plates and screws. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Rigid fixation of medial tarsometatarsal joints is essential"
+   ]
+  },
+  "F14": {
+   "text": "Non-anatomic reduction of the Lisfranc joint is associated with midfoot post-traumatic arthritis and chronic pain as long-term outcomes. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Non-anatomic reduction causes midfoot arthritis and chronic pain"
+   ]
+  },
+  "F15": {
+   "text": "For ligamentous Lisfranc injuries, primary arthrodesis has overall lower cost than open reduction and internal fixation. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Primary arthrodesis has lower cost than ORIF"
+   ]
+  },
+  "F16": {
+   "text": "In isolated acute or subacute Lisfranc dislocations, primary arthrodesis of the medial two or three rays had better short- and medium-term outcomes than ORIF in one Level 1 study. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Acute isolated dislocation: primary arthrodesis beats ORIF short-term"
+   ]
+  },
+  "F17": {
+   "text": "Satisfactory outcome after Lisfranc (tarsometatarsal) injury is directly related to the accuracy of reduction and its maintenance through healing. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Lisfranc outcome depends on accurate, maintained reduction"
+   ]
+  },
+  "F18": {
+   "text": "In a Lisfranc malunion presenting with pain during terminal stance (push-off), shoe modification with a cushioned heel and rocker sole is the most likely nonsurgical option to improve symptoms. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Malunion push-off pain: cushioned heel and rocker sole"
+   ]
+  },
+  "F19": {
+   "text": "Sectioning both the Lisfranc ligament and the plantar cuneiform-metatarsal ligament produced a positive stress abduction radiograph in all specimens, demonstrating transverse instability. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Sectioning ligaments produces transverse instability"
+   ]
+  },
+  "F20": {
+   "text": "In a cadaver biomechanical study of Lisfranc fixation, five cortical screws provided more rigid and stable fixation than four Kirschner wires alone. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Five cortical screws give more stability than K-wires"
+   ]
+  },
+  "F21": {
+   "text": "Posterior splint immobilization, CAM walker ambulation, and in situ percutaneous pinning do not adequately reduce Lisfranc fracture dislocations or restore normal foot function. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Splint, CAM boot, or in situ pinning fail to reduce Lisfranc injuries"
+   ]
+  },
+  "F22": {
+   "text": "The first step in diagnosis of a suspected Lisfranc sprain is a dynamic radiographic study such as standing weight-bearing radiographs or a physician-assisted midfoot stress examination. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Suspected Lisfranc sprain: start with weight-bearing or stress imaging"
+   ]
+  },
+  "F23": {
+   "text": "Midfoot arthrodesis is indicated for chronic Lisfranc ligamentous injuries because the ligament will not heal functionally even when joint position is restored. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Chronic ligamentous injury: ligament will not heal functionally"
+   ]
+  },
+  "F24": {
+   "text": "Lisfranc ligament rupture with diastasis between the second metatarsal base and medial cuneiform is pathognomonic for Lisfranc ligamentous injury. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Medial cuneiform to 2nd metatarsal diastasis is pathognomonic"
+   ]
+  },
+  "F25": {
+   "text": "Lisfranc injuries involving tarsometatarsal joint disruption with widening of the Lisfranc interval are typically treated surgically with ORIF or primary arthrodesis. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Widened Lisfranc interval is treated surgically"
+   ]
+  },
+  "F26": {
+   "text": "A chronic Lisfranc injury can present years after the original trauma with progressive flatfoot deformity and midfoot arthritis, and the injury may be missed on initial radiographs due to subtle abnormalities. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Missed Lisfranc injury can present years later: flatfoot, arthritis"
+   ]
+  },
+  "F27": {
+   "text": "Indications for primary arthrodesis after Lisfranc injury include severe intra-articular comminution, complete ligamentous dislocation, delayed treatment, and chronic deformity. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Primary Lisfranc fusion: comminution, ligamentous, delayed, chronic"
+   ]
+  },
+  "F28": {
+   "text": "Chronic untreated Lisfranc (tarsometatarsal) injury can lead to progressive pes planovalgus deformity from midfoot and arch collapse, causing chronic pain and dysfunction. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Chronic untreated injury causes progressive flatfoot deformity"
+   ]
+  },
+  "F29": {
+   "text": "Symptomatic midfoot pain at push-off or stair climbing after a Lisfranc injury malunion is produced during terminal stance as load transfers from hindfoot to forefoot. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Lisfranc malunion pain arises in terminal stance at push-off"
+   ]
+  },
+  "F30": {
+   "text": "The standard treatment for Lisfranc injuries is rigid fixation of the medial three tarsometatarsal joints (1, 2, and 3) with K-wire immobilization of the lateral two joints (4 and 5). (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Lisfranc: rigidly fix TMT 1-3, K-wire TMT 4-5"
+   ]
+  }
+ },
+ "common": {
+  "plan": "Anatomic reduction and rigid fixation of an unstable Lisfranc injury, or primary arthrodesis when ligamentous, delayed, chronic or comminuted. Lateral column is mobile and is not rigidly fused.",
+  "indication": [
+   {
+    "text": "Lisfranc injury with more than 2 mm of 1st-2nd diastasis or TMT shift on weight-bearing films is unstable and needs surgery.",
+    "cite": [
+     "D1",
+     "F1",
+     "D56"
+    ]
+   },
+   {
+    "text": "ORIF is favored for acute bony fracture-dislocations; primary arthrodesis for purely ligamentous, delayed, chronic or severely comminuted injury.",
+    "cite": [
+     "D3",
+     "D4",
+     "F5",
+     "F27"
+    ]
+   },
+   {
+    "text": "Nonoperative care is reserved for stable injuries or patients who are insensate, minimally ambulatory, or medically unfit.",
+    "cite": [
+     "D7",
+     "D8"
+    ]
+   }
+  ],
+  "setup": [
+   {
+    "text": "Supine, foot at end of table, bump under ipsilateral hip so the foot points to the ceiling. Tourniquet control.",
+    "cite": [
+     "D11",
+     "D12"
+    ]
+   },
+   {
+    "text": "General or regional anesthesia; popliteal or ankle block for analgesia per anesthesia preference.",
+    "cite": [
+     "D12"
+    ]
+   },
+   {
+    "text": "Bring fluoroscopy from the opposite side. Before draping, confirm true AP, 30 degree oblique and lateral views.",
+    "cite": [
+     "D13"
+    ]
+   },
+   {
+    "text": "Marked swelling or skin tenting: temporary percutaneous pins now and urgent reduction. Otherwise wait for swelling to settle and skin wrinkles to return.",
+    "cite": [
+     "D14",
+     "D15",
+     "D16"
+    ]
+   }
+  ],
+  "approach": {
+   "name": "Dorsomedial longitudinal incision over the 1st-2nd TMT (Lisfranc) interval",
+   "incision": {
+    "text": "Longitudinal dorsomedial incision centered over the 1st-2nd TMT interval.",
+    "cite": [
+     "D17"
+    ]
+   },
+   "intervals": [
+    {
+     "text": "Work along the EHL and EHB tendons. Identify the dorsalis pedis/deep peroneal bundle and retract it; do not divide it.",
+     "cite": [
+      "D19"
+     ]
+    },
+    {
+     "text": "Preserve longitudinal dorsal veins and avoid undermining the skin bridges.",
+     "cite": [
+      "D20"
+     ]
+    }
+   ],
+   "exposure": [
+    {
+     "text": "Exposes the 1st TMT, medial cuneiform to 2nd metatarsal base interval, and 2nd TMT.",
+     "cite": [
+      "D17"
+     ]
+    },
+    {
+     "text": "Add a second dorsal incision in line with the 3rd-4th metatarsal bases only if the 3rd or lateral joints need exposure. Avoid more than two close parallel incisions.",
+     "cite": [
+      "D18"
+     ]
+    }
+   ]
+  },
+  "steps": [
+   {
+    "title": "Position and confirm imaging",
+    "text": "Set up as above, tourniquet on, and confirm AP, oblique and lateral fluoroscopy before draping.",
+    "cite": [
+     "D11",
+     "D12",
+     "D13"
+    ]
+   },
+   {
+    "title": "Expose the Lisfranc interval",
+    "text": "Make the dorsomedial incision and develop through the EHL/EHB interval. Retract the neurovascular bundle.",
+    "cite": [
+     "D17",
+     "D19",
+     "D20"
+    ]
+   },
+   {
+    "title": "Open the joints and clear debris",
+    "text": "Open the joints and remove interposed soft tissue and loose osteochondral fragments.",
+    "cite": [
+     "D21"
+    ]
+   },
+   {
+    "title": "Reduce the 2nd metatarsal base and medial column",
+    "text": "Seat the 2nd metatarsal base into the mortise against the medial cuneiform with a pointed clamp. Reduce the 1st TMT. Hold with provisional K-wires.",
+    "cite": [
+     "D22"
+    ]
+   },
+   {
+    "title": "Check reduction before fixation",
+    "text": "Check AP, oblique and lateral fluoroscopy before committing to final fixation.",
+    "cite": [
+     "D40",
+     "D41"
+    ]
+   },
+   {
+    "title": "Definitive fixation",
+    "text": "Fix proximal to distal and medial to lateral. Fixation construct depends on the variant.",
+    "cite": [
+     "D23"
+    ]
+   },
+   {
+    "title": "Stress and close",
+    "text": "Stress the midfoot under fluoroscopy, then close in layers with nylon skin sutures.",
+    "cite": [
+     "D44",
+     "D29"
+    ]
+   }
+  ],
+  "decisions": [
+   {
+    "title": "Reduce now or wait?",
+    "text": "Tenting or compartment concern: temporary pins now. Otherwise definitive open surgery after swelling settles.",
+    "cite": [
+     "D14",
+     "D16"
+    ]
+   },
+   {
+    "title": "Operate or observe?",
+    "text": "Stable injury without subluxation may be treated in a non-weight-bearing cast. Diastasis above 2 mm needs surgery.",
+    "cite": [
+     "D7",
+     "D1"
+    ]
+   },
+   {
+    "title": "ORIF or primary arthrodesis?",
+    "text": "Bony fracture-dislocation: ORIF. Purely ligamentous, delayed, chronic or comminuted: arthrodesis. See variant.",
+    "cite": [
+     "D3",
+     "D4",
+     "D5",
+     "F5"
+    ]
+   }
+  ],
+  "danger": [
+   {
+    "structure": "Dorsalis pedis artery and deep peroneal nerve, 1st intermetatarsal space",
+    "when": "Dorsomedial incision, clamp placement and Lisfranc screw insertion",
+    "protect": "Identify and retract. Do not divide.",
+    "cite": [
+     "D30",
+     "D19"
+    ]
+   },
+   {
+    "structure": "Intermetatarsal branches of the deep peroneal nerve and crossing superficial veins",
+    "when": "Dissection across the dorsal midfoot",
+    "protect": "Preserve longitudinal dorsal veins; minimize dissection.",
+    "cite": [
+     "D31",
+     "D20"
+    ]
+   },
+   {
+    "structure": "Superficial peroneal nerve branches",
+    "when": "Either dorsal incision",
+    "protect": "Identify and retract gently.",
+    "cite": [
+     "D32"
+    ]
+   },
+   {
+    "structure": "Skin bridges and dorsal cutaneous nerve",
+    "when": "Two incisions too close, or undermining flaps",
+    "protect": "No more than two close parallel incisions; avoid undermining; watch for extensor adhesions.",
+    "cite": [
+     "D18",
+     "D31",
+     "D48"
+    ]
+   }
+  ],
+  "postop": {
+   "immobilization": "Well-padded splint, elevated. Convert to cast or boot at wound check.",
+   "weight_bearing": "Non-weight-bearing about 6-8 weeks, then boot with physical therapy per surgeon.",
+   "motion": "Avoid stiff immobilization of all five TMT joints. Motion timing per surgeon; not specified in evidence.",
+   "dvt": "Follow institutional VTE prophylaxis protocol.",
+   "follow_up": "Wound check and weight-bearing radiographs of both feet. Imaging schedule per surgeon.",
+   "red_flags": [
+    "Tense skin or rising compartment pressure: urgent reduction",
+    "Skin necrosis at incision bridges",
+    "Numbness, cold or pale foot: vascular or deep peroneal nerve injury",
+    "Loss of reduction on imaging"
+   ],
+   "ask_attending": [
+    "NWB for 6 or 8 weeks, or longer?",
+    "Boot to supportive shoe: when and how?",
+    "Is VTE chemoprophylaxis needed beyond protocol?"
+   ],
+   "cite": [
+    "D51",
+    "D54",
+    "D47",
+    "D56",
+    "D15",
+    "D31",
+    "D48",
+    "D30",
+    "D57",
+    "K"
+   ]
+  },
+  "must_know": [
+   {
+    "text": "More than 2 mm of 1st-2nd diastasis or TMT shift on weight-bearing films is unstable and needs operative treatment.",
+    "cite": [
+     "D1",
+     "D55",
+     "F1"
+    ]
+   },
+   {
+    "text": "Lisfranc injuries are missed in up to 20% of initial encounters. Weight-bearing films of both feet are the key study.",
+    "cite": [
+     "D50",
+     "D56",
+     "F8"
+    ]
+   },
+   {
+    "text": "Outcome depends on accurate reduction and its maintenance through healing.",
+    "cite": [
+     "D57",
+     "F17"
+    ]
+   },
+   {
+    "text": "ORIF for bony fracture-dislocation; primary arthrodesis for purely ligamentous, delayed or chronic injury.",
+    "cite": [
+     "D59",
+     "F5",
+     "F27"
+    ]
+   },
+   {
+    "text": "Standard: rigid fixation of 1st-3rd TMT; 4th/5th held with K-wires, not rigidly fixed.",
+    "cite": [
+     "D58",
+     "F30",
+     "F9"
+    ]
+   },
+   {
+    "text": "Post-traumatic arthritis is the most common complication; midfoot arthrodesis is the salvage.",
+    "cite": [
+     "D61",
+     "D45"
+    ]
+   },
+   {
+    "text": "Overall function is similar between ORIF and arthrodesis, but ORIF has far more hardware removal.",
+    "cite": [
+     "D60",
+     "F3"
+    ]
+   }
+  ],
+  "oral_questions": [
+   {
+    "q": "What displacement defines instability?",
+    "a": "More than 2 mm of 1st-2nd diastasis or TMT shift on weight-bearing films.",
+    "cite": [
+     "D65",
+     "F1"
+    ]
+   },
+   {
+    "q": "What does the AP view show after reduction of the 2nd metatarsal base?",
+    "a": "Medial border of the 2nd metatarsal base lines up with the medial middle cuneiform.",
+    "cite": [
+     "D40"
+    ]
+   },
+   {
+    "q": "Which view checks the 1st-2nd TMT joints and the dorsal cortex?",
+    "a": "Lateral view: 1st and 2nd TMT concentric, and dorsal metatarsal base cortex not above the cuneiforms.",
+    "cite": [
+     "D41"
+    ]
+   },
+   {
+    "q": "Where does the Lisfranc ligament run?",
+    "a": "Plantar surface, from the medial cuneiform to the base of the 2nd metatarsal.",
+    "cite": [
+     "F2",
+     "D62"
+    ]
+   },
+   {
+    "q": "Why not rigidly fix the 4th and 5th TMT joints?",
+    "a": "They are highly mobile. Temporary K-wires are used and later removed.",
+    "cite": [
+     "D37",
+     "F9",
+     "D73"
+    ]
+   },
+   {
+    "q": "ORIF or arthrodesis for a purely ligamentous injury?",
+    "a": "Primary arthrodesis is favored; ligament healing under rigid fixation is unreliable.",
+    "cite": [
+     "D71",
+     "F7",
+     "F16"
+    ]
+   }
+  ],
+  "tags": []
+ },
+ "variants": [
+  {
+   "id": "orif_bony",
+   "label": "Acute bony fracture-dislocation: ORIF",
+   "your_case": "Acute Lisfranc fracture-dislocation with significant bony involvement and preserved joint surfaces after reduction.",
+   "match_terms": [
+    "orif",
+    "fracture dislocation",
+    "bony",
+    "acute",
+    "fleck",
+    "open reduction",
+    "fixation"
+   ],
+   "is_default": true,
+   "plan": "Anatomic open reduction and rigid screw or bridge-plate fixation of 1st-3rd TMT, with a Lisfranc screw. 4th/5th pinned only if injured.",
+   "approach_name": "",
+   "approach_notes": [
+    {
+     "text": "Use the dorsomedial incision; add a dorsal incision for the 3rd or lateral joints only if needed.",
+     "cite": [
+      "D17",
+      "D18"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Seat the 2nd metatarsal base into the medial cuneiform mortise with a pointed clamp; reduce the 1st TMT; hold with provisional K-wires.",
+     "check": "AP: medial 2nd base lines with medial middle cuneiform. Oblique: medial 4th base lines with medial cuboid.",
+     "mistake": "Residual 1st-2nd diastasis or dorsal displacement. Malreduction is the main driver of post-traumatic arthritis.",
+     "cite": [
+      "D22",
+      "D40",
+      "D45",
+      "D57"
+     ]
+    },
+    {
+     "step": "Place a Lisfranc screw from the medial cuneiform into the 2nd metatarsal base, after reduction is confirmed.",
+     "check": "Fluoroscopy: screw crosses the Lisfranc interval, lies in the base, and does not breach the joint or cortex.",
+     "mistake": "Malposition loses reduction or injures the dorsalis pedis or deep peroneal nerve.",
+     "cite": [
+      "D25",
+      "D30",
+      "K"
+     ]
+    },
+    {
+     "step": "After fixation, stress the midfoot under fluoroscopy in abduction and dorsal stress.",
+     "check": "No residual instability at fixed or adjacent joints; 1st-2nd TMT concentric on lateral view.",
+     "mistake": "Residual instability is missed, leading to later arthritis and chronic pain.",
+     "cite": [
+      "D44",
+      "D41",
+      "D45"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Screws or bridge plate?",
+     "text": "Screws and plates are not biomechanically different. Bridge plating preserves articular cartilage better.",
+     "cite": [
+      "D35",
+      "D24",
+      "F13"
+     ]
+    },
+    {
+     "title": "Intercuneiform fixation?",
+     "text": "Add intercuneiform fixation when that joint is unstable.",
+     "cite": [
+      "D25"
+     ]
+    },
+    {
+     "title": "Pin the lateral column?",
+     "text": "If the 4th/5th TMT are injured (homolateral), pin them with K-wires; do not rigidly fix them.",
+     "cite": [
+      "D26",
+      "D37",
+      "F9",
+      "D58"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "4th/5th TMT mobile lateral column",
+     "when": "Rigid fixation applied to an injured lateral column",
+     "protect": "Use K-wires only; remove them later.",
+     "cite": [
+      "D37",
+      "D73"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Remove lateral column K-wires at about 6 weeks, if placed.",
+     "cite": [
+      "D52"
+     ]
+    },
+    {
+     "text": "Medial transarticular fixation commonly removed at about 4 months to reduce hardware failure risk.",
+     "cite": [
+      "D53"
+     ]
+    },
+    {
+     "text": "Expect high hardware removal rate with ORIF; plan for it.",
+     "cite": [
+      "F3",
+      "D60"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "primary_arthrodesis",
+   "label": "Ligamentous, delayed or chronic injury: primary arthrodesis",
+   "your_case": "Purely ligamentous injury, delayed presentation, chronic deformity with arch collapse, or severe intra-articular comminution.",
+   "match_terms": [
+    "arthrodesis",
+    "fusion",
+    "ligamentous",
+    "delayed",
+    "chronic",
+    "comminution",
+    "salvage",
+    "planovalgus"
+   ],
+   "is_default": false,
+   "plan": "Remove cartilage from medial TMT surfaces, reduce, compress and fix the medial two or three rays. Lateral column is not fused.",
+   "approach_name": "",
+   "approach_notes": [
+    {
+     "text": "Add a dorsal incision in line with the 3rd-4th bases only if the 3rd TMT is included in the fusion.",
+     "cite": [
+      "D18"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Remove cartilage from the involved medial TMT surfaces and prepare to bleeding subchondral bone by drilling or fenestration.",
+     "check": "Bleeding subchondral bone on all fusion surfaces; no residual cartilage.",
+     "mistake": "Retained cartilage prevents fusion and risks nonunion.",
+     "cite": [
+      "D27",
+      "D28"
+     ]
+    },
+    {
+     "step": "Reduce the 2nd metatarsal base into the mortise with a clamp and hold provisionally before compressing.",
+     "check": "AP, oblique and lateral fluoroscopy show anatomic alignment before compression.",
+     "mistake": "Compressing a malreduced joint fuses the deformity.",
+     "cite": [
+      "D22",
+      "F17",
+      "D57"
+     ]
+    },
+    {
+     "step": "Compress and fix the medial two or three rays with screws across the joints.",
+     "check": "No residual 1st-2nd diastasis on fluoroscopy; stress test shows no instability.",
+     "mistake": "Loose fixation leads to nonunion or loss of correction.",
+     "cite": [
+      "D42",
+      "D44",
+      "F13"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Fuse two or three rays?",
+     "text": "Medial two or three rays are fused, depending on which joints are involved.",
+     "cite": [
+      "F16",
+      "D27"
+     ]
+    },
+    {
+     "title": "Use bone graft?",
+     "text": "Graft use is per surgeon preference. Autograft reduced nonunion in a retrospective TMT fusion series.",
+     "cite": [
+      "D28",
+      "D39"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "4th/5th TMT lateral column",
+     "when": "Fusion extended into the lateral column",
+     "protect": "Leave the lateral column unfused; pin only if injured.",
+     "cite": [
+      "D37",
+      "F9",
+      "D73"
+     ]
+    }
+   ],
+   "weight_bearing": "Confirm NWB duration with attending. The common 6-8 weeks may be extended after fusion; timing is not specified in evidence.",
+   "postop_notes": [
+    {
+     "text": "Hardware removal is much less frequent than with ORIF.",
+     "cite": [
+      "F3",
+      "D60"
+     ]
+    },
+    {
+     "text": "Lateral K-wires, if placed, removed at about 6 weeks.",
+     "cite": [
+      "D52"
+     ]
+    },
+    {
+     "text": "Avoid stiff immobilization of all five TMT joints.",
+     "cite": [
+      "D47"
+     ]
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  "No evidence for exact NWB duration after fusion or after ORIF beyond the 6-8 week range in D51.",
+  "No evidence for motion or range-of-motion progression timing.",
+  "No evidence for VTE prophylaxis, antibiotics or drain use.",
+  "Dorsomedial interval conflict: D19 says EHL/EHB; A12 describes TA-EHL. Used D19 because it is the Lisfranc-specific approach.",
+  "Screw count, size and placement are not specified; F20 is cadaver data only.",
+  "Indication for intercuneiform fixation (D25) is vague; criteria not defined.",
+  "Autograft benefit (D39) comes from a retrospective TMT fusion series; strength is limited.",
+  "Imaging schedule after surgery is not specified.",
+  "A-line cuboid and navicular approaches do not apply to this case and were not used."
+ ],
+ "tags": []
+}

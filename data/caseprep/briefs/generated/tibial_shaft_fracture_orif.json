@@ -1,0 +1,1540 @@
+{
+ "format_version": 1,
+ "slug": "tibial_shaft_fracture_orif",
+ "status": "ai_brief",
+ "prompt_version": "brief-v1",
+ "model": "claude-haiku-5-5",
+ "generated_at": "2026-12-09T05:00:01Z",
+ "evidence_base": "certified",
+ "approach_ids": [
+  "tibia_suprapatellar_nail_entry",
+  "tibial_shaft_anterolateral",
+  "tibial_shaft_anteromedial",
+  "tibial_shaft_lateral_parapatellar_nail"
+ ],
+ "evidence": {
+  "D1": {
+   "text": "Tibial-shaft fracture requiring operative stabilization because of instability or displacement, open injury, polytrauma, segmental pattern, inability to maintain acceptable alignment, or an individualized need for earlier mobilization. Primary structure at risk during exposure: Deep peroneal nerve and anterior tibial vessels (anterior compartment).",
+   "kind": "certified:overview",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D2": {
+   "text": "Tibia subcutaneous anteromedially (easy landmark for approach); leg has 4 compartments (anterior, lateral, superficial posterior, deep posterior). IMN gold standard; plate for specific proximal/distal or soft tissue needs.",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D3": {
+   "text": "Anterior compartment: tibialis anterior, EHL, EDL, deep peroneal nerve, anterior tibial vessels. At risk in anterolateral approaches or swelling.",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D4": {
+   "text": "Lateral compartment: peroneus longus/brevis, superficial peroneal nerve (sensory to dorsum foot). Nerve exits fascia ~10-12 cm proximal to lateral malleolus.",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D5": {
+   "text": "Medial: saphenous vein and nerve (sensory) cross anteromedial distal third. At risk in medial approaches or incisions.",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D6": {
+   "text": "Posterior: superficial (gastroc/soleus/plantaris), deep (tib post, FDL, FHL, posterior tibial vessels, tibial nerve). Popliteal trifurcation proximally.",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D7": {
+   "text": "Compartment syndrome risk high in tibial shaft (swelling, bleeding); monitor pressures if tense or high-energy. Fasciotomy if indicated.",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D8": {
+   "text": "Anteromedial: along subcutaneous border (easy, but skin issues in high energy). Incision medial to crest, develop to bone avoiding saphenous. Good for medial plate or open fractures with medial wound.",
+   "kind": "certified:surgical_approach_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D9": {
+   "text": "Anterolateral: for lateral plate or when medial skin bad. Interval or split anterior compartment muscles; protect deep peroneal and ant tib vessels. Lateral compartment muscles (peronei) retracted posteriorly if needed.",
+   "kind": "certified:surgical_approach_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D10": {
+   "text": "Reduction/plating: traction for length, direct clamp or indirect for alignment. Plate on safe corridor (medial or lateral depending approach). Check rotation with contralateral or fluoro. Respect compartments throughout.",
+   "kind": "certified:surgical_approach_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D11": {
+   "text": "Deep peroneal nerve and anterior tibial vessels (anterior compartment)",
+   "kind": "certified:structures_at_risk",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D12": {
+   "text": "Superficial peroneal nerve (lateral compartment)",
+   "kind": "certified:structures_at_risk",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D13": {
+   "text": "Saphenous vein and nerve (medial)",
+   "kind": "certified:structures_at_risk",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D14": {
+   "text": "Posterior tibial vessels and tibial nerve (deep posterior compartment)",
+   "kind": "certified:structures_at_risk",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D15": {
+   "text": "Essential palpable landmark from approach or reduction content.",
+   "kind": "certified:key_landmarks",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D16": {
+   "text": "Essential palpable landmark from approach or reduction content.",
+   "kind": "certified:key_landmarks",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D17": {
+   "text": "Essential palpable landmark from approach or reduction content.",
+   "kind": "certified:key_landmarks",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D18": {
+   "text": "Essential palpable landmark from approach or reduction content.",
+   "kind": "certified:key_landmarks",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D19": {
+   "text": "Essential palpable landmark from approach or reduction content.",
+   "kind": "certified:key_landmarks",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D20": {
+   "text": "Failure to identify/protect superficial peroneal nerve at its fascial exit in lateral/anterolateral approaches, causing dorsal foot numbness.",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D21": {
+   "text": "Inadequate protection of deep peroneal/ant tib vessels during anterior compartment work, leading to foot drop or ischemic injury.",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D22": {
+   "text": "Missing compartment syndrome (high risk in tibial shaft); delayed fasciotomy leads to Volkmann contracture and severe disability.",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D23": {
+   "text": "Saphenous injury in medial approaches (neuralgia or vein damage).",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D24": {
+   "text": "Ignoring rotation/length in reduction or using unsafe plate corridors without checking neurovascular.",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D25": {
+   "text": "{\"layer_name\": \"Superficial (skin to fascia over anteromedial border or anterior/lateral compartments)\", \"what_user_should_know\": \"Anteromedial: incision along subcutaneous border (medial to tibial crest). Develop to bone, protect saphenous vein/nerve crossing distally. Anterolateral: incision over anterior compartment, develop to fascia, identify superficial peroneal exit point distally if lateral work.\", \"key_struc",
+   "kind": "certified:surgical_layers",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D26": {
+   "text": "{\"layer_name\": \"Deep (compartment muscles to bone, safe corridors)\", \"what_user_should_know\": \"Anteromedial: strip periosteum carefully from medial border. Protect saphenous. For lateral: develop anterior compartment (protect deep peroneal/ant tib v), retract peronei if needed for lateral surface. Identify safe plate corridors (medial or lateral depending approach).\", \"key_structures\": [\"Anterior compartment muscles ",
+   "kind": "certified:surgical_layers",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D27": {
+   "text": "{\"layer_name\": \"Closure and compartment monitoring\", \"what_user_should_know\": \"Close fascia loosely or not at all if swelling/compartment concern. Skin in layers. High vigilance for compartment syndrome post-op (pain, swelling, tense compartments) - measure pressures if uncertain. Fasciotomy if indicated (4-compartment).\", \"key_structures\": [\"Compartment fascia\", \"Subcutaneous tissue\", \"Skin\"], \"structures_at_risk\": ",
+   "kind": "certified:surgical_layers",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D28": {
+   "text": "Deep peroneal n / ant tib v (anterior): protect in anterolateral work; injury causes foot drop + 1st web numbness; compartment risk high.",
+   "kind": "certified:danger_zones",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D29": {
+   "text": "Superficial peroneal n (lateral fascia exit ~10-12cm above malleolus): identify in lateral approaches; injury causes dorsal foot sensory loss.",
+   "kind": "certified:danger_zones",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D30": {
+   "text": "Saphenous v/n (medial distal): protect in medial incisions; injury causes medial leg/foot neuralgia or bleeding.",
+   "kind": "certified:danger_zones",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D31": {
+   "text": "Posterior tibial n/v (deep post): at risk in swelling/missed compartment; injury causes plantar numbness + intrinsic weakness + vascular compromise to foot.",
+   "kind": "certified:danger_zones",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D32": {
+   "text": "All 4 compartments: monitor post-op (tense, pain); missed syndrome = contractures, poor function.",
+   "kind": "certified:danger_zones",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D33": {
+   "text": "Review linked modules and source URLs",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D34": {
+   "text": "Memorize key SAR and landmarks",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D35": {
+   "text": "Practice the 10+ pimp questions",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D36": {
+   "text": "Walk through the night-before checklist",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D37": {
+   "text": "Confirm any case-specific fluoroscopy or approach details",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "A1": {
+   "text": "[Semi-extended suprapatellar approach for tibial nailing] corridor: Midline incision 4 cm proximal to the superior patellar pole through the quadriceps tendon, with a protective sleeve to a start in the medial aspect of the lateral tibial spine, 3 mm medial to the crest, just distal to the plateau–metaphyseal angle",
+   "kind": "approach:corridor",
+   "source": [
+    "Semi-extended suprapatellar approach for tibial nailing"
+   ]
+  },
+  "A2": {
+   "text": "[Semi-extended suprapatellar approach for tibial nailing] positioning: Position for semi-extended nailing so true AP and lateral images of the knee and proximal tibia can be obtained.",
+   "kind": "approach:positioning",
+   "source": [
+    "Semi-extended suprapatellar approach for tibial nailing"
+   ]
+  },
+  "A3": {
+   "text": "[Semi-extended suprapatellar approach for tibial nailing] incision: Make a longitudinal midline cut 4 cm proximal to the superior patellar pole, long enough for a limited medial or lateral parapatellar arthrotomy if the patella must be mobilized.",
+   "kind": "approach:incision",
+   "source": [
+    "Semi-extended suprapatellar approach for tibial nailing"
+   ]
+  },
+  "A4": {
+   "text": "[Semi-extended suprapatellar approach for tibial nailing] superficial interval: Go through the quadriceps tendon so the nail guide sleeves can reach the anterior tibial crest atraumatically.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Semi-extended suprapatellar approach for tibial nailing"
+   ]
+  },
+  "A5": {
+   "text": "[Semi-extended suprapatellar approach for tibial nailing] deep interval: Keep the protection sleeve in for the whole case so patellar and distal-femoral cartilage are not damaged. On the AP view the start is the medial aspect of the lateral tibial spine, typically 3 mm medial to the crest in line with the canal. On the lateral view it sits just distal to the angle between the plateau and the anterior metaphysis, at t",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Semi-extended suprapatellar approach for tibial nailing"
+   ]
+  },
+  "A6": {
+   "text": "[Semi-extended suprapatellar approach for tibial nailing] layers: Skin, quadriceps tendon, protective sleeve in the knee, then the proximal tibial entry.",
+   "kind": "approach:layers",
+   "source": [
+    "Semi-extended suprapatellar approach for tibial nailing"
+   ]
+  },
+  "A7": {
+   "text": "[Semi-extended suprapatellar approach for tibial nailing] structures at risk: The articular surfaces of the patella and distal femur are at risk from the sleeve and instruments.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Semi-extended suprapatellar approach for tibial nailing"
+   ]
+  },
+  "A8": {
+   "text": "[Semi-extended suprapatellar approach for tibial nailing] danger zones: An off-axis start or a sleeve that is removed mid-case endangers cartilage.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Semi-extended suprapatellar approach for tibial nailing"
+   ]
+  },
+  "A9": {
+   "text": "[Semi-extended suprapatellar approach for tibial nailing] exposure: A semi-extended nail entry that aligns with the canal without hyperflexing the knee.",
+   "kind": "approach:exposure",
+   "source": [
+    "Semi-extended suprapatellar approach for tibial nailing"
+   ]
+  },
+  "A10": {
+   "text": "[Semi-extended suprapatellar approach for tibial nailing] indications: Used for semi-extended intramedullary nailing of the tibial shaft.",
+   "kind": "approach:indications",
+   "source": [
+    "Semi-extended suprapatellar approach for tibial nailing"
+   ]
+  },
+  "A11": {
+   "text": "[Semi-extended suprapatellar approach for tibial nailing] closure: Repair the quadriceps tendon after the sleeve is removed and close the midline skin.",
+   "kind": "approach:closure",
+   "source": [
+    "Semi-extended suprapatellar approach for tibial nailing"
+   ]
+  },
+  "A12": {
+   "text": "[Anterolateral approach to the tibial shaft] corridor: Longitudinal incision 1–2 cm lateral to the tibial crest, fascia opened just off the crest, extraperiosteal elevation of anterior-compartment muscle from the lateral tibial surface",
+   "kind": "approach:corridor",
+   "source": [
+    "Anterolateral approach to the tibial shaft"
+   ]
+  },
+  "A13": {
+   "text": "[Anterolateral approach to the tibial shaft] positioning: Position so the tibial crest, anterior compartment, and ankle can be seen. In children, mark both physes under image intensification before cutting.",
+   "kind": "approach:positioning",
+   "source": [
+    "Anterolateral approach to the tibial shaft"
+   ]
+  },
+  "A14": {
+   "text": "[Anterolateral approach to the tibial shaft] incision: Make a longitudinal cut 1–2 cm lateral to the crest, continuing distally along tibialis anterior. Length follows the plate. Distal extension is useful for distal fractures but is crowded by anterior-compartment muscle and neurovascular structures.",
+   "kind": "approach:incision",
+   "source": [
+    "Anterolateral approach to the tibial shaft"
+   ]
+  },
+  "A15": {
+   "text": "[Anterolateral approach to the tibial shaft] superficial interval: Incise fascia just lateral to the crest and stay extraperiosteal on the lateral tibial surface. Leave periosteum intact except at fracture edges if a direct reduction is needed. In children, do not strip periosteum broadly or compress or cut the perichondral ring.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Anterolateral approach to the tibial shaft"
+   ]
+  },
+  "A16": {
+   "text": "[Anterolateral approach to the tibial shaft] deep interval: Retract tibialis anterior only as far as the needed lateral surface. Near the junction of the middle and distal thirds, the anterior tibial artery and deep peroneal nerve meet the lateral tibia and then wrap obliquely anterior and distal; in the distal metaphysis they lie on periosteum under the myotendinous anterior-compartment muscles. If the cut enters th",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Anterolateral approach to the tibial shaft"
+   ]
+  },
+  "A17": {
+   "text": "[Anterolateral approach to the tibial shaft] layers: Skin, fascia just off the crest, anterior-compartment muscle, intact periosteum, then the lateral tibial surface.",
+   "kind": "approach:layers",
+   "source": [
+    "Anterolateral approach to the tibial shaft"
+   ]
+  },
+  "A18": {
+   "text": "[Anterolateral approach to the tibial shaft] structures at risk: The anterior tibial artery and deep peroneal nerve in the distal third, anterior-compartment muscle blood supply, periosteum, and in children the physes, tubercle apophysis, and perichondral rings are at risk.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Anterolateral approach to the tibial shaft"
+   ]
+  },
+  "A19": {
+   "text": "[Anterolateral approach to the tibial shaft] danger zones: Unidentified distal-third neurovascular bundle, closing fascia over a swollen anterior compartment, and in children periosteal or perichondral injury at either physis are the danger zones.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Anterolateral approach to the tibial shaft"
+   ]
+  },
+  "A20": {
+   "text": "[Anterolateral approach to the tibial shaft] exposure: Used when medial skin is compromised, including an open wound over a planned medial plate. Distal extension can reach the ankle if the bundle is mobilized.",
+   "kind": "approach:exposure",
+   "source": [
+    "Anterolateral approach to the tibial shaft"
+   ]
+  },
+  "A21": {
+   "text": "[Anterolateral approach to the tibial shaft] indications: Indicated when medial soft tissues cannot host a plate, including open fractures with a medial wound.",
+   "kind": "approach:indications",
+   "source": [
+    "Anterolateral approach to the tibial shaft"
+   ]
+  },
+  "A22": {
+   "text": "[Anterolateral approach to the tibial shaft] closure: Close only skin and subcutaneous tissue. Leave fascia open to reduce compartment-syndrome risk.",
+   "kind": "approach:closure",
+   "source": [
+    "Anterolateral approach to the tibial shaft"
+   ]
+  },
+  "A23": {
+   "text": "[Anteromedial approach to the tibial shaft] corridor: Incision 1–2 cm lateral to the crest, remaining superficial to anterior-compartment fascia, then full-thickness flaps mobilized medially onto the subcutaneous anteromedial tibia",
+   "kind": "approach:corridor",
+   "source": [
+    "Anteromedial approach to the tibial shaft"
+   ]
+  },
+  "A24": {
+   "text": "[Anteromedial approach to the tibial shaft] positioning: Position so the crest, medial face, and medial malleolus can be seen. In children, mark both physes before incision.",
+   "kind": "approach:positioning",
+   "source": [
+    "Anteromedial approach to the tibial shaft"
+   ]
+  },
+  "A25": {
+   "text": "[Anteromedial approach to the tibial shaft] incision: Incise 1–2 cm lateral to the crest and continue distally along the medial edge of tibialis anterior in a gentle curve toward the medial malleolus. Do not enter the tibialis-anterior sheath.",
+   "kind": "approach:incision",
+   "source": [
+    "Anteromedial approach to the tibial shaft"
+   ]
+  },
+  "A26": {
+   "text": "[Anteromedial approach to the tibial shaft] superficial interval: Stay superficial to anterior-compartment fascia. Mobilize full-thickness skin and fat medially onto the anteromedial tibia. Protect the saphenous vein and nerve distally.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Anteromedial approach to the tibial shaft"
+   ]
+  },
+  "A27": {
+   "text": "[Anteromedial approach to the tibial shaft] deep interval: Leave periosteum intact or lift it only at fracture edges for a direct reduction. In children, spare the perichondral ring at either physis. This window does not take muscle off the fragments.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Anteromedial approach to the tibial shaft"
+   ]
+  },
+  "A28": {
+   "text": "[Anteromedial approach to the tibial shaft] layers: Skin, subcutaneous fat, intact anterior-compartment fascia, periosteum, then the anteromedial tibia.",
+   "kind": "approach:layers",
+   "source": [
+    "Anteromedial approach to the tibial shaft"
+   ]
+  },
+  "A29": {
+   "text": "[Anteromedial approach to the tibial shaft] structures at risk: The saphenous nerve and vein distally, the tibialis-anterior sheath, thin medial skin, and in children the physes and perichondral rings are at risk.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Anteromedial approach to the tibial shaft"
+   ]
+  },
+  "A30": {
+   "text": "[Anteromedial approach to the tibial shaft] danger zones: Using this window through contused medial skin, opening the tibialis-anterior sheath, and closing fascia over a swollen compartment are the danger zones.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Anteromedial approach to the tibial shaft"
+   ]
+  },
+  "A31": {
+   "text": "[Anteromedial approach to the tibial shaft] exposure: Shows the entire anteromedial surface, most often used for the distal third. The flat face is easy to contour, including with precontoured plates. It is also used to debride an open fracture without cutting on the injured subcutaneous surface.",
+   "kind": "approach:exposure",
+   "source": [
+    "Anteromedial approach to the tibial shaft"
+   ]
+  },
+  "A32": {
+   "text": "[Anteromedial approach to the tibial shaft] indications: Used for distal-third tibial-shaft plating, whole-face exposure when medial skin is healthy, and open-fracture debridement that avoids an incision on the injured subcutaneous surface.",
+   "kind": "approach:indications",
+   "source": [
+    "Anteromedial approach to the tibial shaft"
+   ]
+  },
+  "A33": {
+   "text": "[Anteromedial approach to the tibial shaft] closure: Close skin and subcutaneous tissue. Leave fascia open to reduce compartment-syndrome risk.",
+   "kind": "approach:closure",
+   "source": [
+    "Anteromedial approach to the tibial shaft"
+   ]
+  },
+  "A34": {
+   "text": "[Semi-extended lateral parapatellar approach for tibial nailing] corridor: Longitudinal cut over or along the lateral patella, lateral parapatellar retinaculum divided leaving a few-millimeter cuff, sleeve passed extra-articularly onto the anterior crest to the same canal-aligned start",
+   "kind": "approach:corridor",
+   "source": [
+    "Semi-extended lateral parapatellar approach for tibial nailing"
+   ]
+  },
+  "A35": {
+   "text": "[Semi-extended lateral parapatellar approach for tibial nailing] positioning: Position in semi-extension so the sleeve can sit on the anterior crest and true AP and lateral knee images can be obtained.",
+   "kind": "approach:positioning",
+   "source": [
+    "Semi-extended lateral parapatellar approach for tibial nailing"
+   ]
+  },
+  "A36": {
+   "text": "[Semi-extended lateral parapatellar approach for tibial nailing] incision: Make a longitudinal cut over the patella or along its lateral border, long enough for a lateral parapatellar arthrotomy-style window.",
+   "kind": "approach:incision",
+   "source": [
+    "Semi-extended lateral parapatellar approach for tibial nailing"
+   ]
+  },
+  "A37": {
+   "text": "[Semi-extended lateral parapatellar approach for tibial nailing] superficial interval: Divide the lateral parapatellar retinaculum, leaving a few-millimeter cuff on the patella for repair. Lengthen the retinacular cut if the patella is stiff so cartilage can be protected. The joint capsule is usually not opened.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Semi-extended lateral parapatellar approach for tibial nailing"
+   ]
+  },
+  "A38": {
+   "text": "[Semi-extended lateral parapatellar approach for tibial nailing] deep interval: Pass the nail guide sleeves atraumatically onto the anterior tibial crest. Keep the sleeve in for the whole case to protect patellar and distal-femoral cartilage. Do not damage those articular surfaces while inserting the sleeve.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Semi-extended lateral parapatellar approach for tibial nailing"
+   ]
+  },
+  "A39": {
+   "text": "[Semi-extended lateral parapatellar approach for tibial nailing] layers: Skin, lateral parapatellar retinaculum with a repair cuff, extra-articular sleeve on the anterior crest, then the canal start.",
+   "kind": "approach:layers",
+   "source": [
+    "Semi-extended lateral parapatellar approach for tibial nailing"
+   ]
+  },
+  "A40": {
+   "text": "[Semi-extended lateral parapatellar approach for tibial nailing] structures at risk: Patellar and distal-femoral articular cartilage are at risk if the sleeve is not kept in place. A missing retinacular cuff prevents repair.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Semi-extended lateral parapatellar approach for tibial nailing"
+   ]
+  },
+  "A41": {
+   "text": "[Semi-extended lateral parapatellar approach for tibial nailing] danger zones: Inserting or working without a protective sleeve against the articular surfaces is the cartilage danger zone.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Semi-extended lateral parapatellar approach for tibial nailing"
+   ]
+  },
+  "A42": {
+   "text": "[Semi-extended lateral parapatellar approach for tibial nailing] exposure: A semi-extended extra-articular alternative to the suprapatellar quadriceps-tendon sleeve for the same canal start.",
+   "kind": "approach:exposure",
+   "source": [
+    "Semi-extended lateral parapatellar approach for tibial nailing"
+   ]
+  },
+  "A43": {
+   "text": "[Semi-extended lateral parapatellar approach for tibial nailing] indications: Used for semi-extended tibial nailing through a lateral parapatellar sleeve.",
+   "kind": "approach:indications",
+   "source": [
+    "Semi-extended lateral parapatellar approach for tibial nailing"
+   ]
+  },
+  "A44": {
+   "text": "[Semi-extended lateral parapatellar approach for tibial nailing] closure: Repair the lateral retinaculum to the patellar cuff and close skin.",
+   "kind": "approach:closure",
+   "source": [
+    "Semi-extended lateral parapatellar approach for tibial nailing"
+   ]
+  },
+  "F1": {
+   "text": "Adjunctive rhBMP-2 in grade III open tibial fractures treated with nailing reduces the need for invasive interventions such as bone grafting and nail exchange. (board fact, tested 4x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: rhBMP-2 adjunct for open tibia nailing with FDA approval"
+   ]
+  },
+  "F2": {
+   "text": "Exchange reamed nailing without bone graft is indicated for hypertrophic (stability-deficient) nonunions of noncomminuted diaphyseal femoral or tibial fractures in the absence of infection, comminution, or segmental bone loss. (board fact, tested 4x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Reamed exchange nailing for aseptic hypertrophic nonunion"
+   ]
+  },
+  "F3": {
+   "text": "Percutaneous distal locking screw placement through holes 11-13 of a 13-hole LISS proximal tibia plate without careful dissection puts the superficial peroneal nerve at significant risk. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Superficial peroneal nerve at risk with LISS and lateral plates"
+   ]
+  },
+  "F4": {
+   "text": "Suprapatellar tibial nailing is associated with lower rates of primary angular malalignment greater than 5 degrees than infrapatellar nailing for distal tibial shaft fractures. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Suprapatellar nailing reduces malalignment and improves entry accuracy"
+   ]
+  },
+  "F5": {
+   "text": "For closed tibial shaft fractures, reamed intramedullary nailing is associated with a lower need for bone grafting, secondary dynamization, and exchange nailing than unreamed nailing. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Reamed nailing reduces grafting and speeds union in closed fractures"
+   ]
+  },
+  "F6": {
+   "text": "For proximal third tibial shaft fractures, the extensor mechanism and pes anserine insertion deforming forces can cause apex anterior (procurvatum) and valgus malalignment after nail placement. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Proximal tibia nail deforming forces cause procurvatum and valgus"
+   ]
+  },
+  "F7": {
+   "text": "Intramedullary nailing of distal tibia shaft fractures is associated with a higher rate of valgus malunion than plating. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Plate fixation controls angular deformity better in distal tibia"
+   ]
+  },
+  "F8": {
+   "text": "Distal third spiral tibial shaft fractures are commonly associated with an ipsilateral nondisplaced posterior plafond (Volkmann's) fragment. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Spiral distal third fractures need ankle imaging for plafond fracture"
+   ]
+  },
+  "F9": {
+   "text": "Before diagnosing an aseptic nonunion, septic nonunion must be ruled out because the two require very different treatment. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Rule out septic nonunion before exchange nailing"
+   ]
+  },
+  "F10": {
+   "text": "Fibular plating before intramedullary nailing of distal tibia fractures helps achieve accurate coronal and rotational alignment and reduces late loss of alignment from distal locking screw toggle. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Fibular plating before distal tibia nailing aids alignment"
+   ]
+  },
+  "F11": {
+   "text": "A start point too medial on intramedullary nailing of the proximal tibia often leads to valgus malunion. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Medial nail start point causes valgus; lateral start reduces it"
+   ]
+  },
+  "F12": {
+   "text": "For open tibia fractures treated with intramedullary nailing, reamed and un-reamed nails have not shown a significant difference in risk of adverse outcome or reoperation. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Reamed and unreamed nails equal in open tibia fractures"
+   ]
+  },
+  "F13": {
+   "text": "Time to IV antibiotics is the most important factor in preventing open fracture infection. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Early IV antibiotics are the key to preventing open fracture infection"
+   ]
+  },
+  "F14": {
+   "text": "Atrophic (oligotrophic) nonunions often need improved biology, such as bone graft, flap coverage, or other biologic augmentation, rather than only increased stability. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Atrophic nonunions need biology, not nailing alone"
+   ]
+  },
+  "F15": {
+   "text": "Tibial shortening greater than 10 mm is a contraindication to nonoperative functional bracing of a tibial shaft fracture. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Tibial shortening over 10 mm contraindicates functional bracing"
+   ]
+  },
+  "F16": {
+   "text": "Outcomes of ballistic tibial shaft fractures are similar to blunt open tibial fractures, particularly when there is comminution or exposed bone. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Ballistic tibial fractures prognosis similar to blunt open fractures"
+   ]
+  },
+  "F17": {
+   "text": "Spiral distal tibial fractures are associated with posterior malleolus fractures, so the ankle should be imaged to exclude them before nailing a tibial shaft fracture. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Image ankle before nailing spiral distal tibia: posterior malleolus"
+   ]
+  },
+  "F18": {
+   "text": "The center of rotation of angulation (CORA) in a diaphyseal tibial deformity is the intersection point of the proximal axis line and the distal axis line after the bone is divided and angulated. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: CORA is intersection of proximal and distal axis lines"
+   ]
+  },
+  "F19": {
+   "text": "To minimize superficial peroneal nerve risk during distal locking screw placement in the LISS plate region of holes 11-13, an incision with careful dissection down to the plate is recommended. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Careful incision protects superficial peroneal nerve during locking"
+   ]
+  },
+  "F20": {
+   "text": "Tibial malunion decreases functional outcomes of the ankle. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Tibial malunion worsens ankle function"
+   ]
+  },
+  "F21": {
+   "text": "Partial fibulectomy or fibular osteotomy can address tibiofibular length mismatch and help achieve union of a tibial nonunion with an intact fibula. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Fibular length mismatch blocks tibial nonunion healing"
+   ]
+  },
+  "F22": {
+   "text": "Tibial nonunion is defined as lack of healing at more than 9 months after injury, or absence of progressive radiographic healing for 3 consecutive months. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Tibial nonunion definition: 9 months or no progress 3 months"
+   ]
+  },
+  "F23": {
+   "text": "OP-1 (BMP-7) was statistically indistinguishable from autologous bone graft for treatment of tibial nonunions in a randomized trial, with clinical and radiographic outcomes assessed at 9 months. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: OP-1 equals autograft for tibial nonunion"
+   ]
+  },
+  "F24": {
+   "text": "Percutaneous pointed reduction forceps and a small fragment plate can be used for provisional fixation to aid reduction during distal tibia intramedullary nailing. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Pointed reduction forceps aid distal tibia nailing reduction"
+   ]
+  },
+  "F25": {
+   "text": "Reamed versus unreamed intramedullary nailing of closed tibial shaft fractures showed no increased complication rate, including infection and compartment syndrome, with reaming. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Reamed nailing of closed fractures does not raise complications"
+   ]
+  },
+  "F26": {
+   "text": "Infected nonunions require the infection to be addressed before any revision hardware is introduced. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Treat infection before revision hardware in infected nonunion"
+   ]
+  },
+  "F27": {
+   "text": "Compression plating is an effective treatment for an open tibial fracture nonunion that has failed to unite after external fixation and/or cast immobilization. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Compression plating treats open nonunion after external fixation"
+   ]
+  },
+  "F28": {
+   "text": "In a randomized comparison of intramedullary nailing and plating for distal tibial shaft fractures, valgus was the most common angular malalignment, accounting for 70% of angular deformity cases across both treatment groups. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Valgus was 70% of angular malalignment in distal tibia fixation"
+   ]
+  },
+  "F29": {
+   "text": "Metaphyseal location of infection in chronic tibial osteomyelitis predicts a better prognosis than mid-diaphyseal infection. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Metaphyseal infection location predicts better prognosis"
+   ]
+  },
+  "F30": {
+   "text": "Percutaneous plate fixation of distal third tibial shaft fractures is associated with greater intra-operative radiation exposure than intramedullary nailing. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Distal plafond fixation: percutaneous plating radiation exposure"
+   ]
+  }
+ },
+ "common": {
+  "plan": "Stabilize the tibial shaft fracture with a nail or plate chosen by fracture location and soft-tissue status, protecting compartments and neurovascular structures throughout.",
+  "indication": [
+   {
+    "text": "Tibial shaft fracture needing operative stabilization for instability, displacement, open injury, polytrauma, segmental pattern, or failed alignment.",
+    "cite": [
+     "D1"
+    ]
+   },
+   {
+    "text": "Intramedullary nailing is the gold standard for most tibial shaft fractures; plate for specific proximal, distal, or soft-tissue needs.",
+    "cite": [
+     "D2"
+    ]
+   },
+   {
+    "text": "Open fracture: time to IV antibiotics is the most important factor in preventing infection.",
+    "cite": [
+     "F13"
+    ]
+   }
+  ],
+  "setup": [
+   {
+    "text": "Supine on radiolucent table with image intensifier reaching the full tibia, knee, and ankle.",
+    "cite": [
+     "K"
+    ]
+   },
+   {
+    "text": "Image the ankle before nailing a spiral distal fracture to exclude a posterior malleolus fracture.",
+    "cite": [
+     "F17"
+    ]
+   },
+   {
+    "text": "Confirm IV antibiotics given for open fracture and document the time.",
+    "cite": [
+     "F13"
+    ]
+   },
+   {
+    "text": "Document pre-op compartment exam; a tense or high-energy leg needs measured pressures.",
+    "cite": [
+     "D7"
+    ]
+   },
+   {
+    "text": "Contralateral limb available as rotation reference.",
+    "cite": [
+     "D10"
+    ]
+   }
+  ],
+  "approach": {
+   "name": "Set by fixation choice; see variant",
+   "incision": {
+    "text": "Longitudinal incision: anteromedial along the subcutaneous border, or anterolateral 1-2 cm lateral to the crest; choice follows the variant.",
+    "cite": [
+     "D8",
+     "D9",
+     "A12",
+     "A23"
+    ]
+   },
+   "intervals": [
+    {
+     "text": "Stay superficial to anterior-compartment fascia; protect saphenous vein and nerve distally.",
+     "cite": [
+      "A26",
+      "D5"
+     ]
+    },
+    {
+     "text": "Keep periosteum intact except at fracture edges when reducing directly.",
+     "cite": [
+      "A15",
+      "A27"
+     ]
+    }
+   ],
+   "exposure": [
+    {
+     "text": "Develop to bone along the approach that gives a safe plate corridor or canal start.",
+     "cite": [
+      "D10"
+     ]
+    },
+    {
+     "text": "Traction for length; direct clamp or indirect reduction for alignment.",
+     "cite": [
+      "D10"
+     ]
+    }
+   ]
+  },
+  "steps": [
+   {
+    "title": "Confirm indication and imaging",
+    "text": "Confirm fracture pattern, ankle imaging, compartments, and antibiotic timing before draping.",
+    "cite": [
+     "D1",
+     "F17",
+     "F13",
+     "D7"
+    ]
+   },
+   {
+    "title": "Position",
+    "text": "Supine on radiolucent table; position per variant so true AP and lateral images are obtainable.",
+    "cite": [
+     "K",
+     "A2"
+    ]
+   },
+   {
+    "title": "Reduce length and alignment",
+    "text": "Apply traction for length, then direct or indirect reduction for alignment with periosteum kept intact.",
+    "cite": [
+     "D10",
+     "A15"
+    ]
+   },
+   {
+    "title": "Check rotation",
+    "text": "Compare rotation with the contralateral leg or on fluoroscopy before fixing.",
+    "cite": [
+     "D10",
+     "D24"
+    ]
+   },
+   {
+    "title": "Fix per variant",
+    "text": "Place nail or plate through the variant approach; confirm construct on AP and lateral fluoroscopy.",
+    "cite": [
+     "D10"
+    ]
+   },
+   {
+    "title": "Recheck compartments",
+    "text": "Examine compartments and distal neurovascular status before closure.",
+    "cite": [
+     "D7",
+     "D22"
+    ]
+   },
+   {
+    "title": "Close per variant",
+    "text": "Close fascia loosely or leave it open if swelling is a concern; close skin in layers.",
+    "cite": [
+     "D27",
+     "A22"
+    ]
+   }
+  ],
+  "decisions": [
+   {
+    "title": "Nail or plate?",
+    "text": "Nail is the gold standard; plate for distal-third fractures, compromised medial soft tissue, or a specific proximal or distal need.",
+    "cite": [
+     "D2",
+     "F7"
+    ]
+   },
+   {
+    "title": "Reamed or unreamed nail?",
+    "text": "Reamed nailing of closed fractures needs less grafting, dynamization, and exchange; reaming did not raise infection or compartment risk.",
+    "cite": [
+     "F5",
+     "F25"
+    ]
+   },
+   {
+    "title": "Fasciotomy needed?",
+    "text": "Fasciotomy if compartment pressures are high or the exam suggests syndrome; do not wait for classic signs.",
+    "cite": [
+     "D7",
+     "D22"
+    ]
+   },
+   {
+    "title": "Adjunct rhBMP-2?",
+    "text": "Adjunctive rhBMP-2 in grade III open fractures treated with nailing reduces grafting and nail exchange.",
+    "cite": [
+     "F1"
+    ]
+   }
+  ],
+  "danger": [
+   {
+    "structure": "Superficial peroneal nerve",
+    "when": "Lateral approaches or lateral plate work; nerve exits fascia about 10-12 cm above the lateral malleolus.",
+    "protect": "Identify at fascial exit before lateral dissection.",
+    "cite": [
+     "D12",
+     "D29",
+     "D20"
+    ]
+   },
+   {
+    "structure": "Deep peroneal nerve and anterior tibial vessels",
+    "when": "Anterior compartment work, especially distal third.",
+    "protect": "Identify before distal dissection; retract, do not divide.",
+    "cite": [
+     "D11",
+     "D28",
+     "D21"
+    ]
+   },
+   {
+    "structure": "Saphenous vein and nerve",
+    "when": "Medial incision in the distal third.",
+    "protect": "Identify and protect during anteromedial flap elevation.",
+    "cite": [
+     "D13",
+     "D30",
+     "D23"
+    ]
+   },
+   {
+    "structure": "Posterior tibial vessels and tibial nerve",
+    "when": "Missed or swollen deep posterior compartment.",
+    "protect": "Serial compartment checks; early fasciotomy if indicated.",
+    "cite": [
+     "D14",
+     "D31"
+    ]
+   },
+   {
+    "structure": "All four compartments",
+    "when": "High-energy injury, swelling, or tense compartment.",
+    "protect": "Serial exams, measured pressures, fasciotomy if indicated.",
+    "cite": [
+     "D7",
+     "D32",
+     "D22"
+    ]
+   }
+  ],
+  "postop": {
+   "immobilization": "Splint or cast per attending; confirm before leaving the OR.",
+   "weight_bearing": "Set by fixation and fracture pattern; timeline is attending choice (see ask_attending).",
+   "motion": "Knee and ankle motion per attending order; no timeline in packet.",
+   "dvt": "VTE prophylaxis regimen not in packet; confirm with attending.",
+   "follow_up": "Radiograph and clinic schedule per attending; no schedule in packet.",
+   "red_flags": [
+    "Increasing pain, tense swollen leg, or pain on passive toe stretch",
+    "Foot drop or new numbness on dorsum or first web space",
+    "Cold, pale, or pulseless foot"
+   ],
+   "ask_attending": [
+    "Weight bearing: toe-touch for how many weeks, or full weight once radiographic union?",
+    "Brace or cast, and for how long?",
+    "Antibiotic duration after open fracture?",
+    "VTE prophylaxis drug and duration?",
+    "Follow-up radiograph interval?"
+   ],
+   "cite": [
+    "D27",
+    "D7",
+    "D11",
+    "D12",
+    "D31",
+    "D1"
+   ]
+  },
+  "must_know": [
+   {
+    "text": "Four compartments: anterior, lateral, superficial posterior, deep posterior; tibial shaft swelling risk is high.",
+    "cite": [
+     "D2",
+     "D7"
+    ]
+   },
+   {
+    "text": "Missed compartment syndrome causes Volkmann contracture and severe disability.",
+    "cite": [
+     "D22"
+    ]
+   },
+   {
+    "text": "Superficial peroneal nerve exits fascia about 10-12 cm above the lateral malleolus; injury causes dorsal foot numbness.",
+    "cite": [
+     "D4",
+     "D29"
+    ]
+   },
+   {
+    "text": "Deep peroneal nerve and anterior tibial vessels are at risk in anterior compartment work; injury causes foot drop.",
+    "cite": [
+     "D3",
+     "D11"
+    ]
+   },
+   {
+    "text": "Reamed nailing of closed fractures lowers need for grafting, dynamization, and exchange.",
+    "cite": [
+     "F5"
+    ]
+   },
+   {
+    "text": "Proximal nail start too medial causes valgus malunion; distal nailing carries higher valgus rate than plating.",
+    "cite": [
+     "F11",
+     "F7"
+    ]
+   },
+   {
+    "text": "Ankle imaging before nailing spiral distal fractures to exclude posterior malleolus fracture.",
+    "cite": [
+     "F17"
+    ]
+   }
+  ],
+  "oral_questions": [
+   {
+    "q": "Name the four compartments of the leg.",
+    "a": "Anterior, lateral, superficial posterior, deep posterior.",
+    "cite": [
+     "D2"
+    ]
+   },
+   {
+    "q": "Why ream a closed tibial nail?",
+    "a": "Less need for bone grafting, secondary dynamization, and exchange nailing than unreamed.",
+    "cite": [
+     "F5"
+    ]
+   },
+   {
+    "q": "Which nerve is at risk laterally and where does it exit?",
+    "a": "Superficial peroneal, exiting fascia about 10-12 cm above the lateral malleolus; injury causes dorsal foot numbness.",
+    "cite": [
+     "D4",
+     "D29",
+     "D20"
+    ]
+   },
+   {
+    "q": "What causes valgus after proximal tibial nailing?",
+    "a": "A start point too medial on the proximal tibia.",
+    "cite": [
+     "F11"
+    ]
+   },
+   {
+    "q": "What is the most important factor in preventing open fracture infection?",
+    "a": "Time to IV antibiotics.",
+    "cite": [
+     "F13"
+    ]
+   },
+   {
+    "q": "What happens if compartment syndrome is missed?",
+    "a": "Volkmann contracture and severe disability.",
+    "cite": [
+     "D22"
+    ]
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "nail_midshaft",
+   "label": "Closed midshaft or proximal-third intramedullary nail",
+   "your_case": "Closed or stable tibial shaft fracture where nailing is chosen for canal fixation.",
+   "match_terms": [
+    "nail",
+    "nailing",
+    "imn",
+    "intramedullary",
+    "midshaft",
+    "closed",
+    "reamed",
+    "suprapatellar"
+   ],
+   "is_default": true,
+   "plan": "Reamed intramedullary nail through a semi-extended suprapatellar entry, with reduction and rotation checked before reaming.",
+   "approach_name": "Semi-extended suprapatellar nail entry",
+   "approach_notes": [
+    {
+     "text": "Midline cut 4 cm proximal to the superior patellar pole; split quadriceps tendon for the sleeve.",
+     "cite": [
+      "A3",
+      "A4"
+     ]
+    },
+    {
+     "text": "Keep the protective sleeve in for the whole case to protect patellar and distal femoral cartilage.",
+     "cite": [
+      "A5",
+      "A7"
+     ]
+    },
+    {
+     "text": "Semi-extended knee entry aligns with the canal without hyperflexing the knee.",
+     "cite": [
+      "A9"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Set canal start with sleeve in, checked on AP and lateral images.",
+     "check": "AP: 3 mm medial to crest in line with canal; lateral: just distal to plateau-metaphyseal angle.",
+     "mistake": "Start too medial causes valgus malunion; off-axis start endangers cartilage.",
+     "cite": [
+      "A1",
+      "A5",
+      "F11",
+      "A8"
+     ]
+    },
+    {
+     "step": "Reduce and check rotation before reaming.",
+     "check": "Traction restores length; rotation matches contralateral leg or fluoroscopy.",
+     "mistake": "Unchecked rotation produces rotational malunion.",
+     "cite": [
+      "D10",
+      "D24"
+     ]
+    },
+    {
+     "step": "Control proximal fragment as nail passes through the proximal third.",
+     "check": "Proximal fragment aligned on lateral image; no apex anterior.",
+     "mistake": "Extensor mechanism and pes forces cause procurvatum and valgus after nail placement.",
+     "cite": [
+      "F6"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Suprapatellar or infrapatellar?",
+     "text": "Suprapatellar entry shows lower rates of angular malalignment over 5 degrees than infrapatellar for distal shaft fractures.",
+     "cite": [
+      "F4",
+      "A1"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Patellar and distal femoral articular cartilage",
+     "when": "Sleeve removed or misplaced during insertion.",
+     "protect": "Keep sleeve in for the whole case; insert atraumatically.",
+     "cite": [
+      "A7",
+      "A8"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Repair quadriceps tendon after sleeve removal, then close midline skin.",
+     "cite": [
+      "A11"
+     ]
+    },
+    {
+     "text": "Check rotation and length on final AP and lateral films.",
+     "cite": [
+      "D10"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "plate_distal",
+   "label": "Distal-third fracture, plate via anteromedial window",
+   "your_case": "Distal third shaft fracture where plate fixation is preferred.",
+   "match_terms": [
+    "distal",
+    "distal third",
+    "plate",
+    "plating",
+    "anteromedial",
+    "medial plate",
+    "distal tibia shaft"
+   ],
+   "is_default": false,
+   "plan": "Anteromedial plate on the flat face, with the fibula fixed first if fractured and rotation checked on fluoroscopy.",
+   "approach_name": "Anteromedial",
+   "approach_notes": [
+    {
+     "text": "Incise 1-2 cm lateral to crest, curving toward medial malleolus; do not enter the tibialis anterior sheath.",
+     "cite": [
+      "A25"
+     ]
+    },
+    {
+     "text": "Mobilize full-thickness flaps medially onto the anteromedial tibia; the flat face is easy to contour.",
+     "cite": [
+      "A23",
+      "A31"
+     ]
+    },
+    {
+     "text": "Keep periosteum intact except at fracture edges; no muscle comes off the fragments.",
+     "cite": [
+      "A27"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Protect saphenous vein and nerve during flap elevation.",
+     "check": "Vein and nerve identified distally and kept out of the plate field.",
+     "mistake": "Injury causes medial neuralgia or bleeding.",
+     "cite": [
+      "D23",
+      "D30",
+      "A26"
+     ]
+    },
+    {
+     "step": "Fix fibula first if fractured, then tibia.",
+     "check": "Length and rotation set against the fibula as reference.",
+     "mistake": "Rotation and length lost without a reference; alignment drifts.",
+     "cite": [
+      "F10",
+      "D24"
+     ]
+    },
+    {
+     "step": "Place plate on safe medial corridor and check rotation.",
+     "check": "Fluoroscopy AP and lateral; rotation matched to contralateral leg.",
+     "mistake": "Unsafe corridor or unchecked rotation.",
+     "cite": [
+      "D10",
+      "D24"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Medial or lateral plate?",
+     "text": "Anteromedial plate when medial skin is healthy; lateral window when medial skin is compromised.",
+     "cite": [
+      "D8",
+      "D9"
+     ]
+    },
+    {
+     "title": "Plate or nail distal?",
+     "text": "Nailing distal shaft carries higher valgus malunion than plating; valgus is the most common angular malalignment.",
+     "cite": [
+      "F7",
+      "F28"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Saphenous vein and nerve",
+     "when": "Distal anteromedial incision and flap elevation.",
+     "protect": "Identify and protect distally.",
+     "cite": [
+      "D13",
+      "D30"
+     ]
+    },
+    {
+     "structure": "Tibialis anterior sheath",
+     "when": "Incision carried through the sheath.",
+     "protect": "Stay superficial to anterior compartment fascia.",
+     "cite": [
+      "A29",
+      "A30"
+     ]
+    }
+   ],
+   "weight_bearing": "Plate-specific timeline is attending choice (see ask_attending); construct and fracture pattern set the starting point.",
+   "postop_notes": [
+    {
+     "text": "Close skin and subcutaneous tissue only; leave fascia open for swelling.",
+     "cite": [
+      "A33"
+     ]
+    },
+    {
+     "text": "Check distal foot pulses, sensation, and compartments serially.",
+     "cite": [
+      "D31",
+      "D7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "anterolateral_open",
+   "label": "Open fracture or compromised medial skin, anterolateral window",
+   "your_case": "Open fracture with medial wound or contused medial skin where a medial plate is not possible.",
+   "match_terms": [
+    "open",
+    "open fracture",
+    "medial wound",
+    "compromised skin",
+    "anterolateral",
+    "lateral plate",
+    "grade iii",
+    "contused"
+   ],
+   "is_default": false,
+   "plan": "Anterolateral window with plate or fixation; antibiotics first; close skin and subcutaneous tissue only, leaving fascia open.",
+   "approach_name": "Anterolateral",
+   "approach_notes": [
+    {
+     "text": "Incision 1-2 cm lateral to crest; fascia opened just off the crest; extraperiosteal dissection.",
+     "cite": [
+      "A12",
+      "A15"
+     ]
+    },
+    {
+     "text": "Distal extension reaches the ankle only if the neurovascular bundle is mobilized; it is crowded by anterior muscle.",
+     "cite": [
+      "A14",
+      "A20"
+     ]
+    },
+    {
+     "text": "Retract tibialis anterior only as far as needed for the lateral surface.",
+     "cite": [
+      "A16"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Identify anterior tibial vessels and deep peroneal nerve before distal dissection.",
+     "check": "Bundle visualized where it crosses to the distal third; retract, do not cut.",
+     "mistake": "Unidentified bundle leads to foot drop or ischemic injury.",
+     "cite": [
+      "A16",
+      "A19",
+      "D21",
+      "D28"
+     ]
+    },
+    {
+     "step": "If lateral dissection is needed, identify the superficial peroneal fascial exit.",
+     "check": "Nerve seen exiting fascia about 10-12 cm above the malleolus.",
+     "mistake": "Injury causes dorsal foot numbness.",
+     "cite": [
+      "D12",
+      "D20",
+      "D29"
+     ]
+    },
+    {
+     "step": "Leave fascia open at closure.",
+     "check": "Compartments soft and not tense after skin closure.",
+     "mistake": "Closing fascia over a swollen compartment causes compartment syndrome.",
+     "cite": [
+      "A19",
+      "D22"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Antibiotics before incision",
+     "text": "Time to IV antibiotics is the most important factor in preventing open fracture infection.",
+     "cite": [
+      "F13"
+     ]
+    },
+    {
+     "title": "Anterolateral when medial wound",
+     "text": "Use anterolateral window when medial soft tissues cannot host a plate, including open medial wounds.",
+     "cite": [
+      "A21",
+      "A20"
+     ]
+    },
+    {
+     "title": "Reamed or unreamed open?",
+     "text": "For open tibia fractures treated with nailing, reamed and unreamed nails show no significant difference in adverse outcome or reoperation.",
+     "cite": [
+      "F12"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Deep peroneal nerve and anterior tibial artery",
+     "when": "Distal-third anterior compartment dissection.",
+     "protect": "Identify, retract, and avoid cutting the bundle.",
+     "cite": [
+      "D11",
+      "A18"
+     ]
+    },
+    {
+     "structure": "Superficial peroneal nerve",
+     "when": "Lateral dissection or lateral plate.",
+     "protect": "Identify at fascial exit.",
+     "cite": [
+      "D29"
+     ]
+    },
+    {
+     "structure": "Anterior compartment muscle and periosteum",
+     "when": "Excessive stripping for a plate.",
+     "protect": "Keep periosteum intact; minimal dissection.",
+     "cite": [
+      "A18"
+     ]
+    }
+   ],
+   "weight_bearing": "Set by open fracture grade and construct; timeline is attending choice (see ask_attending).",
+   "postop_notes": [
+    {
+     "text": "Close only skin and subcutaneous tissue; fascia left open for compartment risk.",
+     "cite": [
+      "A22"
+     ]
+    },
+    {
+     "text": "Serial compartment and neurovascular checks; measure pressures if uncertain.",
+     "cite": [
+      "D27",
+      "D7"
+     ]
+    },
+    {
+     "text": "Antibiotic course and wound check per attending; regimen not in packet.",
+     "cite": [
+      "F13"
+     ]
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  "No evidence on weight-bearing durations or brace/cast plan.",
+  "No evidence on VTE prophylaxis or antibiotic duration.",
+  "No evidence on follow-up schedule.",
+  "No fracture-specific data: pattern, open grade, soft tissue, neurovascular status.",
+  "Plate construct, nail diameter, and reaming criteria not in packet.",
+  "Patient-specific fluoroscopy and approach details unconfirmed (D37).",
+  "Evidence lines D15-D19 are placeholders with no content.",
+  "Lateral parapatellar and semi-extended lateral nail approaches (A34-A44) not used as variants; confirm if needed."
+ ]
+}

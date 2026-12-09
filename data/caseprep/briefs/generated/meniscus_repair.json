@@ -1,0 +1,1120 @@
+{
+ "format_version": 1,
+ "slug": "meniscus_repair",
+ "status": "ai_brief",
+ "prompt_version": "brief-v1",
+ "model": "claude-haiku-5-5",
+ "generated_at": "2026-12-09T04:54:17Z",
+ "evidence_base": "certified",
+ "approach_ids": [],
+ "evidence": {
+  "D1": {
+   "text": "Symptomatic acute meniscal tear with healing potential when repair can preserve functional meniscal tissue. Primary structure at risk during exposure: Saphenous nerve and vein (medial meniscus repair).",
+   "kind": "certified:overview",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D2": {
+   "text": "Medial and lateral menisci: shock absorption, load distribution, joint stability. Zones (red-red, red-white, white-white) determine healing potential and repair vs meniscectomy decisions. Root tears and ramp lesions are important variants.",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D3": {
+   "text": "Standard arthroscopic portals: anterolateral (viewing) just lateral to patellar tendon at joint line; anteromedial (working) under vision. Accessory posteromedial or posterolateral for posterior horn work or all-inside repair.",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D4": {
+   "text": "Medial compartment: medial meniscus posterior horn and body; MCL can be tight (valgus stress or pie-crusting for access). Saphenous nerve/vein at risk with inside-out or outside-in sutures medially.",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D5": {
+   "text": "Lateral compartment: lateral meniscus posterior horn near popliteal hiatus; common peroneal nerve and popliteal neurovascular structures at risk with lateral or posterior work. Popliteus tendon relationship important.",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D6": {
+   "text": "Meniscocapsular junction and red-red zone: good blood supply; ideal for repair (all-inside, inside-out, outside-in). White-white zone has poor healing; often partial meniscectomy.",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D7": {
+   "text": "Posterior horn/root anatomy: lateral root near the posterior aspect of the tibial plateau (key arthroscopic landmark for posterior horn visualization and root repair); medial root near PCL. Root tears cause meniscal extrusion and rapid compartment wear; repair when possible.",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D8": {
+   "text": "Systematic diagnostic: patellofemoral, medial gutter/compartment (MCL, medial meniscus), intercondylar notch (for visualization reference), lateral compartment (lateral meniscus, popliteus). Probe meniscus for tear type and zone. Notch used as landmark for posterior work orientation.",
+   "kind": "certified:surgical_approach_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D9": {
+   "text": "Meniscus work planes: medial - work in meniscocapsular plane; protect saphenous with retractors or needle localization for inside-out. Lateral - respect popliteal hiatus; peroneal nerve is posterior and lateral; use all-inside devices carefully near posterior horn.",
+   "kind": "certified:surgical_approach_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D10": {
+   "text": "Repair techniques and closure: all-inside (fast but device cost/neurovascular risk), inside-out (gold standard for posterior horn, requires safety incision), outside-in (for anterior body). After repair, cycle and check stability; close portals. For select posterior horn/root, mini-open parapatellar or posterior approach may be used.",
+   "kind": "certified:surgical_approach_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D11": {
+   "text": "Saphenous nerve and vein (medial meniscus repair)",
+   "kind": "certified:structures_at_risk",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D12": {
+   "text": "Common peroneal nerve (lateral meniscus repair)",
+   "kind": "certified:structures_at_risk",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D13": {
+   "text": "Popliteal neurovascular bundle (posterior horn work)",
+   "kind": "certified:structures_at_risk",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D14": {
+   "text": "MCL (medial compartment access)",
+   "kind": "certified:structures_at_risk",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D15": {
+   "text": "Joint line (palpable for portal placement and meniscus zone reference).",
+   "kind": "certified:key_landmarks",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D16": {
+   "text": "Tibial tubercle (reference for anterolateral portal and patellar tendon).",
+   "kind": "certified:key_landmarks",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D17": {
+   "text": "Femoral condyles (for compartment access and valgus/varus stress during diagnostic).",
+   "kind": "certified:key_landmarks",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D18": {
+   "text": "Popliteal hiatus (lateral posterior landmark for lateral meniscus posterior horn work).",
+   "kind": "certified:key_landmarks",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D19": {
+   "text": "Posteromedial/posterolateral corner (for safety incisions in inside-out repairs).",
+   "kind": "certified:key_landmarks",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D20": {
+   "text": "Failure to identify and protect the saphenous nerve during medial inside-out repair or posteromedial portal, leading to numbness or neuroma on the medial leg.",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D21": {
+   "text": "Over-penetration with all-inside devices on the lateral posterior horn, injuring the common peroneal nerve or popliteal bundle and causing foot drop or vascular catastrophe.",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D22": {
+   "text": "Missing or failing to repair a root tear or ramp lesion, resulting in meniscal extrusion, loss of hoop stress, and rapid lateral or medial compartment wear.",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D23": {
+   "text": "Inadequate zone assessment (repairing white-white or resecting repairable red-red), leading to poor healing or unnecessary loss of meniscal tissue.",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D24": {
+   "text": "Aggressive MCL pie-crusting or valgus stress in a tight medial compartment without protection, causing iatrogenic MCL injury and medial instability.",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D25": {
+   "text": "{\"layer_name\": \"Arthroscopic portal placement (skin / capsule / synovium)\", \"what_user_should_know\": \"Anterolateral viewing portal just lateral to patellar tendon at joint line. Anteromedial working portal under direct vision. Accessory posteromedial or posterolateral portals for posterior horn access or suture retrieval. Protect fat pad and neurovascular branches during portal creation.\", \"key_structures\": [\"Patella",
+   "kind": "certified:surgical_layers",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D26": {
+   "text": "{\"layer_name\": \"Intra-articular compartment / meniscocapsular plane (medial and lateral)\", \"what_user_should_know\": \"After portal entry, use 30\\u00b0 scope to visualize medial compartment (MCL, medial meniscus body/posterior horn) and lateral compartment (lateral meniscus, popliteus tendon, popliteal hiatus). Probe tear type, location (red-red vs white-white), and stability. Work in the meniscocapsular plane for repa",
+   "kind": "certified:surgical_layers",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D27": {
+   "text": "{\"layer_name\": \"Posterior horn / root access and repair planes (all-inside, inside-out, outside-in)\", \"what_user_should_know\": \"For posterior horn tears: all-inside devices from anterior portals (depth control critical); inside-out requires safety incision (posteromedial for medial, posterolateral for lateral) with nerve protection; outside-in for anterior body or select posterior. Root repairs use transtibial or all",
+   "kind": "certified:surgical_layers",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D28": {
+   "text": "Saphenous nerve/vein (medial): identify in posteromedial safety incision or control all-inside depth; injury causes medial leg numbness/neuroma.",
+   "kind": "certified:danger_zones",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D29": {
+   "text": "Common peroneal nerve (lateral): posterior/lateral to fibular head; protect with depth stops and visualization; injury causes foot drop.",
+   "kind": "certified:danger_zones",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D30": {
+   "text": "Popliteal neurovascular bundle (posterior horns): direct posterior to capsule; controlled technique only; injury causes ischemia or tibial nerve deficit.",
+   "kind": "certified:danger_zones",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D31": {
+   "text": "MCL (medial access): careful valgus or pie-crusting; over-stress causes medial laxity and prolonged recovery.",
+   "kind": "certified:danger_zones",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D32": {
+   "text": "Review linked modules and source URLs",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D33": {
+   "text": "Memorize key SAR and landmarks",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D34": {
+   "text": "Practice the 10+ pimp questions",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D35": {
+   "text": "Walk through the night-before checklist",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D36": {
+   "text": "Confirm any case-specific fluoroscopy or approach details",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "F1": {
+   "text": "The double PCL sign on sagittal MRI is consistent with a bucket-handle medial meniscus tear. (board fact, tested 4x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Double PCL sign on sagittal MRI means bucket-handle tear"
+   ]
+  },
+  "F2": {
+   "text": "Repair of medial meniscus posterior root tears is recommended promptly to help slow progression of osteoarthritis. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Medial root tears should be repaired promptly to slow OA"
+   ]
+  },
+  "F3": {
+   "text": "Bucket handle meniscal tears should be repaired to preserve meniscal biomechanics and protect against future chondral injury. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Bucket-handle tears should be repaired rather than resected"
+   ]
+  },
+  "F4": {
+   "text": "Medial meniscus posterior root tears are functionally equivalent to a total meniscectomy, resulting in increased contact pressure, external rotation, and lateral tibial translation. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Root tear functionally equals total meniscectomy biomechanically"
+   ]
+  },
+  "F5": {
+   "text": "Peripheral meniscal tears in the red-red zone have superior vascularity and are the optimal location for healing after repair, compared with red-white and white-white zone tears. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Red-red zone tears heal best after repair"
+   ]
+  },
+  "F6": {
+   "text": "Anterior cruciate ligament insufficiency negatively affects meniscal allograft transplantation outcomes because resulting instability can lead to graft failure; ACL reconstruction should be performed before or at the time of transplantation. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: ACL insufficiency contraindicates transplant unless reconstructed"
+   ]
+  },
+  "F7": {
+   "text": "Saphenous nerve injury ranks among the most common complications of medial meniscal repair. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Saphenous nerve injury most common medial repair complication"
+   ]
+  },
+  "F8": {
+   "text": "Exposure for inside-out lateral meniscus repair is obtained by developing the interval between the iliotibial band and biceps tendon and retracting the lateral gastrocnemius posteriorly and medially. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Lateral repair exposure: ITB-biceps interval and gastrocnemius retraction"
+   ]
+  },
+  "F9": {
+   "text": "Meniscus repair performed with concomitant ACL reconstruction has a higher success rate than meniscus repair with an intact ACL, which has modest results. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: ACL reconstruction with meniscus repair improves healing"
+   ]
+  },
+  "F10": {
+   "text": "On T1-weighted sagittal MRI, the ghost sign (absence of an identifiable meniscus or increased signal replacing normally dark meniscal tissue) indicates a meniscal root tear. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Ghost sign on T1 sagittal MRI indicates root tear"
+   ]
+  },
+  "F11": {
+   "text": "Inflammatory arthritis such as rheumatoid arthritis is an absolute contraindication to meniscal transplantation. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Inflammatory arthritis absolutely contraindicates meniscal transplant"
+   ]
+  },
+  "F12": {
+   "text": "In comparative studies, radial and bucket-handle meniscal tear repairs have shown similar clinical improvement and acceptable reoperation rates at short-term follow-up, although the radial repair cohort was small (n=24). (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Radial and bucket-handle repairs show similar short-term outcomes"
+   ]
+  },
+  "F13": {
+   "text": "Medial meniscal root tears are associated with meniscal extrusion, which leaves the meniscus functionally absent. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Medial root tear with extrusion leaves meniscus functionally absent"
+   ]
+  },
+  "F14": {
+   "text": "On MRI, a complete disruption of the medial meniscus posterior root can be seen on coronal T2-weighted imaging. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Medial root tear on coronal T2 MRI shows complete disruption"
+   ]
+  },
+  "F15": {
+   "text": "On T2 coronal and sagittal MRI, a complex tear of the posterior horn of the medial meniscus is identified as the injury pattern. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: T2 MRI shows complex posterior horn medial meniscal tear"
+   ]
+  },
+  "F16": {
+   "text": "Oblique (flap, \"parrot beak\") meniscal tears typically arise where the posterior horn meets the body. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Oblique parrot-beak tears at posterior horn-body junction"
+   ]
+  },
+  "F17": {
+   "text": "In biomechanical testing, vertical mattress sutures are stronger than horizontal mattress sutures for meniscal repair. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Vertical mattress sutures stronger than horizontal in repair"
+   ]
+  },
+  "F18": {
+   "text": "Smaller rim width (distance from tear to peripheral meniscocapsular junction) is a good prognostic indicator for meniscal repair healing, whereas large rim width tears have reduced blood supply and are less likely to heal. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Small rim width predicts meniscal healing"
+   ]
+  },
+  "F19": {
+   "text": "Patient age over 30 is not a contraindication to isolated medial meniscal transplantation. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Age over 30 is not a transplant contraindication"
+   ]
+  },
+  "F20": {
+   "text": "For inside-out repair of a medial meniscus tear, the deep operative interval is between the medial head of the gastrocnemius and the joint capsule. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Inside-out medial repair: interval between MCL and gastrocnemius"
+   ]
+  },
+  "F21": {
+   "text": "Vertical and longitudinal meniscal tears are good prognostic indicators for successful meniscal repair. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Vertical or longitudinal tears heal well after repair"
+   ]
+  },
+  "F22": {
+   "text": "In a patient with an ACL rupture and a medial meniscal root tear, the source recommends ACL reconstruction together with meniscal root repair. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: ACL rupture with root tear: reconstruct ACL and repair root"
+   ]
+  },
+  "F23": {
+   "text": "Meniscal root tears require direct root repair with suture anchors or trans-osseous suture repair to restore native anatomic attachment to the tibial plateau. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Root tears need direct anatomic repair with anchors or sutures"
+   ]
+  },
+  "F24": {
+   "text": "Uncorrected malalignment before surgery is a contraindication to meniscal transplantation, and good results can be obtained if the malalignment is corrected before or at the time of transplantation, such as by corrective osteotomy. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Uncorrected malalignment contraindicates meniscal transplant"
+   ]
+  },
+  "F25": {
+   "text": "For bucket-handle meniscal tears, inside-out repair is the standard technique, while all-inside devices are a trend mainly for smaller tears. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Inside-out bucket-handle repair is standard technique"
+   ]
+  },
+  "F26": {
+   "text": "A bucket handle medial meniscus tear with the displaced fragment in the intercondylar notch can produce a locked knee that cannot be actively or passively terminally extended. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Bucket-handle tear locks knee; cannot terminally extend"
+   ]
+  },
+  "F27": {
+   "text": "Physical examination lacks specificity for meniscal root tears, so MRI is worthwhile when suspicion for meniscal pathology is high. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Physical exam nonspecific for root tears; use MRI"
+   ]
+  },
+  "F28": {
+   "text": "Arthroscopic lateral meniscectomy or meniscal repair is the treatment of choice for an acute locked knee from a bucket-handle lateral meniscal tear. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Acute locked lateral bucket-handle knee: meniscectomy or repair"
+   ]
+  },
+  "F29": {
+   "text": "Untreated meniscal root tears can lead to continued pain, dysfunction, and rapidly progressive degenerative disease. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Untreated root tears progress to rapid degeneration"
+   ]
+  },
+  "F30": {
+   "text": "Femoral condyle flattening, which often indicates underlying osteoarthritis, alters meniscal graft loading and is generally a contraindication to meniscal allograft transplantation. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Femoral condyle flattening contraindicates allograft transplant"
+   ]
+  }
+ },
+ "common": {
+  "plan": "Arthroscopic meniscus repair after systematic diagnosis, tear-pattern and zone assessment; repair red-red or red-white tears with healing potential, using the device and approach the tear location dictates.",
+  "indication": [
+   {
+    "text": "Symptomatic acute meniscal tear with healing potential, where repair can preserve functional meniscal tissue.",
+    "cite": [
+     "D1"
+    ]
+   },
+   {
+    "text": "Red-red zone tears have the best vascularity and healing; white-white zone tears heal poorly and are often resected.",
+    "cite": [
+     "D6",
+     "F5",
+     "D23"
+    ]
+   },
+   {
+    "text": "Small rim width favors healing; vertical and longitudinal tears have good prognosis for repair.",
+    "cite": [
+     "F18",
+     "F21"
+    ]
+   }
+  ],
+  "setup": [
+   {
+    "text": "Supine, standard knee arthroscopy tower, leg holder, thigh tourniquet, and 30-degree scope.",
+    "cite": [
+     "K"
+    ]
+   },
+   {
+    "text": "Confirm side, laterality, and preoperative MRI tear pattern and zone before incision.",
+    "cite": [
+     "F27",
+     "D36"
+    ]
+   },
+   {
+    "text": "Have all-inside, inside-out, and outside-in instruments open; have fluoroscopy available for posterior or root work.",
+    "cite": [
+     "D10",
+     "K"
+    ]
+   },
+   {
+    "text": "Plan the safety incision and needle localization before tying any inside-out suture.",
+    "cite": [
+     "D9",
+     "D10"
+    ]
+   }
+  ],
+  "approach": {
+   "name": "Arthroscopic repair, technique selected by location and zone (all-inside, inside-out, or outside-in).",
+   "incision": {
+    "text": "Anterolateral viewing portal just lateral to patellar tendon at joint line; anteromedial working portal under vision.",
+    "cite": [
+     "D3",
+     "D15",
+     "D16"
+    ]
+   },
+   "intervals": [
+    {
+     "text": "Systematic diagnostic order: patellofemoral, medial gutter and compartment, notch, then lateral compartment and popliteus.",
+     "cite": [
+      "D8"
+     ]
+    },
+    {
+     "text": "Work in the meniscocapsular plane; protect the capsule and neurovascular structures during passes.",
+     "cite": [
+      "D26",
+      "D9"
+     ]
+    }
+   ],
+   "exposure": [
+    {
+     "text": "Probe tear type, location, zone, and stability before choosing repair technique.",
+     "cite": [
+      "D26"
+     ]
+    },
+    {
+     "text": "Posterior horn or root work uses accessory posteromedial or posterolateral portals, or a safety incision with nerve protection.",
+     "cite": [
+      "D3",
+      "D10",
+      "D27"
+     ]
+    }
+   ]
+  },
+  "steps": [
+   {
+    "title": "Diagnostic arthroscopy",
+    "text": "Survey all compartments systematically, then probe the meniscus for tear pattern, length, and stability.",
+    "cite": [
+     "D8",
+     "D26"
+    ]
+   },
+   {
+    "title": "Confirm zone and rim width",
+    "text": "Document red-red versus white-white zone and rim width before deciding to repair or resect.",
+    "cite": [
+     "D6",
+     "D23",
+     "F18"
+    ]
+   },
+   {
+    "title": "Prepare the tear",
+    "text": "Debride unstable flaps and abrade the peripheral rim and synovium to promote healing.",
+    "cite": [
+     "K"
+    ]
+   },
+   {
+    "title": "Place repair construct",
+    "text": "Place sutures or devices through the tear under direct vision, controlling depth at every pass.",
+    "cite": [
+     "D10",
+     "D21"
+    ]
+   },
+   {
+    "title": "Tie and cycle",
+    "text": "Tie or deploy constructs, then cycle the knee through range to confirm the repair is stable and does not displace.",
+    "cite": [
+     "D10",
+     "K"
+    ]
+   },
+   {
+    "title": "Close portals",
+    "text": "Close portals and any safety incisions in layers; check neurovascular status before leaving the room.",
+    "cite": [
+     "D10",
+     "K"
+    ]
+   }
+  ],
+  "decisions": [
+   {
+    "title": "Repairable tear?",
+    "text": "Repair red-red and red-white tears with preserved rim; resect unrepairable white-white or poorly stable tissue.",
+    "cite": [
+     "D6",
+     "D23",
+     "F5"
+    ]
+   },
+   {
+    "title": "Device choice",
+    "text": "Inside-out is standard for posterior horn and bucket-handle tears; all-inside suits smaller, accessible tears.",
+    "cite": [
+     "D10",
+     "F25"
+    ]
+   },
+   {
+    "title": "Root tear present?",
+    "text": "Recognize root tears and ramp lesions; root tears need direct anatomic repair, not partial resection alone.",
+    "cite": [
+     "D22",
+     "F23",
+     "F2"
+    ]
+   },
+   {
+    "title": "Concurrent ACL?",
+    "text": "If ACL is torn, repairing the meniscus together with ACL reconstruction improves success.",
+    "cite": [
+     "F9",
+     "F22"
+    ]
+   },
+   {
+    "title": "Safety incision needed?",
+    "text": "Use a safety incision with nerve protection when inside-out passes are needed near posterior structures.",
+    "cite": [
+     "D10",
+     "D9"
+    ]
+   }
+  ],
+  "danger": [
+   {
+    "structure": "Saphenous nerve and vein (medial)",
+    "when": "Inside-out or outside-in sutures and posteromedial portal work.",
+    "protect": "Identify nerve in the posteromedial safety incision; control all-inside depth.",
+    "cite": [
+     "D11",
+     "D28",
+     "F7"
+    ]
+   },
+   {
+    "structure": "Common peroneal nerve (lateral)",
+    "when": "Lateral or posterior work near the fibular head.",
+    "protect": "Depth stops, visualization, and avoid over-penetration.",
+    "cite": [
+     "D12",
+     "D29",
+     "D21"
+    ]
+   },
+   {
+    "structure": "Popliteal neurovascular bundle",
+    "when": "Posterior horn work directly posterior to the capsule.",
+    "protect": "Controlled technique only; limit posterior penetration.",
+    "cite": [
+     "D13",
+     "D30"
+    ]
+   },
+   {
+    "structure": "MCL (medial)",
+    "when": "Medial access in a tight compartment, valgus stress or pie-crusting.",
+    "protect": "Gentle valgus only; avoid over-stress or aggressive pie-crusting.",
+    "cite": [
+     "D14",
+     "D31",
+     "D24"
+    ]
+   }
+  ],
+  "postop": {
+   "immobilization": "Brace or immobilizer per attending; document position in recovery.",
+   "weight_bearing": "Protected weight bearing per attending protocol.",
+   "motion": "Early range of motion as tolerated; avoid deep flexion under load early.",
+   "dvt": "Chemoprophylaxis per attending and institutional protocol.",
+   "follow_up": "Clinic visit for wound check, neurovascular exam, and weight-bearing review.",
+   "red_flags": [
+    "Foot drop or new weakness in dorsiflexion (peroneal injury).",
+    "Medial leg numbness or neuroma symptoms (saphenous injury).",
+    "Calf swelling, pain, or pulselessness (vascular or DVT concern)."
+   ],
+   "ask_attending": [
+    "Brace duration and hinge setting?",
+    "Weight-bearing status and duration after repair?",
+    "DVT prophylaxis agent and duration?",
+    "Return-to-activity timeline?"
+   ],
+   "cite": [
+    "K",
+    "D12",
+    "D20",
+    "D21"
+   ]
+  },
+  "must_know": [
+   {
+    "text": "Red-red zone tears heal best; white-white zone tears are often resected rather than repaired.",
+    "cite": [
+     "F5",
+     "D6",
+     "D23"
+    ]
+   },
+   {
+    "text": "Saphenous nerve injury is among the most common complications of medial meniscus repair.",
+    "cite": [
+     "F7",
+     "D11"
+    ]
+   },
+   {
+    "text": "Posterior root tears behave like total meniscectomy and should be repaired promptly.",
+    "cite": [
+     "F4",
+     "F2"
+    ]
+   },
+   {
+    "text": "Common peroneal nerve is at risk with lateral or posterior all-inside or inside-out passes.",
+    "cite": [
+     "D12",
+     "D21"
+    ]
+   },
+   {
+    "text": "Inside-out is standard for bucket-handle and posterior horn tears.",
+    "cite": [
+     "F25",
+     "D10"
+    ]
+   },
+   {
+    "text": "Concurrent ACL reconstruction improves meniscus repair success.",
+    "cite": [
+     "F9"
+    ]
+   }
+  ],
+  "oral_questions": [
+   {
+    "q": "What zone is the best for healing and why?",
+    "a": "Red-red zone: best vascularity from the peripheral blood supply, so it heals best.",
+    "cite": [
+     "F5",
+     "D6"
+    ]
+   },
+   {
+    "q": "Which nerve is at risk in medial meniscus repair?",
+    "a": "Saphenous nerve and vein; injury causes medial leg numbness or neuroma.",
+    "cite": [
+     "D11",
+     "D20"
+    ]
+   },
+   {
+    "q": "What is the danger with all-inside devices on the lateral posterior horn?",
+    "a": "Over-penetration injuring the common peroneal nerve or popliteal bundle.",
+    "cite": [
+     "D21",
+     "D29"
+    ]
+   },
+   {
+    "q": "What happens if a medial root tear is left untreated?",
+    "a": "Meniscal extrusion, loss of hoop stress, and rapid compartment wear.",
+    "cite": [
+     "D22",
+     "F13",
+     "F29"
+    ]
+   },
+   {
+    "q": "Should an ACL tear be addressed with the meniscus?",
+    "a": "Yes; ACL reconstruction with meniscus repair has higher success than repair with intact ACL.",
+    "cite": [
+     "F9",
+     "F22"
+    ]
+   },
+   {
+    "q": "What is the deep interval for medial inside-out repair?",
+    "a": "Between the medial head of gastrocnemius and the joint capsule.",
+    "cite": [
+     "F20"
+    ]
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "medial_body_posterior_horn",
+   "label": "Medial meniscus body or posterior horn tear",
+   "your_case": "Symptomatic medial meniscus body or posterior horn tear, red-red or red-white zone, repaired arthroscopically.",
+   "match_terms": [
+    "medial",
+    "medial meniscus",
+    "posterior horn medial",
+    "medial body",
+    "bucket handle medial",
+    "medial tear"
+   ],
+   "is_default": true,
+   "plan": "Repair the medial tear with all-inside for accessible body tears, or inside-out through a posteromedial safety incision for posterior horn or bucket-handle tears.",
+   "approach_name": "",
+   "approach_notes": [
+    {
+     "text": "Posterior horn or bucket-handle tears: inside-out through posteromedial safety incision with saphenous protection.",
+     "cite": [
+      "D10",
+      "D9",
+      "F25"
+     ]
+    },
+    {
+     "text": "Deep interval for inside-out medial repair is between medial gastrocnemius head and capsule.",
+     "cite": [
+      "F20"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Identify and protect the saphenous nerve before any posteromedial incision or inside-out pass.",
+     "check": "Nerve and vein visualized and retracted before the first pass; no suture crosses the nerve path.",
+     "mistake": "Saphenous injury causes medial leg numbness or neuroma, one of the most common complications.",
+     "cite": [
+      "D28",
+      "F7",
+      "D11"
+     ]
+    },
+    {
+     "step": "Control depth and cycle the repair through full range before final tie.",
+     "check": "Repair stable with no displacement on cycling; rim reduced to the capsule.",
+     "mistake": "Under- or over-penetration leaves a displaced or incompletely fixed repair that fails.",
+     "cite": [
+      "D10",
+      "D21"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Inside-out versus all-inside",
+     "text": "Choose inside-out for posterior horn or bucket-handle tears; choose all-inside for accessible smaller body tears.",
+     "cite": [
+      "F25",
+      "D10"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "MCL",
+     "when": "Valgus stress or pie-crusting to access a tight medial compartment.",
+     "protect": "Limit valgus stress; avoid aggressive pie-crusting.",
+     "cite": [
+      "D31",
+      "D24"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Protected weight bearing and brace per attending; early motion as tolerated.",
+     "cite": [
+      "K"
+     ]
+    },
+    {
+     "text": "Document saphenous sensation preoperatively and at follow-up.",
+     "cite": [
+      "D11",
+      "F7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lateral_meniscus",
+   "label": "Lateral meniscus tear, posterior horn or popliteal hiatus",
+   "your_case": "Symptomatic lateral meniscus tear near the posterior horn or popliteal hiatus, repaired arthroscopically.",
+   "match_terms": [
+    "lateral",
+    "lateral meniscus",
+    "popliteal hiatus",
+    "lateral posterior horn",
+    "lateral tear",
+    "lateral bucket handle"
+   ],
+   "is_default": false,
+   "plan": "Repair the lateral meniscus with inside-out through a posterolateral safety incision for posterior horn tears; limit posterior all-inside penetration.",
+   "approach_name": "Inside-out lateral repair via posterolateral safety incision.",
+   "approach_notes": [
+    {
+     "text": "Develop the interval between iliotibial band and biceps tendon; retract lateral gastrocnemius posteriorly and medially.",
+     "cite": [
+      "F8"
+     ]
+    },
+    {
+     "text": "Respect popliteal hiatus and identify popliteus tendon relationship before posterior work.",
+     "cite": [
+      "D18",
+      "D5",
+      "D9"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Identify the common peroneal nerve posterior and lateral to the fibular head before posterolateral dissection.",
+     "check": "Nerve identified and protected away from the working field; no suture or device passes near it.",
+     "mistake": "Peroneal injury causes foot drop; over-penetration with all-inside devices is a known cause.",
+     "cite": [
+      "D29",
+      "D21",
+      "D12"
+     ]
+    },
+    {
+     "step": "Use depth control and direct visualization for every posterior pass; avoid blind penetration near the popliteal bundle.",
+     "check": "Each pass confirmed arthroscopically before tying; posterior capsule and bundle protected.",
+     "mistake": "Popliteal vessel or tibial nerve injury causes ischemia or deficit.",
+     "cite": [
+      "D30",
+      "D13",
+      "D21"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Posterolateral safety incision needed?",
+     "text": "Use it for posterior horn inside-out passes; avoid if the tear is anterior and accessible arthroscopically.",
+     "cite": [
+      "D10",
+      "D9"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Popliteal neurovascular bundle",
+     "when": "Posterior horn work at or near popliteal hiatus.",
+     "protect": "Controlled technique, direct visualization, no blind posterior passes.",
+     "cite": [
+      "D30",
+      "D13"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Document peroneal nerve function (dorsiflexion and eversion) before and after repair.",
+     "cite": [
+      "D12",
+      "D29"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "medial_posterior_root",
+   "label": "Medial meniscus posterior root tear",
+   "your_case": "Medial meniscus posterior root tear with extrusion risk, repaired by direct anatomic root fixation.",
+   "match_terms": [
+    "root",
+    "posterior root",
+    "medial root",
+    "root tear",
+    "extrusion",
+    "root repair",
+    "ramp"
+   ],
+   "is_default": false,
+   "plan": "Directly repair the medial posterior root to its tibial footprint with anchor or transosseous fixation, adding ACL reconstruction when the ACL is torn.",
+   "approach_name": "Arthroscopic root repair with transtibial or suture-anchor fixation near the PCL footprint.",
+   "approach_notes": [
+    {
+     "text": "Root repair requires direct anatomic fixation to the tibial plateau; partial resection alone is inadequate.",
+     "cite": [
+      "F23",
+      "D7"
+     ]
+    },
+    {
+     "text": "Medial root lies near the PCL; posterior neurovascular structures are at risk during tibial drilling.",
+     "cite": [
+      "D7",
+      "D13",
+      "D30"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Identify the root tear and confirm its position at the PCL footprint before preparation.",
+     "check": "Root visualized and probed; tibial footprint identified under fluoroscopy and direct vision.",
+     "mistake": "Missed or misplaced root repair leaves meniscal extrusion and rapid compartment wear.",
+     "cite": [
+      "D22",
+      "D7",
+      "F13"
+     ]
+    },
+    {
+     "step": "Place the anchor or tunnel exit at the footprint under fluoroscopy, controlling depth before drilling.",
+     "check": "Drill and guide position confirmed on fluoroscopy; no drilling beyond posterior cortex.",
+     "mistake": "Posterior over-penetration risks popliteal neurovascular injury.",
+     "cite": [
+      "D30",
+      "D13",
+      "K"
+     ]
+    },
+    {
+     "step": "Tension the root to restore its native attachment and confirm reduction with probe.",
+     "check": "Root reduced to footprint; no extrusion on probing or fluoroscopy.",
+     "mistake": "Under-tensioned root leaves extrusion; over-tensioned root restricts motion.",
+     "cite": [
+      "F4",
+      "F13",
+      "K"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Concurrent ACL reconstruction?",
+     "text": "If the ACL is torn, reconstruct with root repair; ACL insufficiency compromises the repair.",
+     "cite": [
+      "F22",
+      "F9",
+      "F6"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Popliteal neurovascular bundle",
+     "when": "Tibial drilling for transtibial root fixation.",
+     "protect": "Fluoroscopic depth control; avoid drilling beyond the posterior cortex.",
+     "cite": [
+      "D30",
+      "D13"
+     ]
+    },
+    {
+     "structure": "Saphenous nerve and vein (medial)",
+     "when": "Medial posterior approach or posteromedial portal.",
+     "protect": "Identify nerve before posteromedial work.",
+     "cite": [
+      "D11",
+      "D28"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Protected weight bearing for longer than standard meniscus repair; confirm duration with attending.",
+     "cite": [
+      "K"
+     ]
+    },
+    {
+     "text": "Root repair associated with delayed progression; monitor for extrusion on follow-up MRI if symptoms persist.",
+     "cite": [
+      "F29",
+      "D22"
+     ]
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  "No numeric values for weight-bearing duration, brace duration, suture or anchor counts, DVT prophylaxis, or return-to-activity timelines; provided as attending questions.",
+  "Source D25 through D27 are truncated; intraoperative layer details beyond what is cited are not reliable.",
+  "No fluoroscopy protocol or tourniquet details in evidence; standard practice used and cited as K.",
+  "Ramp lesion management not covered in evidence beyond D22 mention; not expanded as a variant."
+ ]
+}

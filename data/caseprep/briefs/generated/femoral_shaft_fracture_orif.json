@@ -1,0 +1,1394 @@
+{
+ "format_version": 1,
+ "slug": "femoral_shaft_fracture_orif",
+ "status": "ai_brief",
+ "prompt_version": "brief-v1",
+ "model": "claude-haiku-5-5",
+ "generated_at": "2026-12-09T04:52:40Z",
+ "evidence_base": "certified",
+ "approach_ids": [
+  "approach_lower_ext_thigh_lateral",
+  "distal_femur_medial_parapatellar",
+  "femoral_shaft_external_fixator_pin_locations",
+  "femoral_shaft_lateral_mipo"
+ ],
+ "evidence": {
+  "D1": {
+   "text": "Adult femoral-shaft fracture requiring operative stabilization after life-threatening conditions are stabilized. Primary structure at risk during exposure: Profunda femoris perforators.",
+   "kind": "certified:overview",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D2": {
+   "text": "Femur largest/strongest bone with anterior bow. Linea aspera on posterior middle third is key attachment and compressive strut. Thigh has 3 compartments.",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D3": {
+   "text": "Deforming forces: proximal fragment abducted (gluteus med/min) and flexed (iliopsoas); distal segment varus (adductors) and extension (gastrocnemius on posterior condyles).",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D4": {
+   "text": "Lateral approach: patient lateral or supine, incision along lateral thigh over vastus lateralis. Elevate or split vastus lateralis anteriorly from linea aspera to expose shaft. Protect perforating branches of profunda femoris.",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D5": {
+   "text": "Key neurovascular: femoral nerve/vessels anteromedial (retract carefully); sciatic nerve posterior (protect with position/retractors); profunda femoris perforators cross field laterally.",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D6": {
+   "text": "Reduction: traction, bumps, or external fix for length/alignment/rotation. Plate on lateral or anterolateral safe corridor (avoid medial neurovascular).",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D7": {
+   "text": "Blood loss: closed fractures significant (1-2L possible in thigh); open higher. Monitor compartments.",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D8": {
+   "text": "Lateral thigh: incision from greater trochanter region distally along lateral femur. Split vastus lateralis or elevate it from the lateral intermuscular septum along its posterior border. Identify and control perforators as they pierce lateral intermuscular septum.",
+   "kind": "certified:surgical_approach_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D9": {
+   "text": "Deep exposure: elevate vastus lateralis subperiosteally or split to linea aspera. Protect femoral neurovascular bundle by anterior retraction; sciatic lies posterior - use hip extension/knee flexion if needed for relaxation.",
+   "kind": "certified:surgical_approach_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D10": {
+   "text": "Fracture work: reduce with traction/ bumps/ clamps. Apply lateral plate (broad or narrow) in safe corridor. Check rotation/length with fluoro or direct. Close fascia loosely if compartment concern.",
+   "kind": "certified:surgical_approach_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D11": {
+   "text": "Profunda femoris perforators",
+   "kind": "certified:structures_at_risk",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D12": {
+   "text": "Femoral nerve and vessels (anteromedial)",
+   "kind": "certified:structures_at_risk",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D13": {
+   "text": "Sciatic nerve (posterior)",
+   "kind": "certified:structures_at_risk",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D14": {
+   "text": "Vastus lateralis and perforator bundle",
+   "kind": "certified:structures_at_risk",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D15": {
+   "text": "{'landmark': 'Lateral approach standard for ORIF/plating: patient lateral or supine, incision along lateral thigh, split",
+   "kind": "certified:key_landmarks",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D16": {
+   "text": "Greater trochanter and femoral condyles for length/rotation reference in shaft fractures.",
+   "kind": "certified:key_landmarks",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D17": {
+   "text": "Greater trochanter and femoral condyles for length/rotation reference in shaft fractures.",
+   "kind": "certified:key_landmarks",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D18": {
+   "text": "Greater trochanter and femoral condyles for length/rotation reference in shaft fractures.",
+   "kind": "certified:key_landmarks",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D19": {
+   "text": "{'landmark': 'Lateral approach standard for ORIF/plating: patient lateral or sup",
+   "kind": "certified:key_landmarks",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D20": {
+   "text": "Failure to control profunda femoris perforators early, leading to significant bleeding, obscured field, or thigh compartment syndrome.",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D21": {
+   "text": "Drifting medially during lateral exposure and injuring femoral neurovascular bundle (quad weakness or vascular injury).",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D22": {
+   "text": "Inadequate protection or awareness of posterior sciatic nerve during retraction or reduction, causing iatrogenic palsy.",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D23": {
+   "text": "Ignoring deforming forces (proximal abduction/flexion, distal varus/extension) leading to malreduction.",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D24": {
+   "text": "Placing plate too anterior or posterior without safe corridor, or failing to check rotation/length with fluoro/direct methods.",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D25": {
+   "text": "{\"layer_name\": \"Superficial (skin to vastus lateralis fascia)\", \"what_user_should_know\": \"Incision along lateral thigh centered over fracture or as planned for plate length. Develop subcutaneous plane to expose vastus lateralis fascia. Protect lateral cutaneous nerve branches if encountered.\", \"key_structures\": [\"Vastus lateralis fascia\", \"Lateral intermuscular septum\", \"Perforating vessels emerging laterally\"], \"str",
+   "kind": "certified:surgical_layers",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D26": {
+   "text": "{\"layer_name\": \"Deep (vastus lateralis elevation/split to femur)\", \"what_user_should_know\": \"Elevate or split vastus lateralis anteriorly from linea aspera. Identify and control perforators (profunda branches) as they cross from posterior to anterior. Expose the lateral femoral shaft subperiosteally for plate application. Protect anteromedial femoral bundle and posterior sciatic with retractors/position.\", \"key_struc",
+   "kind": "certified:surgical_layers",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D27": {
+   "text": "{\"layer_name\": \"Closure and compartment considerations\", \"what_user_should_know\": \"After plate fixation and reduction check, close fascia loosely if swelling or compartment risk. Skin closure in layers. Monitor thigh compartments post-op (high risk in closed fractures with significant blood loss into thigh).\", \"key_structures\": [\"Vastus lateralis fascia\", \"Subcutaneous tissue\", \"Skin\"], \"structures_at_risk\": [\"Compar",
+   "kind": "certified:surgical_layers",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D28": {
+   "text": "Profunda femoris perforators: identify/ligate early in vastus lateralis elevation; laceration causes thigh bleeding/hematoma/compartment risk.",
+   "kind": "certified:danger_zones",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D29": {
+   "text": "Femoral nerve/vessels anteromedial: stay lateral on bone, careful anterior retraction; injury causes quad weakness or vascular catastrophe.",
+   "kind": "certified:danger_zones",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D30": {
+   "text": "Sciatic nerve posterior: gentle retraction, position for relaxation; injury causes foot drop/sensory loss/pain.",
+   "kind": "certified:danger_zones",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D31": {
+   "text": "Thigh compartments: monitor post-op (closed fractures bleed significantly); missed syndrome leads to contracture/poor function.",
+   "kind": "certified:danger_zones",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D32": {
+   "text": "Review linked modules and source URLs",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D33": {
+   "text": "Memorize key SAR and landmarks",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D34": {
+   "text": "Practice the 10+ pimp questions",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D35": {
+   "text": "Walk through the night-before checklist",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D36": {
+   "text": "Confirm any case-specific fluoroscopy or approach details",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "A1": {
+   "text": "[Lateral approach to the femur (thigh)] corridor: Extraperiosteal plane along the lateral femur, elevating vastus lateralis anteriorly off the lateral intermuscular septum",
+   "kind": "approach:corridor",
+   "source": [
+    "Lateral approach to the femur (thigh)"
+   ]
+  },
+  "A2": {
+   "text": "[Lateral approach to the femur (thigh)] positioning: Position the patient supine on a radiolucent table with a bump under the ipsilateral hip, or lateral, with the limb free-draped so length, rotation, and alignment can be controlled.",
+   "kind": "approach:positioning",
+   "source": [
+    "Lateral approach to the femur (thigh)"
+   ]
+  },
+  "A3": {
+   "text": "[Lateral approach to the femur (thigh)] incision: Make a longitudinal lateral incision along the line from the greater trochanter to the lateral femoral condyle, centered over the fracture or planned implant and extended only as far as needed.",
+   "kind": "approach:incision",
+   "source": [
+    "Lateral approach to the femur (thigh)"
+   ]
+  },
+  "A4": {
+   "text": "[Lateral approach to the femur (thigh)] superficial interval: Incise the fascia lata and iliotibial tract in line with the skin incision to expose the vastus lateralis.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Lateral approach to the femur (thigh)"
+   ]
+  },
+  "A5": {
+   "text": "[Lateral approach to the femur (thigh)] deep interval: Reflect vastus lateralis anteriorly off the lateral intermuscular septum and elevate it extraperiosteally from the lateral femur; there is no true internervous plane because vastus lateralis is femoral-nerve innervated throughout.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Lateral approach to the femur (thigh)"
+   ]
+  },
+  "A6": {
+   "text": "[Lateral approach to the femur (thigh)] layers: Skin, subcutaneous tissue, fascia lata and iliotibial tract, vastus lateralis, and the periosteum of the lateral femur.",
+   "kind": "approach:layers",
+   "source": [
+    "Lateral approach to the femur (thigh)"
+   ]
+  },
+  "A7": {
+   "text": "[Lateral approach to the femur (thigh)] structures at risk: The perforating branches of the profunda femoris artery are the principal structures at risk; avulsion causes brisk bleeding and retraction into the posterior compartment.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Lateral approach to the femur (thigh)"
+   ]
+  },
+  "A8": {
+   "text": "[Lateral approach to the femur (thigh)] structures at risk: Femoral-nerve motor branches to vastus lateralis are endangered by dissection carried too far anteriorly or proximally into the muscle belly.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Lateral approach to the femur (thigh)"
+   ]
+  },
+  "A9": {
+   "text": "[Lateral approach to the femur (thigh)] danger zones: Control the profunda perforators as they traverse the lateral intermuscular septum before they are divided, because a retracted perforator bleeds into the posterior thigh and is difficult to retrieve.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Lateral approach to the femur (thigh)"
+   ]
+  },
+  "A10": {
+   "text": "[Lateral approach to the femur (thigh)] exposure: Provides access to the entire lateral femoral shaft for plate or nail fixation and is readily extensile both proximally and distally.",
+   "kind": "approach:exposure",
+   "source": [
+    "Lateral approach to the femur (thigh)"
+   ]
+  },
+  "A11": {
+   "text": "[Lateral approach to the femur (thigh)] indications: Used for femoral-shaft plating (open or minimally invasive), intertrochanteric and subtrochanteric fixation, and periprosthetic femoral fracture fixation.",
+   "kind": "approach:indications",
+   "source": [
+    "Lateral approach to the femur (thigh)"
+   ]
+  },
+  "A12": {
+   "text": "[Lateral approach to the femur (thigh)] closure: Reapproximate vastus lateralis to the intermuscular septum where feasible, repair the fascia lata and iliotibial tract, and close subcutaneous tissue and skin.",
+   "kind": "approach:closure",
+   "source": [
+    "Lateral approach to the femur (thigh)"
+   ]
+  },
+  "A13": {
+   "text": "[Medial parapatellar approach to the distal femur] corridor: Medial retinacular and capsular arthrotomy with lateral patellar dislocation and optional quadriceps extension",
+   "kind": "approach:corridor",
+   "source": [
+    "Medial parapatellar approach to the distal femur"
+   ]
+  },
+  "A14": {
+   "text": "[Medial parapatellar approach to the distal femur] positioning: Position supine on a radiolucent table with the knee freely flexed and the patella mobile enough for controlled lateral displacement.",
+   "kind": "approach:positioning",
+   "source": [
+    "Medial parapatellar approach to the distal femur"
+   ]
+  },
+  "A15": {
+   "text": "[Medial parapatellar approach to the distal femur] incision: Make a longitudinal slightly oblique medial parapatellar incision from about 5 cm above the superior patellar pole toward the tibial tubercle without raising broad skin flaps.",
+   "kind": "approach:incision",
+   "source": [
+    "Medial parapatellar approach to the distal femur"
+   ]
+  },
+  "A16": {
+   "text": "[Medial parapatellar approach to the distal femur] superficial interval: Preserve skin perfusion and the long saphenous vein where possible; expect small infrapatellar saphenous branches near the medial and inferior patella.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Medial parapatellar approach to the distal femur"
+   ]
+  },
+  "A17": {
+   "text": "[Medial parapatellar approach to the distal femur] deep interval: Incise the medial patellar retinaculum and capsule, lengthen proximally into quadriceps if needed, and dislocate the patella laterally with controlled knee flexion.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Medial parapatellar approach to the distal femur"
+   ]
+  },
+  "A18": {
+   "text": "[Medial parapatellar approach to the distal femur] layers: Skin, subcutaneous tissue with saphenous branches, medial retinaculum, joint capsule and synovium, then distal femoral articular surface.",
+   "kind": "approach:layers",
+   "source": [
+    "Medial parapatellar approach to the distal femur"
+   ]
+  },
+  "A19": {
+   "text": "[Medial parapatellar approach to the distal femur] structures at risk: Infrapatellar saphenous branches, long saphenous vein, patellar tendon insertion, skin blood supply, menisci, and articular cartilage are at risk.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Medial parapatellar approach to the distal femur"
+   ]
+  },
+  "A20": {
+   "text": "[Medial parapatellar approach to the distal femur] danger zones: Avoid broad skin flaps and forceful lateral patellar dislocation; inadequate release can avulse the patellar tendon from the tibial tubercle.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Medial parapatellar approach to the distal femur"
+   ]
+  },
+  "A21": {
+   "text": "[Medial parapatellar approach to the distal femur] exposure: Provides wide anterior visualization of both femoral condyles and the articular surface for reconstruction and retrograde-nail entry.",
+   "kind": "approach:exposure",
+   "source": [
+    "Medial parapatellar approach to the distal femur"
+   ]
+  },
+  "A22": {
+   "text": "[Medial parapatellar approach to the distal femur] indications: Use for medial femoral-condylar and selected intra-articular distal-femur fractures, and as an access option for retrograde nailing.",
+   "kind": "approach:indications",
+   "source": [
+    "Medial parapatellar approach to the distal femur"
+   ]
+  },
+  "A23": {
+   "text": "[Medial parapatellar approach to the distal femur] closure: Repair capsule and medial retinaculum anatomically, close any quadriceps extension with heavy absorbable suture, then close subcutaneous tissue and skin without strangulating medial flaps.",
+   "kind": "approach:closure",
+   "source": [
+    "Medial parapatellar approach to the distal femur"
+   ]
+  },
+  "A24": {
+   "text": "[External fixator pin locations in the femoral shaft] corridor: Anterolateral and direct lateral half-pin corridors through vastus lateralis into the femoral diaphysis, keeping medial neurovascular structures protected by the muscular envelope",
+   "kind": "approach:corridor",
+   "source": [
+    "External fixator pin locations in the femoral shaft"
+   ]
+  },
+  "A25": {
+   "text": "[External fixator pin locations in the femoral shaft] positioning: Position supine or lateral decubitus with the thigh accessible laterally and imaging available; lateral decubitus best exposes the shaft.",
+   "kind": "approach:positioning",
+   "source": [
+    "External fixator pin locations in the femoral shaft"
+   ]
+  },
+  "A26": {
+   "text": "[External fixator pin locations in the femoral shaft] incision: Make small lateral or anterolateral incisions over the chosen pin sites down to the iliotibial band and vastus lateralis.",
+   "kind": "approach:incision",
+   "source": [
+    "External fixator pin locations in the femoral shaft"
+   ]
+  },
+  "A27": {
+   "text": "[External fixator pin locations in the femoral shaft] superficial interval: Split the fascia lata and pass through or lift vastus lateralis; there is no true internervous plane because this is an intramuscular corridor.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "External fixator pin locations in the femoral shaft"
+   ]
+  },
+  "A28": {
+   "text": "[External fixator pin locations in the femoral shaft] deep interval: In the midshaft place anterolateral pins in the plane between vastus lateralis and rectus femoris, or direct lateral pins through vastus lateralis purchasing both cortices; proximally aim within the lateral face of the greater trochanter and distally use a direct lateral corridor.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "External fixator pin locations in the femoral shaft"
+   ]
+  },
+  "A29": {
+   "text": "[External fixator pin locations in the femoral shaft] layers: Skin, subcutaneous tissue, iliotibial band and fascia lata, vastus lateralis, and the lateral femoral cortex.",
+   "kind": "approach:layers",
+   "source": [
+    "External fixator pin locations in the femoral shaft"
+   ]
+  },
+  "A30": {
+   "text": "[External fixator pin locations in the femoral shaft] structures at risk: The perforating branches of the profunda femoris within vastus lateralis, the femoral vessels medially, and the sciatic nerve posteriorly are at risk; medial cortical perforation endangers the neurovascular structures.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "External fixator pin locations in the femoral shaft"
+   ]
+  },
+  "A31": {
+   "text": "[External fixator pin locations in the femoral shaft] danger zones: Medial cortical perforation and the posterolateral distal femur are danger zones; keep pins anterolateral to direct lateral and avoid a posterolateral distal exit.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "External fixator pin locations in the femoral shaft"
+   ]
+  },
+  "A32": {
+   "text": "[External fixator pin locations in the femoral shaft] exposure: Provides safe half-pin corridors along the femoral diaphysis rather than a formal open exposure.",
+   "kind": "approach:exposure",
+   "source": [
+    "External fixator pin locations in the femoral shaft"
+   ]
+  },
+  "A33": {
+   "text": "[External fixator pin locations in the femoral shaft] indications: Indicated for external fixator half-pin placement in the femoral shaft, commonly for damage-control stabilization.",
+   "kind": "approach:indications",
+   "source": [
+    "External fixator pin locations in the femoral shaft"
+   ]
+  },
+  "A34": {
+   "text": "[External fixator pin locations in the femoral shaft] closure: Close each incision loosely around the pin and ensure hemostasis of any divided perforating vessels.",
+   "kind": "approach:closure",
+   "source": [
+    "External fixator pin locations in the femoral shaft"
+   ]
+  },
+  "A35": {
+   "text": "[Minimally invasive lateral plate approach to the femoral shaft] corridor: Separated proximal and distal lateral windows connected by an extraperiosteal sub-vastus-lateralis tunnel for indirect plate insertion",
+   "kind": "approach:corridor",
+   "source": [
+    "Minimally invasive lateral plate approach to the femoral shaft"
+   ]
+  },
+  "A36": {
+   "text": "[Minimally invasive lateral plate approach to the femoral shaft] positioning: Position supine on a radiolucent table with traction or reduction aids available and unobstructed AP and lateral imaging from hip through knee.",
+   "kind": "approach:positioning",
+   "source": [
+    "Minimally invasive lateral plate approach to the femoral shaft"
+   ]
+  },
+  "A37": {
+   "text": "[Minimally invasive lateral plate approach to the femoral shaft] incision: Use short lateral proximal and distal incisions positioned for plate entry and terminal fixation, adding only small stab or reduction windows when essential.",
+   "kind": "approach:incision",
+   "source": [
+    "Minimally invasive lateral plate approach to the femoral shaft"
+   ]
+  },
+  "A38": {
+   "text": "[Minimally invasive lateral plate approach to the femoral shaft] superficial interval: Open fascia lata and vastus lateralis fascia only within each window; at midshaft use blunt spreading through vastus lateralis rather than broad muscle stripping.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Minimally invasive lateral plate approach to the femoral shaft"
+   ]
+  },
+  "A39": {
+   "text": "[Minimally invasive lateral plate approach to the femoral shaft] deep interval: Develop an extraperiosteal tunnel between vastus lateralis and lateral femoral cortex, then pass the plate beneath muscle without opening the fracture zone.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Minimally invasive lateral plate approach to the femoral shaft"
+   ]
+  },
+  "A40": {
+   "text": "[Minimally invasive lateral plate approach to the femoral shaft] layers: Skin windows, subcutaneous tissue, fascia lata, limited vastus lateralis fascia and muscle split, extraperiosteal submuscular plane, then lateral femoral cortex.",
+   "kind": "approach:layers",
+   "source": [
+    "Minimally invasive lateral plate approach to the femoral shaft"
+   ]
+  },
+  "A41": {
+   "text": "[Minimally invasive lateral plate approach to the femoral shaft] structures at risk: Profunda perforators, femoral vessels medially, sciatic nerve posteriorly, quadriceps blood supply, knee capsule distally, and fracture hematoma are at risk during blind tunneling and percutaneous fixation.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Minimally invasive lateral plate approach to the femoral shaft"
+   ]
+  },
+  "A42": {
+   "text": "[Minimally invasive lateral plate approach to the femoral shaft] danger zones: Keep the tunneler and plate continuously against the lateral cortex; a medial or posterior passage can injure the major neurovascular structures, while blind drilling can overpenetrate the far cortex.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Minimally invasive lateral plate approach to the femoral shaft"
+   ]
+  },
+  "A43": {
+   "text": "[Minimally invasive lateral plate approach to the femoral shaft] exposure: Provides proximal and distal fixation access while preserving the fracture hematoma, intervening soft-tissue envelope, and segmental blood supply.",
+   "kind": "approach:exposure",
+   "source": [
+    "Minimally invasive lateral plate approach to the femoral shaft"
+   ]
+  },
+  "A44": {
+   "text": "[Minimally invasive lateral plate approach to the femoral shaft] indications: Use for bridge plating of comminuted shaft fractures and selected patterns where preserving periosteal perfusion and fracture biology is a priority.",
+   "kind": "approach:indications",
+   "source": [
+    "Minimally invasive lateral plate approach to the femoral shaft"
+   ]
+  },
+  "A45": {
+   "text": "[Minimally invasive lateral plate approach to the femoral shaft] closure: Confirm hemostasis through every window, irrigate, release retractors, and close fascia lata and skin without converting the small incisions into tight compartments.",
+   "kind": "approach:closure",
+   "source": [
+    "Minimally invasive lateral plate approach to the femoral shaft"
+   ]
+  },
+  "F1": {
+   "text": "Femoral malrotation is quantified on axial CT by comparing the injured femur with the uninjured contralateral femur, with negative values indicating external malrotation and positive values indicating internal malrotation. (board fact, tested 4x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Malrotation defined as operative minus contralateral anteversion"
+   ]
+  },
+  "F2": {
+   "text": "Femoral neck fractures associated with ipsilateral femoral shaft fractures are frequently missed or diagnosed late when dedicated imaging is not used, with delayed diagnosis reported in roughly 19% to 31% of cases. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Occult femoral neck fracture is often missed; image the hip"
+   ]
+  },
+  "F3": {
+   "text": "A trochanteric entry femoral nail started lateral to the tip of the greater trochanter tends to produce varus malalignment. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Lateral trochanteric entry nail start causes varus malalignment"
+   ]
+  },
+  "F4": {
+   "text": "In unstable multiply injured patients, particularly those with head injury, external fixation is a viable alternative to early intramedullary nailing for femoral shaft fractures, as the advantages of early fracture fixation have been challenged. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Damage control external fixation for unstable polytrauma"
+   ]
+  },
+  "F5": {
+   "text": "Retained intramedullary implants in an infected nonunion must be removed, since infection is unlikely to be eradicated while foreign material remains in place. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Infected retained hardware must be removed"
+   ]
+  },
+  "F6": {
+   "text": "Increased fracture comminution is associated with higher rates of malrotation after femoral intramedullary nailing. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Comminution predicts malrotation after nailing"
+   ]
+  },
+  "F7": {
+   "text": "Hoop stresses from an overly anterior antegrade nail entry point can lead to iatrogenic fracture of the proximal femoral fragment. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Overly anterior antegrade entry causes proximal fragment fracture"
+   ]
+  },
+  "F8": {
+   "text": "Femoral intramedullary nails with a greater radius of curvature (straighter) than the femoral anterior bow can cause anterior perforation of the distal femur as the nail is impacted. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Nail too straight for bowed femur: anterior perforation"
+   ]
+  },
+  "F9": {
+   "text": "Use of a fracture table for femoral shaft fracture fixation can induce internal malrotation deformity. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Fracture table traction causes internal malrotation"
+   ]
+  },
+  "F10": {
+   "text": "Increased femoral anteversion relative to the normal side indicates internal rotation malalignment, while decreased anteversion indicates external rotation malalignment. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Internal malrotation equals increased anteversion and distal internal rotation"
+   ]
+  },
+  "F11": {
+   "text": "Anterior cortical impingement from a long straight nail is more likely with a posterior starting point, particularly in shorter patients with more bowed femurs. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Posterior starting point raises anterior cortex perforation risk"
+   ]
+  },
+  "F12": {
+   "text": "Reamed, statically locked intramedullary nailing is the standard treatment for diaphyseal femoral shaft fractures. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Reamed statically locked nailing is standard for diaphyseal fractures"
+   ]
+  },
+  "F13": {
+   "text": "Fine-cut (2-mm) CT of the femoral neck significantly improves detection of occult ipsilateral femoral neck fractures associated with femoral shaft fractures. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Fine-cut 2-mm CT of femoral neck detects occult fracture"
+   ]
+  },
+  "F14": {
+   "text": "Ipsilateral femoral neck fractures occur in roughly 1-9% of femoral shaft fractures. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Femoral neck fracture frequency with shaft fracture"
+   ]
+  },
+  "F15": {
+   "text": "In ipsilateral femoral neck and shaft fractures, the femoral neck fracture should be treated first, before fixation of the shaft fracture. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Ipsilateral neck and shaft: fix neck first and operatively"
+   ]
+  },
+  "F16": {
+   "text": "In adult femoral shaft fractures treated with intramedullary nails, union rate is equivalent for 10 mm nails and larger diameter nails. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Undersized nail: 10 mm nail sufficient for union"
+   ]
+  },
+  "F17": {
+   "text": "Ballistic femoral shaft fractures carry a higher risk of thigh compartment syndrome than closed blunt femoral shaft fractures. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Ballistic fractures carry higher thigh compartment syndrome risk"
+   ]
+  },
+  "F18": {
+   "text": "The CT capsular sign, a difference of >1 mm capsular distension between injured and uninjured sides on the axial soft tissue window, indicates an occult femoral neck fracture in the setting of a high-energy femoral shaft fracture. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Capsular distension sign indicates occult femoral neck fracture"
+   ]
+  },
+  "F19": {
+   "text": "Retrograde nailing through a cruciate-retaining TKA femoral component typically requires a more posterior nail start point because of the femoral notch recess, which often results in some degree of extension deformity. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Retrograde nail through CR TKA: posterior start, extension deformity"
+   ]
+  },
+  "F20": {
+   "text": "Treat midshaft femoral fractures with intramedullary nailing so patients can bear weight early. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Femoral shaft IM nailing allows early weight-bearing"
+   ]
+  },
+  "F21": {
+   "text": "Malalignment after femoral nailing is described by the position of the distal fragment relative to the proximal fragment. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Femoral nail malalignment: distal fragment relative to proximal"
+   ]
+  },
+  "F22": {
+   "text": "Anterior knee pain risk is worsened by a mismatch between nail radius of curvature and femoral radius of curvature, where the nail is straighter than the bowed femur. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Nail straighter than femoral bow raises anterior knee pain risk"
+   ]
+  },
+  "F23": {
+   "text": "Antegrade femoral nailing has a higher rate of hip pain than retrograde femoral nailing. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Antegrade nailing causes hip pain, gluteal, and quadriceps weakness"
+   ]
+  },
+  "F24": {
+   "text": "Following femoral shaft fixation with an antegrade nail, hip abductor (gluteal) weakness can persist and may improve over time. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Antegrade nailing causes gluteal weakness that improves"
+   ]
+  },
+  "F25": {
+   "text": "Plate augmentation with nail retention allows correction of nonunion site deformity and provides added compression at the nonunion site. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Nonunion treated with plate augmentation and nail retention"
+   ]
+  },
+  "F26": {
+   "text": "The contralateral normal femur is treated as neutral (0 degrees malrotation) when measuring femoral malrotation on axial CT. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Contralateral femur serves as 0 degree reference for malrotation"
+   ]
+  },
+  "F27": {
+   "text": "Ipsilateral femoral and tibial shaft fractures in a hemodynamically stable patient without other injuries can be treated definitively with retrograde femoral nailing and tibial intramedullary nailing rather than damage control external fixation. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Stable ipsilateral shaft fractures can be definitively nailed"
+   ]
+  },
+  "F28": {
+   "text": "Comminuted femoral shaft fractures fixed with a statically locked, appropriately sized IM nail can bear weight immediately. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Comminuted fractures with locked nail allow immediate weight-bearing"
+   ]
+  },
+  "F29": {
+   "text": "Antegrade femoral nailing of a femoral shaft fracture can be followed by long-term quadriceps (knee extension) weakness. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Antegrade nailing causes persistent quadriceps weakness"
+   ]
+  },
+  "F30": {
+   "text": "Four cons associated with retrograde femoral IM nail: Increased rate of interlocking screw irritation. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Retrograde nailing causes interlocking screw irritation"
+   ]
+  }
+ },
+ "common": {
+  "plan": "Direct lateral exposure, reduction, and lateral plate fixation of an adult femoral shaft fracture once life-threatening injuries are controlled. Protect profunda perforators, femoral nerve/vessels, and sciatic nerve.",
+  "indication": [
+   {
+    "text": "Adult femoral shaft fracture needing operative stabilization after life-threatening conditions are stabilized.",
+    "cite": [
+     "D1"
+    ]
+   },
+   {
+    "text": "Exclude an occult ipsilateral femoral neck fracture; delayed diagnosis is reported in roughly 19% to 31% of cases.",
+    "cite": [
+     "F2",
+     "F13"
+    ]
+   },
+   {
+    "text": "Reamed nailing is the standard for diaphyseal fractures, so confirm with the attending why a plate is being used.",
+    "cite": [
+     "F12"
+    ]
+   }
+  ],
+  "setup": [
+   {
+    "text": "Radiolucent table. Free-drape the limb so length, rotation, and alignment can be controlled.",
+    "cite": [
+     "A2",
+     "A36"
+    ]
+   },
+   {
+    "text": "Position supine with a bump under the ipsilateral hip, or lateral decubitus, with the thigh accessible laterally.",
+    "cite": [
+     "A2",
+     "D4",
+     "K"
+    ]
+   },
+   {
+    "text": "Fluoroscopy from hip to knee, AP and lateral, available before prep is finished.",
+    "cite": [
+     "A36"
+    ]
+   },
+   {
+    "text": "Avoid a fracture table; it can induce internal malrotation.",
+    "cite": [
+     "F9"
+    ]
+   },
+   {
+    "text": "Image the contralateral femur (CT or clinical) for rotation comparison.",
+    "cite": [
+     "F1",
+     "F26"
+    ]
+   },
+   {
+    "text": "Traction, bumps, or clamps and reduction aids set up before incision.",
+    "cite": [
+     "D6",
+     "D10",
+     "A36"
+    ]
+   }
+  ],
+  "approach": {
+   "name": "Lateral approach to the femur (vastus lateralis elevation)",
+   "incision": {
+    "text": "Longitudinal lateral incision along the line from greater trochanter toward lateral femoral condyle, centered on fracture or planned plate, extended only as needed.",
+    "cite": [
+     "A3",
+     "D8"
+    ]
+   },
+   "intervals": [
+    {
+     "text": "Incise fascia lata and iliotibial tract in line with the skin incision to expose vastus lateralis.",
+     "cite": [
+      "A4"
+     ]
+    },
+    {
+     "text": "Reflect vastus lateralis anteriorly off the lateral intermuscular septum, extraperiosteally, to the lateral femur.",
+     "cite": [
+      "A5",
+      "D9"
+     ]
+    }
+   ],
+   "exposure": [
+    {
+     "text": "Provides access to the entire lateral femoral shaft and is extensile proximally and distally.",
+     "cite": [
+      "A10"
+     ]
+    }
+   ]
+  },
+  "steps": [
+   {
+    "title": "Position and reduce",
+    "text": "Restore length and alignment with traction, bumps, or clamps. Correct proximal abduction/flexion and distal varus/extension.",
+    "cite": [
+     "D3",
+     "D6",
+     "D10",
+     "D23"
+    ]
+   },
+   {
+    "title": "Incise and expose fascia",
+    "text": "Make the lateral incision, incise fascia lata and iliotibial tract, and find the vastus lateralis.",
+    "cite": [
+     "A3",
+     "A4",
+     "D4"
+    ]
+   },
+   {
+    "title": "Control perforators first",
+    "text": "Identify profunda perforators crossing the lateral intermuscular septum and control them before dividing or retracting.",
+    "cite": [
+     "D28",
+     "A9",
+     "D20"
+    ]
+   },
+   {
+    "title": "Elevate vastus lateralis",
+    "text": "Reflect vastus anteriorly off the septum, staying on the lateral femur. Do not dissect far into the anterior muscle belly.",
+    "cite": [
+     "A5",
+     "A8",
+     "D26"
+    ]
+   },
+   {
+    "title": "Protect neurovascular bundles",
+    "text": "Keep retractors lateral on bone. Retract the femoral bundle anteromedially gently. Protect the sciatic nerve posteriorly; use hip extension and knee flexion to relax.",
+    "cite": [
+     "D29",
+     "D30",
+     "D9"
+    ]
+   },
+   {
+    "title": "Apply lateral plate",
+    "text": "Place the plate in the lateral safe corridor, neither too anterior nor too posterior, and fix to length and alignment.",
+    "cite": [
+     "D6",
+     "D10",
+     "D24"
+    ]
+   },
+   {
+    "title": "Check rotation and length",
+    "text": "Confirm on fluoroscopy and against the contralateral femur before final fixation.",
+    "cite": [
+     "F1",
+     "F10",
+     "D16",
+     "D24"
+    ]
+   },
+   {
+    "title": "Close in layers",
+    "text": "Reapproximate vastus lateralis to the septum where feasible, repair fascia lata and iliotibial tract, close subcutaneous tissue and skin. Close fascia loosely if swelling is significant.",
+    "cite": [
+     "A12",
+     "D27",
+     "D10"
+    ]
+   }
+  ],
+  "decisions": [
+   {
+    "title": "Reduction method",
+    "text": "Traction, bumps, or clamps to restore length, alignment, and rotation. Choose by fracture pattern and what holds the reduction.",
+    "cite": [
+     "D6",
+     "D10"
+    ]
+   },
+   {
+    "title": "Broad or narrow plate?",
+    "text": "Evidence allows either broad or narrow lateral plate. Choice is attending-dependent; confirm before the case.",
+    "cite": [
+     "D10"
+    ]
+   },
+   {
+    "title": "Occult neck fracture?",
+    "text": "If suspected, image the femoral neck with fine-cut CT first. A neck fracture is fixed before the shaft.",
+    "cite": [
+     "F13",
+     "F18",
+     "F15"
+    ]
+   },
+   {
+    "title": "Damage control instead?",
+    "text": "In an unstable multiply injured patient, external fixation is an alternative to early definitive fixation. Confirm stability before proceeding.",
+    "cite": [
+     "F4",
+     "D1"
+    ]
+   },
+   {
+    "title": "Close fascia loosely?",
+    "text": "Leave fascia loose if swelling or compartment risk is present; closure is otherwise anatomic.",
+    "cite": [
+     "D10",
+     "D27"
+    ]
+   }
+  ],
+  "danger": [
+   {
+    "structure": "Profunda femoris perforators",
+    "when": "Divided or retracted during vastus elevation across the lateral intermuscular septum.",
+    "protect": "Identify and control early, before dividing. A retracted perforator bleeds into the posterior thigh.",
+    "cite": [
+     "D28",
+     "A7",
+     "A9",
+     "D20"
+    ]
+   },
+   {
+    "structure": "Femoral nerve and vessels (anteromedial)",
+    "when": "Dissection or retraction drifts medial or anterior.",
+    "protect": "Stay lateral on bone; gentle anterior retraction only.",
+    "cite": [
+     "D29",
+     "D21",
+     "D5"
+    ]
+   },
+   {
+    "structure": "Femoral nerve motor branches to vastus lateralis",
+    "when": "Dissection carried too far anteriorly or proximally into the muscle belly.",
+    "protect": "Limit anterior reflection to the septum-to-bone plane.",
+    "cite": [
+     "A8"
+    ]
+   },
+   {
+    "structure": "Sciatic nerve (posterior)",
+    "when": "Posterior retraction or reduction maneuvers.",
+    "protect": "Gentle retraction; hip extension and knee flexion for relaxation.",
+    "cite": [
+     "D30",
+     "D22"
+    ]
+   },
+   {
+    "structure": "Thigh compartments",
+    "when": "Closed high-energy fractures bleed significantly into the thigh.",
+    "protect": "Monitor post-op; loose fascia closure if swelling.",
+    "cite": [
+     "D31",
+     "D7",
+     "D27"
+    ]
+   }
+  ],
+  "postop": {
+   "immobilization": "Typically none after plate fixation; confirm with attending.",
+   "weight_bearing": "Confirm with attending (see ask_attending).",
+   "motion": "Knee and hip motion protocol per attending.",
+   "dvt": "Prophylaxis agent and duration per attending.",
+   "follow_up": "Full-length femur radiographs at follow-up; interval per attending.",
+   "red_flags": [
+    "Tense thigh, pain out of proportion, or pain on passive stretch: compartment syndrome.",
+    "New foot drop or sensory loss: sciatic injury.",
+    "Pulse change, cool foot, or expanding thigh hematoma: vascular injury or bleeding."
+   ],
+   "ask_attending": [
+    "Weight-bearing status and duration?",
+    "Knee and hip ROM protocol?",
+    "DVT prophylaxis agent and duration?",
+    "Compartment check frequency and duration?",
+    "Post-op imaging timing?"
+   ],
+   "cite": [
+    "D31",
+    "D30",
+    "D29",
+    "D7"
+   ]
+  },
+  "must_know": [
+   {
+    "text": "Profunda femoris perforators are the main bleeding risk during lateral exposure; control them before dividing.",
+    "cite": [
+     "D28",
+     "A7"
+    ]
+   },
+   {
+    "text": "Femoral nerve and vessels lie anteromedial; sciatic nerve lies posterior.",
+    "cite": [
+     "D5"
+    ]
+   },
+   {
+    "text": "Deforming forces: proximal abducted and flexed; distal varus and extension.",
+    "cite": [
+     "D3"
+    ]
+   },
+   {
+    "text": "Malrotation is measured on axial CT against the contralateral femur; negative is external, positive is internal.",
+    "cite": [
+     "F1"
+    ]
+   },
+   {
+    "text": "A fracture table can induce internal malrotation.",
+    "cite": [
+     "F9"
+    ]
+   },
+   {
+    "text": "Closed thigh fractures can bleed 1-2 L and risk compartment syndrome.",
+    "cite": [
+     "D7"
+    ]
+   },
+   {
+    "text": "An ipsilateral femoral neck fracture is fixed before the shaft.",
+    "cite": [
+     "F15"
+    ]
+   }
+  ],
+  "oral_questions": [
+   {
+    "q": "Where are the profunda perforators and when do you control them?",
+    "a": "They cross the lateral intermuscular septum as they pierce it; control before dividing or retracting.",
+    "cite": [
+     "A9"
+    ]
+   },
+   {
+    "q": "Which nerve is at risk anteriorly and how do you protect it?",
+    "a": "Femoral nerve and vessels. Stay lateral on bone and retract gently.",
+    "cite": [
+     "D29"
+    ]
+   },
+   {
+    "q": "Name the deforming forces on the femoral shaft.",
+    "a": "Proximal fragment abducted and flexed; distal fragment varus and extended.",
+    "cite": [
+     "D3"
+    ]
+   },
+   {
+    "q": "How do you check rotation intraoperatively?",
+    "a": "Compare against the contralateral femur on fluoroscopy and by clinical rotation before final fixation.",
+    "cite": [
+     "F1",
+     "F26"
+    ]
+   },
+   {
+    "q": "What injures the sciatic nerve in this approach?",
+    "a": "Posterior retraction or reduction maneuvers; protect with gentle retraction and hip extension/knee flexion.",
+    "cite": [
+     "D30",
+     "D22"
+    ]
+   },
+   {
+    "q": "Why avoid a fracture table?",
+    "a": "It can induce internal malrotation deformity.",
+    "cite": [
+     "F9"
+    ]
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "open_lateral_plate",
+   "label": "Open lateral plate, diaphyseal fracture",
+   "your_case": "Diaphyseal femoral shaft fracture fixed through a direct lateral approach with open reduction.",
+   "match_terms": [
+    "lateral",
+    "open",
+    "standard",
+    "direct lateral",
+    "lateral plate",
+    "diaphyseal",
+    "simple"
+   ],
+   "is_default": true,
+   "plan": "Direct lateral exposure, anatomic reduction, and lateral plate fixation.",
+   "approach_name": "",
+   "approach_notes": [],
+   "critical_moments": [
+    {
+     "step": "Reduce and confirm alignment before final plate fixation",
+     "check": "Length, alignment, and rotation match the contralateral femur on AP and lateral fluoroscopy.",
+     "mistake": "Malrotation fixed in place; it is hard to correct once screws are placed.",
+     "cite": [
+      "F1",
+      "F26",
+      "D24"
+     ]
+    },
+    {
+     "step": "Place plate in the lateral safe corridor",
+     "check": "Plate centered laterally on AP and lateral fluoroscopy, not drifting anterior or posterior.",
+     "mistake": "Plate placed too anterior or posterior with no safe corridor; impingement or failure.",
+     "cite": [
+      "D24",
+      "D6"
+     ]
+    },
+    {
+     "step": "Control perforators during vastus elevation",
+     "check": "Perforators identified and controlled before vastus is reflected.",
+     "mistake": "Retracted perforator bleeds into the posterior thigh, obscures the field, and raises compartment risk.",
+     "cite": [
+      "D28",
+      "A9",
+      "D20"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Broad or narrow plate?",
+     "text": "Attending-dependent; evidence allows either broad or narrow lateral plate.",
+     "cite": [
+      "D10"
+     ]
+    },
+    {
+     "title": "Close fascia loosely?",
+     "text": "Loose fascia closure if swelling or compartment concern at the end of the case.",
+     "cite": [
+      "D10",
+      "D27"
+     ]
+    }
+   ],
+   "danger": [],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Monitor thigh compartments post-op; closed fractures bleed heavily into the thigh.",
+     "cite": [
+      "D31",
+      "D7"
+     ]
+    },
+    {
+     "text": "Confirm weight-bearing and DVT plan with attending before writing orders.",
+     "cite": [
+      "D31"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mipo_bridge",
+   "label": "Comminuted fracture, MIPO bridge plating",
+   "your_case": "Comminuted diaphyseal fracture bridged with a lateral plate through proximal and distal windows, preserving hematoma and periosteal blood supply.",
+   "match_terms": [
+    "comminuted",
+    "mipo",
+    "minimally invasive",
+    "bridge",
+    "bridge plate",
+    "biology",
+    "indirect reduction",
+    "submuscular"
+   ],
+   "is_default": false,
+   "plan": "Bridge plate through proximal and distal windows with an extraperiosteal submuscular tunnel, preserving fracture biology.",
+   "approach_name": "Minimally invasive lateral plate approach",
+   "approach_notes": [
+    {
+     "text": "Short proximal and distal lateral incisions for plate entry and terminal fixation; add small windows only when essential.",
+     "cite": [
+      "A37"
+     ]
+    },
+    {
+     "text": "Open fascia lata and vastus fascia only within each window; use blunt spreading through vastus at midshaft.",
+     "cite": [
+      "A38"
+     ]
+    },
+    {
+     "text": "Develop an extraperiosteal tunnel between vastus lateralis and lateral cortex; pass the plate beneath muscle without opening the fracture zone.",
+     "cite": [
+      "A39"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Pass tunneler and plate against the lateral cortex",
+     "check": "Fluoroscopy shows the plate against the lateral cortex through the full tunnel.",
+     "mistake": "Medial or posterior passage injures femoral vessels or sciatic nerve; blind drilling overpenetrates the far cortex.",
+     "cite": [
+      "A42",
+      "A41"
+     ]
+    },
+    {
+     "step": "Indirect reduction and rotation check before locking",
+     "check": "Length, alignment, and rotation confirmed on fluoroscopy and against the contralateral femur before locking screws.",
+     "mistake": "Comminution with indirect reduction increases malrotation risk; the deformity is locked in.",
+     "cite": [
+      "F6",
+      "F1",
+      "D24"
+     ]
+    },
+    {
+     "step": "Confirm hemostasis through every window",
+     "check": "All windows dry before closure.",
+     "mistake": "Bleeding into the thigh compartment after closure.",
+     "cite": [
+      "A45",
+      "D31"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "MIPO versus open reduction?",
+     "text": "Choose MIPO when the fracture is comminuted and preserving biology is a priority. Convert to open reduction if reduction cannot be achieved indirectly.",
+     "cite": [
+      "A44",
+      "F6"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Profunda perforators within windows and tunnel",
+     "when": "Tunneling or spreading through vastus lateralis.",
+     "protect": "Blunt spreading only; control bleeding through each window.",
+     "cite": [
+      "A41"
+     ]
+    },
+    {
+     "structure": "Femoral vessels medially and sciatic nerve posteriorly",
+     "when": "Blind tunneling passes medial or posterior to the lateral cortex.",
+     "protect": "Keep tunneler and plate continuously against the lateral cortex.",
+     "cite": [
+      "A42",
+      "A41"
+     ]
+    },
+    {
+     "structure": "Knee capsule distally",
+     "when": "Distal window extended or distal screw overpenetrates.",
+     "protect": "Check distal screw length on fluoroscopy.",
+     "cite": [
+      "A41",
+      "A42"
+     ]
+    }
+   ],
+   "weight_bearing": "Confirm with attending; comminuted bridge-plating protocol is not in evidence.",
+   "postop_notes": [
+    {
+     "text": "Monitor thigh compartments as for open plating; comminuted and closed fractures bleed.",
+     "cite": [
+      "D31",
+      "D7"
+     ]
+    },
+    {
+     "text": "Check wound drainage at each window; confirm drain and dressing plan with attending.",
+     "cite": [
+      "A45"
+     ]
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  "Weight-bearing status, duration, and DVT prophylaxis are not in the evidence; ask attending.",
+  "Knee and hip ROM protocol and follow-up imaging interval are not in the evidence.",
+  "Broad versus narrow plate choice and plate length rules are not in the evidence.",
+  "Post-op compartment check frequency and duration are not in the evidence.",
+  "Most F-series board facts concern intramedullary nailing and were not used except where they apply to any fixation (rotation, fracture table, neck fracture, comminution).",
+  "Damage-control external fixation pin technique (A24-A34) is not part of this ORIF case and was not used."
+ ]
+}
