@@ -285,7 +285,15 @@ async def stream_caseprep_packet(
         pipeline_status["approach_graph"]["selection_matches"] = (
             shadow["decision"].get("selected_approach_id") == approach_prep["decision"].get("selected_approach_id")
         )
-    if provider_mode == "approved_graph" and not approach_prep["coverage"].get("approach_id"):
+    # Ask the user to pick only when there is something to pick. With no eligible
+    # approach (e.g. a procedure whose mappings are all still under review) a
+    # clarification with zero options is a dead end, so build the packet without
+    # approach content instead: pimp questions, Essentials and any AI draft still serve.
+    if (
+        provider_mode == "approved_graph"
+        and not approach_prep["coverage"].get("approach_id")
+        and approach_prep["decision"].get("approaches")
+    ):
         refine_task.cancel()
         decision = approach_prep["decision"]
         yield protocol.clarification_event(identity, decision["message"], [
