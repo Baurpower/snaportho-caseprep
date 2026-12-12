@@ -372,7 +372,8 @@ async def stream_caseprep_packet_v1_2(
                 board = case_briefs.load_board(slug)
                 brief = case_briefs.load_brief(slug)
                 if brief:
-                    variant, variant_matched = case_briefs.pick_variant(brief, prompt)
+                    selected_approach = (header.get("approach_coverage") or {}).get("approach_name")
+                    variant, variant_matched = case_briefs.pick_variant(brief, prompt, selected_approach)
                     header["case_variant"] = variant.get("label")
                     header["case_variants"] = [v.get("label") for v in brief["variants"]]
                 elif not certified:

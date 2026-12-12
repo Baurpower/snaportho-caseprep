@@ -162,6 +162,13 @@
    "severity": "minor",
    "before": "Radial palsy exploration at about 3.5-4 months (F28) or later?",
    "after": "Radial palsy exploration at about 3.5-4 months or later?"
+  },
+  {
+   "location": "common.steps[5].text",
+   "severity": "critical",
+   "before": "Place jig-end screws through sleeves after spreading bluntly to bone. Confirm rotation, then close the gap by back-slapping before freehand locking.",
+   "after": "Confirm rotation before locking. To close a distraction gap, lock distally first and back-slap the nail before jig locking, or lock through the jig first and compress up through the flexed elbow before distal locking.",
+   "by": "claude 2026-12-12 post-deploy audit, needs surgeon confirmation"
   }
  ],
  "declined": [
