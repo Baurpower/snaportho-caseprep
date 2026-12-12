@@ -1,0 +1,43 @@
+{
+ "slug": "acl_reconstruction",
+ "fixed": [
+  {
+   "location": "common.danger[2]",
+   "severity": "major",
+   "before": "{\"structure\": \"MCL and medial capsule\", \"when\": \"Tibial tunnel drilling and notch work\", \"protect\": \"Keep the tibial start anteromedial and avoid over-retraction, which causes medial laxity or pain.\", \"cite\": [\"D13\", \"D31\"]}",
+   "after": "{\"structure\": \"Popliteal artery and tibial nerve\", \"when\": \"Advancing the tibial guide pin and reamer\", \"protect\": \"Cap the guide pin with a curette under direct view; never advance pin or reamer past the footprint.\", \"cite\": [\"R1\"]}"
+  },
+  {
+   "location": "common.approach.incision",
+   "severity": "minor",
+   "before": "{\"text\": \"Anterolateral portal just lateral to the patellar tendon at the joint line (soft spot). Anteromedial portal made under direct vision.\", \"cite\": [\"D8\", \"D25\"]}",
+   "after": "{\"text\": \"Anterolateral portal just lateral to the patellar tendon, about 1 cm above the joint line at the inferior patellar pole. Anteromedial portal made under direct vision.\", \"cite\": [\"D25\", \"R2\"]}"
+  },
+  {
+   "location": "variants[2].match_terms",
+   "severity": "major",
+   "before": "[\"pediatric\", \"skeletally immature\", \"open physes\", \"physeal sparing\", \"kocher\", \"itb\", \"iliotibial band\", \"adolescent\"]",
+   "after": "[\"skeletally immature\", \"open physes\", \"physeal sparing\", \"kocher\", \"itb\", \"iliotibial band\", \"prepubescent\"]"
+  },
+  {
+   "location": "variants[2].your_case (routing clarity)",
+   "severity": "minor",
+   "before": "Prepubescent child with an ACL rupture (boys 12 or younger, girls 11 or younger).",
+   "after": "Prepubescent child (Tanner 1-2; boys 12 or younger, girls 11 or younger) with an ACL rupture."
+  }
+ ],
+ "declined": [
+  {
+   "location": "missing_variants: Allograft / revision ACL reconstruction",
+   "severity": "variant",
+   "reason": "Revision is usually booked as its own case with staged bone grafting and malalignment workup; not added here to stay within 5 variants."
+  }
+ ],
+ "variants_added": [
+  "Adolescent near skeletal maturity (transphyseal soft-tissue graft)",
+  "Quadriceps tendon autograft"
+ ],
+ "structural": [
+  "Moved 'adolescent' and 'pediatric' routing from the prepubescent ITB variant to a new adolescent transphyseal variant."
+ ]
+}

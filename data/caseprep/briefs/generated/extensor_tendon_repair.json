@@ -718,6 +718,69 @@
    "source": [
     "Board fact: Small residual extensor lag under 10 degrees is benign"
    ]
+  },
+  "R1": {
+   "text": "At the floor of the fourth compartment the PIN is a terminal sensory and articular branch; injury there causes a painful neuroma but no motor loss.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "In fight bites, streptococci and Staphylococcus aureus are the most common organisms; Eikenella corrodens is the characteristic human-bite organism, covered by ampicillin-sulbactam.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R3": {
+   "text": "Zone V lacerations often cut the sagittal band; it is repaired with the tendon to keep the tendon centralized over the MCP and prevent subluxation.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R4": {
+   "text": "Over the proximal phalanx the extensor tendon is broad and thin, and lacerations are often partial, sparing one or both lateral bands.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R5": {
+   "text": "Zone IV repairs use fine running or figure-of-eight sutures without shortening the tendon; PIP extension splinting with early short-arc motion limits adhesions.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R6": {
+   "text": "A cut EPL retracts proximally and may need retrieval through a separate incision near Lister's tubercle; intact thumb intrinsics can still extend the IP weakly, so test retropulsion.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R7": {
+   "text": "After thumb extensor repair, the wrist is splinted in extension with the thumb MCP and IP extended, then protected motion per therapy.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R8": {
+   "text": "The superficial radial nerve branches run subcutaneously over the dorsoradial wrist and thumb.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R9": {
+   "text": "EPL is thick enough over the metacarpal and wrist for a core suture; EPB and the thin tendon over the thumb phalanges take running or mattress sutures.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
@@ -1037,10 +1100,11 @@
    },
    {
     "q": "How do you manage a fight bite over the MCP?",
-    "a": "Surgical MCP joint debridement, loose or delayed closure and IV antibiotics; Eikenella corrodens is the usual organism.",
+    "a": "Surgical MCP joint debridement, loose or delayed closure and IV antibiotics. Strep and Staph are most common; Eikenella is characteristic, so cover with ampicillin-sulbactam.",
     "cite": [
      "D4",
-     "D90"
+     "D90",
+     "R2"
     ]
    }
   ],
@@ -1069,7 +1133,7 @@
     "bite"
    ],
    "is_default": true,
-   "plan": "Retrieve ends through the juncturae, directly repair the tendon, then use a relative motion splint with early protected active motion.",
+   "plan": "Retrieve ends, repair the tendon and any cut sagittal band to keep the tendon centralized, then relative motion splint with early protected active motion.",
    "approach_name": "Dorsal longitudinal incision over the metacarpal, extended to retrieve ends",
    "approach_notes": [
     {
@@ -1148,6 +1212,13 @@
      "text": "Bite wound: debridement and IV antibiotics; loose or delayed closure.",
      "cite": [
       "D4"
+     ]
+    },
+    {
+     "text": "Sagittal band repaired: watch for tendon subluxation off the MCP as motion starts.",
+     "cite": [
+      "R3",
+      "D10"
      ]
     }
    ]
@@ -1316,10 +1387,11 @@
     {
      "step": "Identify the posterior interosseous nerve on the floor of the fourth compartment before deep dissection.",
      "check": "Nerve seen and protected away from traction.",
-     "mistake": "Iatrogenic PIN injury with loss of finger and thumb extension.",
+     "mistake": "Traction or transection of the terminal PIN causes a painful neuroma; motor function is unaffected at this level.",
      "cite": [
       "D35",
-      "D75"
+      "D75",
+      "R1"
      ]
     },
     {
@@ -1366,6 +1438,162 @@
      ]
     }
    ]
+  },
+  {
+   "id": "zone4",
+   "label": "Zone IV laceration (proximal phalanx)",
+   "your_case": "Laceration over the proximal phalanx; the broad, thin extensor is often partly cut, sometimes sparing the lateral bands.",
+   "match_terms": [
+    "zone iv",
+    "zone 4",
+    "proximal phalanx",
+    "lateral band"
+   ],
+   "is_default": false,
+   "plan": "Repair the cut portion with fine running or figure-of-eight sutures without shortening, then early protected motion to limit adhesions.",
+   "approach_name": "Dorsal curved or longitudinal incision over the proximal phalanx",
+   "approach_notes": [
+    {
+     "text": "Incorporate the wound; split the extensor along its midline fibers or between lateral band and central slip.",
+     "cite": [
+      "D24"
+     ]
+    },
+    {
+     "text": "Do not carry the split so far distal that it injures the central slip.",
+     "cite": [
+      "D24"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Measure the cut width and check both lateral bands and the central tendon.",
+     "check": "Width cut documented; repair if complete or over 50%.",
+     "mistake": "Missing a lateral band or central tendon cut leaves a PIP extensor lag.",
+     "cite": [
+      "R4",
+      "D1",
+      "D2"
+     ]
+    },
+    {
+     "step": "Repair the flat tendon with running or figure-of-eight sutures without shortening it.",
+     "check": "No gap on passive PIP flexion under direct vision.",
+     "mistake": "Shortening or bunching the tendon limits PIP flexion.",
+     "cite": [
+      "R5"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Splint protocol?",
+     "text": "PIP extension splint with early short-arc motion and dynamic splinting to limit adhesions; tenolysis if they persist.",
+     "cite": [
+      "D64",
+      "R5"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Central slip",
+     "when": "Extending the tendon split distally",
+     "protect": "Stop the split proximal to the central slip insertion.",
+     "cite": [
+      "D24"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Adhesions to the proximal phalanx are common; start protected motion early.",
+     "cite": [
+      "D64"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "thumb",
+   "label": "Thumb extensor laceration (EPL or EPB, zones T-I to T-V)",
+   "your_case": "Laceration of the EPL or EPB over the thumb or dorsoradial wrist; a cut EPL retracts proximally.",
+   "match_terms": [
+    "thumb",
+    "epl",
+    "epb",
+    "extensor pollicis longus",
+    "extensor pollicis brevis",
+    "thumb mallet",
+    "retropulsion"
+   ],
+   "is_default": false,
+   "plan": "Retrieve and repair EPL and EPB, then splint the wrist and thumb extended with protected motion.",
+   "approach_name": "Dorsal thumb incision through the wound, extended toward Lister's tubercle as needed",
+   "approach_notes": [
+    {
+     "text": "A retracted EPL may need a separate incision near Lister's tubercle to retrieve it.",
+     "cite": [
+      "R6"
+     ]
+    },
+    {
+     "text": "Superficial radial nerve branches run in the subcutaneous layer; protect them.",
+     "cite": [
+      "R8"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Find the proximal EPL end, which retracts.",
+     "check": "Both ends identified and approximated without tension with the wrist extended.",
+     "mistake": "Calling EPL intact because intrinsics extend the IP; test retropulsion.",
+     "cite": [
+      "R6"
+     ]
+    },
+    {
+     "step": "Core-suture the thicker EPL; repair EPB and thin distal tendon with running or mattress sutures.",
+     "check": "Thumb MCP and IP rest extended with no gap on gentle passive flexion.",
+     "mistake": "A gapped repair leaves an extension lag.",
+     "cite": [
+      "R9"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Ends will not meet or rupture was attritional?",
+     "text": "Primary repair usually fails; plan EIP to EPL transfer or palmaris longus graft.",
+     "cite": [
+      "D11",
+      "D32",
+      "D43"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Superficial radial nerve branches",
+     "when": "Dorsoradial thumb and wrist exposure",
+     "protect": "Identify and retract; do not trap them in closure.",
+     "cite": [
+      "R8"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Splint the wrist extended with the thumb MCP and IP extended, then protected motion per therapy.",
+     "cite": [
+      "R7"
+     ]
+    }
+   ]
   }
  ],
  "gaps": [
@@ -1374,5 +1602,12 @@
   "No evidence on the zone I-III splint protocol after repair; DIP versus PIP positioning is not specified.",
   "No evidence on antibiotic duration after a bite wound.",
   "No evidence on suture removal timing by zone beyond 10-14 days."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 6
+  }
  ]
 }

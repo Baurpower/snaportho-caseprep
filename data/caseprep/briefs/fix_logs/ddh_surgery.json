@@ -1,0 +1,57 @@
+{
+ "slug": "ddh_surgery",
+ "fixed": [
+  {
+   "location": "variants[2].danger[1]",
+   "severity": "major",
+   "before": "{\"structure\": \"Femoral neurovascular bundle\", \"when\": \"Releasing the psoas through the anterior approach.\", \"protect\": \"Identify and retract. It lies medial to the iliopsoas.\", \"cite\": [\"D42\"]}",
+   "after": "{\"structure\": \"Femoral nerve and vessels\", \"when\": \"Releasing or lengthening the psoas through the anterior approach.\", \"protect\": \"The femoral nerve lies on the anterior iliopsoas, lateral to the artery; identify and protect it before fractional psoas lengthening at the pelvic brim.\", \"cite\": [\"R1\"]}"
+  },
+  {
+   "location": "variants[2].critical_moments[2]",
+   "severity": "major",
+   "before": "{\"step\": \"Perform the pelvic osteotomy only after congruent reduction is confirmed on an abduction-internal rotation view.\", \"check\": \"Congruent reduction on abduction-IR view with satisfactory ROM.\", \"mistake\": \"Osteotomy performed on an unreduced or incongruent hip.\", \"cite\": [\"D53\", \"D35\"]}",
+   "after": "{\"step\": \"After congruent reduction, expose the sciatic notch subperiosteally from both tables with notch retractors before the Gigli saw or osteotome.\", \"check\": \"Congruent reduction on the abduction-internal rotation view; retractors seated in the notch inside the periosteum.\", \"mistake\": \"Osteotomy on an incongruent hip, or a saw outside the periosteum injuring the sciatic nerve or superior gluteal vessels.\", \"cite\": [\"D53\", \"D35\", \"R2\"]}"
+  },
+  {
+   "location": "variants[2].decisions[0]",
+   "severity": "minor",
+   "before": "Salter or Pemberton at about 2-10 years. Triple in older children with open triradiate. PAO once triradiate is closed.",
+   "after": "Salter about 18 months to 6 years with concentric reduction; Pemberton or Dega until triradiate closure; triple in older children; PAO once closed."
+  },
+  {
+   "location": "variants[1].decisions[1]",
+   "severity": "minor",
+   "before": "Decided by reduced-hip tension. Needed in most children over 36 months with high dislocation.",
+   "after": "Not needed in infants; if tension demands shortening, convert to the anterior approach."
+  },
+  {
+   "location": "variants[1].danger[1]",
+   "severity": "minor",
+   "before": "(no obturator nerve danger)",
+   "after": "Added danger: obturator nerve branches; protect the anterior branch on adductor brevis and the posterior branch on adductor magnus."
+  },
+  {
+   "location": "variants[2].match_terms",
+   "severity": "minor",
+   "before": "[\"anterior\", \"open reduction anterior\", \"over 18 months\", \"osteotomy\", \"salter\", \"pemberton\", \"pao\", \"triple\", \"femoral shortening\"]",
+   "after": "[\"anterior\", \"open\", \"open reduction\", \"open reduction anterior\", \"anterior open reduction\", \"over 18 months\", \"femoral shortening\", \"capsulorrhaphy\", \"smith-petersen\"]"
+  }
+ ],
+ "declined": [
+  {
+   "location": "common.steps[1]",
+   "severity": "minor",
+   "reason": "Brief matches the tested teaching in its evidence (5-6 mm acceptable, over 6 mm predicts failure); published thresholds range 5-7 mm, so debatable."
+  }
+ ],
+ "variants_added": [
+  "Isolated pelvic and/or femoral osteotomy for residual dysplasia after prior reduction (no open reduction)",
+  "Pavlik harness management (0-6 months)"
+ ],
+ "structural": [
+  "Corrected variants[2].approach_notes[2], which repeated the femoral nerve location error.",
+  "Aligned common.must_know[5] with the corrected osteotomy age ranges.",
+  "Moved osteotomy terms (osteotomy, salter, pemberton, dega) to the new residual dysplasia osteotomy variant; dropped pao and triple; added open reduction terms to the anterior variant."
+ ]
+}

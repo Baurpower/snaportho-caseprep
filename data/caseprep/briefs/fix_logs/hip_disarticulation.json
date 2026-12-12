@@ -1,0 +1,85 @@
+{
+ "slug": "hip_disarticulation",
+ "fixed": [
+  {
+   "location": "common.indication[0]",
+   "severity": "major",
+   "before": "{\"text\": \"Last-resort salvage for recurrent hip periprosthetic infection that repeatedly fails treatment, after options such as arthrodesis.\", \"cite\": [\"D5\", \"D39\", \"D50\"]}",
+   "after": "{\"text\": \"Last-resort salvage for recurrent hip PJI failing debridement, staged revision and resection arthroplasty (Girdlestone), or with life-threatening sepsis.\", \"cite\": [\"D39\", \"R1\"]}"
+  },
+  {
+   "location": "variants[1].your_case",
+   "severity": "major",
+   "before": "Recurrent hip periprosthetic joint infection that repeatedly fails treatment, after options such as arthrodesis.",
+   "after": "Recurrent hip PJI that fails debridement, staged revision and resection arthroplasty (Girdlestone)."
+  },
+  {
+   "location": "variants[1].decisions[0]",
+   "severity": "major",
+   "before": "{\"text\": \"Disarticulation only after arthrodesis or similar salvage has been considered and failed.\", \"cite\": [\"D5\", \"D50\"]}",
+   "after": "{\"text\": \"Disarticulation only after debridement, staged revision and resection arthroplasty have failed, or for life-threatening sepsis.\", \"cite\": [\"R1\"]}"
+  },
+  {
+   "location": "variants[1].match_terms",
+   "severity": "major",
+   "before": "pji, periprosthetic, hip infection, infected, failed arthrodesis, recurrent infection",
+   "after": "pji, periprosthetic, hip infection, infected, failed girdlestone, recurrent infection, resection arthroplasty"
+  },
+  {
+   "location": "common.danger[2]",
+   "severity": "major",
+   "before": "{\"when\": \"Near anterior incision, about 10-15 mm medial to ASIS.\", \"protect\": \"Identify early and retract; avoid sectioning during flap raise.\", \"cite\": [\"D14\", \"D25\"]}",
+   "after": "{\"when\": \"Anterior limb of the incision near the ASIS.\", \"protect\": \"Identify, place under gentle traction and transect sharply so the end retracts away from the scar.\", \"cite\": [\"D14\", \"R2\"]}"
+  },
+  {
+   "location": "common.approach.exposure[0]",
+   "severity": "minor",
+   "before": "{\"text\": \"Expose femoral triangle; identify the lateral femoral cutaneous nerve about 10-15 mm medial to the ASIS and protect it.\", \"cite\": [\"D14\", \"D25\"]}",
+   "after": "{\"text\": \"Expose femoral triangle; identify the LFCN about 10-15 mm medial to the ASIS and transect it sharply under gentle traction.\", \"cite\": [\"D14\", \"D25\", \"R2\"]}"
+  },
+  {
+   "location": "common.steps[0]",
+   "severity": "minor",
+   "before": "{\"title\": \"Raise anterior flap and find LFCN\", \"text\": \"Incise racquet, raise skin. Identify LFCN near the anterior limb and protect it.\", \"cite\": [\"D12\", \"D14\"]}",
+   "after": "{\"title\": \"Raise anterior flap and cut LFCN\", \"text\": \"Incise racquet, raise skin. Identify the LFCN near the anterior limb and transect it under gentle traction.\", \"cite\": [\"D12\", \"D14\", \"R2\"]}"
+  },
+  {
+   "location": "variants[0].plan",
+   "severity": "major",
+   "before": "Disarticulate through damaged tissue with early proximal femoral control and a flap viability check before closure.",
+   "after": "Disarticulate with early proximal femoral control, debride to viable tissue, and leave open or under NPWT for second-look debridement and delayed closure with the best available flap."
+  },
+  {
+   "location": "variants[0].decisions[1] (added)",
+   "severity": "major",
+   "before": "",
+   "after": "Contaminated or doubtful tissue: leave open or NPWT, second look in 24-48 hours, delayed closure."
+  },
+  {
+   "location": "common.indication[1]",
+   "severity": "minor",
+   "before": "{\"text\": \"Trauma: nonviable limb, irreparable vascular injury, warm ischemia over 8 hours, or severe crush with minimal viable tissue favors amputation.\", \"cite\": [\"D2\", \"D38\"]}",
+   "after": "{\"text\": \"Trauma: nonviable limb, irreparable vascular injury, warm ischemia over 6 hours, or severe crush with minimal viable tissue favors amputation.\", \"cite\": [\"D38\", \"R4\"]}"
+  },
+  {
+   "location": "variants[0].your_case",
+   "severity": "minor",
+   "before": "Nonviable limb, irreparable vascular injury, warm ischemia over 8 hours, or severe crush with minimal viable tissue.",
+   "after": "Nonviable limb, irreparable vascular injury, warm ischemia over 6 hours, or severe crush with minimal viable tissue."
+  },
+  {
+   "location": "variants[2].critical_moments[1]",
+   "severity": "minor",
+   "before": "{\"step\": \"Dissect in tumor-free planes and avoid spilling tumor during removal.\", \"check\": \"Specimen intact; no tumor spillage into wound.\", \"cite\": [\"D1\", \"K\"]}",
+   "after": "{\"step\": \"Excise the biopsy tract en bloc with the specimen and dissect in tumor-free planes, designing flaps around the tract and tumor.\", \"check\": \"Specimen intact with biopsy tract attached; no tumor spillage into the wound.\", \"cite\": [\"D1\", \"R5\"]}"
+  }
+ ],
+ "declined": [],
+ "variants_added": [
+  "nsti_sepsis",
+  "paraplegic_pressure_ulcer"
+ ],
+ "structural": [
+  "Added necrotizing infection/sepsis open disarticulation variant and paraplegic pressure ulcer total-thigh flap variant."
+ ]
+}

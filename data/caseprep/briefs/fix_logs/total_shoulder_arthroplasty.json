@@ -1,0 +1,78 @@
+{
+ "slug": "total_shoulder_arthroplasty",
+ "fixed": [
+  {
+   "location": "variants[1].decisions[0]",
+   "severity": "major",
+   "before": "{\"title\": \"Reaming or graft\", \"text\": \"Eccentric reaming only for mild retroversion; posterior graft for significant retroversion with bone loss.\", \"cite\": [\"F7\", \"F23\", \"F12\"]}",
+   "after": "{\"title\": \"Reaming, augment, graft or RSA\", \"text\": \"Eccentric reaming up to about 10-15 degrees. Beyond that: posteriorly augmented glenoid, posterior bone graft, or RSA (favored in older patients), per CT plan.\", \"cite\": [\"F7\", \"F12\", \"F23\", \"R1\"]}"
+  },
+  {
+   "location": "variants[1].plan",
+   "severity": "major",
+   "before": "Correct the glenoid with eccentric reaming or posterior bone graft, depending on retroversion and bone loss, while avoiding vault penetration.",
+   "after": "Correct the glenoid with eccentric reaming, a posteriorly augmented component or posterior bone graft by retroversion and bone loss; consider RSA in older patients."
+  },
+  {
+   "location": "common.steps[6]",
+   "severity": "minor",
+   "before": "{\"text\": \"Ream the glenoid per the preoperative plan, then cement or press-fit the component.\", \"cite\": [\"F7\", \"K\"]}",
+   "after": "{\"text\": \"Ream to a concentric bed per the CT plan and cement an all-polyethylene pegged glenoid, unless the attending uses a specific alternative design.\", \"cite\": [\"F7\", \"K\", \"R2\"]}"
+  },
+  {
+   "location": "common.decisions[1]",
+   "severity": "minor",
+   "before": "{\"text\": \"Tenotomy versus lesser tuberosity peel; no technique is established as superior, so follow attending preference.\", \"cite\": [\"F6\", \"D3\"]}",
+   "after": "{\"text\": \"Tenotomy, peel, or lesser tuberosity osteotomy; none is clearly superior, so follow attending preference and get a secure repair.\", \"cite\": [\"F6\", \"D3\"]}"
+  },
+  {
+   "location": "common.danger[1]",
+   "severity": "minor",
+   "before": "{\"protect\": \"Identify the nerve before conjoint release; keep retraction brief and gentle.\", \"cite\": [\"D26\", \"D18\"]}",
+   "after": "{\"protect\": \"Palpate the nerve on the deep conjoint when needed. Keep medial retractors superficial to the muscle; retract briefly and gently.\", \"cite\": [\"D26\", \"D18\", \"R3\"]}"
+  },
+  {
+   "location": "variants[2].match_terms",
+   "severity": "minor",
+   "before": "magnuson, stack, prior subscap, lesser tuberosity osteotomy, revision, altered subscap",
+   "after": "magnuson, stack, putti platt, latarjet, bristow, capsulorrhaphy, prior instability surgery, prior subscap transfer, altered subscap"
+  },
+  {
+   "location": "variants[2].label",
+   "severity": "missing_variant",
+   "before": "Prior Magnuson-Stack or altered subscapularis anatomy",
+   "after": "Capsulorrhaphy arthropathy or prior instability surgery (Magnuson-Stack, Putti-Platt, Latarjet)"
+  },
+  {
+   "location": "variants[2].your_case",
+   "severity": "missing_variant",
+   "before": "Subscapularis already transferred lateral to the bicipital groove (Magnuson-Stack) or altered by prior lesser tuberosity surgery.",
+   "after": "Arthritis after prior instability surgery, with altered subscapularis anatomy, an internal rotation contracture, or a prior coracoid transfer."
+  },
+  {
+   "location": "variants[2].plan",
+   "severity": "missing_variant",
+   "before": "Identify the transferred subscapularis before any biceps work, then manage the lesser tuberosity to avoid nonunion and subscapularis injury.",
+   "after": "Identify the altered subscapularis before biceps work, release the internal rotation contracture, and repair the subscapularis lengthened or medialized."
+  },
+  {
+   "location": "variants[2] approach_notes[2], critical_moments[2], danger[2] (added)",
+   "severity": "missing_variant",
+   "before": "",
+   "after": "capsulorrhaphy arthropathy content: contracture release and lengthening, Latarjet nerve and hardware notes"
+  },
+  {
+   "location": "gaps[4]",
+   "severity": "minor",
+   "before": "Evidence lines D1, D22, D23, and D24 are truncated; full text was not available.",
+   "after": "Several evidence lines were truncated; full text was not available."
+  }
+ ],
+ "declined": [],
+ "variants_added": [
+  "young_hemi_ream_run"
+ ],
+ "structural": [
+  "Broadened variant 2 from Magnuson-Stack only to capsulorrhaphy arthropathy / prior instability surgery (missing variant); removed 'revision' and 'lesser tuberosity osteotomy' routing."
+ ]
+}

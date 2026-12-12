@@ -1027,6 +1027,27 @@
    "source": [
     "Board fact: Nonunion step-off with osteonecrosis seen as MRI signal difference"
    ]
+  },
+  "R1": {
+   "text": "To correct a humpback, flex the proximal pole and lunate (a temporary radiolunate pin helps) and extend the distal pole, then graft the volar defect.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "For dorsal percutaneous scaphoid fixation, a small stab incision with blunt spreading to bone and a drill sleeve protects the nearby extensor tendons and PIN.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R3": {
+   "text": "Ligate, or mobilize and retract; the radial artery lies just radial to FCR, so keep dissection on the FCR's ulnar side and protect it.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
@@ -1132,10 +1153,11 @@
    },
    {
     "title": "Reduce and correct humpback",
-    "text": "Reduce; correct humpback by extending the proximal pole with the lunate and flexing the distal pole. Goal: restored alignment and carpal kinematics.",
+    "text": "Reduce; flex the proximal pole and lunate (radiolunate pin if needed) and extend the distal pole to correct the humpback. Graft the volar defect.",
     "cite": [
      "D23",
-     "D75"
+     "D75",
+     "R1"
     ]
    },
    {
@@ -1221,7 +1243,7 @@
    },
    {
     "title": "Scapholunate assessment",
-    "text": "Assess the SL interval through the dorsal exposure; a missed SL injury can lead to DISI.",
+    "text": "Assess the SL interval on fluoroscopy, and directly when the approach is dorsal; a missed SL injury can lead to DISI.",
     "cite": [
      "D54"
     ]
@@ -1240,9 +1262,10 @@
    {
     "structure": "Superficial palmar branch of radial artery",
     "when": "Volar incision crosses distal wound",
-    "protect": "Ligate, or mobilize and retract.",
+    "protect": "Ligate, or mobilize and retract; the radial artery lies just radial to FCR, so keep dissection on the FCR's ulnar side and protect it.",
     "cite": [
-     "D32"
+     "D32",
+     "R3"
     ]
    },
    {
@@ -1632,10 +1655,10 @@
    "your_case": "Reducible, minimally displaced waist fracture; retrograde central screw through a small palmar window distal to STT.",
    "match_terms": [
     "minimally displaced",
-    "minimal",
-    "mini",
+    "mini palmar",
     "minimally invasive",
-    "percutaneous",
+    "volar percutaneous",
+    "retrograde percutaneous",
     "retrograde",
     "reducible"
    ],
@@ -1740,6 +1763,119 @@
      ]
     }
    ]
+  },
+  {
+   "id": "dorsal_percutaneous",
+   "label": "Nondisplaced waist: dorsal percutaneous antegrade",
+   "your_case": "Nondisplaced or minimally displaced waist fracture; patient chooses fixation for faster union and return to work or sport.",
+   "match_terms": [
+    "nondisplaced",
+    "non displaced",
+    "dorsal percutaneous",
+    "percutaneous",
+    "slade",
+    "antegrade percutaneous",
+    "athlete"
+   ],
+   "is_default": false,
+   "plan": "Fluoroscopy-guided dorsal percutaneous antegrade central headless screw; convert to open if displaced or the wire cannot be centered.",
+   "approach_name": "Dorsal percutaneous (antegrade)",
+   "approach_notes": [
+    {
+     "text": "Pronate and flex the wrist until the scaphoid appears as a circle; the entry is the center, at the proximal pole base.",
+     "cite": [
+      "D26"
+     ]
+    },
+    {
+     "text": "Small dorsal stab incision; spread bluntly to bone and pass wire and drill through a protective sleeve.",
+     "cite": [
+      "R2"
+     ]
+    },
+    {
+     "text": "PIN, EDC and EIP lie close to the entry point.",
+     "cite": [
+      "D36",
+      "D80"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Confirm the fracture is still nondisplaced before fixing it.",
+     "check": "Fluoroscopy: no displacement over 1 mm and no humpback.",
+     "mistake": "Fixing a displaced or humpbacked fracture percutaneously; it needs an open approach.",
+     "cite": [
+      "D1",
+      "D8"
+     ]
+    },
+    {
+     "step": "Antegrade guidewire at the center of the circle with the wrist pronated and flexed.",
+     "check": "Center-center on PA, lateral, oblique and scaphoid-axis views.",
+     "mistake": "Extending the wrist for views with the wire across the radiocarpal joint bends the wire.",
+     "cite": [
+      "D26",
+      "D52",
+      "D50"
+     ]
+    },
+    {
+     "step": "Measure, subtract about 4 mm, drill and insert the headless screw.",
+     "check": "Screw buried below subchondral bone at both poles on several views.",
+     "mistake": "Percutaneous dorsal screws are more often left prominent; check every view before leaving.",
+     "cite": [
+      "D27",
+      "D51",
+      "F14"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Fix or cast?",
+     "text": "Fixation gives faster union and return to work or sport; final union, motion and grip match casting.",
+     "cite": [
+      "D7",
+      "D79",
+      "F6"
+     ]
+    },
+    {
+     "title": "Wire not central?",
+     "text": "Do not keep redirecting through soft tissue; convert to a formal open approach.",
+     "cite": [
+      "D53"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "PIN, EDC and EIP",
+     "when": "Dorsal entry, drilling and screw insertion",
+     "protect": "Spread bluntly to bone and drill through a sleeve.",
+     "cite": [
+      "D36",
+      "D80"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Judge union on fine-cut CT along the scaphoid axis, not radiographs alone.",
+     "cite": [
+      "D58"
+     ]
+    },
+    {
+     "text": "Check the screw stays buried on follow-up imaging; percutaneous dorsal screws are more often prominent.",
+     "cite": [
+      "D51"
+     ]
+    }
+   ]
   }
  ],
  "gaps": [
@@ -1750,5 +1886,17 @@
   "Screw length guidance beyond the ROCK 4 mm subtraction not in evidence.",
   "Interval to first CT union assessment not specified.",
   "Dorsal capsular closure detail beyond A11 not specified."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 4
+  },
+  {
+   "at": "2026-12-11",
+   "by": "claude regrade fixes, needs surgeon confirmation",
+   "changes": 1
+  }
  ]
 }

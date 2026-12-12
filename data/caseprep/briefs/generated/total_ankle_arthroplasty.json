@@ -610,6 +610,62 @@
    "source": [
     "Board fact: Ankle arthritis first managed nonoperatively"
    ]
+  },
+  "R1": {
+   "text": "Valgus TAA balancing releases the tight lateral side and restores medial support (deltoid reconstruction, medializing calcaneal osteotomy); medial release is for varus ankles.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "Anterior wound complications are among the most common problems after TAA; gentle skin handling without undermining limits them.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R3": {
+   "text": "Varus TAA balancing releases the tight medial side (medial gutter, deltoid release) and stabilizes the lateral side (lateral ligament reconstruction).",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R4": {
+   "text": "Residual cavovarus hindfoot at TAA is corrected with lateralizing calcaneal osteotomy, dorsiflexion first metatarsal osteotomy or peroneus longus to brevis transfer.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R5": {
+   "text": "In varus ankle arthritis the tibial cut is made perpendicular to the tibial mechanical axis, not parallel to the eroded medial plafond.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R6": {
+   "text": "Converting an ankle fusion to TAA requires an intact fibula; the gutters are recreated from the fused mass and thin malleoli are protected with prophylactic pins or screws.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R7": {
+   "text": "After fusion takedown the posterior soft tissues are often contracted, so gastrocnemius or Achilles lengthening may be needed to reach neutral dorsiflexion.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R8": {
+   "text": "Infected TAA: acute (under about 4 weeks) may get debridement and poly exchange; chronic needs two-stage revision or conversion to arthrodesis.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
@@ -787,10 +843,12 @@
    },
    {
     "title": "Talar stock inadequate intraop",
-    "text": "Insufficient talar stock or pre-existing subtalar arthrosis: arthrodesis including the subtalar joint rather than TAA.",
+    "text": "Insufficient talar stock or talar osteonecrosis: TTC arthrodesis. Subtalar arthritis alone favors TAA, with subtalar fusion combined or staged.",
     "cite": [
      "F4",
-     "D8"
+     "D8",
+     "D7",
+     "D11"
     ]
    },
    {
@@ -907,6 +965,12 @@
     ]
    },
    {
+    "text": "Anterior wound problems are among the most common TAA complications. Handle skin gently and avoid undermining.",
+    "cite": [
+     "R2"
+    ]
+   },
+   {
     "text": "Syndesmotic nonunion raises tibial component loosening risk.",
     "cite": [
      "F18",
@@ -914,10 +978,11 @@
     ]
    },
    {
-    "text": "Infected TAA: two-stage management. Reimplantation after infection rarely succeeds.",
+    "text": "Infected TAA: acute (under about 4 weeks) may get debridement and poly exchange; chronic needs two-stage revision or conversion to arthrodesis.",
     "cite": [
      "F2",
-     "F3"
+     "F3",
+     "R8"
     ]
    }
   ],
@@ -1049,10 +1114,10 @@
    "approach_name": "",
    "approach_notes": [
     {
-     "text": "Plan soft-tissue balancing and possible medial release before final implant. Document pre-op deformity.",
+     "text": "Plan lateral release and medial stabilization (deltoid reconstruction, medializing calcaneal osteotomy) before final implant. Document preop deformity.",
      "cite": [
       "D17",
-      "D19"
+      "R1"
      ]
     },
     {
@@ -1074,13 +1139,13 @@
      ]
     },
     {
-     "step": "Medial soft-tissue release or deltoid assessment as needed.",
+     "step": "Release the tight lateral side and restore medial support (deltoid reconstruction, medializing calcaneal osteotomy) as needed.",
      "check": "Ankle stable to varus and valgus stress on trial and neutral alignment held.",
-     "mistake": "Over-release destabilizes the ankle; under-release leaves valgus in place.",
+     "mistake": "Releasing the lax medial side worsens instability; skipping medial support leaves valgus tilt.",
      "cite": [
       "D17",
-      "D19",
-      "D28"
+      "D28",
+      "R1"
      ]
     },
     {
@@ -1112,19 +1177,20 @@
    ],
    "danger": [
     {
-     "structure": "Medial malleolus and deltoid",
-     "when": "During medial release or forced correction",
-     "protect": "Avoid overcorrection. Confirm position on fluoroscopy.",
+     "structure": "Medial malleolus and residual deltoid",
+     "when": "Tibial cut, gutter debridement or forced correction",
+     "protect": "Pin the malleolus, preserve remaining deltoid, confirm on fluoroscopy.",
      "cite": [
       "D23"
      ]
     },
     {
      "structure": "Posterior tibial neurovascular bundle and FHL",
-     "when": "Medial dissection during release",
-     "protect": "Control medial dissection depth.",
+     "when": "Posterior cuts or medial deltoid reconstruction",
+     "protect": "Control saw depth and medial dissection depth.",
      "cite": [
-      "D24"
+      "D24",
+      "R1"
      ]
     }
    ],
@@ -1138,6 +1204,222 @@
      ]
     }
    ]
+  },
+  {
+   "id": "varus",
+   "label": "Varus ankle deformity",
+   "your_case": "Varus ankle arthritis with a tight medial side and lax lateral ligaments, often with a cavovarus hindfoot.",
+   "match_terms": [
+    "varus",
+    "varus ankle",
+    "cavovarus",
+    "lateral ligament",
+    "lateral instability"
+   ],
+   "is_default": false,
+   "plan": "TAA with medial release and lateral stabilization to center the talus. Add calcaneal osteotomy or tendon transfer if hindfoot varus remains.",
+   "approach_name": "",
+   "approach_notes": [
+    {
+     "text": "Same anterior approach. Plan medial release (medial gutter debridement, deltoid release) before final implant.",
+     "cite": [
+      "R3",
+      "D17"
+     ]
+    },
+    {
+     "text": "Plan lateral ligament reconstruction, and hindfoot correction if cavovarus persists. Document preop deformity and talar tilt.",
+     "cite": [
+      "R3",
+      "R4"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Tibial cut perpendicular to the tibial mechanical axis.",
+     "check": "Fluoroscopy shows the cut neutral to the tibial axis, not following the worn medial plafond.",
+     "mistake": "Cutting parallel to the eroded plafond leaves the tibial component in varus.",
+     "cite": [
+      "R5",
+      "D18",
+      "D30"
+     ]
+    },
+    {
+     "step": "Release the tight medial side stepwise: medial gutter debridement, then deltoid release.",
+     "check": "Talus sits centered under the tibia on trials with no varus tilt.",
+     "mistake": "A tight medial side keeps the talus tilted into varus, causing edge-loading and early failure.",
+     "cite": [
+      "R3",
+      "D28"
+     ]
+    },
+    {
+     "step": "Stabilize the lateral side after trials; add hindfoot correction if heel varus remains.",
+     "check": "Stable to varus stress on trial; heel neutral clinically.",
+     "mistake": "Unaddressed lateral laxity or hindfoot varus lets the talus drift back into varus.",
+     "cite": [
+      "R3",
+      "R4"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Joint-preserving option?",
+     "text": "Varus with minimal talar tilt and partial joint wear (Takakura 2-3A): supramalleolar osteotomy rather than TAA.",
+     "cite": [
+      "F14",
+      "F28",
+      "D61"
+     ]
+    },
+    {
+     "title": "Talus will not center?",
+     "text": "If neutral alignment cannot be reached after releases, stage with osteotomy or choose arthrodesis.",
+     "cite": [
+      "D9",
+      "D17"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Posterior tibial tendon and neurovascular bundle",
+     "when": "Medial gutter debridement and deltoid release",
+     "protect": "Stay on bone and release subperiosteally off the medial malleolus.",
+     "cite": [
+      "D24",
+      "R3"
+     ]
+    },
+    {
+     "structure": "Sural nerve and peroneal tendons",
+     "when": "Lateral ligament reconstruction or lateral calcaneal osteotomy",
+     "protect": "Identify and retract the sural nerve; protect the peroneal tendons.",
+     "cite": [
+      "R4"
+     ]
+    }
+   ],
+   "weight_bearing": "Protected or limited weight bearing initially, then boot. Timing set by attending, often slower after osteotomy or ligament reconstruction.",
+   "postop_notes": [
+    {
+     "text": "Added osteotomy or ligament reconstruction may delay weight bearing and ROM. Ask attending.",
+     "cite": [
+      "D39"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fusion_conversion",
+   "label": "Conversion of ankle arthrodesis to TAA",
+   "your_case": "Painful prior ankle fusion (malunion or adjacent joint arthritis) with the fibula intact, converted to TAA.",
+   "match_terms": [
+    "conversion",
+    "fusion takedown",
+    "takedown",
+    "prior ankle fusion",
+    "prior ankle arthrodesis"
+   ],
+   "is_default": false,
+   "plan": "Take down the fusion, recreate the joint and gutters, protect both malleoli, then implant as a primary TAA. Requires an intact fibula.",
+   "approach_name": "",
+   "approach_notes": [
+    {
+     "text": "Anterior approach, through the prior anterior scar when possible. Plan removal of retained fusion hardware.",
+     "cite": [
+      "F11",
+      "R6"
+     ]
+    },
+    {
+     "text": "Confirm on preop imaging that the fibula is present and both malleoli are usable. A prior fibulectomy rules out conversion.",
+     "cite": [
+      "D10",
+      "R6"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Recreate the joint with the tibial cut referenced to the tibial axis and planned joint height.",
+     "check": "Fluoroscopy shows a neutral cut at a level that leaves enough malleolus and talus.",
+     "mistake": "A cut too proximal thins the malleoli; too distal leaves inadequate talar stock.",
+     "cite": [
+      "R6",
+      "D18",
+      "D30"
+     ]
+    },
+    {
+     "step": "Recreate the medial and lateral gutters from the fused mass.",
+     "check": "Malleoli separated from the talus; thin malleoli pinned or screwed prophylactically.",
+     "mistake": "Notched or thin malleoli fracture during gutter work or impaction.",
+     "cite": [
+      "R6",
+      "D23"
+     ]
+    },
+    {
+     "step": "Trial and assess dorsiflexion and balance.",
+     "check": "Neutral alignment, stable, at least neutral dorsiflexion; lengthen gastrocnemius or Achilles if not.",
+     "mistake": "Accepting an equinus trial leaves anterior edge-loading and poor motion.",
+     "cite": [
+      "R7",
+      "D19"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Fibula absent?",
+     "text": "Prior fibulectomy: conversion is not possible. Revise or accept the fusion instead.",
+     "cite": [
+      "D10",
+      "D56"
+     ]
+    },
+    {
+     "title": "Malleoli thin?",
+     "text": "Prophylactic malleolar pins or screws before impaction.",
+     "cite": [
+      "R6",
+      "D23"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Medial and lateral malleoli",
+     "when": "Gutter recreation and component impaction",
+     "protect": "Prophylactic fixation of thin malleoli; confirm on fluoroscopy.",
+     "cite": [
+      "D23",
+      "R6"
+     ]
+    },
+    {
+     "structure": "Deep peroneal nerve and anterior tibial artery",
+     "when": "Dissection through the scarred anterior interval",
+     "protect": "Dissect carefully in scar; retract laterally with EHL.",
+     "cite": [
+      "D21"
+     ]
+    }
+   ],
+   "weight_bearing": "Protected or limited weight bearing initially, then boot. Timing set by attending, often slower if malleoli were fixed.",
+   "postop_notes": [
+    {
+     "text": "Expect less motion than after primary TAA. Ask attending about ROM start and weight bearing.",
+     "cite": [
+      "D39",
+      "R7"
+     ]
+    }
+   ]
   }
  ],
  "gaps": [
@@ -1148,5 +1430,17 @@
   "No complication rates or survivorship figures beyond qualitative statements.",
   "Tourniquet time, antibiotic agent and dosing not specified.",
   "Specific fluoroscopy target angles for coronal and sagittal alignment not given numerically."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 8
+  },
+  {
+   "at": "2026-12-11",
+   "by": "claude regrade fixes, needs surgeon confirmation",
+   "changes": 1
+  }
  ]
 }

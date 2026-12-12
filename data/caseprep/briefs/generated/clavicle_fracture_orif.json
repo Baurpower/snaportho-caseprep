@@ -1065,6 +1065,20 @@
    "source": [
     "Board fact: Unstable distal clavicle fractures with CC disruption need fixation"
    ]
+  },
+  "R1": {
+   "text": "Clavicle ORIF opens the investing myofascial (deltotrapezial) layer and periosteum as one sleeve; the clavipectoral fascia lies below the clavicle deep to pectoralis major and is not opened.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "Distal clavicle plate failure comes from too few screws in the small lateral fragment or screws violating the AC joint; hook plates are an accepted option with a planned removal trade-off.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
@@ -1153,9 +1167,9 @@
    ],
    "exposure": [
     {
-     "text": "Raise only limited subcutaneous flaps, then open the clavipectoral fascia and periosteum.",
+     "text": "Raise only limited subcutaneous flaps, then incise the myofascial layer and periosteum as one sleeve for repair over the plate.",
      "cite": [
-      "D18"
+      "R1"
      ]
     },
     {
@@ -1458,7 +1472,7 @@
    },
    {
     "q": "Does ORIF improve function?",
-    "a": "In an RCT, scores improved up to 1 year. Meta-analyses show lower nonunion but no clinically relevant final functional advantage. Nonoperative care leaves strength deficits of about 80% of the other side.",
+    "a": "In an RCT, scores improved up to 1 year. Meta-analyses show lower nonunion but no clinically relevant final functional advantage. Nonoperative care can leave strength and endurance at about 80% of the other side.",
     "cite": [
      "F6",
      "D74",
@@ -1649,11 +1663,10 @@
     {
      "step": "Fix the lateral fragment with a superior plate, adding CC reconstruction if fixation is tenuous.",
      "check": "Multiple screws in the small lateral fragment, AC joint not violated, construct stable on fluoro.",
-     "mistake": "Using a hook plate or CC screw commits the patient to a second procedure for removal.",
+     "mistake": "Too few screws in the small lateral fragment, or screws into the AC joint, lead to loss of fixation.",
      "cite": [
       "F24",
-      "F22",
-      "F23"
+      "R2"
      ]
     }
    ],
@@ -1807,5 +1820,12 @@
   "No evidence on DVT chemoprophylaxis after clavicle ORIF.",
   "No evidence on specific distal clavicle plate type (precontoured lateral locking) or CC reconstruction technique.",
   "No evidence on specific return-to-sport timing or lifting weight limits."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 3
+  }
  ]
 }

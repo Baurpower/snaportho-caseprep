@@ -834,6 +834,55 @@
    "source": [
     "Board fact: Acetabular index over 28 degrees after age 4 triggers osteotomy"
    ]
+  },
+  "R1": {
+   "text": "The femoral nerve lies on the anterior surface of the iliopsoas, lateral to the femoral artery; the femoral vessels lie medial. Protect the nerve before fractional psoas lengthening at the pelvic brim.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "Before a Salter, Pemberton or Dega cut, the sciatic notch is exposed subperiosteally from inner and outer tables with notch retractors, protecting the sciatic nerve and superior gluteal vessels.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R3": {
+   "text": "Salter osteotomy is generally used from about 18 months to 6 years with a concentric reduction; Pemberton or Dega until triradiate closure.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R4": {
+   "text": "The medial approach is used in infants up to about 12 months, where femoral shortening is not done; tension needing shortening calls for the anterior approach.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R5": {
+   "text": "In the medial approach the anterior obturator nerve branch lies on adductor brevis and the posterior branch on adductor magnus.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R6": {
+   "text": "Pavlik straps: chest strap at the nipple line; anterior straps set flexion, posterior straps limit adduction without forcing abduction. Contraindicated in teratologic, stiff or neuromuscular hips and in severe laxity.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R7": {
+   "text": "A varus derotation femoral osteotomy is added for excess valgus or anteversion, and pelvic osteotomy needs a concentric, congruent hip with good motion.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
@@ -1072,11 +1121,12 @@
     ]
    },
    {
-    "text": "Pelvic osteotomy choice depends on age and triradiate status: Salter or Pemberton at 2-10 years, PAO after triradiate closure.",
+    "text": "Pelvic osteotomy choice depends on age and triradiate status: Salter about 18 months to 6 years, Pemberton or Dega until triradiate closure, PAO after closure.",
     "cite": [
      "D76",
      "D44",
-     "D45"
+     "D45",
+     "R3"
     ]
    },
    {
@@ -1141,7 +1191,9 @@
     "6-18 months",
     "pavlik failure",
     "brace failure",
-    "arthrogram"
+    "arthrogram",
+    "failed pavlik",
+    "after pavlik"
    ],
    "is_default": true,
    "plan": "Arthrogram-guided closed reduction, safe-zone spica, MRI confirmation. Consider adductor tenotomy if the arc is under 40 degrees.",
@@ -1229,6 +1281,9 @@
     "medial",
     "ludloff",
     "open reduction medial",
+    "medial open reduction",
+    "ludloff open reduction",
+    "medial approach",
     "psoas release",
     "closed failed under 12 months"
    ],
@@ -1278,12 +1333,13 @@
      ]
     },
     {
-     "step": "Reduce the head and judge tension. Decide femoral shortening.",
+     "step": "Reduce the head and judge tension.",
      "check": "Reduction holds within the safe zone.",
-     "mistake": "Forced or under-tensioned reduction. Femoral shortening is decided by tension, not by a fixed rule.",
+     "mistake": "Forced reduction under tension. If tension is high, convert to the anterior approach rather than force it.",
      "cite": [
       "D34",
-      "D71"
+      "D71",
+      "R4"
      ]
     }
    ],
@@ -1298,11 +1354,12 @@
     },
     {
      "title": "Femoral shortening?",
-     "text": "Decided by reduced-hip tension. Needed in most children over 36 months with high dislocation.",
+     "text": "Not needed in infants; if tension demands shortening, convert to the anterior approach.",
      "cite": [
       "D8",
       "D34",
-      "D74"
+      "D74",
+      "R4"
      ]
     }
    ],
@@ -1323,6 +1380,15 @@
      "cite": [
       "D21",
       "D40"
+     ]
+    },
+    {
+     "structure": "Obturator nerve branches",
+     "when": "Deep dissection between adductor brevis and adductor magnus.",
+     "protect": "Protect the anterior branch on adductor brevis and the posterior branch on adductor magnus.",
+     "cite": [
+      "D20",
+      "R5"
      ]
     }
    ],
@@ -1348,14 +1414,14 @@
    "your_case": "Over 18 months, or closed reduction failed. Anterior approach. Pelvic and/or femoral osteotomy often at about 2 years or older.",
    "match_terms": [
     "anterior",
+    "open",
+    "open reduction",
     "open reduction anterior",
+    "anterior open reduction",
     "over 18 months",
-    "osteotomy",
-    "salter",
-    "pemberton",
-    "pao",
-    "triple",
-    "femoral shortening"
+    "femoral shortening",
+    "capsulorrhaphy",
+    "smith-petersen"
    ],
    "is_default": false,
    "plan": "Anterior open reduction: release psoas and rectus, clear acetabulum, capsulorrhaphy, femoral shortening by tension, pelvic osteotomy only after congruent reduction.",
@@ -1377,10 +1443,10 @@
      ]
     },
     {
-     "text": "Lateral femoral cutaneous nerve lies 10-15 mm medial to the ASIS. The femoral neurovascular bundle lies medial to the iliopsoas.",
+     "text": "Lateral femoral cutaneous nerve lies 10-15 mm medial to the ASIS. The femoral nerve lies on the anterior iliopsoas, lateral to the femoral vessels.",
      "cite": [
       "D41",
-      "D42"
+      "R1"
      ]
     }
    ],
@@ -1406,24 +1472,26 @@
      ]
     },
     {
-     "step": "Perform the pelvic osteotomy only after congruent reduction is confirmed on an abduction-internal rotation view.",
-     "check": "Congruent reduction on abduction-IR view with satisfactory ROM.",
-     "mistake": "Osteotomy performed on an unreduced or incongruent hip.",
+     "step": "After congruent reduction, expose the sciatic notch subperiosteally from both tables with notch retractors before the Gigli saw or osteotome.",
+     "check": "Congruent reduction on the abduction-internal rotation view; retractors seated in the notch inside the periosteum.",
+     "mistake": "Osteotomy on an incongruent hip, or a saw outside the periosteum injuring the sciatic nerve or superior gluteal vessels.",
      "cite": [
       "D53",
-      "D35"
+      "D35",
+      "R2"
      ]
     }
    ],
    "decisions": [
     {
      "title": "Which pelvic osteotomy?",
-     "text": "Salter or Pemberton at about 2-10 years. Triple in older children with open triradiate. PAO once triradiate is closed.",
+     "text": "Salter about 18 months to 6 years with concentric reduction; Pemberton or Dega until triradiate closure; triple in older children; PAO once closed.",
      "cite": [
       "D44",
       "D45",
       "D76",
-      "F14"
+      "F14",
+      "R3"
      ]
     },
     {
@@ -1453,11 +1521,11 @@
      ]
     },
     {
-     "structure": "Femoral neurovascular bundle",
-     "when": "Releasing the psoas through the anterior approach.",
-     "protect": "Identify and retract. It lies medial to the iliopsoas.",
+     "structure": "Femoral nerve and vessels",
+     "when": "Releasing or lengthening the psoas through the anterior approach.",
+     "protect": "The femoral nerve lies on the anterior iliopsoas, lateral to the artery; identify and protect it before fractional psoas lengthening at the pelvic brim.",
      "cite": [
-      "D42"
+      "R1"
      ]
     },
     {
@@ -1476,6 +1544,14 @@
      "cite": [
       "D40",
       "F5"
+     ]
+    },
+    {
+     "structure": "Sciatic nerve and superior gluteal vessels",
+     "when": "Gigli saw or osteotome at the sciatic notch during the pelvic osteotomy.",
+     "protect": "Subperiosteal notch exposure from both tables with retractors in the notch.",
+     "cite": [
+      "R2"
      ]
     }
    ],
@@ -1500,6 +1576,226 @@
      ]
     }
    ]
+  },
+  {
+   "id": "osteotomy_residual_dysplasia",
+   "label": "Pelvic and/or femoral osteotomy for residual dysplasia (no open reduction)",
+   "your_case": "Previously reduced hip with residual acetabular dysplasia (acetabular index over about 28 degrees after age 4), treated by pelvic osteotomy with or without femoral osteotomy.",
+   "match_terms": [
+    "residual dysplasia",
+    "residual acetabular dysplasia",
+    "pelvic osteotomy",
+    "osteotomy",
+    "salter",
+    "pemberton",
+    "dega",
+    "vdro",
+    "varus derotation"
+   ],
+   "is_default": false,
+   "plan": "Confirm a concentric hip, then Salter, Pemberton or Dega osteotomy by age and triradiate status. Add femoral varus derotation osteotomy for excess valgus or anteversion.",
+   "approach_name": "Anterior iliofemoral approach to both iliac tables; lateral femoral approach if a femoral osteotomy is added",
+   "approach_notes": [
+    {
+     "text": "Split the iliac apophysis and expose the inner and outer tables subperiosteally down to the sciatic notch.",
+     "cite": [
+      "R2"
+     ]
+    },
+    {
+     "text": "Lateral femoral cutaneous nerve lies 10-15 mm medial to the ASIS; work through the tensor-sartorius interval lateral to it.",
+     "cite": [
+      "D41"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Confirm the head is concentric before cutting.",
+     "check": "Arthrogram or abduction-internal rotation view shows a congruent, concentric hip with good motion.",
+     "mistake": "A pelvic osteotomy cannot fix a subluxated or incongruent hip.",
+     "cite": [
+      "D53",
+      "R7"
+     ]
+    },
+    {
+     "step": "Expose the sciatic notch subperiosteally from both tables and place notch retractors before the Gigli saw or osteotome.",
+     "check": "Retractors seated in the notch inside the periosteum.",
+     "mistake": "A saw outside the periosteum injures the sciatic nerve or superior gluteal vessels.",
+     "cite": [
+      "R2"
+     ]
+    },
+    {
+     "step": "Displace the acetabular fragment, graft and fix it.",
+     "check": "Acetabular index improved on AP; pins or screws short of the joint.",
+     "mistake": "Pins entering the joint, or loss of fragment position.",
+     "cite": [
+      "D43",
+      "R3"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Which pelvic osteotomy?",
+     "text": "Salter about 18 months to 6 years with concentric reduction; Pemberton or Dega until triradiate closure; triple in older children; PAO once closed.",
+     "cite": [
+      "D43",
+      "D45",
+      "R3"
+     ]
+    },
+    {
+     "title": "Add femoral osteotomy?",
+     "text": "Varus derotation osteotomy for excess valgus or anteversion; confirm with the attending.",
+     "cite": [
+      "R7"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Sciatic nerve and superior gluteal vessels",
+     "when": "Gigli saw or osteotome at the sciatic notch.",
+     "protect": "Subperiosteal notch exposure from both tables with retractors in the notch.",
+     "cite": [
+      "R2"
+     ]
+    },
+    {
+     "structure": "Lateral femoral cutaneous nerve",
+     "when": "Opening the tensor-sartorius interval.",
+     "protect": "Stay lateral to the nerve, which lies 10-15 mm medial to the ASIS.",
+     "cite": [
+      "D41"
+     ]
+    }
+   ],
+   "weight_bearing": "Spica or protected weight bearing per surgeon; confirm before leaving the OR.",
+   "postop_notes": [
+    {
+     "text": "Follow acetabular index and the ossific nucleus on serial films for residual dysplasia and osteonecrosis.",
+     "cite": [
+      "D9",
+      "F30"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pavlik_harness",
+   "label": "Pavlik harness (0-6 months)",
+   "your_case": "Infant under about 6 months with a reducible dislocated hip or ultrasound dysplasia; harness fitted in clinic, with no anesthesia, arthrogram or spica.",
+   "match_terms": [
+    "pavlik",
+    "harness application",
+    "harness fitting",
+    "harness check",
+    "newborn",
+    "under 6 months",
+    "0-6 months"
+   ],
+   "is_default": false,
+   "plan": "Fit the harness with hips flexed about 90 degrees and abduction free, not forced. Ultrasound at 1-2 weeks; if still unreduced by 3-4 weeks, stop the harness.",
+   "approach_name": "No incision: harness fitting in clinic",
+   "approach_notes": [
+    {
+     "text": "Chest strap at the nipple line; anterior straps set flexion; posterior straps limit adduction without forcing abduction.",
+     "cite": [
+      "R6"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Set the anterior (flexion) straps.",
+     "check": "Hips flexed about 90 degrees, 100 at most.",
+     "mistake": "Hyperflexion causes femoral nerve palsy and inferior subluxation.",
+     "cite": [
+      "F1",
+      "D18",
+      "D57"
+     ]
+    },
+    {
+     "step": "Set the posterior straps.",
+     "check": "Knees fall apart gently; abduction free and well under 60 degrees.",
+     "mistake": "Forced abduction causes femoral head osteonecrosis.",
+     "cite": [
+      "D56",
+      "D81",
+      "R6"
+     ]
+    },
+    {
+     "step": "Ultrasound in the harness at 1-2 weeks.",
+     "check": "Hip reduced on ultrasound.",
+     "mistake": "Continuing a harness on an unreduced hip erodes the acetabulum (Pavlik disease).",
+     "cite": [
+      "D59",
+      "D64",
+      "D65"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Harness or not?",
+     "text": "Not for teratologic, stiff or neuromuscular hips, or after about 6 months. Ortolani-negative hips and late starts fail more often.",
+     "cite": [
+      "D2",
+      "D3",
+      "R6"
+     ]
+    },
+    {
+     "title": "Not reduced in the harness?",
+     "text": "Switch to an abduction orthosis for 3-4 weeks with weekly ultrasound; if still unreduced, closed reduction and spica.",
+     "cite": [
+      "D65",
+      "F6"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Femoral nerve",
+     "when": "Hip hyperflexion in the harness.",
+     "protect": "Check active knee extension at each visit; if absent, adjust or stop the harness.",
+     "cite": [
+      "D57",
+      "D58",
+      "F3"
+     ]
+    },
+    {
+     "structure": "Femoral head blood supply",
+     "when": "Forced abduction from tight posterior straps.",
+     "protect": "Keep abduction free and under 60 degrees.",
+     "cite": [
+      "D56",
+      "F24"
+     ]
+    }
+   ],
+   "weight_bearing": "Not applicable; harness worn full time unless the surgeon allows bathing breaks.",
+   "postop_notes": [
+    {
+     "text": "Full-time wear for at least 6 weeks after reduction, then 6-8 weeks part-time at nights and naps.",
+     "cite": [
+      "D63"
+     ]
+    },
+    {
+     "text": "Repeat ultrasound about 6 weeks after the first scan.",
+     "cite": [
+      "D64",
+      "F9"
+     ]
+    }
+   ]
   }
  ],
  "gaps": [
@@ -1512,5 +1808,12 @@
   "Weight bearing, spica duration, and DVT prophylaxis are not in evidence. Stated only as typical practice; confirm with attending.",
   "Open-variant weight bearing after osteotomy is not in evidence. Confirm with attending.",
   "Incision and intervals for the medial approach and tensor-sartorius technique are standard technique (K), not evidence-based numbers."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 10
+  }
  ]
 }

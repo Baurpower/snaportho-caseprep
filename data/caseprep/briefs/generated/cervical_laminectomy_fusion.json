@@ -719,6 +719,62 @@
    "source": [
     "Board fact: Anterior decompression has lower blood loss"
    ]
+  },
+  "R1": {
+   "text": "K-line: if OPLL or a disc-osteophyte crosses the line joining the canal midpoints at C2 and C7, posterior-only decompression gives poor cord drift and outcome.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "C7 lateral masses are thin; C7 often takes a pedicle screw or is skipped in a lateral mass construct.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R3": {
+   "text": "Extension to C2 for a cranial anchor or C2-3 stenosis is common; C1 is included only for C1-C2 pathology or instability, and C1-C2 fusion sacrifices about half of neck rotation.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R4": {
+   "text": "C1 lateral mass screw hazards: the C1-C2 venous plexus bleeds briskly, the C2 root crosses the entry point, and the internal carotid artery lies anterior to C1, at risk from overlong bicortical screws.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R5": {
+   "text": "C2 pars and pedicle screws risk the vertebral artery with a high-riding artery or narrow isthmus on CT; laminar screws are then the alternative.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R6": {
+   "text": "At C2 decompression is usually a caudal dome of the lamina, preserving the semispinalis cervicis insertion on the C2 spinous process to limit kyphosis and neck pain.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R7": {
+   "text": "Cervicothoracic extension uses C7 and T1-T2 pedicle screws; long constructs ending at C7 risk junctional failure, and medial or caudal breach risks the cord and C8 or T1 roots.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R8": {
+   "text": "Rods crossing the cervicothoracic junction need contouring or transitional rods so that screws are not forced to the rod.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
@@ -739,10 +795,11 @@
     ]
    },
    {
-    "text": "Check sagittal alignment on neutral, flexion and extension laterals before committing to posterior-only surgery.",
+    "text": "Check alignment on neutral, flexion and extension laterals and the K-line; if anterior pathology crosses the K-line, posterior-only decompression fails.",
     "cite": [
      "D5",
-     "D62"
+     "D62",
+     "R1"
     ]
    }
   ],
@@ -829,10 +886,11 @@
    },
    {
     "title": "Pilot holes before laminectomy",
-    "text": "While landmarks are intact, start lateral mass pilots slightly medial to center and aim laterally and cranially. Confirm level on fluoro first.",
+    "text": "While landmarks are intact, start lateral mass pilots slightly medial to center, aiming lateral and cranial. At C7 the lateral mass is thin; consider a pedicle screw. Confirm level first.",
     "cite": [
      "D23",
-     "D37"
+     "D37",
+     "R2"
     ]
    },
    {
@@ -1090,12 +1148,12 @@
    "your_case": "Multilevel (3+) subaxial cervical myelopathy with neutral or lordotic alignment, decompressed posteriorly and fused with lateral mass screws and rods.",
    "match_terms": [
     "subaxial",
-    "multilevel",
     "c3-c6",
+    "c3 c6",
     "c3 to c6",
-    "laminectomy fusion",
+    "c3 c7",
+    "c4 c6",
     "3 levels",
-    "lateral mass",
     "neutral",
     "lordotic"
    ],
@@ -1158,22 +1216,20 @@
   },
   {
    "id": "c1_c2_extension",
-   "label": "Extension to C1-C2 (upper cervical fixation)",
-   "your_case": "Posterior fixation that must extend to C1-C2 with C1 lateral mass and C2 pars, pedicle or laminar screws.",
+   "label": "Extension to C1 (C1-C2 fixation)",
+   "your_case": "Construct that must include C1 for C1-C2 pathology or instability, using C1 lateral mass and C2 pars, pedicle or laminar screws.",
    "match_terms": [
-    "c1",
-    "c2",
     "c1-c2",
-    "upper cervical",
-    "occiput",
-    "extension to c2",
-    "pars screw",
-    "pedicle screw",
-    "laminar screw"
+    "c1 c2",
+    "atlantoaxial",
+    "c1 lateral mass",
+    "upper cervical to c1",
+    "include c1",
+    "c1 to"
    ],
    "is_default": false,
-   "plan": "Extend fixation to C1-C2 when the construct needs upper cervical fixation, using a C1 lateral mass and C2 pars/pedicle or laminar screws.",
-   "approach_name": "Posterior midline exposure extended to C1-C2 with C1 lateral mass and C2 pars/pedicle or laminar screws",
+   "plan": "Include C1 only for C1-C2 pathology or instability: C1 lateral mass plus C2 pars, pedicle or laminar screws. C1-C2 fusion sacrifices about half of neck rotation.",
+   "approach_name": "Posterior midline exposure extended to C1 with C1 lateral mass and C2 pars, pedicle or laminar screws",
    "approach_notes": [
     {
      "text": "Expose the C1 posterior arch and the C2 lamina and pars. C2 laminar screws are the alternative if CT shows no safe pars or pedicle corridor.",
@@ -1220,25 +1276,211 @@
    "danger": [
     {
      "structure": "Vertebral artery",
-     "when": "C1 lateral mass or C2 pars screw trajectory outside the safe corridor.",
-     "protect": "Confirm the corridor on CT. Keep the trajectory within the safe window and check fluoro.",
+     "when": "C1 lateral mass or C2 pars screw outside the safe corridor. The internal carotid lies anterior to C1, so overlong bicortical C1 screws are dangerous.",
+     "protect": "Confirm corridors on CT. Keep trajectories within the safe window, avoid overlong bicortical C1 screws, and check fluoro.",
      "cite": [
       "D31",
-      "D35"
+      "D35",
+      "R4"
+     ]
+    },
+    {
+     "structure": "C1-C2 venous plexus and C2 nerve root",
+     "when": "Exposing the C1 lateral mass entry below the arch; the plexus bleeds briskly and the C2 root crosses the entry point.",
+     "protect": "Stay subperiosteal under the C1 arch, control the plexus with bipolar and hemostatic packing, and retract the C2 root caudally.",
+     "cite": [
+      "R4"
      ]
     }
    ],
    "weight_bearing": "",
    "postop_notes": [
     {
-     "text": "Extension to C1-C2 changes rotation and motion; ask attending about collar and motion limits.",
+     "text": "C1-C2 fusion sacrifices about half of neck rotation; ask attending about collar and motion limits.",
      "cite": [
-      "D51"
+      "D51",
+      "R3"
      ]
     },
     {
      "text": "Still monitor for C5 palsy: deltoid and biceps daily.",
      "cite": [
+      "D47"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c2_extension",
+   "label": "Extension to C2 (cranial anchor, C1 spared)",
+   "your_case": "Laminectomy and fusion extending to C2, for C2-3 stenosis or a stronger cranial anchor, without C1.",
+   "match_terms": [
+    "extension to c2",
+    "c2-c7",
+    "c2 c7",
+    "c2-c6",
+    "c2 c6",
+    "c2 to c7",
+    "c2 pars",
+    "c2 pedicle",
+    "c2 laminar",
+    "pars screw",
+    "laminar screw"
+   ],
+   "is_default": false,
+   "plan": "Extend to C2 with pars, pedicle or laminar screws for a strong cranial anchor. Leave C1 out to preserve atlantoaxial rotation.",
+   "approach_name": "Posterior midline exposure extended to C2 with C2 pars, pedicle or laminar screws",
+   "approach_notes": [
+    {
+     "text": "Expose the C2 lamina and pars; spare the extensor insertions on the C2 spinous process where screw entry allows.",
+     "cite": [
+      "D22",
+      "R6"
+     ]
+    },
+    {
+     "text": "Check CT for a high-riding vertebral artery or narrow isthmus before choosing pars, pedicle or laminar screws.",
+     "cite": [
+      "D35",
+      "R5"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Confirm the C2 screw corridor on CT before drilling.",
+     "check": "CT shows a safe pars or pedicle corridor without a high-riding vertebral artery; otherwise use laminar screws.",
+     "mistake": "A pars or pedicle breach injures the vertebral artery.",
+     "cite": [
+      "D35",
+      "D31",
+      "R5"
+     ]
+    },
+    {
+     "step": "Decompress C2-3 with a caudal dome of the C2 lamina rather than a full C2 laminectomy.",
+     "check": "Cord free at C2-3 with the C2 spinous process and its extensor insertions preserved.",
+     "mistake": "Full C2 laminectomy strips the semispinalis insertion and promotes postoperative kyphosis and neck pain.",
+     "cite": [
+      "D22",
+      "R6"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "C2 pars, pedicle or laminar screws?",
+     "text": "Use pars or pedicle screws if CT shows a safe corridor; use laminar screws if not.",
+     "cite": [
+      "D35",
+      "R5"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Vertebral artery",
+     "when": "C2 pars or pedicle screw through a narrow isthmus or past a high-riding artery.",
+     "protect": "Assess the corridor on preoperative CT, use laminar screws when unsafe, and confirm on fluoro.",
+     "cite": [
+      "D35",
+      "R5"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Monitor for C5 palsy: examine deltoid and biceps daily.",
+     "cite": [
+      "D47"
+     ]
+    },
+    {
+     "text": "Ask attending about collar and motion limits.",
+     "cite": [
+      "D51"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cervicothoracic_extension",
+   "label": "Extension across the cervicothoracic junction (to T1-T2)",
+   "your_case": "Construct crossing C7-T1 to end at T1 or T2, using C7 and upper thoracic pedicle screws.",
+   "match_terms": [
+    "cervicothoracic",
+    "c7-t1",
+    "c7 t1",
+    "c3-t1",
+    "c3 t1",
+    "c3-t2",
+    "c3 t2",
+    "c4-t1",
+    "c4 t1",
+    "to t1",
+    "to t2"
+   ],
+   "is_default": false,
+   "plan": "Cross C7-T1 to T1 or T2 with pedicle screws so the construct does not end at the stiff-mobile junction.",
+   "approach_name": "Posterior midline exposure extended to T1-T2 with C7 and upper thoracic pedicle screws",
+   "approach_notes": [
+    {
+     "text": "Extend the midline exposure to T2 and expose the thoracic transverse processes and facets for pedicle starting points.",
+     "cite": [
+      "R7"
+     ]
+    },
+    {
+     "text": "C7 lateral masses are thin; C7 usually takes a pedicle screw or is skipped.",
+     "cite": [
+      "R2"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Place C7 and T1-T2 pedicle screws from transverse process and lamina landmarks under AP and lateral fluoro.",
+     "check": "Screws contained in the pedicle on both views; all pedicle walls intact on probing.",
+     "mistake": "Medial or caudal breach at C7-T1 injures the cord or the C8 and T1 roots.",
+     "cite": [
+      "R7"
+     ]
+    },
+    {
+     "step": "Contour rods across the cervicothoracic transition, or use transitional rods.",
+     "check": "Rods seat without forcing screws; alignment on lateral fluoro matches the plan.",
+     "mistake": "Forcing an undercontoured rod pulls out lateral mass screws or loses alignment.",
+     "cite": [
+      "R8"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Stop at C7 or cross to T1-T2?",
+     "text": "Long constructs ending at C7 risk junctional failure; many surgeons cross to T1 or T2. Confirm with the attending.",
+     "cite": [
+      "R7"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Spinal cord and C8 and T1 roots",
+     "when": "Medial or caudal pedicle breach at C7-T1.",
+     "protect": "Confirm starting points and trajectory on fluoro, probe all walls, and examine C8 and T1 function postop.",
+     "cite": [
+      "R7"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Examine finger flexors and hand intrinsics for C8 and T1, plus deltoid and biceps for C5 palsy.",
+     "cite": [
+      "R7",
       "D47"
      ]
     }
@@ -1253,5 +1495,12 @@
   "Drain removal criteria are not specified beyond low output.",
   "C1-C2 details are limited to screw alternatives; no evidence on C1-C2 posterior approach specifics.",
   "C7 inclusion in the construct is only addressed for preservation of attachments."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 7
+  }
  ]
 }

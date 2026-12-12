@@ -939,6 +939,20 @@
    "source": [
     "Board fact: Relative stability methods produce secondary bone healing"
    ]
+  },
+  "R1": {
+   "text": "In a Maisonneuve injury the proximal fibula fracture is not plated because of common peroneal nerve risk; restore fibular length and rotation, reduce the syndesmosis openly and fix it.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "The dime sign is an unbroken arc between the lateral talar process and the recess at the tip of the distal fibula; a break indicates fibular shortening.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
@@ -1347,10 +1361,11 @@
    },
    {
     "q": "How do you confirm fibular length?",
-    "a": "Unbroken dime-sign arc from the lateral talar process to the peroneal groove, and talocrural angle 83° ± 4°.",
+    "a": "Unbroken dime-sign arc from the lateral talar process to the recess at the distal fibular tip, and talocrural angle 83° ± 4°.",
     "cite": [
      "D91",
-     "D54"
+     "D54",
+     "R2"
     ]
    },
    {
@@ -1571,8 +1586,7 @@
     "deltoid injury",
     "medial clear space",
     "widened medial clear space",
-    "stress positive",
-    "maisonneuve"
+    "stress positive"
    ],
    "is_default": false,
    "plan": "Fibular ORIF to reseat the talus, then stress the syndesmosis. Explore medially only if the medial clear space will not reduce.",
@@ -1623,11 +1637,12 @@
    "decisions": [
     {
      "title": "Maisonneuve?",
-     "text": "High external rotation energy can fracture the proximal fibula. Confirm full-length tibia-fibula films before surgery.",
+     "text": "Proximal fibula fracture on full-length films? Do not plate it; restore fibular length and rotation, reduce the syndesmosis openly and fix it.",
      "cite": [
       "F15",
       "F18",
-      "D13"
+      "D13",
+      "R1"
      ]
     },
     {
@@ -1760,5 +1775,12 @@
   "Posterolateral approach technique and posterior malleolus fixation steps not detailed; trimalleolar not covered as a variant.",
   "Compartment syndrome and postoperative neurovascular check frequency not addressed.",
   "No evidence on fibular fracture morphology in supination-adduction or its fixation choice."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 3
+  }
  ]
 }

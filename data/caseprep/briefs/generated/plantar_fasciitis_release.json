@@ -350,10 +350,52 @@
    "source": [
     "Board fact: Second-tier modalities after 6 weeks; ESWT and surgery after 6 months"
    ]
+  },
+  "R1": {
+   "text": "The plantar fascia lies plantar (superficial) to abductor hallucis and FDB; open release stays plantar to the abductor, retracted dorsally, while the Baxter nerve runs deeper between abductor hallucis and quadratus plantae and is protected, not exposed.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "Endoscopic plantar fasciotomy does not visualize the Baxter nerve; safety comes from keeping the cannula against the fascia and limiting the release to the medial portion.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R3": {
+   "text": "Partial plantar fascia release is limited to the medial third to half (under about 50%) of the fascia to avoid lateral column pain and arch collapse.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R4": {
+   "text": "Gastrocnemius recession (Strayer, at the musculotendinous junction) is an option for recalcitrant plantar fasciitis with isolated gastrocnemius contracture on the Silfverskiold test, alone or with partial fascia release; the sural nerve is at risk.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R5": {
+   "text": "Baxter nerve decompression releases the deep fascia of abductor hallucis where the nerve passes between abductor hallucis and quadratus plantae, often combined with partial plantar fascia release.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R6": {
+   "text": "Medial portal just distal to the medial calcaneal tubercle, with a lateral exit portal; release the medial band under direct view, staying at the level of the fascia; confirm the cannula plane with the attending.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
-  "plan": "Release the medial 1/3 to 2/3 of the central plantar fascia for recalcitrant plantar fasciitis, protecting Baxter and medial calcaneal nerves, the fat pad, and the lateral band.",
+  "plan": "Release the medial third to half (under about 50%) of the plantar fascia for recalcitrant plantar fasciitis, protecting Baxter and medial calcaneal nerves, the fat pad, and the lateral band.",
   "indication": [
    {
     "text": "Persistent function-limiting heel pain with plantar fasciitis confirmed as the pain generator, failing prolonged correct nonoperative care.",
@@ -397,10 +439,10 @@
     ]
    },
    {
-    "text": "Have loupes or headlight and small nerve retractors ready to see the Baxter and medial calcaneal nerves before cutting.",
+    "text": "Have loupes or headlight and small retractors ready to protect the medial calcaneal branches and stay out of the Baxter nerve plane.",
     "cite": [
      "D9",
-     "K"
+     "R1"
     ]
    }
   ],
@@ -422,19 +464,19 @@
      ]
     },
     {
-     "text": "Deep plane between abductor hallucis and quadratus plantae to reach the central band; Baxter nerve lies in this plane.",
+     "text": "Stay plantar to abductor hallucis and retract it dorsally to expose the medial plantar fascia; Baxter nerve lies deeper, between abductor and quadratus plantae.",
      "cite": [
-      "D25",
-      "D28"
+      "R1",
+      "D25"
      ]
     }
    ],
    "exposure": [
     {
-     "text": "Retract abductor hallucis to expose the origin of the central band at the medial calcaneal tuberosity.",
+     "text": "Retract abductor hallucis dorsally to expose the medial origin of the plantar fascia at the medial calcaneal tuberosity.",
      "cite": [
       "D16",
-      "K"
+      "R1"
      ]
     },
     {
@@ -471,26 +513,28 @@
    },
    {
     "title": "Develop plane to fascia",
-    "text": "Retract abductor hallucis medially; protect the plantar fat pad and keep dissection off it.",
+    "text": "Retract abductor hallucis dorsally; protect the plantar fat pad and keep dissection off it.",
     "cite": [
      "D6",
-     "D8"
+     "D8",
+     "R1"
     ]
    },
    {
-    "title": "Identify Baxter nerve",
-    "text": "Find Baxter nerve in the abductor-quadratus plane before any fascial cut.",
+    "title": "Protect Baxter nerve",
+    "text": "Stay superficial to the abductor; release the deep abductor hallucis fascia only if also decompressing the nerve.",
     "cite": [
-     "D28",
-     "D25"
+     "R1",
+     "D4"
     ]
    },
    {
     "title": "Release central band",
-    "text": "Release only the medial 1/3 to 2/3 of the central band under direct vision.",
+    "text": "Release only the medial third to half of the central band under direct vision.",
     "cite": [
      "D3",
-     "D8"
+     "D8",
+     "R3"
     ]
    },
    {
@@ -513,10 +557,11 @@
   "decisions": [
    {
     "title": "How much to release?",
-    "text": "Release the medial 1/3 to 2/3 of the central band only. Stop before the lateral band.",
+    "text": "Release the medial third to half of the central band only. Stop before the lateral band.",
     "cite": [
      "D3",
-     "D30"
+     "D30",
+     "R3"
     ]
    },
    {
@@ -528,11 +573,10 @@
     ]
    },
    {
-    "title": "Nerve seen or not?",
-    "text": "If Baxter nerve cannot be identified, stop and re-check anatomy before cutting fascia.",
+    "title": "On the right layer?",
+    "text": "Confirm you are on the plantar fascia, plantar to abductor and FDB, before cutting; the nerve is protected by staying superficial.",
     "cite": [
-     "D21",
-     "D28"
+     "R1"
     ]
    }
   ],
@@ -540,11 +584,11 @@
    {
     "structure": "Baxter nerve (first branch of lateral plantar nerve)",
     "when": "Medial or plantar dissection and central band release.",
-    "protect": "Identify deep to abductor hallucis, between it and quadratus plantae, before releasing.",
+    "protect": "Stay plantar to abductor hallucis; the nerve lies deep to it, between abductor and quadratus plantae.",
     "cite": [
      "D4",
      "D21",
-     "D28"
+     "R1"
     ]
    },
    {
@@ -570,11 +614,12 @@
    {
     "structure": "Lateral band and lateral column",
     "when": "Over-aggressive or misdirected release.",
-    "protect": "Release only the medial 1/3 to 2/3 of the central band.",
+    "protect": "Release only the medial third to half of the central band.",
     "cite": [
      "D20",
      "D30",
-     "D7"
+     "D7",
+     "R3"
     ]
    }
   ],
@@ -606,9 +651,10 @@
   },
   "must_know": [
    {
-    "text": "Release only the medial 1/3 to 2/3 of the central band; avoid the lateral band.",
+    "text": "Release only the medial third to half of the central band; avoid the lateral band.",
     "cite": [
-     "D3"
+     "D3",
+     "R3"
     ]
    },
    {
@@ -664,9 +710,10 @@
    },
    {
     "q": "How much of the central band do you release?",
-    "a": "Medial 1/3 to 2/3 of the central band, under direct vision, never the full band.",
+    "a": "Medial third to half of the fascia, under about 50%, under direct vision, never the full band.",
     "cite": [
-     "D3"
+     "D3",
+     "R3"
     ]
    },
    {
@@ -715,14 +762,14 @@
     "medial approach"
    ],
    "is_default": true,
-   "plan": "Open medial release of the medial 1/3 to 2/3 of the central band under direct vision.",
+   "plan": "Open medial release of the medial third to half of the central band under direct vision.",
    "approach_name": "",
    "approach_notes": [
     {
-     "text": "Direct vision lets you identify Baxter and medial calcaneal nerves before releasing.",
+     "text": "Direct vision confirms the fascial layer and protects the medial calcaneal branches; Baxter nerve is protected by staying superficial.",
      "cite": [
       "D8",
-      "D9"
+      "R1"
      ]
     },
     {
@@ -734,23 +781,23 @@
    ],
    "critical_moments": [
     {
-     "step": "Identify Baxter nerve before any fascial cut.",
-     "check": "Nerve seen deep to abductor hallucis, between it and quadratus plantae, before cutting fascia.",
-     "mistake": "Missed or injured nerve causes heel neuritis, often worse than the original fasciitis.",
+     "step": "Confirm you are on the plantar fascia before any fascial cut.",
+     "check": "Abductor retracted dorsally; fascia seen plantar to abductor and FDB; no dissection into the abductor-quadratus plane.",
+     "mistake": "Dissecting deep to the abductor injures Baxter nerve, causing neuritis often worse than the original fasciitis.",
      "cite": [
-      "D25",
-      "D28",
+      "R1",
       "D21"
      ]
     },
     {
-     "step": "Release medial 1/3 to 2/3 of central band under direct vision.",
+     "step": "Release medial third to half of central band under direct vision.",
      "check": "Lateral band and fat pad intact; arch stable on exam; release stops before lateral band.",
      "mistake": "Over-release causes lateral column pain, flatfoot, arch collapse.",
      "cite": [
       "D3",
       "D10",
-      "D20"
+      "D20",
+      "R3"
      ]
     }
    ],
@@ -796,7 +843,7 @@
     "scope"
    ],
    "is_default": false,
-   "plan": "Endoscopic release of the central band through portals, with visualization protecting Baxter and the fat pad.",
+   "plan": "Endoscopic release of the medial central band through portals, cannula kept on the fascia to protect Baxter and the fat pad.",
    "approach_name": "Endoscopic portal approach",
    "approach_notes": [
     {
@@ -806,39 +853,42 @@
      ]
     },
     {
-     "text": "Portal anatomy and instruments not detailed in packet; confirm technique with the attending.",
-     "cite": []
+     "text": "Medial portal just distal to the medial calcaneal tubercle, with a lateral exit portal; release the medial band under direct view, staying at the level of the fascia; confirm the cannula plane with the attending.",
+     "cite": [
+      "R6"
+     ]
     }
    ],
    "critical_moments": [
     {
      "step": "Confirm portal position and visualize the central band before release.",
-     "check": "Central band and Baxter nerve visible through the scope before any cut.",
+     "check": "Fascia seen through the scope with the cannula against it before any cut; the nerve lies deeper and is protected, not seen.",
      "mistake": "Blind or misdirected release risks Baxter and lateral band injury.",
      "cite": [
       "D8",
-      "D9",
+      "R2",
       "D7"
      ]
     },
     {
-     "step": "Release medial 1/3 to 2/3 of central band under endoscopic control.",
+     "step": "Release medial third to half of central band under endoscopic control.",
      "check": "Lateral band and lateral structures visualized and intact; release limited to the medial portion.",
      "mistake": "Over-release causes lateral column pain, flatfoot.",
      "cite": [
       "D3",
       "D8",
-      "D20"
+      "D20",
+      "R3"
      ]
     }
    ],
    "decisions": [
     {
      "title": "Endoscopic or open?",
-     "text": "Choose per attending; endoscopic requires adequate scope visualization of Baxter nerve.",
+     "text": "Choose per attending; endoscopic needs a clear scope view of the fascia; the Baxter nerve is not seen.",
      "cite": [
       "D3",
-      "D8"
+      "R2"
      ]
     }
    ],
@@ -846,18 +896,19 @@
     {
      "structure": "Baxter nerve",
      "when": "Endoscopic release near the nerve.",
-     "protect": "Visualize the nerve before releasing; do not release blind.",
+     "protect": "Keep the cannula against the fascia and limit the release medially; the nerve lies deeper and is not seen.",
      "cite": [
-      "D8",
+      "R2",
       "D4"
      ]
     },
     {
      "structure": "Lateral plantar vessels and nerves",
      "when": "Deeper over-aggressive or misdirected release.",
-     "protect": "Release only the medial 1/3 to 2/3 under visualization.",
+     "protect": "Release only the medial third to half under visualization.",
      "cite": [
-      "D7"
+      "D7",
+      "R3"
      ]
     }
    ],
@@ -876,6 +927,178 @@
      ]
     }
    ]
+  },
+  {
+   "id": "gastroc_recession",
+   "label": "Gastrocnemius recession (alone or with partial release)",
+   "your_case": "Recalcitrant fasciitis with isolated gastrocnemius contracture on the Silfverskiold test; recess the gastrocnemius alone or with partial fascia release.",
+   "match_terms": [
+    "gastrocnemius",
+    "gastroc",
+    "recession",
+    "gastroc recession",
+    "strayer",
+    "silfverskiold",
+    "equinus",
+    "calf contracture"
+   ],
+   "is_default": false,
+   "plan": "Medial calf incision at the gastrocnemius musculotendinous junction; divide the gastrocnemius aponeurosis, protect the sural nerve; add partial fascia release only if planned.",
+   "approach_name": "Medial calf approach to the gastrocnemius aponeurosis",
+   "approach_notes": [
+    {
+     "text": "Incise on the medial calf at the musculotendinous junction, just distal to the medial gastrocnemius belly.",
+     "cite": [
+      "R4"
+     ]
+    },
+    {
+     "text": "Open the crural fascia; the sural nerve and small saphenous vein lie posteriorly on the aponeurosis.",
+     "cite": [
+      "R4"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Confirm an isolated gastrocnemius contracture before recession.",
+     "check": "Silfverskiold: dorsiflexion limited with the knee straight and improved with the knee flexed.",
+     "mistake": "Recessing without a gastrocnemius contracture adds risk without benefit.",
+     "cite": [
+      "R4"
+     ]
+    },
+    {
+     "step": "Find and protect the sural nerve before cutting the aponeurosis.",
+     "check": "Nerve seen and retracted off the aponeurosis.",
+     "mistake": "Cutting it leaves lateral foot numbness or a painful neuroma.",
+     "cite": [
+      "R4"
+     ]
+    },
+    {
+     "step": "Divide the gastrocnemius aponeurosis transversely, sparing the soleus, then dorsiflex with the knee straight.",
+     "check": "Dorsiflexion improves with the knee extended; soleus fascia intact.",
+     "mistake": "Cutting into soleus or Achilles overlengthens and weakens push-off.",
+     "cite": [
+      "R4"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Add partial fascia release?",
+     "text": "Per attending; with a clear gastrocnemius contracture, recession alone is often done first.",
+     "cite": [
+      "R4"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Sural nerve and small saphenous vein",
+     "when": "Dissection onto the posterior aponeurosis.",
+     "protect": "Identify and retract posteriorly before the cut.",
+     "cite": [
+      "R4"
+     ]
+    }
+   ],
+   "weight_bearing": "Per attending; often early weight bearing in a boot after isolated recession.",
+   "postop_notes": [
+    {
+     "text": "Calf and plantar fascia stretching with night splint; watch for sural numbness and push-off weakness.",
+     "cite": [
+      "R4",
+      "F2",
+      "F8"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "release_baxter_decompression",
+   "label": "Partial release with Baxter nerve decompression",
+   "your_case": "Fasciitis with Baxter neuritis; partial plantar fascia release plus release of the deep abductor hallucis fascia over the nerve.",
+   "match_terms": [
+    "baxter",
+    "baxter release",
+    "baxter decompression",
+    "nerve decompression",
+    "neurolysis",
+    "lateral plantar nerve",
+    "abductor fascia"
+   ],
+   "is_default": false,
+   "plan": "Medial heel approach over abductor hallucis; release the deep abductor fascia over the Baxter nerve, then the medial third to half of the plantar fascia.",
+   "approach_name": "Medial heel approach over abductor hallucis",
+   "approach_notes": [
+    {
+     "text": "Release the superficial abductor fascia, retract the muscle dorsally, then release its deep fascia where the nerve is compressed.",
+     "cite": [
+      "R5",
+      "D25"
+     ]
+    },
+    {
+     "text": "This is the one variant where you work in the abductor-quadratus plane; decompress the nerve, do not strip it.",
+     "cite": [
+      "R5",
+      "D28"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Release the deep abductor hallucis fascia where the nerve passes between abductor and quadratus plantae.",
+     "check": "Deep fascia fully divided; nerve path free to a probe without stripping the nerve.",
+     "mistake": "Incomplete release leaves compression; dissecting the nerve out causes scarring and neuritis.",
+     "cite": [
+      "R5",
+      "D21"
+     ]
+    },
+    {
+     "step": "Then release the medial third to half of the plantar fascia.",
+     "check": "Lateral fascia and fat pad intact.",
+     "mistake": "Over-release causes lateral column pain and flatfoot.",
+     "cite": [
+      "R3",
+      "D20"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Add decompression?",
+     "text": "Add it when Baxter neuritis is suspected with the fasciitis; confirm the plan with the attending.",
+     "cite": [
+      "D4",
+      "R5"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Baxter nerve",
+     "when": "Deep abductor fascia release.",
+     "protect": "Divide the fascia under direct vision with the nerve protected beneath it; do not skeletonize the nerve.",
+     "cite": [
+      "R5",
+      "D4"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Document heel and lateral plantar sensation; new burning pain suggests nerve irritation.",
+     "cite": [
+      "D21",
+      "D4"
+     ]
+    }
+   ]
   }
  ],
  "gaps": [
@@ -885,5 +1108,17 @@
   "No VTE prophylaxis protocol or fluoroscopy requirement in the packet.",
   "No outcome or complication rates; do not quote numbers at the case.",
   "Percent or extent of release beyond 1/3 to 2/3 is not defined in the packet."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 25
+  },
+  {
+   "at": "2026-12-11",
+   "by": "claude regrade fixes, needs surgeon confirmation",
+   "changes": 1
+  }
  ]
 }

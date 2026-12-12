@@ -885,10 +885,80 @@
    "source": [
     "Board fact: Initial SLAP management is nonoperative rest, PT, NSAIDs"
    ]
+  },
+  "R1": {
+   "text": "Arthroscopic Bankart repair mobilizes the anteroinferior labrum off the glenoid neck, prepares bleeding bone, and places anchors on the glenoid face at the articular margin from about 6 to 3 o'clock, lowest first, with a superior capsular shift.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "Glenoid bone loss of about 20-25% or more, or an off-track Hill-Sachs lesion, makes Bankart repair alone likely to fail; these need a bone block (Latarjet) or remplissage.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R3": {
+   "text": "The axillary nerve lies about 1-2 cm from the inferior glenoid rim and is at risk with inferior capsular plication and 5-7 o'clock passes; the 5 o'clock trans-subscapularis portal lies near the axillary and musculocutaneous nerves.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R4": {
+   "text": "After Bankart repair, use a sling for about 4-6 weeks with external rotation limited early to protect the repair; return to contact sport is around 4-6 months per surgeon.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R5": {
+   "text": "Arthroscopic capsular release for adhesive capsulitis frees the rotator interval and anterior capsule, then the inferior capsule close to the glenoid rim where the axillary nerve lies just below, with posterior release if internal rotation stays limited; gentle short-lever manipulation follows, and immediate motion therapy keeps the gains.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R6": {
+   "text": "Preserve the coracoacromial ligament when the rotator cuff is massive or irreparable; releasing it allows anterosuperior escape of the humeral head.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R7": {
+   "text": "Placebo-controlled trials (CSAW, FIMPACT) found isolated subacromial decompression for impingement no better than diagnostic arthroscopy.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R8": {
+   "text": "In the beach chair, correct BP to brain level (arm cuff, never leg), keep it within about 20% of baseline, and avoid deliberate hypotension.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R9": {
+   "text": "Correct BP for head height, keep it within about 20% of baseline, avoid deliberate hypotension, and avoid neck hyperextension.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R10": {
+   "text": "Repair is favored under about 35-40, especially in overhead athletes; failure rises after 36.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
-  "plan": "Diagnostic arthroscopy first, then treat what is found. Rotator cuff repair is the most common case; SLAP and subacromial work are variants.",
+  "plan": "Diagnostic arthroscopy first, then treat what is found. Rotator cuff repair is the most common case; SLAP, Bankart, subacromial and capsular release work are variants.",
   "indication": [
    {
     "text": "Shoulder arthroscopy covers cuff disease, instability, labral and biceps pathology, loose bodies and septic-joint washout.",
@@ -919,11 +989,12 @@
     ]
    },
    {
-    "text": "Regional block with GA or sedation per anesthesia. In the beach chair, keep systolic BP above 90 mm Hg.",
+    "text": "Regional block with GA or sedation per anesthesia. In the beach chair, correct BP to brain level (arm cuff, never leg), keep it within about 20% of baseline, and avoid deliberate hypotension.",
     "cite": [
      "D18",
      "D20",
-     "D25"
+     "D25",
+     "R8"
     ]
    },
    {
@@ -1151,9 +1222,10 @@
   },
   "must_know": [
    {
-    "text": "Beach chair risks cerebral hypoperfusion. Keep systolic BP above 90 mm Hg, use regional anesthesia, and avoid neck hyperextension.",
+    "text": "Beach chair risks cerebral hypoperfusion. Correct BP for head height, keep it within about 20% of baseline, avoid deliberate hypotension, and avoid neck hyperextension.",
     "cite": [
-     "D82"
+     "D82",
+     "R9"
     ]
    },
    {
@@ -1361,7 +1433,6 @@
     "slap repair",
     "biceps anchor",
     "superior labrum",
-    "labral tear",
     "biceps anchor detached"
    ],
    "is_default": false,
@@ -1420,12 +1491,13 @@
    "decisions": [
     {
      "title": "Repair or debride by age?",
-     "text": "Repair under 40 is controversial and failure rises over 36. Over 40, debride with tenotomy or tenodesis.",
+     "text": "Repair is favored under about 35-40, especially in overhead athletes; failure rises after 36. Over 40, debride with tenotomy or tenodesis.",
      "cite": [
       "D11",
       "D12",
       "F12",
-      "F13"
+      "F13",
+      "R10"
      ]
     },
     {
@@ -1493,7 +1565,7 @@
     "impingement syndrome"
    ],
    "is_default": false,
-   "plan": "Subacromial decompression only when indicated. Acromioplasty helps type 2 or 3 acromia, not as a routine add-on.",
+   "plan": "Subacromial decompression only when indicated; placebo-controlled trials showed isolated decompression for impingement no better than diagnostic arthroscopy.",
    "approach_name": "Subacromial bursa via posterior portal and lateral working portal.",
    "approach_notes": [
     {
@@ -1503,8 +1575,9 @@
      ]
     },
     {
-     "text": "Release the coracoacromial ligament cautiously when instability is present.",
+     "text": "Preserve the coracoacromial ligament when the cuff is massive or irreparable; release risks anterosuperior escape.",
      "cite": [
+      "R6",
       "D68"
      ]
     }
@@ -1529,12 +1602,12 @@
      ]
     },
     {
-     "step": "Release CA ligament cautiously and coagulate bleeding.",
-     "check": "Bleeder controlled before proceeding; shoulder stable on drive-through check.",
-     "mistake": "Hemorrhage, or instability from over-release.",
+     "step": "Decide whether to release the CA ligament, and coagulate the acromial branch.",
+     "check": "Bleeder controlled; CA ligament kept when the cuff is massive or irreparable.",
+     "mistake": "Hemorrhage, or anterosuperior escape after release in a cuff-deficient shoulder.",
      "cite": [
       "D44",
-      "D68"
+      "R6"
      ]
     }
    ],
@@ -1590,6 +1663,211 @@
      ]
     }
    ]
+  },
+  {
+   "id": "anterior_instability_bankart",
+   "label": "Anterior instability: arthroscopic Bankart repair",
+   "your_case": "Recurrent anterior instability, or a first dislocation in a young athlete, with an anteroinferior labral tear and limited bone loss.",
+   "match_terms": [
+    "bankart",
+    "anterior instability",
+    "instability",
+    "dislocation",
+    "labral repair",
+    "anterior labrum",
+    "labral tear",
+    "capsulolabral",
+    "recurrent dislocation",
+    "hill sachs",
+    "remplissage"
+   ],
+   "is_default": false,
+   "plan": "Mobilize the anteroinferior labrum, prepare the glenoid neck, and repair with anchors on the glenoid face from about 6 to 3 o'clock with a capsular shift.",
+   "approach_name": "Posterior viewing portal plus anteroinferior and anterosuperior portals through the rotator interval",
+   "approach_notes": [
+    {
+     "text": "Anteroinferior portal enters just above the subscapularis tendon, lateral to the coracoid; anterosuperior portal high in the interval.",
+     "cite": [
+      "D29",
+      "D45",
+      "R1"
+     ]
+    },
+    {
+     "text": "The 5 o'clock trans-subscapularis portal lies near the axillary and musculocutaneous nerves; use it only with care, inside-out.",
+     "cite": [
+      "R3",
+      "D31"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Measure glenoid bone loss and check the Hill-Sachs lesion before committing to soft-tissue repair.",
+     "check": "Bone loss under about 20-25% and Hill-Sachs on-track.",
+     "mistake": "Bankart alone with significant bone loss recurs; plan Latarjet or remplissage instead.",
+     "cite": [
+      "R2"
+     ]
+    },
+    {
+     "step": "Elevate the labrum and capsule off the glenoid neck until subscapularis fibers show, then rasp the neck.",
+     "check": "Labrum floats up to the rim; bleeding bone on the anteroinferior neck.",
+     "mistake": "Incomplete mobilization leaves the labrum medialized and the repair fails.",
+     "cite": [
+      "R1"
+     ]
+    },
+    {
+     "step": "Place the lowest anchor first on the glenoid face at the articular margin, then shift the capsule superiorly.",
+     "check": "Anchors on the rim face, not the neck; labral bumper restored.",
+     "mistake": "Medial anchors on the neck give a nonanatomic repair; deep inferior capsular bites risk the axillary nerve.",
+     "cite": [
+      "R1",
+      "R3"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Bankart alone or more?",
+     "text": "Glenoid bone loss about 20-25% or more, or an off-track Hill-Sachs, needs Latarjet or remplissage.",
+     "cite": [
+      "R2"
+     ]
+    },
+    {
+     "title": "Posterior labral tear?",
+     "text": "Same principles with posterior anchors and portals; confirm the plan with the attending.",
+     "cite": [
+      "R1"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Axillary nerve",
+     "when": "Inferior capsular plication and 5-7 o'clock suture passes.",
+     "protect": "Shallow capsular bites inferiorly; the nerve lies about 1-2 cm below the inferior glenoid rim.",
+     "cite": [
+      "R3",
+      "D43"
+     ]
+    },
+    {
+     "structure": "Musculocutaneous nerve and brachial plexus",
+     "when": "Low 5 o'clock portal or instruments medial to the coracoid.",
+     "protect": "Keep portals lateral to the coracoid; localize with a spinal needle.",
+     "cite": [
+      "R3",
+      "D45"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Sling about 4-6 weeks; limit external rotation early to protect the anterior repair.",
+     "cite": [
+      "R4"
+     ]
+    },
+    {
+     "text": "Return to contact sport around 4-6 months, per surgeon.",
+     "cite": [
+      "R4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "adhesive_capsulitis_release",
+   "label": "Adhesive capsulitis: arthroscopic capsular release",
+   "your_case": "Frozen shoulder or postoperative stiffness with loss of passive motion that failed nonoperative care.",
+   "match_terms": [
+    "adhesive capsulitis",
+    "frozen shoulder",
+    "capsular release",
+    "capsulotomy",
+    "stiff shoulder",
+    "manipulation under anesthesia",
+    "mua"
+   ],
+   "is_default": false,
+   "plan": "Release the rotator interval and anterior capsule, then the inferior and posterior capsule as needed, and finish with a gentle manipulation.",
+   "approach_name": "Standard posterior viewing and anterior working portals; radiofrequency release",
+   "approach_notes": [
+    {
+     "text": "Entry into a contracted joint is tight; enter gently to avoid scuffing cartilage.",
+     "cite": [
+      "R5"
+     ]
+    },
+    {
+     "text": "Release from the rotator interval down the anterior capsule, staying superficial to the subscapularis.",
+     "cite": [
+      "R5",
+      "D85"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Release the rotator interval (CHL, SGHL) and anterior capsule with radiofrequency.",
+     "check": "Interval cleared to the coracoid base; subscapularis fibers seen and intact.",
+     "mistake": "Cutting into the subscapularis, or working medial to the coracoid.",
+     "cite": [
+      "R5",
+      "D45"
+     ]
+    },
+    {
+     "step": "Release the inferior capsule right at the glenoid rim in small steps.",
+     "check": "Release stays at the labral edge near 6 o'clock.",
+     "mistake": "Releasing away from the rim injures the axillary nerve just below the capsule.",
+     "cite": [
+      "R5",
+      "R3"
+     ]
+    },
+    {
+     "step": "Manipulate gently with a short lever arm after the release.",
+     "check": "Motion restored with low force.",
+     "mistake": "Forceful manipulation fractures the humerus or tears the cuff or labrum.",
+     "cite": [
+      "R5"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Posterior release?",
+     "text": "Add a posterior capsular release when internal rotation stays limited after the anterior and inferior release.",
+     "cite": [
+      "R5"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Axillary nerve",
+     "when": "Inferior capsular release near 6 o'clock.",
+     "protect": "Stay at the glenoid rim and release in small, visible steps.",
+     "cite": [
+      "R5",
+      "R3"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Start motion therapy right away to keep the gains; good analgesia or a block helps.",
+     "cite": [
+      "R5"
+     ]
+    }
+   ]
   }
  ],
  "gaps": [
@@ -1599,5 +1877,17 @@
   "Conflicting SLAP age cutoffs: D11 says under 40 for repair, F12 says failure over 36. Resolve with attending.",
   "No decompression-only sling duration or rehab protocol in the packet; subacromial postop is per surgeon.",
   "Cuff repair passive ROM protocol and sling specifics beyond the 6-week sling statement are not in the packet."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 7
+  },
+  {
+   "at": "2026-12-11",
+   "by": "claude regrade fixes, needs surgeon confirmation",
+   "changes": 3
+  }
  ]
 }

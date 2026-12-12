@@ -469,6 +469,55 @@
    "source": [
     "Board fact: Femoral condyle flattening contraindicates allograft transplant"
    ]
+  },
+  "R1": {
+   "text": "Inside-out repair is the gold standard and best for body (mid-third) and bucket-handle tears; all-inside devices suit posterior horn tears; outside-in suits anterior horn tears.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "In the posterolateral safety approach the dissection stays anterior to the biceps femoris, because the common peroneal nerve lies posterior and medial to the biceps; the retractor sits between the lateral gastrocnemius and the posterolateral capsule.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R3": {
+   "text": "The anterolateral viewing portal sits just lateral to the patellar tendon about 1 cm above the joint line; a joint-line portal risks the lateral meniscus anterior horn.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R4": {
+   "text": "A transtibial root tunnel exits at the root footprint on the posterior tibial plateau; the guide pin is capped with a curette there so it cannot advance into the posterior capsule and popliteal bundle.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R5": {
+   "text": "After isolated arthroscopic meniscal surgery, routine chemoprophylaxis is not indicated; use early mobilization and give chemoprophylaxis for patient-specific risk factors.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R6": {
+   "text": "A ramp lesion is a separation of the medial meniscus posterior horn from the capsule or meniscotibial ligament, usually with an ACL tear; it is seen by passing the scope through the notch into the posteromedial compartment and, if unstable, repaired with a suture hook through a posteromedial portal or an all-inside device.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R7": {
+   "text": "Lateral meniscus posterior root tears occur mostly with acute ACL tears; the footprint lies just posterior to the lateral tibial spine near the ACL footprint, repair is by transtibial pullout or anchor at the ACL reconstruction, root and ACL tunnels must not converge, and weight bearing is protected longer.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
@@ -528,11 +577,9 @@
   "approach": {
    "name": "Arthroscopic repair, technique selected by location and zone (all-inside, inside-out, or outside-in).",
    "incision": {
-    "text": "Anterolateral viewing portal just lateral to patellar tendon at joint line; anteromedial working portal under vision.",
+    "text": "Anterolateral viewing portal just lateral to the patellar tendon, about 1 cm above the joint line; anteromedial working portal under vision.",
     "cite": [
-     "D3",
-     "D15",
-     "D16"
+     "R3"
     ]
    },
    "intervals": [
@@ -629,10 +676,10 @@
    },
    {
     "title": "Device choice",
-    "text": "Inside-out is standard for posterior horn and bucket-handle tears; all-inside suits smaller, accessible tears.",
+    "text": "Inside-out is the gold standard, best for body and bucket-handle tears. All-inside suits posterior horn tears. Outside-in suits anterior horn tears.",
     "cite": [
-     "D10",
-     "F25"
+     "F25",
+     "R1"
     ]
    },
    {
@@ -706,7 +753,7 @@
    "immobilization": "Brace or immobilizer per attending; document position in recovery.",
    "weight_bearing": "Protected weight bearing per attending protocol.",
    "motion": "Early range of motion as tolerated; avoid deep flexion under load early.",
-   "dvt": "Chemoprophylaxis per attending and institutional protocol.",
+   "dvt": "Early mobilization; chemoprophylaxis only for patient-specific risk factors, per attending.",
    "follow_up": "Clinic visit for wound check, neurovascular exam, and weight-bearing review.",
    "red_flags": [
     "Foot drop or new weakness in dorsiflexion (peroneal injury).",
@@ -757,10 +804,10 @@
     ]
    },
    {
-    "text": "Inside-out is standard for bucket-handle and posterior horn tears.",
+    "text": "Inside-out is the gold standard for bucket-handle and body tears; all-inside devices reach posterior horn tears best.",
     "cite": [
      "F25",
-     "D10"
+     "R1"
     ]
    },
    {
@@ -827,7 +874,6 @@
    "label": "Medial meniscus body or posterior horn tear",
    "your_case": "Symptomatic medial meniscus body or posterior horn tear, red-red or red-white zone, repaired arthroscopically.",
    "match_terms": [
-    "medial",
     "medial meniscus",
     "posterior horn medial",
     "medial body",
@@ -835,15 +881,15 @@
     "medial tear"
    ],
    "is_default": true,
-   "plan": "Repair the medial tear with all-inside for accessible body tears, or inside-out through a posteromedial safety incision for posterior horn or bucket-handle tears.",
+   "plan": "Repair with all-inside devices for posterior horn tears, or inside-out through a posteromedial safety incision for body and bucket-handle tears.",
    "approach_name": "",
    "approach_notes": [
     {
-     "text": "Posterior horn or bucket-handle tears: inside-out through posteromedial safety incision with saphenous protection.",
+     "text": "Body or bucket-handle tears: inside-out through a posteromedial safety incision with saphenous protection. Posterior horn tears: all-inside from anterior portals.",
      "cite": [
-      "D10",
-      "D9",
-      "F25"
+      "F25",
+      "R1",
+      "D9"
      ]
     },
     {
@@ -877,10 +923,10 @@
    "decisions": [
     {
      "title": "Inside-out versus all-inside",
-     "text": "Choose inside-out for posterior horn or bucket-handle tears; choose all-inside for accessible smaller body tears.",
+     "text": "Inside-out for body and bucket-handle tears; all-inside for posterior horn tears, with depth control.",
      "cite": [
       "F25",
-      "D10"
+      "R1"
      ]
     }
    ],
@@ -945,13 +991,13 @@
    ],
    "critical_moments": [
     {
-     "step": "Identify the common peroneal nerve posterior and lateral to the fibular head before posterolateral dissection.",
-     "check": "Nerve identified and protected away from the working field; no suture or device passes near it.",
-     "mistake": "Peroneal injury causes foot drop; over-penetration with all-inside devices is a known cause.",
+     "step": "Develop the posterolateral interval anterior to the biceps femoris; the peroneal nerve lies posterior and medial to the biceps.",
+     "check": "Retractor sits between lateral gastrocnemius and posterolateral capsule; every needle exits onto the retractor.",
+     "mistake": "Dissecting behind the biceps or passing needles blind injures the peroneal nerve and causes foot drop.",
      "cite": [
-      "D29",
-      "D21",
-      "D12"
+      "R2",
+      "F8",
+      "D21"
      ]
     },
     {
@@ -1008,7 +1054,8 @@
     "root tear",
     "extrusion",
     "root repair",
-    "ramp"
+    "medial meniscus root",
+    "medial posterior root"
    ],
    "is_default": false,
    "plan": "Directly repair the medial posterior root to its tibial footprint with anchor or transosseous fixation, adding ACL reconstruction when the ACL is torn.",
@@ -1042,13 +1089,12 @@
      ]
     },
     {
-     "step": "Place the anchor or tunnel exit at the footprint under fluoroscopy, controlling depth before drilling.",
-     "check": "Drill and guide position confirmed on fluoroscopy; no drilling beyond posterior cortex.",
-     "mistake": "Posterior over-penetration risks popliteal neurovascular injury.",
+     "step": "Aim the transtibial guide at the root footprint under arthroscopic and fluoroscopic view.",
+     "check": "Guide pin exits at the root footprint on the plateau, capped with a curette so it cannot advance.",
+     "mistake": "An uncapped pin advances into the posterior capsule and popliteal neurovascular bundle.",
      "cite": [
-      "D30",
-      "D13",
-      "K"
+      "R4",
+      "D30"
      ]
     },
     {
@@ -1077,10 +1123,11 @@
     {
      "structure": "Popliteal neurovascular bundle",
      "when": "Tibial drilling for transtibial root fixation.",
-     "protect": "Fluoroscopic depth control; avoid drilling beyond the posterior cortex.",
+     "protect": "Cap the guide pin with a curette at the footprint; never advance it past the plateau.",
      "cite": [
       "D30",
-      "D13"
+      "D13",
+      "R4"
      ]
     },
     {
@@ -1109,6 +1156,181 @@
      ]
     }
    ]
+  },
+  {
+   "id": "ramp_lesion",
+   "label": "Medial meniscus ramp lesion (meniscocapsular separation)",
+   "your_case": "Medial meniscus posterior horn separated from the capsule or meniscotibial ligament, usually with an ACL tear.",
+   "match_terms": [
+    "ramp",
+    "ramp lesion",
+    "ramp repair",
+    "meniscocapsular separation",
+    "meniscocapsular",
+    "medial ramp"
+   ],
+   "is_default": false,
+   "plan": "Find the lesion by viewing through the notch into the posteromedial compartment, then repair it with a suture hook or all-inside device.",
+   "approach_name": "Trans-notch posteromedial view plus a posteromedial portal",
+   "approach_notes": [
+    {
+     "text": "Ramp lesions hide from the standard anterior view. Pass the scope between the PCL and medial femoral condyle to see the posteromedial compartment.",
+     "cite": [
+      "R6"
+     ]
+    },
+    {
+     "text": "Make the posteromedial portal under needle localization and transillumination, away from the saphenous vein and nerve.",
+     "cite": [
+      "R6",
+      "D28"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "View the posteromedial compartment through the notch and probe the meniscocapsular junction.",
+     "check": "The whole posterior horn attachment is seen and probed.",
+     "mistake": "A missed ramp lesion leaves rotatory laxity and extra load on the ACL graft.",
+     "cite": [
+      "R6",
+      "D22"
+     ]
+    },
+    {
+     "step": "Create the posteromedial portal under needle localization.",
+     "check": "Needle enters just above the meniscus, behind the medial femoral condyle, clear of saphenous structures.",
+     "mistake": "A blind portal injures the saphenous nerve or vein.",
+     "cite": [
+      "R6",
+      "D28"
+     ]
+    },
+    {
+     "step": "Pass vertical sutures from capsule to meniscus with a suture hook and tie.",
+     "check": "Meniscus reduced to the capsule with no gap on probing.",
+     "mistake": "Too few sutures leave the posterior horn unstable.",
+     "cite": [
+      "R6",
+      "F17"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Repair or leave?",
+     "text": "Unstable ramp lesions with an ACL tear are repaired; small stable ones may be left or abraded, per attending.",
+     "cite": [
+      "R6"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Saphenous nerve and vein",
+     "when": "Posteromedial portal creation",
+     "protect": "Needle localization and transillumination; keep the portal just above the meniscus.",
+     "cite": [
+      "R6",
+      "D28"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Usually done with ACL reconstruction; follow the attending's combined ACL and meniscal repair protocol.",
+     "cite": [
+      "R6",
+      "F9"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lateral_posterior_root",
+   "label": "Lateral meniscus posterior root tear (usually with ACL tear)",
+   "your_case": "Lateral meniscus posterior root tear, usually found with an acute ACL tear and repaired at the ACL reconstruction.",
+   "match_terms": [
+    "lateral root",
+    "lateral root tear",
+    "lateral posterior root",
+    "lateral meniscus root",
+    "lateral meniscus posterior",
+    "lateral meniscus posterior root",
+    "lateral meniscus posterior root tear",
+    "lateral root repair",
+    "lateral meniscus root repair"
+   ],
+   "is_default": false,
+   "plan": "Repair the lateral posterior root to its footprint by transtibial pullout or anchor during the ACL reconstruction.",
+   "approach_name": "Arthroscopic transtibial pullout root repair, combined with ACL reconstruction",
+   "approach_notes": [
+    {
+     "text": "The lateral root footprint lies just posterior to the lateral tibial spine, close to the ACL tibial footprint.",
+     "cite": [
+      "R7",
+      "D7"
+     ]
+    },
+    {
+     "text": "Plan the root and ACL tibial tunnels so they do not converge.",
+     "cite": [
+      "R7"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Prepare the footprint posterior to the lateral tibial spine to bleeding bone.",
+     "check": "Root reaches the footprint without tension.",
+     "mistake": "Nonanatomic fixation leaves the meniscus extruded and nonfunctional.",
+     "cite": [
+      "R7",
+      "F23"
+     ]
+    },
+    {
+     "step": "Drill the root tunnel with the guide pin capped at the footprint.",
+     "check": "Pin exits at the footprint, separate from the ACL tibial tunnel.",
+     "mistake": "Tunnel convergence weakens both fixations; an uncapped pin threatens the popliteal bundle.",
+     "cite": [
+      "R7",
+      "R4"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Repair the root?",
+     "text": "Yes when repairable: root tears behave like a meniscectomy, and repair with the ACL protects the lateral compartment.",
+     "cite": [
+      "R7",
+      "F23",
+      "F29"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Popliteal neurovascular bundle",
+     "when": "Transtibial guide pin at the posterior plateau",
+     "protect": "Cap the pin with a curette at the footprint.",
+     "cite": [
+      "R4",
+      "D30"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Root repair protocol: protected weight bearing for longer than ACL reconstruction alone, per attending.",
+     "cite": [
+      "R7"
+     ]
+    }
+   ]
   }
  ],
  "gaps": [
@@ -1116,5 +1338,12 @@
   "Source D25 through D27 are truncated; intraoperative layer details beyond what is cited are not reliable.",
   "No fluoroscopy protocol or tourniquet details in evidence; standard practice used and cited as K.",
   "Ramp lesion management not covered in evidence beyond D22 mention; not expanded as a variant."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 16
+  }
  ]
 }

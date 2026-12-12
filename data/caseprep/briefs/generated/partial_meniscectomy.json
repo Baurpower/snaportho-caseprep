@@ -676,6 +676,20 @@
    "source": [
     "Board fact: Femoral condyle flattening contraindicates allograft transplant"
    ]
+  },
+  "R1": {
+   "text": "Healthy peripheral bucket-handle fragments are repaired, but chronic, degenerate, complex or white-white fragments that cannot be repaired are resected: reduce and probe, release the posterior attachment first leaving a small bridge, cut the anterior attachment, then grasp and remove the fragment whole.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "Symptomatic discoid lateral meniscus is saucerized to a stable rim of about 6-8 mm with repair of any peripheral instability (common in the Wrisberg variant); asymptomatic discoid menisci are observed, and subtotal meniscectomy leads to early lateral arthritis.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
@@ -834,10 +848,11 @@
    },
    {
     "title": "Bucket handle present?",
-    "text": "Bucket-handle tears should be repaired, not resected. A double PCL sign on MRI points to a displaced medial bucket handle.",
+    "text": "Repair bucket-handle tears when the fragment is healthy and peripheral; resect chronic, degenerate or complex fragments that cannot be repaired. Double PCL sign means displaced medial bucket handle.",
     "cite": [
      "F3",
-     "F1"
+     "F1",
+     "R1"
     ]
    },
    {
@@ -1162,7 +1177,7 @@
    "weight_bearing": "",
    "postop_notes": [
     {
-     "text": "If only decompression and resection, use common postop. If the tear was repaired, use the repair protocol (root variant postop).",
+     "text": "If only decompression and resection, use common postop. If the tear was repaired, use the attending's meniscal repair protocol.",
      "cite": [
       "D43",
       "D46",
@@ -1239,10 +1254,8 @@
     },
     {
      "title": "ACL status",
-     "text": "Repair success is higher with concomitant ACL reconstruction than with an intact ACL. Discuss ACL with attending.",
+     "text": "If the ACL is torn, reconstruct it with the root repair; ACL deficiency stresses the root repair.",
      "cite": [
-      "D34",
-      "F9",
       "F22"
      ]
     }
@@ -1272,6 +1285,178 @@
      ]
     }
    ]
+  },
+  {
+   "id": "bucket_handle_resection",
+   "label": "Irreparable displaced bucket-handle tear (resection)",
+   "your_case": "Displaced bucket-handle tear, often a locked knee, with a chronic, degenerate, complex or white-white fragment that cannot be repaired.",
+   "match_terms": [
+    "bucket handle",
+    "displaced bucket handle",
+    "locked knee",
+    "double pcl",
+    "bucket handle excision"
+   ],
+   "is_default": false,
+   "plan": "Reduce and judge the fragment; repair it if healthy and peripheral, otherwise detach both ends and remove it whole.",
+   "approach_name": "",
+   "approach_notes": [
+    {
+     "text": "Reduce the displaced fragment out of the notch with a probe before judging repairability.",
+     "cite": [
+      "R1",
+      "F26"
+     ]
+    },
+    {
+     "text": "Keep repair instruments open; a healthy peripheral fragment in a young patient should be repaired.",
+     "cite": [
+      "F3",
+      "D5",
+      "D16"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Reduce the fragment and probe the fragment and rim.",
+     "check": "Fragment quality and rim width judged after reduction; repair-or-resect decision made before cutting.",
+     "mistake": "Resecting a healthy, repairable peripheral bucket handle in a young patient.",
+     "cite": [
+      "R1",
+      "F3",
+      "D5"
+     ]
+    },
+    {
+     "step": "Release the posterior attachment first, leaving a small bridge, then cut the anterior attachment.",
+     "check": "Fragment grasped and removed whole; no free piece left in the joint.",
+     "mistake": "Cutting the anterior end first lets the fragment flip posteriorly; a dropped fragment becomes a loose body.",
+     "cite": [
+      "R1"
+     ]
+    },
+    {
+     "step": "Contour the remaining rim to a smooth, stable edge.",
+     "check": "Re-probe shows a stable rim with no residual tags.",
+     "mistake": "Leaving unstable tags causes recurrent mechanical symptoms.",
+     "cite": [
+      "D22",
+      "R1"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Repair or resect?",
+     "text": "Repair healthy peripheral fragments, especially with an ACL reconstruction. Resect chronic, degenerate, complex or white-white fragments.",
+     "cite": [
+      "R1",
+      "F3",
+      "F9"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Articular cartilage",
+     "when": "Reducing and extracting a large fragment through a tight compartment",
+     "protect": "Grasp the fragment under view and avoid forcing it through the portal; enlarge the portal if needed.",
+     "cite": [
+      "R1"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "If resected, weight bearing as tolerated per common plan. If repaired instead, use the attending's meniscal repair protocol.",
+     "cite": [
+      "D43",
+      "D46"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "discoid_saucerization",
+   "label": "Discoid lateral meniscus saucerization",
+   "your_case": "Symptomatic discoid lateral meniscus in a child or adolescent, saucerized to a stable peripheral rim.",
+   "match_terms": [
+    "discoid",
+    "discoid meniscus",
+    "discoid lateral meniscus",
+    "saucerization",
+    "saucerize",
+    "snapping knee"
+   ],
+   "is_default": false,
+   "plan": "Saucerize the central discoid to a stable rim of about 6-8 mm, then probe the periphery and repair any instability.",
+   "approach_name": "",
+   "approach_notes": [
+    {
+     "text": "Figure-of-four opens the lateral compartment. Classify the discoid as complete, incomplete or Wrisberg variant.",
+     "cite": [
+      "R2"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Classify the discoid and probe its periphery before resecting.",
+     "check": "Type and peripheral stability documented.",
+     "mistake": "Missing peripheral instability; saucerization alone leaves the remnant unstable.",
+     "cite": [
+      "R2"
+     ]
+    },
+    {
+     "step": "Saucerize centrally, leaving a 6-8 mm stable rim.",
+     "check": "Rim width even from anterior to posterior horn.",
+     "mistake": "Over-resection to a subtotal meniscectomy causes early lateral compartment arthritis.",
+     "cite": [
+      "R2"
+     ]
+    },
+    {
+     "step": "Repair any peripheral detachment after saucerization.",
+     "check": "Rim stable on probing after repair.",
+     "mistake": "An unrepaired peripheral detachment leaves persistent snapping and pain.",
+     "cite": [
+      "R2"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Incidental asymptomatic discoid?",
+     "text": "Leave it alone. Operate only for symptoms.",
+     "cite": [
+      "R2"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Common peroneal nerve",
+     "when": "Repairing the posterolateral rim",
+     "protect": "Depth control for all-inside devices; for inside-out, use the posterolateral safety interval.",
+     "cite": [
+      "R2",
+      "F8"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Saucerization alone: weight bearing as tolerated. With peripheral repair: the attending's repair protocol.",
+     "cite": [
+      "R2",
+      "D43"
+     ]
+    }
+   ]
   }
  ],
  "gaps": [
@@ -1282,5 +1467,12 @@
   "Root repair details (anchor count, suture type, tunnel position) are not in the evidence.",
   "Return-to-sport timeline is not in the evidence.",
   "Weight-bearing limit after partial meniscectomy is given only as weight bearing as tolerated, with no time frame."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 7
+  }
  ]
 }

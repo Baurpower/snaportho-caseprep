@@ -1,0 +1,30 @@
+{
+ "slug": "scaphoid_fracture_orif",
+ "fixed": [
+  {
+   "location": "common.steps[2].text",
+   "severity": "critical",
+   "before": "Reduce; correct humpback by extending the proximal pole with the lunate and flexing the distal pole. Goal: restored alignment and carpal kinematics.",
+   "after": "Reduce; flex the proximal pole and lunate (radiolunate pin if needed) and extend the distal pole to correct the humpback. Graft the volar defect."
+  },
+  {
+   "location": "common.decisions[4].text",
+   "severity": "minor",
+   "before": "Assess the SL interval through the dorsal exposure; a missed SL injury can lead to DISI.",
+   "after": "Assess the SL interval on fluoroscopy, and directly when the approach is dorsal; a missed SL injury can lead to DISI."
+  },
+  {
+   "location": "variants[2].match_terms",
+   "severity": "minor",
+   "before": "[\"minimally displaced\", \"minimal\", \"mini\", \"minimally invasive\", \"percutaneous\", \"retrograde\", \"reducible\"]",
+   "after": "[\"minimally displaced\", \"mini palmar\", \"minimally invasive\", \"volar percutaneous\", \"retrograde percutaneous\", \"retrograde\", \"reducible\"]"
+  }
+ ],
+ "declined": [],
+ "variants_added": [
+  "dorsal_percutaneous"
+ ],
+ "structural": [
+  "Added dorsal percutaneous antegrade variant; moved bare 'percutaneous' from the mini palmar variant to it."
+ ]
+}

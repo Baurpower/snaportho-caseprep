@@ -691,6 +691,27 @@
    "source": [
     "Board fact: MPFL tear in lateral patellar instability"
    ]
+  },
+  "R1": {
+   "text": "In open physes, Schottle's point lies just distal to the distal femoral physis: confirm the physis on AP and lateral fluoroscopy, keep a short femoral socket distal to it angled distally and anteriorly, avoid tubercle osteotomy while the tibial tubercle apophysis is open (recurvatum risk), and follow growth to maturity.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "Trochleoplasty needs a midline incision and formal arthrotomy (lateral or medial parapatellar per surgeon); the MPFL graft is then placed through the same exposure.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R3": {
+   "text": "The deep peroneal nerve and anterior tibial artery lie along the posterolateral tibia where the oblique anteromedialization cut exits; protect them with a retractor on the posterolateral cortex, a controlled saw exit and measured screw lengths.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
@@ -817,11 +838,12 @@
    },
    {
     "title": "Place femoral pin",
-    "text": "Under true lateral fluoroscopy, place the femoral guide pin at Schottle's point.",
+    "text": "Under true lateral fluoroscopy, place the femoral guide pin at Schottle's point. In open physes, find the physis on AP and lateral views; stay distal and angle distally and anteriorly.",
     "cite": [
      "D21",
      "D22",
-     "D52"
+     "D52",
+     "R1"
     ]
    },
    {
@@ -1091,12 +1113,10 @@
    "label": "Isolated MPFL reconstruction (recurrent, normal bony anatomy)",
    "your_case": "Recurrent lateral patellar instability with normal trochlea, TT-TG <20 mm, Insall-Salvati <1.2, no crossing sign.",
    "match_terms": [
-    "recurrent",
     "isolated mpfl",
     "normal anatomy",
-    "mpfl reconstruction",
     "isolated",
-    "default"
+    "normal bony anatomy"
    ],
    "is_default": true,
    "plan": "Standard isolated MPFL reconstruction; the femoral tunnel and graft tension decide the result.",
@@ -1180,8 +1200,9 @@
    "approach_name": "MPFL reconstruction with trochleoplasty",
    "approach_notes": [
     {
-     "text": "Trochleoplasty is added to the medial approach; the groove is deepened under direct visualisation.",
+     "text": "Trochleoplasty needs a midline incision and arthrotomy (lateral or medial parapatellar per surgeon); the MPFL graft is placed through the same exposure.",
      "cite": [
+      "R2",
       "D8",
       "F21"
      ]
@@ -1274,7 +1295,9 @@
     "anteromedialization",
     "distalization",
     "tubercle osteotomy",
-    "raised tt-tg"
+    "raised tt-tg",
+    "tto",
+    "fulkerson"
    ],
    "is_default": false,
    "plan": "Consider anteromedialising tubercle osteotomy for TT-TG >20 mm, or distalisation for patella alta, and only when medial and proximal chondrosis is absent.",
@@ -1317,8 +1340,8 @@
     },
     {
      "step": "Limit anteriorisation during the osteotomy.",
-     "check": "Tubercle shift measured and kept within the intended range, with no more than 1 cm anteriorisation.",
-     "mistake": "Anteriorisation >1 cm risks skin necrosis; fracture or nonunion at the osteotomy site.",
+     "check": "Tubercle shift measured and kept within the planned range.",
+     "mistake": "Excessive anteriorisation (classically over 1 cm) risks skin necrosis; fracture or nonunion at the osteotomy site.",
      "cite": [
       "D45",
       "F27"
@@ -1354,12 +1377,11 @@
      ]
     },
     {
-     "structure": "Tubercle osteotomy site",
-     "when": "Osteotomy and fixation.",
-     "protect": "Stable fixation to reduce fracture and nonunion risk.",
+     "structure": "Deep peroneal nerve and anterior tibial artery",
+     "when": "Oblique osteotomy cut exiting the posterolateral tibia; drilling for screws.",
+     "protect": "Retractor along the posterolateral tibia, controlled saw exit, measured screw lengths.",
      "cite": [
-      "D45",
-      "F27"
+      "R3"
      ]
     }
    ],
@@ -1370,6 +1392,93 @@
      "cite": [
       "F27",
       "D45"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "skeletally_immature_mpfl",
+   "label": "Skeletally immature MPFL reconstruction (open physes)",
+   "your_case": "Adolescent with an open distal femoral physis and recurrent lateral patellar instability.",
+   "match_terms": [
+    "skeletally immature",
+    "open physes",
+    "open physis",
+    "adolescent",
+    "pediatric",
+    "physeal"
+   ],
+   "is_default": false,
+   "plan": "MPFL reconstruction with femoral fixation kept distal to the distal femoral physis, confirmed on AP and lateral fluoroscopy.",
+   "approach_name": "",
+   "approach_notes": [
+    {
+     "text": "Schottle's point lies just distal to the distal femoral physis. Find the physis on AP and lateral fluoroscopy before drilling.",
+     "cite": [
+      "R1"
+     ]
+    },
+    {
+     "text": "Use a short femoral socket angled distally and anteriorly, away from the physis and the notch.",
+     "cite": [
+      "R1"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Identify the distal femoral physis on AP and lateral fluoroscopy before placing the pin.",
+     "check": "Physis seen on both views; pin start is distal to it.",
+     "mistake": "A socket across the physis risks growth arrest and angular deformity.",
+     "cite": [
+      "R1"
+     ]
+    },
+    {
+     "step": "Drill a short socket angled distally and anteriorly.",
+     "check": "Socket stays in the epiphysis, clear of the physis and the notch.",
+     "mistake": "Proximal or posterior aim crosses the physis or enters the notch.",
+     "cite": [
+      "R1"
+     ]
+    },
+    {
+     "step": "Cycle the knee, then fix the femoral side at 30 degrees of flexion.",
+     "check": "Patella centres with a firm endpoint, no medial tilt, full flexion preserved.",
+     "mistake": "Over-tensioning causes medial overload; too loose a graft gives recurrence.",
+     "cite": [
+      "D23",
+      "D24",
+      "D37",
+      "D40"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Bony procedure with open physes?",
+     "text": "Avoid tibial tubercle osteotomy while the tubercle apophysis is open; it risks recurvatum. Discuss alternatives with the attending.",
+     "cite": [
+      "R1"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Distal femoral physis",
+     "when": "Femoral pin and socket placement.",
+     "protect": "AP and lateral fluoroscopy; short socket angled distally and anteriorly.",
+     "cite": [
+      "R1"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Follow for growth disturbance and leg alignment until skeletal maturity.",
+     "cite": [
+      "R1"
      ]
     }
    ]
@@ -1384,5 +1493,12 @@
   "VTE prophylaxis specifics are not in the evidence.",
   "Specific red-flag thresholds and follow-up interval are not in the evidence.",
   "Tourniquet time and pressure are not in the evidence."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 9
+  }
  ]
 }

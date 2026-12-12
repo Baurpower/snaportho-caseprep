@@ -539,6 +539,20 @@
    "source": [
     "Board fact: Downsizing components as alternative to femoral shortening"
    ]
+  },
+  "R1": {
+   "text": "PAO correction target: LCEA about 25-35 degrees, avoiding over 40, which overcovers and causes pincer impingement; the normal population range 25-45 is not the target.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "The lateral femoral cutaneous nerve is protected by entering the TFL sheath lateral to it and retracting it medially with the sartorius.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
@@ -735,10 +749,11 @@
    {
     "structure": "Lateral femoral cutaneous nerve",
     "when": "Superficial dissection near ASIS; nerve sits about 10-15 mm from ASIS.",
-    "protect": "Enter through medial TFL sheath; keep dissection medial to ASIS.",
+    "protect": "Enter through the TFL sheath lateral to the nerve and retract the nerve medially with the sartorius.",
     "cite": [
      "D23",
-     "D64"
+     "D64",
+     "R2"
     ]
    },
    {
@@ -841,11 +856,12 @@
     ]
    },
    {
-    "text": "Targets: LCEA 25-45 degrees, Tönnis 0-10 degrees, femoral head no more than 10 mm lateral to the ilioischial line.",
+    "text": "Targets: LCEA about 25-35 degrees (avoid over 40), Tönnis 0-10 degrees, femoral head no more than 10 mm lateral to the ilioischial line.",
     "cite": [
      "D32",
      "D33",
-     "D35"
+     "D35",
+     "R1"
     ]
    },
    {
@@ -926,7 +942,7 @@
     "default"
    ],
    "is_default": true,
-   "plan": "Reorient the acetabulum laterally and anteriorly with ischial, pubic, supra-acetabular and retroacetabular cuts; target LCEA 25-45 without overcorrecting.",
+   "plan": "Reorient the acetabulum laterally and anteriorly with ischial, pubic, supra-acetabular and retroacetabular cuts; target LCEA about 25-35 without overcorrecting.",
    "approach_name": "",
    "approach_notes": [
     {
@@ -950,14 +966,15 @@
     },
     {
      "step": "Mobilize fragment with Schanz pin, reorient, hold with provisional K-wires",
-     "check": "LCEA 25-45 degrees, Tönnis 0-10 degrees, femoral head no more than 10 mm lateral to ilioischial line, on AP and false profile.",
+     "check": "LCEA about 25-35 degrees (avoid over 40), Tönnis 0-10, head within 10 mm of ilioischial line, no crossing sign, on AP and false profile.",
      "mistake": "Overcorrection produces pincer FAI and is a risk factor for PAO failure.",
      "cite": [
       "D21",
       "D32",
       "D33",
       "D35",
-      "D37"
+      "D37",
+      "R1"
      ]
     },
     {
@@ -1081,5 +1098,12 @@
   "Femoral osteochondroplasty technique and indications beyond impingement assessment are not in the evidence.",
   "Protected weight bearing duration given as 6-8 weeks per surgeon preference; exact value needs attending confirmation.",
   "Several board facts (F2, F3, F5, F14) concern THA limb-length management and do not apply to PAO."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 4
+  }
  ]
 }

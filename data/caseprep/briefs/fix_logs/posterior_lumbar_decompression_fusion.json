@@ -1,0 +1,43 @@
+{
+ "slug": "posterior_lumbar_decompression_fusion",
+ "fixed": [
+  {
+   "location": "variants[0].danger[1]",
+   "severity": "major",
+   "before": "{\"structure\": \"Anterior vertebral wall\", \"when\": \"Screw passes through anterior cortex.\", \"protect\": \"Lateral fluoro to confirm depth. Check for no anterior perforation.\", \"cite\": [\"D7\", \"D24\"]}",
+   "after": "{\"structure\": \"Great vessels anterior to the spine\", \"when\": \"Screw perforation of the anterior cortex, or a curette through the anterior annulus. Aorta, vena cava and iliac vessels lie anterior; injury can be lethal.\", \"protect\": \"Confirm depth on lateral fluoro. Unexplained hypotension: suspect vascular injury and alert anesthesia.\", \"cite\": [\"D7\", \"D24\", \"R1\"]}"
+  },
+  {
+   "location": "variants[0].decisions[0]",
+   "severity": "major",
+   "before": "{\"title\": \"Interbody support needed?\", \"text\": \"Decide whether to add interbody support (TLIF or PLIF) based on the planned construct.\", \"cite\": [\"D36\"]}",
+   "after": "{\"title\": \"Interbody support needed?\", \"text\": \"Add an interbody cage (TLIF or PLIF) for disc height and foraminal restoration, anterior column support, or a high-grade or unstable slip. Attending decision.\", \"cite\": [\"D36\", \"R7\"]}"
+  },
+  {
+   "location": "common.postop.weight_bearing",
+   "severity": "minor",
+   "before": "Per attending protocol. Confirm before leaving OR.",
+   "after": "Weight bearing as tolerated; ambulate on POD 0-1. Brace, bending and lifting limits per attending."
+  },
+  {
+   "location": "common.decisions[0]",
+   "severity": "minor",
+   "before": "Fuse only for instability or spondylolisthesis. Decompression alone for stable stenosis without spondylolisthesis.",
+   "after": "Fuse for spondylolisthesis, dynamic or iatrogenic instability (pars fracture, over 50% bilateral facet resection) or deformity; decompress alone for stable stenosis."
+  },
+  {
+   "location": "variants[1].match_terms",
+   "severity": "minor",
+   "before": "[\"decompression only\", \"laminectomy\", \"stable\", \"no fusion\", \"without fusion\", \"bilateral laminectomy\", \"facetectomy\", \"no screws\"]",
+   "after": "[\"decompression only\", \"laminectomy alone\", \"stable\", \"no fusion\", \"without fusion\", \"no screws\"]"
+  }
+ ],
+ "declined": [],
+ "variants_added": [
+  "Interbody fusion (TLIF/PLIF) with its own steps and dangers"
+ ],
+ "structural": [
+  "Added a TLIF/PLIF interbody variant with its own steps and dangers; removed tlif and plif from the posterolateral fusion variant's match terms.",
+  "Trimmed default variant match terms (fusion, spondylolisthesis, instability, screws, instrumented) that co-occur with TLIF wording and would outscore the interbody variant."
+ ]
+}

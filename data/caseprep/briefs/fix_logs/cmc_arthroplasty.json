@@ -1,0 +1,78 @@
+{
+ "slug": "cmc_arthroplasty",
+ "fixed": [
+  {
+   "location": "variants[1].match_terms",
+   "severity": "major",
+   "before": "[\"arthrodesis\", \"fusion\", \"cmc fusion\", \"young laborer\", \"manual laborer\", \"stage iii\", \"no sst\"]",
+   "after": "[\"arthrodesis\", \"fusion\", \"cmc fusion\", \"young laborer\", \"manual laborer\", \"no stt arthritis\"]"
+  },
+  {
+   "location": "variants[0].match_terms",
+   "severity": "minor",
+   "before": "[\"trapeziectomy\", \"eaton i\", \"eaton ii\", \"eaton iii\", \"lrti\", \"suspensionplasty\", \"non-laborer\", \"default\"]",
+   "after": "[\"trapeziectomy\", \"eaton ii\", \"eaton iii\", \"lrti\", \"suspensionplasty\", \"non-laborer\", \"default\"]"
+  },
+  {
+   "location": "variants[0].your_case",
+   "severity": "minor",
+   "before": "Eaton I-III basal arthritis, STT spared, not a young manual laborer. Trapeziectomy is the default.",
+   "after": "Eaton II-III basal arthritis, STT spared, not a young manual laborer. Trapeziectomy is the default."
+  },
+  {
+   "location": "common.plan",
+   "severity": "minor",
+   "before": "Thumb CMC arthroplasty: remove the trapezium with or without ligament reconstruction and address MCP hyperextension. Choice of procedure depends on Eaton stage, STT status and occupation (see variants).",
+   "after": "Treat basilar thumb arthritis by trapeziectomy (default) or CMC arthrodesis per variant, and address MCP hyperextension. Eaton stage, STT status and occupation decide the operation."
+  },
+  {
+   "location": "common.danger[0]",
+   "severity": "minor",
+   "before": "Stay ulnar and distal to the dorsoradial capsule; the artery is safer at the first metacarpal base.",
+   "after": "Identify the artery as it crosses the dorsal trapezium toward the first intermetacarpal space; keep dissection subperiosteal there."
+  },
+  {
+   "location": "variants[0].danger[1]",
+   "severity": "minor",
+   "before": "Stay ulnar and distal to the dorsoradial capsule.",
+   "after": "Identify the artery crossing the dorsal trapezium toward the first web; stay subperiosteal at the metacarpal base."
+  },
+  {
+   "location": "common.decisions[2].text",
+   "severity": "minor",
+   "before": "Over 40 degrees, not passively correctable, or degenerative: MCP arthrodesis. Under 30 degrees, correction does not improve function (F4).",
+   "after": "Over 40 degrees, not passively correctable, or degenerative: MCP arthrodesis. Under 30 degrees, correction does not improve function."
+  },
+  {
+   "location": "common.must_know[3].text",
+   "severity": "minor",
+   "before": "Uncorrected MCP hyperextension drives recurrent metacarpal subluxation; correction under 30 degrees does not improve function (F4).",
+   "after": "Uncorrected MCP hyperextension drives recurrent metacarpal subluxation; correction under 30 degrees does not improve function."
+  },
+  {
+   "location": "variants[2].decisions[1].text",
+   "severity": "minor",
+   "before": "Over 40 degrees, not correctable, or degenerative: MCP arthrodesis. Capsulodesis range conflicts with F4; confirm with attending.",
+   "after": "Over 40 degrees, not correctable, or degenerative: MCP arthrodesis. About 30-40 degrees: volar capsulodesis. Under 30 degrees: leave it."
+  },
+  {
+   "location": "variants[1].postop_notes[2]",
+   "severity": "minor",
+   "before": "{\"text\": \"Immobilization length after fusion is not in the evidence; ask attending.\", \"cite\": []}",
+   "after": "{\"text\": \"Thumb spica until radiographic union, often about 6-8 weeks; confirm with attending.\", \"cite\": [\"R2\"]}"
+  },
+  {
+   "location": "variants[2].postop_notes[0]",
+   "severity": "minor",
+   "before": "{\"text\": \"Ask attending whether STT treatment changes immobilization or loading.\", \"cite\": []}",
+   "after": "{\"text\": \"Thumb spica about 4-6 weeks with the IP free; ask whether STT treatment changes this.\", \"cite\": [\"D49\"]}"
+  }
+ ],
+ "declined": [],
+ "variants_added": [
+  "early_disease"
+ ],
+ "structural": [
+  "Removed bare 'stage iii' and 'eaton i' match terms that misrouted typical cases; cleaned leaked F4 ids and uncited lines."
+ ]
+}

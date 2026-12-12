@@ -829,10 +829,11 @@
   "plan": "Emergent four-compartment fasciotomy for clinical acute leg compartment syndrome, with debridement of nonviable muscle, open wound management, and fixation of any associated tibial fracture.",
   "indication": [
    {
-    "text": "Acute compartment syndrome is an emergency. If clinical suspicion is high, do not delay fasciotomy for confirmatory testing.",
+    "text": "Acute compartment syndrome is an emergency: muscle tolerates about 4 hours of ischemia, is uncertain by 6, irreversible by 8. If suspicion is high, do not delay for testing.",
     "cite": [
      "D1",
-     "F24"
+     "F24",
+     "D85"
     ]
    },
    {
@@ -1390,5 +1391,12 @@
   "DVT chemoprophylaxis is not addressed in the evidence.",
   "Tourniquet preference and pre-op pressure protocol timing are surgeon-dependent and not defined.",
   "Pressure monitoring device/technique details (needle placement within 5 cm of fracture only) are partially covered; no measurement intervals beyond 2-hour repeat."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 1
+  }
  ]
 }

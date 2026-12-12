@@ -476,6 +476,55 @@
    "source": [
     "Board fact: Teriparatide improves fusion rates in osteoporotic patients"
    ]
+  },
+  "R1": {
+   "text": "The aorta, vena cava and iliac vessels lie anterior to the lumbar bodies and discs; anterior screw perforation or instruments through the anterior annulus can cause lethal bleeding, often seen as unexplained hypotension.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "TLIF: unilateral total facetectomy opens Kambin's triangle, bounded by the exiting root above, the traversing root and dura medially and the caudal endplate below; disc prep stays inside the anterior annulus and the cage sits anteriorly.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R3": {
+   "text": "PLIF retracts the thecal sac bilaterally and is avoided above about L3, where the conus may lie; TLIF needs less dural retraction.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R4": {
+   "text": "Exiting root or dorsal root ganglion irritation after TLIF causes dysesthetic leg pain; a posterior or migrated cage can compress the dura or traversing root.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R5": {
+   "text": "After lumbar decompression and fusion patients are weight bearing as tolerated and walk on postoperative day 0-1; brace, bending and lifting limits are per surgeon.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R6": {
+   "text": "Fusion is indicated for spondylolisthesis, dynamic or iatrogenic instability (pars fracture, more than about 50% bilateral facet resection) or deformity; stable stenosis is decompressed alone.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R7": {
+   "text": "Interbody fusion is added for disc height and foraminal restoration, anterior column support, or high-grade or unstable listhesis; the choice is surgeon dependent.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
@@ -660,11 +709,12 @@
   "decisions": [
    {
     "title": "Fuse or decompress only?",
-    "text": "Fuse only for instability or spondylolisthesis. Decompression alone for stable stenosis without spondylolisthesis.",
+    "text": "Fuse for spondylolisthesis, dynamic or iatrogenic instability (pars fracture, over 50% bilateral facet resection) or deformity; decompress alone for stable stenosis.",
     "cite": [
      "F3",
      "F4",
-     "D37"
+     "D37",
+     "R6"
     ]
    },
    {
@@ -733,7 +783,7 @@
   ],
   "postop": {
    "immobilization": "Brace per attending; not specified in evidence. Confirm before leaving OR.",
-   "weight_bearing": "Per attending protocol. Confirm before leaving OR.",
+   "weight_bearing": "Weight bearing as tolerated; ambulate on POD 0-1. Brace, bending and lifting limits per attending.",
    "motion": "Per attending protocol. Confirm before leaving OR.",
    "dvt": "Per institutional protocol; confirm agent and timing with attending.",
    "follow_up": "Clinical and imaging follow-up per attending; interval not in evidence.",
@@ -753,7 +803,8 @@
     "F17",
     "F30",
     "D29",
-    "K"
+    "K",
+    "R5"
    ]
   },
   "must_know": [
@@ -861,17 +912,15 @@
  "variants": [
   {
    "id": "decompression_fusion",
-   "label": "Decompression with instrumented posterior fusion",
+   "label": "Decompression with instrumented posterolateral fusion",
    "your_case": "Stenosis with spondylolisthesis or instability that needs pedicle screw fixation.",
    "match_terms": [
-    "fusion",
-    "spondylolisthesis",
-    "instability",
-    "screws",
-    "pedicle screw",
-    "tlif",
-    "plif",
-    "instrumented"
+    "posterolateral",
+    "plf",
+    "no interbody",
+    "without interbody",
+    "screws only",
+    "pedicle screw fusion"
    ],
    "is_default": true,
    "plan": "Decompress, then place pedicle screws, rods, and graft to stabilize the decompressed segment.",
@@ -927,9 +976,10 @@
    "decisions": [
     {
      "title": "Interbody support needed?",
-     "text": "Decide whether to add interbody support (TLIF or PLIF) based on the planned construct.",
+     "text": "Add an interbody cage (TLIF or PLIF) for disc height and foraminal restoration, anterior column support, or a high-grade or unstable slip. Attending decision.",
      "cite": [
-      "D36"
+      "D36",
+      "R7"
      ]
     },
     {
@@ -953,16 +1003,17 @@
      ]
     },
     {
-     "structure": "Anterior vertebral wall",
-     "when": "Screw passes through anterior cortex.",
-     "protect": "Lateral fluoro to confirm depth. Check for no anterior perforation.",
+     "structure": "Great vessels anterior to the spine",
+     "when": "Screw perforation of the anterior cortex, or a curette through the anterior annulus. Aorta, vena cava and iliac vessels lie anterior; injury can be lethal.",
+     "protect": "Confirm depth on lateral fluoro. Unexplained hypotension: suspect vascular injury and alert anesthesia.",
      "cite": [
       "D7",
-      "D24"
+      "D24",
+      "R1"
      ]
     }
    ],
-   "weight_bearing": "Per attending, with brace and construct. Confirm before leaving OR.",
+   "weight_bearing": "Weight bearing as tolerated; ambulate on POD 0-1. Confirm brace order before leaving OR.",
    "postop_notes": [
     {
      "text": "Instrumented construct: confirm brace and weight-bearing order before leaving OR.",
@@ -984,12 +1035,10 @@
    "your_case": "Stenosis without spondylolisthesis or instability; no screws.",
    "match_terms": [
     "decompression only",
-    "laminectomy",
+    "laminectomy alone",
     "stable",
     "no fusion",
     "without fusion",
-    "bilateral laminectomy",
-    "facetectomy",
     "no screws"
    ],
    "is_default": false,
@@ -1070,6 +1119,105 @@
      ]
     }
    ]
+  },
+  {
+   "id": "interbody_tlif_plif",
+   "label": "Decompression and fusion with interbody cage (TLIF or PLIF)",
+   "your_case": "Instrumented fusion with an interbody cage through a unilateral facetectomy (TLIF) or a bilateral posterior approach (PLIF).",
+   "match_terms": [
+    "tlif",
+    "plif",
+    "interbody",
+    "cage",
+    "transforaminal",
+    "posterior lumbar interbody"
+   ],
+   "is_default": false,
+   "plan": "Decompress and place pedicle screws, remove the approach-side facet, prepare the disc through Kambin's triangle, place graft and cage anteriorly, then compress.",
+   "approach_name": "Midline posterior approach with unilateral total facetectomy for transforaminal interbody access",
+   "approach_notes": [
+    {
+     "text": "Remove the inferior articular process and the superior articular process down to the pedicle below to open the transforaminal window.",
+     "cite": [
+      "R2"
+     ]
+    },
+    {
+     "text": "Kambin's triangle: exiting root above and laterally, traversing root and dura medially, caudal vertebral endplate as the base.",
+     "cite": [
+      "R2"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Total facetectomy on the approach side.",
+     "check": "Exiting root seen under the pedicle above; traversing root and dura retracted medially before annulotomy.",
+     "mistake": "Working too cranial and lateral injures the exiting root or ganglion, causing dysesthetic leg pain.",
+     "cite": [
+      "R2",
+      "R4"
+     ]
+    },
+    {
+     "step": "Disc preparation through Kambin's triangle.",
+     "check": "Cartilage cleared without breaching bony endplates; instrument depth stays inside the anterior annulus on lateral fluoro.",
+     "mistake": "A curette or shaver through the anterior annulus can lacerate the aorta, vena cava or iliac vessels.",
+     "cite": [
+      "R1",
+      "R2"
+     ]
+    },
+    {
+     "step": "Pack graft, place the cage anteriorly, then compress across the screws.",
+     "check": "Cage in the anterior disc space and centered on AP and lateral fluoro; dura and roots free.",
+     "mistake": "A posterior or retropulsed cage compresses the dura; endplate breach causes subsidence.",
+     "cite": [
+      "R2",
+      "R4",
+      "D24"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "TLIF or PLIF?",
+     "text": "TLIF works from one side with less dural retraction. PLIF retracts the dura bilaterally and is avoided above about L3, near the conus.",
+     "cite": [
+      "R3"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Exiting nerve root and dorsal root ganglion",
+     "when": "Facetectomy and annulotomy in Kambin's triangle; retractors under the pedicle above.",
+     "protect": "Identify the exiting root first; keep the annulotomy medial and caudal, near the lower pedicle.",
+     "cite": [
+      "R2",
+      "R4"
+     ]
+    },
+    {
+     "structure": "Great vessels anterior to the disc",
+     "when": "Curettes, shavers or rongeurs passing through the anterior annulus.",
+     "protect": "Control instrument depth on lateral fluoro. Unexplained hypotension: suspect vascular injury and alert anesthesia.",
+     "cite": [
+      "R1",
+      "D7"
+     ]
+    }
+   ],
+   "weight_bearing": "Weight bearing as tolerated; ambulate on POD 0-1. Confirm brace order before leaving OR.",
+   "postop_notes": [
+    {
+     "text": "New dysesthetic leg pain in the exiting root distribution suggests root or ganglion irritation; new weakness needs imaging for cage or screw position.",
+     "cite": [
+      "R4",
+      "D24"
+     ]
+    }
+   ]
   }
  ],
  "gaps": [
@@ -1078,5 +1226,12 @@
   "Flavum origin conflict: D16 and D33 say halfway up the undersurface; F27 says 60-70% from inferior edge. Used F27.",
   "Screw trajectory line D5 is truncated at the lateral view. Only the medial and caudal angles are stated.",
   "Graft material, interbody technique, and screw sizing are not in evidence."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 6
+  }
  ]
 }

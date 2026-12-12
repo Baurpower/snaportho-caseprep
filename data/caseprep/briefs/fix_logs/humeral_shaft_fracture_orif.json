@@ -1,0 +1,145 @@
+{
+ "slug": "humeral_shaft_fracture_orif",
+ "fixed": [
+  {
+   "location": "common.plan",
+   "severity": "major",
+   "before": "Plate fixation of the humeral shaft with the radial nerve identified and protected before plate application. Approach is chosen by fracture location and nerve status: anterolateral distal (default) or posterior triceps split.",
+   "after": "Plate fixation of the humeral shaft with the radial nerve identified and protected before plate application. Approach is chosen by fracture level: anterolateral for proximal and middle-third (default), posterior for distal-third."
+  },
+  {
+   "location": "common.setup[2]",
+   "severity": "major",
+   "before": "Supine with the arm on a hand table, draped free for full humeral access. Image intensifier from the opposite side.",
+   "after": "Anterolateral: supine with the arm on a hand table. Posterior: lateral decubitus or prone with the arm over a padded bolster. Drape the arm free."
+  },
+  {
+   "location": "common.approach.name",
+   "severity": "major",
+   "before": "See variant: anterolateral distal (default) or posterior triceps split",
+   "after": "See variant: anterolateral (default, proximal and middle third) or posterior (distal third)"
+  },
+  {
+   "location": "common.approach.incision",
+   "severity": "major",
+   "before": "Anterolateral incision along lateral biceps or anterolateral humerus for the distal approach. Midline posterior incision for the triceps split.",
+   "after": "Anterolateral: along the lateral biceps border, extending proximally into the deltopectoral groove. Posterior: midline posterior arm incision toward the olecranon."
+  },
+  {
+   "location": "common.approach.intervals[0]",
+   "severity": "minor",
+   "before": "Anterolateral: split brachialis (dually innervated, internervous plane); distally develop between brachialis and brachioradialis.",
+   "after": "Anterolateral: deltopectoral interval proximally; split brachialis (dually innervated, internervous) over the shaft; between brachialis and brachioradialis distally."
+  },
+  {
+   "location": "common.decisions[1]",
+   "severity": "major",
+   "before": "Anterolateral for distal fractures and radial nerve exploration. Posterior for direct groove access or posterior plating.",
+   "after": "Anterolateral for proximal and middle-third fractures. Posterior for distal-third and Holstein-Lewis fractures, where the flat posterior surface takes a plate to the olecranon fossa."
+  },
+  {
+   "location": "variants[0]",
+   "severity": "major",
+   "before": "{\"id\": \"anterolateral_distal\", \"label\": \"Anterolateral distal plating (brachialis/brachioradialis interval)\", \"your_case\": \"Distal or Holstein-Lewis fracture, radial nerve exploration, or open fracture needing nerve access.\", \"match_terms\": [\"anterolateral\", \"lateral\", \"brachialis\", \"distal\", \"holstein-lewis\", \"distal third\", \"radial nerve exploration\", \"anterior plate\"], \"is_default\": true, \"plan\": \"Anterolateral approach, split brachialis, find the radial nerve at septum exit, and plate anterolaterally with the nerve verified free.\", \"approach_name\": \"Anterolateral distal (brachialis split or interval)\", \"approach_notes\": [{\"text\": \"Incision along lateral biceps or anterolateral humerus.\", \"cite\": [\"D25\"]}, {\"text\": \"Split brachialis (internervous). Distally, develop between brachialis and brachioradialis.\", \"cite\": [\"D3\", \"F5\"]}, {\"text\": \"Radial nerve identified and protected as it exits the septum laterally before distal exposure.\", \"cite\": [\"D3\", \"A16\"]}], \"critical_moments\": [{\"step\": \"Identify the radial nerve at the lateral septum exit. Work proximal to distal.\", \"check\": \"Nerve visualized in the brachialis-brachioradialis interval before plate placement.\", \"mistake\": \"Missed nerve at septum exit gives iatrogenic radial palsy.\", \"cite\": [\"D2\", \"D14\", \"D28\", \"D17\"]}, {\"step\": \"Split brachialis; retract without overstretch.\", \"check\": \"Musculocutaneous and lateral antebrachial cutaneous branches preserved.\", \"mistake\": \"Over-retraction injures radial nerve branches or the musculocutaneous terminal branch.\", \"cite\": [\"D6\", \"D10\", \"D20\", \"F5\"]}, {\"step\": \"Place plate on anterior or lateral surface; confirm nerve free.\", \"check\": \"Radial nerve seen free of plate and screws on final fluoro and direct inspection.\", \"mistake\": \"Plate or screw entraps the nerve, especially in the distal third or Holstein-Lewis pattern.\", \"cite\": [\"D18\", \"D23\", \"D30\"]}], \"decisions\": [{\"title\": \"Plate anterior or lateral?\", \"text\": \"Plate on anterolateral or anterior surface, as described for this approach.\", \"cite\": [\"D3\"]}, {\"title\": \"Holstein-Lewis pattern?\", \"text\": \"Spiral distal third fracture: highest radial nerve risk at septum exit. Identify nerve before any reduction maneuver.\", \"cite\": [\"D28\", \"D2\"]}], \"danger\": [{\"structure\": \"Radial nerve at lateral septum\", \"when\": \"Distal exposure, septum exit about 10-12 cm above lateral epicondyle\", \"protect\": \"Identify early and protect with vessel loop\", \"cite\": [\"D14\", \"D28\"]}, {\"structure\": \"Lateral antebrachial cutaneous nerve\", \"when\": \"Retraction at brachialis or brachioradialis\", \"protect\": \"Gentle retraction\", \"cite\": [\"D31\", \"A40\"]}], \"weight_bearing\": \"\", \"postop_notes\": [{\"text\": \"Document radial nerve position relative to plate in the op note.\", \"cite\": [\"D23\"]}, {\"text\": \"If radial nerve explored and palsy persists, EMG/NCS baseline; recovery proximal to distal.\", \"cite\": [\"F11\", \"F1\"]}]}",
+   "after": "(removed) anterolateral distal variant replaced; distal-third and Holstein-Lewis cases moved to the posterior variant"
+  },
+  {
+   "location": "variants[1].label",
+   "severity": "major",
+   "before": "Posterior triceps-split plating (spiral groove)",
+   "after": "Distal-third or Holstein-Lewis fracture: posterior plating"
+  },
+  {
+   "location": "variants[1].your_case",
+   "severity": "major",
+   "before": "Posterior plating, direct spiral groove access, or fracture requiring posterior exposure.",
+   "after": "Distal-third or Holstein-Lewis shaft fracture plated on the flat posterior surface down toward the olecranon fossa."
+  },
+  {
+   "location": "variants[1].match_terms",
+   "severity": "major",
+   "before": "[\"posterior\", \"triceps\", \"triceps split\", \"spiral groove\", \"posterior plate\", \"profunda\"]",
+   "after": "[\"posterior\", \"triceps\", \"triceps split\", \"paratricipital\", \"distal\", \"distal third\", \"holstein-lewis\", \"spiral groove\", \"posterior plate\", \"profunda\"]"
+  },
+  {
+   "location": "variants[1].plan",
+   "severity": "major",
+   "before": "Split triceps, identify the radial nerve and profunda in the spiral groove, protect both with vessel loops, then plate posteriorly.",
+   "after": "Lateral decubitus or prone. Posterior approach, find and loop the radial nerve and profunda in the spiral groove, then plate posteriorly toward the olecranon fossa."
+  },
+  {
+   "location": "variants[1].approach_name",
+   "severity": "minor",
+   "before": "Posterior triceps split (long and lateral heads)",
+   "after": "Posterior approach (triceps split or paratricipital)"
+  },
+  {
+   "location": "variants[1].approach_notes[0]",
+   "severity": "major",
+   "before": "Patient lateral or prone. Midline posterior incision.",
+   "after": "Lateral decubitus or prone, arm over a padded bolster with the elbow flexed about 90 degrees. Midline posterior incision."
+  },
+  {
+   "location": "variants[1].approach_notes[1]",
+   "severity": "minor",
+   "before": "Split between long and lateral heads of triceps.",
+   "after": "Split between long and lateral heads of triceps, then the medial head in line. Paratricipital: elevate triceps off both septa instead."
+  },
+  {
+   "location": "variants[1].critical_moments[2].step",
+   "severity": "minor",
+   "before": "Plate on the posterior surface and verify nerve free.",
+   "after": "Plate the posterior surface, ending above the olecranon fossa, and verify the nerve free."
+  },
+  {
+   "location": "variants[1].critical_moments[2].check",
+   "severity": "minor",
+   "before": "Radial nerve confirmed free of plate and screws on fluoro and direct view.",
+   "after": "Nerve free of plate and screws on direct view. Lateral fluoro shows distal screws clear of the fossa. Record which hole the nerve crosses."
+  },
+  {
+   "location": "variants[1].critical_moments[2].mistake",
+   "severity": "minor",
+   "before": "Plate placed under or over the nerve.",
+   "after": "Nerve trapped under the plate, or screws in the olecranon fossa blocking extension."
+  },
+  {
+   "location": "variants[1].decisions[0]",
+   "severity": "major",
+   "before": "Posterior for direct groove access or posterior plating. Anterolateral for distal fractures and nerve exploration.",
+   "after": "Posterior for distal-third and Holstein-Lewis fractures, where the flat posterior surface takes a plate to the olecranon fossa. Anterolateral for proximal and middle-third."
+  },
+  {
+   "location": "variants[1].decisions[2]",
+   "severity": "major",
+   "before": "",
+   "after": "{\"title\": \"Holstein-Lewis pattern?\", \"text\": \"Spiral distal-third fracture with high radial nerve risk at the septum. Identify and loop the nerve before any reduction maneuver.\", \"cite\": [\"D2\", \"D28\"]}"
+  },
+  {
+   "location": "variants[1].danger[2]",
+   "severity": "major",
+   "before": "",
+   "after": "{\"structure\": \"Ulnar nerve\", \"when\": \"Medial distal dissection and elevation of the medial head\", \"protect\": \"Identify it along the medial intermuscular septum in the distal third before medial retraction.\", \"cite\": [\"R3\"]}"
+  },
+  {
+   "location": "variants[1].danger[3]",
+   "severity": "major",
+   "before": "",
+   "after": "{\"structure\": \"Axillary nerve and posterior circumflex humeral vessels\", \"when\": \"Proximal extension of the triceps split\", \"protect\": \"Stop the split at the posterior deltoid border, the proximal limit of the exposure.\", \"cite\": [\"R3\"]}"
+  }
+ ],
+ "declined": [
+  {
+   "location": "common.indication[5]",
+   "severity": "minor",
+   "reason": "Brachial plexus injury is listed among absolute indications in standard board teaching (F14, F22); brief matches tested fact."
+  }
+ ],
+ "variants_added": [
+  "anterolateral_prox_mid"
+ ],
+ "structural": [
+  "Replaced the default 'anterolateral distal' variant with anterolateral plating of proximal/middle-third fractures (brachialis split, extensile deltopectoral).",
+  "Moved distal, distal third and holstein-lewis match terms from the anterolateral variant to the posterior variant; dropped generic 'lateral'."
+ ]
+}

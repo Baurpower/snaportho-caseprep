@@ -1,0 +1,185 @@
+{
+ "slug": "tendon_transfer_hand",
+ "fixed": [
+  {
+   "location": "common.steps[1]",
+   "severity": "major",
+   "before": "Create pulley and vector",
+   "after": "Pulley and vector"
+  },
+  {
+   "location": "common.steps[1].text",
+   "severity": "major",
+   "before": "Establish the pulley so the line of pull runs toward the pisiform, per the variant route.",
+   "after": "Create a pulley only where the variant needs one (opponensplasty: toward the pisiform); otherwise keep a straight line of pull."
+  },
+  {
+   "location": "common.steps[2].text",
+   "severity": "minor",
+   "before": "Pass the transfer through a subcutaneous tunnel across the wrist and palm to the recipient.",
+   "after": "Pass the transfer through a subcutaneous tunnel along a straight path to the recipient."
+  },
+  {
+   "location": "common.approach.exposure[0].text",
+   "severity": "minor",
+   "before": "Harvest the donor distally, preserving its insertion and gliding bed.",
+   "after": "Divide the donor as far distally as possible for length, preserving its gliding bed."
+  },
+  {
+   "location": "common.approach.exposure[1].text",
+   "severity": "minor",
+   "before": "Tunnel the transfer subcutaneously across the wrist and palm with no tension on the path.",
+   "after": "Tunnel the transfer subcutaneously in a straight line to the recipient, with no tension on the path."
+  },
+  {
+   "location": "common.must_know[2].text",
+   "severity": "minor",
+   "before": "Opposition transfers are FDS ring or long, EIP, Camitz PL and Huber ADM, all to the APB, with a pulley toward the pisiform.",
+   "after": "Opposition transfers are FDS ring or long, EIP, Camitz PL and Huber ADM to the APB; FDS and EIP use a pisiform pulley, Camitz and Huber do not."
+  },
+  {
+   "location": "variants[0].decisions[0]",
+   "severity": "major",
+   "before": "FDS ring vs EIP donor",
+   "after": "Donor by level"
+  },
+  {
+   "location": "variants[0].decisions[0].text",
+   "severity": "major",
+   "before": "FDS ring for the strongest synergistic pull; EIP when the index extensor is expendable with independent extension.",
+   "after": "Low median: FDS ring, EIP or Camitz PL. High median: FDS and PL are paralyzed, so use EIP or Huber ADM."
+  },
+  {
+   "location": "variants[0].is_default",
+   "severity": "structural",
+   "before": "true",
+   "after": "false"
+  },
+  {
+   "location": "variants[1].id",
+   "severity": "critical",
+   "before": "pin_radial",
+   "after": "high_radial"
+  },
+  {
+   "location": "variants[1].label",
+   "severity": "critical",
+   "before": "High radial (PIN) palsy: wrist, finger and thumb extension",
+   "after": "High radial palsy: wrist, finger and thumb extension"
+  },
+  {
+   "location": "variants[1].your_case",
+   "severity": "critical",
+   "before": "Persistent PIN palsy over 12 months or after failed repair, with wrist, finger and thumb drop.",
+   "after": "Persistent high radial nerve palsy over 12 months or after failed repair, with wrist, finger and thumb drop."
+  },
+  {
+   "location": "variants[1].match_terms",
+   "severity": "major",
+   "before": "[\"radial nerve\", \"pin\", \"posterior interosseous\", \"wrist drop\", \"finger drop\", \"high radial\", \"radial palsy\", \"thumb extension\", \"epl\", \"finger extension\"]",
+   "after": "[\"radial nerve\", \"high radial\", \"radial palsy\", \"radial nerve palsy\", \"wrist drop\", \"humeral shaft\"]"
+  },
+  {
+   "location": "variants[1].critical_moments[0]",
+   "severity": "minor",
+   "before": "Tension the PT to ECRB wrist transfer with the wrist positioned neutral.",
+   "after": "Tension the PT to ECRB transfer with the wrist held in about 30-45 degrees of extension."
+  },
+  {
+   "location": "variants[2].id",
+   "severity": "structural",
+   "before": "complex_claw",
+   "after": "ulnar_palsy"
+  },
+  {
+   "location": "variants[2].label",
+   "severity": "major",
+   "before": "Complex claw (negative Bouvier): FDS to lateral bands",
+   "after": "Ulnar palsy: claw correction, with or without key pinch transfer"
+  },
+  {
+   "location": "variants[2].your_case",
+   "severity": "major",
+   "before": "Intrinsic paralysis with an overstretched extensor mechanism; PIP extension lost with MCP blocked.",
+   "after": "Ulnar or intrinsic palsy with ring and small finger clawing, often with weak key pinch (Froment sign)."
+  },
+  {
+   "location": "variants[2].match_terms",
+   "severity": "major",
+   "before": "[\"claw\", \"complex claw\", \"bouvier negative\", \"intrinsic paralysis\", \"lateral band\", \"ulnar claw\", \"ulnar nerve palsy claw\", \"pip extension\", \"clawing\"]",
+   "after": "[\"claw\", \"clawing\", \"complex claw\", \"simple claw\", \"bouvier\", \"intrinsic paralysis\", \"lateral band\", \"ulnar claw\", \"ulnar palsy\", \"ulnar nerve palsy\", \"key pinch\", \"adductorplasty\", \"froment\", \"first dorsal interosseous\", \"zancolli\", \"lasso\", \"capsulodesis\"]"
+  },
+  {
+   "location": "variants[2].plan",
+   "severity": "major",
+   "before": "Prevent clawing with an FDS transfer into the lateral bands to assist PIP extension and correct MCP flexion.",
+   "after": "Block MCP hyperextension for a simple claw, or add PIP extension through the lateral bands for a complex claw; add adductorplasty for weak key pinch."
+  },
+  {
+   "location": "variants[2].approach_name",
+   "severity": "major",
+   "before": "Midaxial lateral-band access through digit incisions with FDS donor routed to the dorsal finger",
+   "after": "Palmar donor harvest, lumbrical-canal routing and midaxial lateral-band incisions"
+  },
+  {
+   "location": "variants[2].approach_notes[2].text",
+   "severity": "major",
+   "before": "Route the FDS dorsally into the lateral band to assist PIP extension.",
+   "after": "Route each FDS slip through the lumbrical canal, palmar to the deep transverse metacarpal ligament, into the radial lateral band."
+  },
+  {
+   "location": "variants[2].critical_moments[0]",
+   "severity": "major",
+   "before": "{\"step\": \"Confirm complex claw with the Bouvier test before transfer.\", \"check\": \"With MCP blocked, PIP extension is absent, confirming complex claw.\", \"mistake\": \"Lateral-band transfer for a simple claw (PIP extension preserved) is unnecessary.\", \"cite\": [\"D64\", \"D7\"]}",
+   "after": "{\"step\": \"Do the Bouvier test before choosing the transfer.\", \"check\": \"With MCP hyperextension blocked, the PIP extends (simple claw) or does not (complex claw).\", \"mistake\": \"A lateral-band transfer for a simple claw is unnecessary; a lasso or capsulodesis is enough.\", \"cite\": [\"D64\", \"D7\", \"R6\"]}"
+  },
+  {
+   "location": "variants[2].critical_moments[1]",
+   "severity": "major",
+   "before": "{\"step\": \"Insert the FDS into the lateral bands through midaxial incisions.\", \"check\": \"Incision lies on the midaxial line with the neurovascular bundle palmar to it.\", \"mistake\": \"A palmar incision enters the digital neurovascular bundle.\", \"cite\": [\"D18\", \"D27\"]}",
+   "after": "{\"step\": \"Pass each FDS slip through the lumbrical canal, palmar to the deep transverse metacarpal ligament.\", \"check\": \"Pulling the slip flexes the MCP first, then extends the PIP.\", \"mistake\": \"Routing dorsal to the ligament extends the MCP and worsens the claw.\", \"cite\": [\"R4\", \"F4\"]}"
+  },
+  {
+   "location": "variants[2].critical_moments[2]",
+   "severity": "minor",
+   "before": "{\"step\": \"Tension to achieve active PIP extension with MCP slightly flexed.\", \"check\": \"PIP extends actively without MCP flexion lag.\", \"mistake\": \"Overtension locks PIP extended; undertension leaves the claw.\", \"cite\": [\"F4\", \"K\"]}",
+   "after": "{\"step\": \"Tension with the wrist neutral, MCPs flexed about 45-60 degrees and IPs extended.\", \"check\": \"At rest the MCPs sit out of hyperextension and the PIPs extend fully.\", \"mistake\": \"Overtension pulls the PIP into hyperextension; undertension leaves the claw.\", \"cite\": [\"R8\", \"D23\"]}"
+  },
+  {
+   "location": "variants[2].decisions[0].text",
+   "severity": "major",
+   "before": "Preserved PIP extension (positive Bouvier) means simple claw, so this variant does not apply.",
+   "after": "Positive Bouvier (simple): FDS lasso around A1/A2 or volar MCP capsulodesis. Negative (complex): FDS slips into the lateral bands."
+  },
+  {
+   "location": "variants[2].decisions[1].text",
+   "severity": "minor",
+   "before": "Use an expendable FDS with adequate strength; confirm donor power before harvest.",
+   "after": "Low ulnar: middle or ring FDS. High ulnar: ring FDP is weak, so use middle FDS or a wrist extensor with grafts."
+  },
+  {
+   "location": "variants[2].decisions[2]",
+   "severity": "major",
+   "before": "",
+   "after": "{\"title\": \"Weak key pinch?\", \"text\": \"Add adductorplasty (ECRB with graft, or middle FDS, to adductor pollicis) and EIP or an APL slip to the first dorsal interosseous.\", \"cite\": [\"D36\", \"D65\", \"R7\"]}"
+  },
+  {
+   "location": "variants[2].postop_notes[0].text",
+   "severity": "minor",
+   "before": "Splint holds the transfer relaxed; PIP position per surgeon.",
+   "after": "Splint with the wrist neutral, MCPs flexed and IPs extended so the transfer stays relaxed."
+  }
+ ],
+ "declined": [],
+ "variants_added": [
+  "pin_palsy",
+  "eip_to_epl"
+ ],
+ "structural": [
+  "override written: D52 says all four opposition transfers use a pisiform pulley; Camitz and Huber do not.",
+  "Made EIP to EPL (most common hand transfer) the default variant; opponensplasty is now an alternative.",
+  "Split true PIN palsy out of the radial palsy variant (renamed high_radial); PIN variant has no PT to ECRB.",
+  "Reworked complex_claw into ulnar_palsy variant covering simple claw (lasso/capsulodesis), complex claw and key pinch transfers.",
+  "Generalized opponensplasty-specific pulley and tunnel lines in common."
+ ]
+}

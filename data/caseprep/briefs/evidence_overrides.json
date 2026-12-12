@@ -1,0 +1,557 @@
+{
+ "_doc": "Reviewer corrections to brief evidence, applied by scripts/briefs/generate.py on every regeneration so a fix made once is not lost. Per slug: drop = substrings (case-insensitive) whose evidence lines are removed; replace = [{match, text}] swaps a matching line for corrected text (kind gets +corrected); add = [{text}] adds R# lines the writer may cite; exclude_certified = true ignores the certified payload. Every entry carries a note saying who added it and why. Entries marked added_by claude came from the 2026-12-10 grading (docs/caseprep-brief-grades.md) and need a surgeon's confirmation.",
+ "pelvis_ring_fracture_orif": {
+  "added_by": "claude 2026-12-10, needs surgeon confirmation",
+  "note": "The certified payload mixes in acetabular fracture content (Kocher-Langenbeck, Judet views, posterior wall). The brief then named Kocher-Langenbeck as the open approach to the SI joint (critical). Drop the acetabulum-only lines until a pelvic-ring payload exists. Lines that serve both (Stoppa, ilioinguinal windows, corona mortis, L5 root) are kept; a surgeon should finish this curation. Pelvic ring evidence mixed in acetabular approach content (Kocher-Langenbeck, column anatomy, Judet checklist); the writer used Kocher-Langenbeck as an open SI approach.",
+  "drop": [
+   "acetabulum supported by",
+   "kocher-langenbeck (posterior approach)",
+   "kocher-langenbeck posterior:",
+   "sciatic nerve on quadratus femoris (kocher",
+   "greater/lesser sciatic notches (posterior column",
+   "quadrilateral surface (posterior column",
+   "inadequate sciatic nerve protection (hip extension",
+   "trying to fix a posterior wall",
+   "obturator-oblique and iliac-oblique (judet)",
+   "ap pelvis and judet views",
+   "kocher-langenbeck (posterior approach): for posterior wall",
+   "sciatic nerve on quadratus femoris (kocher-langenbeck)",
+   "during kocher-langenbeck (permanent foot drop)",
+   "greater/lesser sciatic notches (posterior column boundaries"
+  ],
+  "replace": [
+   {
+    "match": "open reduction and internal fixation of pelvis ring and acetabular fractures",
+    "text": "Open or percutaneous fixation of unstable pelvic ring injuries: symphysis and rami anteriorly, SI joint and sacrum posteriorly, with approach chosen by the disrupted ring component."
+   }
+  ]
+ },
+ "acetabulum_fracture_orif_anterior": {
+  "added_by": "claude 2026-12-10, needs surgeon confirmation",
+  "note": "Certified payload says femoral nerve palsy is the most common neuropraxia of the ilioinguinal approach; the LFCN is the most commonly injured nerve. Evidence names femoral nerve palsy the most common neuropraxia of the ilioinguinal approach; LFCN injury is the most common nerve complication.",
+  "replace": [
+   {
+    "match": "femoral nerve is most common compression neuropraxia",
+    "text": "External iliac vessels and femoral nerve: femoral nerve compression neuropraxia can follow medial retraction in the middle window; vessels are at risk of thrombosis or injury with aggressive retraction. The LFCN is the most commonly injured nerve of the ilioinguinal approach."
+   },
+   {
+    "match": "most common neuropraxia causing quad weakness",
+    "text": "Femoral nerve (middle window retraction): limit retraction force and time; neuropraxia causes quadriceps weakness, usually recovers. The LFCN, not the femoral nerve, is the most commonly injured nerve of this approach."
+   }
+  ]
+ },
+ "tibial_shaft_im_nail": {
+  "added_by": "claude 2026-12-10, needs surgeon confirmation",
+  "note": "AI-draft pimp answer labels post-nailing EHL weakness and first web-space numbness as deep peroneal neurapraxia; the brief turned that into a red flag that would miss anterior compartment syndrome. EHL weakness and first web-space numbness after nailing must be treated as anterior compartment syndrome until proven otherwise; neurapraxia is a diagnosis of exclusion.",
+  "replace": [
+   {
+    "match": "patient has ehl weakness and first webspace numbness after nailing",
+    "text": "Q: Patient has EHL weakness and first web-space numbness after nailing. What happened? A: Rule out anterior compartment syndrome first (deep peroneal nerve runs in the anterior compartment). Once excluded, consider deep peroneal nerve injury from interlocking screw placement."
+   },
+   {
+    "match": "neurapraxia presents as ehl weakness and first dorsal webspace numbness",
+    "text": "Peroneal nerve branches during interlocking screw placement. New EHL weakness and first dorsal web-space numbness are anterior compartment syndrome until proven otherwise; screw or traction neurapraxia is a diagnosis of exclusion."
+   }
+  ]
+ },
+ "plantar_fasciitis_release": {
+  "added_by": "claude 2026-12-10, needs surgeon confirmation",
+  "note": "Certified danger-zone line reads as if the medial approach to the fascia runs in the abductor/quadratus plane; the brief then made that plane the approach interval (critical). Evidence placed the open approach in the abductor-quadratus plane (Baxter nerve plane) and allowed release of up to 2/3 of the fascia. The fascia is plantar to abductor and FDB; release is limited to the medial third to half.",
+  "replace": [
+   {
+    "match": "baxter nerve (1st lat plantar): identify/protect",
+    "text": "Baxter nerve (first branch of the lateral plantar nerve): runs deep to abductor hallucis, between it and quadratus plantae, deep to the plantar fascia. The fascia is released superficial to this plane; injury causes recalcitrant heel pain."
+   },
+   {
+    "match": "release only medial 1/3 to 2/3 of central band to avoid",
+    "text": "Release: open or endoscopic. Incision medial or plantar. Release only the medial third to half (under about 50%) of the plantar fascia to avoid lateral column instability and arch collapse."
+   },
+   {
+    "match": "for open: medial heel incision, identify central band, release medial 1/3-2/3",
+    "text": "Medial or plantar incision (open) or endoscopic portals. For open: medial heel incision, stay plantar to abductor hallucis, release the medial third to half of the fascia under direct vision while protecting fat pad and nerves. Endoscopic: keep the cannula on the fascia; the Baxter nerve is not seen."
+   },
+   {
+    "match": "lateral band / column: limit release to medial 1/3-2/3 central",
+    "text": "Lateral band / column: limit release to the medial third to half of the fascia; over-release causes lateral pain, flatfoot, arch collapse."
+   }
+  ]
+ },
+ "acdf": {
+  "note": "SLN palsy does not impair the gag reflex (IX/X); internal branch loss causes supraglottic numbness and aspiration risk, external branch loss causes high-pitch voice loss.",
+  "added_by": "claude 2026-12-11, needs surgeon confirmation",
+  "replace": [
+   {
+    "match": "superior laryngeal nerve (higher exposures): palsy is rare but impairs the protective gag",
+    "text": "Superior laryngeal nerve (higher exposures): palsy is rare; external branch injury causes voice fatigue and loss of high pitch, internal branch injury causes supraglottic numbness and aspiration risk."
+   }
+  ]
+ },
+ "acetabulum_fracture_orif_posterior": {
+  "note": "Evidence gives the Kocher-Langenbeck incision as starting 'from PSIS or posterior to GT'; it starts distal-lateral to the PSIS, runs to the GT tip, then distally.",
+  "added_by": "claude 2026-12-11, needs surgeon confirmation",
+  "replace": [
+   {
+    "match": "superficial (gluteus maximus split): patient lateral or prone. incision from psis",
+    "text": "Superficial (gluteus maximus split): patient lateral or prone. Incision from a few cm distal-lateral to the PSIS to the GT tip, then distally along the femoral shaft. Split gluteus maximus in line with its fibers (inferior gluteal n.) and IT band. Limit the proximal split to protect the inferior gluteal nerve branches to the upper maximus."
+   }
+  ]
+ },
+ "acl_reconstruction": {
+  "note": "D8 places the anterolateral portal at the joint line; it sits about 1 cm above the joint line, and a joint-line portal risks the lateral meniscus anterior horn.",
+  "added_by": "claude 2026-12-11, needs surgeon confirmation",
+  "replace": [
+   {
+    "match": "anterolateral (viewing) portal just lateral to patellar tendon at joint line",
+    "text": "Arthroscopic portals: anterolateral (viewing) portal just lateral to patellar tendon about 1 cm above the joint line; anteromedial (working) portal under direct vision in the notch or medial gutter. Accessory anteromedial or posteromedial for meniscus work or tibial tunnel."
+   }
+  ]
+ },
+ "bimalleolar_ankle_orif": {
+  "note": "Dime sign arc ends at the recess at the distal fibular tip, not the peroneal groove (which is on the posterior fibula).",
+  "added_by": "claude 2026-12-11, needs surgeon confirmation",
+  "replace": [
+   {
+    "match": "fibular length: unbroken dime-sign arc from the lateral talar process to the fibular peroneal groove",
+    "text": "Fibular length: unbroken dime-sign arc from the lateral talar process to the recess at the distal fibular tip; fibular shortening increases the talocrural angle."
+   },
+   {
+    "match": "an unbroken dime-sign arc from the lateral talar process to the fibular peroneal groove",
+    "text": "Q: How do you confirm fibular length intraoperatively? A: An unbroken dime-sign arc from the lateral talar process to the recess at the distal fibular tip, and a talocrural angle of about 83° ± 4° (shortening increases it)."
+   }
+  ]
+ },
+ "clavicle_fracture_orif": {
+  "note": "D18 names the clavipectoral fascia, which lies below the clavicle; clavicle ORIF opens the myofascial layer and periosteum.",
+  "added_by": "claude 2026-12-11, needs surgeon confirmation",
+  "replace": [
+   {
+    "match": "then open the clavipectoral fascia and periosteum",
+    "text": "Raise only limited subcutaneous flaps, then incise the myofascial layer and periosteum as one sleeve for repair over the plate."
+   }
+  ]
+ },
+ "cubital_tunnel_release": {
+  "note": "D33 and D60 read as if subcutaneous transposition is never indicated in idiopathic disease; the evidence is against routine transposition of a stable nerve.",
+  "added_by": "claude 2026-12-11, needs surgeon confirmation",
+  "replace": [
+   {
+    "match": "anterior subcutaneous transposition is not recommended for idiopathic disease",
+    "text": "Routine anterior subcutaneous transposition of a stable nerve is not recommended for idiopathic disease: outcomes are equivalent but complications are higher."
+   },
+   {
+    "match": "subcutaneous transposition is not recommended for idiopathic disease because complications are higher",
+    "text": "Q: When do you do in situ release versus transposition? A: In situ release for idiopathic disease without subluxation or osteophytes. Transposition (subcutaneous or submuscular) for an unstable nerve. Submuscular is favored for revision. Routine transposition of a stable nerve adds complications without better outcomes."
+   }
+  ]
+ },
+ "ddh_surgery": {
+  "note": "Femoral nerve lies on the anterior iliopsoas, lateral to the artery, not medial to the iliopsoas; only the femoral vessels lie medial.",
+  "added_by": "claude 2026-12-11, needs surgeon confirmation",
+  "replace": [
+   {
+    "match": "femoral neurovascular bundle lies medial to the iliopsoas",
+    "text": "The femoral nerve lies on the anterior surface of the iliopsoas, lateral to the femoral artery, and the femoral vessels lie medial; protect the nerve when releasing or lengthening the psoas through the anterior approach."
+   }
+  ]
+ },
+ "distal_humerus_fracture_orif": {
+  "note": "D18 makes anterior comminution the osteotomy trigger; the standard trigger is articular comminution (C3) or an articular surface that cannot be seen.",
+  "added_by": "claude 2026-12-11, needs surgeon confirmation",
+  "replace": [
+   {
+    "match": "approach choice: a simple bicolumnar fracture uses medial and lateral paratricipital windows",
+    "text": "Approach choice: extra-articular and simple articular (C1, selected C2) bicolumnar fractures use medial and lateral paratricipital windows; articular comminution (C3) or an articular surface that cannot be seen uses olecranon osteotomy."
+   }
+  ]
+ },
+ "extensor_tendon_repair": {
+  "note": "D4 and D90 call Eikenella the most common fight-bite organism; strep and Staph aureus are most common, Eikenella is characteristic.",
+  "added_by": "claude 2026-12-11, needs surgeon confirmation",
+  "replace": [
+   {
+    "match": "eikenella corrodens is the most common organism",
+    "text": "Zone V fight bite: surgical debridement of the MCP joint with loose or delayed wound closure and IV antibiotics. Strep and Staph aureus are most common; Eikenella corrodens is the characteristic human-bite organism."
+   },
+   {
+    "match": "what is the organism and treatment for a fight bite",
+    "text": "Q: What are the organisms and treatment for a fight bite? A: Strep and Staph aureus are most common; Eikenella corrodens is characteristic. Treat with surgical MCP debridement, loose or delayed closure, and IV ampicillin-sulbactam."
+   }
+  ]
+ },
+ "femoral_neck_fracture_orif_young": {
+  "note": "Evidence gives >10 degrees / 5 mm as the acceptance threshold for young femoral neck fractures (goal is anatomic), and tells surgeons to avoid the posterior-cranial neck, which contradicts the inverted triangle.",
+  "added_by": "claude 2026-12-11, needs surgeon confirmation",
+  "replace": [
+   {
+    "match": "a reduction with >10° malangulation",
+    "text": "Goal is anatomic reduction (under 2 mm displacement, under 5 degrees angulation, no varus); >10 degrees malangulation or 5 mm or more displacement in any view is clearly unacceptable and warrants open reduction."
+   },
+   {
+    "match": "reduction is unacceptable with >10° malangulation",
+    "text": "Anything short of anatomic reduction (under 2 mm, under 5 degrees, no varus) is suboptimal in the young; >10 degrees or 5 mm is clearly unacceptable, and fluoroscopy may underestimate displacement."
+   },
+   {
+    "match": "q: when is a closed reduction unacceptable?",
+    "text": "Q: When is a closed reduction unacceptable in a young patient? A: Anything short of anatomic (over 2 mm, over 5 degrees, any varus); over 10 degrees or 5 mm is clearly unacceptable. Then open reduction is warranted."
+   },
+   {
+    "match": "a posterior-cranial screw risks iatrogenic injury",
+    "text": "A screw tip in the posterosuperior quadrant of the femoral head risks the lateral epiphyseal vessels; the posterior-superior screw stays against the posterior neck cortex."
+   }
+  ]
+ },
+ "femoral_shaft_fracture_orif": {
+  "note": "D10 presents broad and narrow plates as equivalent for the adult femur; D9 'protect femoral neurovascular bundle by anterior retraction' led the writer to retract the femoral bundle itself.",
+  "added_by": "claude 2026-12-11, needs surgeon confirmation",
+  "replace": [
+   {
+    "match": "fracture work: reduce with traction/ bumps/ clamps",
+    "text": "Fracture work: reduce with traction/ bumps/ clamps. Apply a broad 4.5 mm lateral plate (narrow only for a small femur) in the safe corridor. Check rotation/length with fluoro or direct. Close fascia loosely if compartment concern."
+   },
+   {
+    "match": "deep exposure: elevate vastus lateralis subperiosteally",
+    "text": "Deep exposure: elevate vastus lateralis subperiosteally or split to linea aspera. Retract vastus lateralis anteriorly with retractors on bone; the femoral bundle lies medial and is never exposed; sciatic lies posterior - use hip extension/knee flexion if needed for relaxation."
+   }
+  ]
+ },
+ "femoral_shaft_im_nail": {
+  "note": "D24 puts the antegrade portal incision 10-15 cm proximal to the trochanter tip for an average patient; usual is about 3-8 cm, farther in obesity.",
+  "added_by": "claude 2026-12-11, needs surgeon confirmation",
+  "replace": [
+   {
+    "match": "antegrade approach: make a 3-5 cm incision about 10-15 cm proximal",
+    "text": "Antegrade approach: make a 3-5 cm incision about 3-8 cm proximal to the greater trochanter tip, in line with the proximal extension of the femoral bow. Go farther proximal in obesity."
+   }
+  ]
+ },
+ "high_tibial_osteotomy": {
+  "note": "F17 board item (varus over 10 degrees) conflicts with standard HTO teaching (required correction over 15-20 degrees; varus over 10 is the UKA cutoff). Keep the board answer but frame it.",
+  "added_by": "claude 2026-12-11, needs surgeon confirmation",
+  "replace": [
+   {
+    "match": "varus deformity greater than 10 degrees is a contraindication to valgus-producing high tibial osteotomy",
+    "text": "Large varus deformity is a contraindication to valgus-producing HTO; one tested board item uses varus over 10 degrees, while standard texts use a required correction over about 15-20 degrees. (board fact, tested 1x, standard)"
+   }
+  ]
+ },
+ "hip_disarticulation": {
+  "note": "Hip arthrodesis is not the standard step before disarticulation for hip PJI (Girdlestone is). Warm ischemia threshold is 6 hours.",
+  "added_by": "claude 2026-12-11, needs surgeon confirmation",
+  "replace": [
+   {
+    "match": "recurrent hip periprosthetic joint infection that repeatedly fails treatment: hip disarticulation",
+    "text": "Recurrent hip periprosthetic joint infection that repeatedly fails treatment: hip disarticulation is a last-resort salvage, after debridement, staged revision and resection arthroplasty (Girdlestone)."
+   },
+   {
+    "match": "where does hip disarticulation sit among salvage options for failed hip pji",
+    "text": "Q: Where does hip disarticulation sit among salvage options for failed hip PJI? A: It is a last resort, after debridement, staged revision and resection arthroplasty (Girdlestone), or for life-threatening sepsis."
+   },
+   {
+    "match": "severe trauma: amputation is favored for a nonviable limb",
+    "text": "Severe trauma: amputation is favored for a nonviable limb, irreparable vascular injury, warm ischemia over 6 hours, or severe crush with minimal remaining viable tissue."
+   },
+   {
+    "match": "in trauma, a nonviable limb, irreparable vascular injury, warm ischemia over 8 hours",
+    "text": "In trauma, a nonviable limb, irreparable vascular injury, warm ischemia over 6 hours, or severe crush favors amputation; soft tissue injury severity is the key decision factor."
+   },
+   {
+    "match": "q: which trauma factors favor amputation over salvage?",
+    "text": "Q: Which trauma factors favor amputation over salvage? A: A nonviable limb, irreparable vascular injury, warm ischemia over 6 hours, or severe crush with minimal viable tissue."
+   },
+   {
+    "match": "the lateral femoral cutaneous nerve lies medial to the asis, usually about 10-15 mm away",
+    "text": "The lateral femoral cutaneous nerve lies medial to the ASIS, usually about 10-15 mm away, near the anterior limb of the incision; in disarticulation it is transected under gentle traction."
+   }
+  ]
+ },
+ "hip_hemiarthroplasty": {
+  "note": "D4 places the superior gluteal nerve within gluteus medius; it runs between gluteus medius and minimus.",
+  "added_by": "claude 2026-12-11, needs surgeon confirmation",
+  "replace": [
+   {
+    "match": "superior gluteal nerve at risk if split extends >3-5 cm proximal to gt",
+    "text": "Superior gluteal nerve at risk if split extends >3-5 cm proximal to GT; runs between gluteus medius and minimus approximately 5 cm above the trochanter."
+   }
+  ]
+ },
+ "humeral_shaft_fracture_orif": {
+  "note": "D34 and D1 invert approach choice (anterolateral for distal fractures). Standard: anterolateral for proximal/middle third, posterior for distal third and Holstein-Lewis.",
+  "added_by": "claude 2026-12-11, needs surgeon confirmation",
+  "replace": [
+   {
+    "match": "two main approaches: anterolateral distal (brachialis split or lateral to it)",
+    "text": "Plate ORIF of humeral shaft fractures when IM nailing not chosen (distal metaphyseal, radial nerve exploration, open fractures, or specific deformity). Two main approaches: anterolateral (brachialis split, extensile into the deltopectoral interval) for proximal and middle-third fractures, and posterior (triceps split or paratricipital) for distal-third fractures. Radial nerve is the dominant structure at risk in both (spiral groove on posterior humerus, exits lateral septum in distal 1/3; Holstein-Lewis pattern vulnerable)."
+   }
+  ]
+ },
+ "intertrochanteric_hip_fracture_orif": {
+  "note": "D3 uses the older AO range '31A1 to 31A2.1' alongside the 20.5 mm lateral-wall rule; in AO/OTA 2018, 31A2 means an incompetent lateral wall, so the range reads as contradictory. A15 puts the trochanteric portal incision 10-15 cm proximal to the tip for an average patient (usual about 3-8 cm).",
+  "added_by": "claude 2026-12-11, needs surgeon confirmation",
+  "replace": [
+   {
+    "match": "stable patterns (typically ao 31a1 to 31a2.1",
+    "text": "Stable patterns (AO/OTA 2018 31A1: intact posteromedial cortex and lateral wall over 20.5 mm) can be fixed with either a sliding hip screw (SHS) or a cephalomedullary nail (CMN). RCTs have not shown nails to be superior."
+   },
+   {
+    "match": "incision: make a 3–5 cm incision about 10–15 cm proximal",
+    "text": "[Antegrade femoral nailing through a trochanteric entry] incision: Make a 3–5 cm incision about 3–8 cm proximal to the trochanter tip, farther proximal in obesity, along the proximal extension of the femoral bow."
+   }
+  ]
+ },
+ "lateral_ankle_ligament_repair": {
+  "note": "F2 says an anterior drawer in dorsiflexion tests the CFL; the CFL is tested by talar tilt (inversion stress) in neutral or dorsiflexion.",
+  "added_by": "claude 2026-12-11, needs surgeon confirmation",
+  "replace": [
+   {
+    "match": "whereas testing in dorsiflexion assesses the calcaneofibular ligament",
+    "text": "The anterior drawer test in plantarflexion or neutral assesses the anterior talofibular ligament, whereas the talar tilt (inversion stress) test in neutral or dorsiflexion assesses the calcaneofibular ligament."
+   }
+  ]
+ },
+ "lateral_epicondylitis_release": {
+  "note": "D27 reversed the portal risk: the distal anterolateral portal is closest to the radial nerve and the proximal anterolateral is the safer working portal.",
+  "added_by": "claude 2026-12-11, needs surgeon confirmation",
+  "replace": [
+   {
+    "match": "the proximal anterolateral portal endangers the radial nerve; the distal anterolateral portal endangers",
+    "text": "Arthroscopic portals: anterolateral portals endanger the radial nerve, most of all the distal anterolateral portal, which also endangers the lateral antebrachial cutaneous nerve; a proximal anterolateral working portal is safer."
+   }
+  ]
+ },
+ "meniscus_repair": {
+  "note": "D10 pairs inside-out with posterior horn tears; all-inside devices suit posterior horn tears, inside-out is best for body and bucket-handle tears. D3 and D25 put the anterolateral portal at the joint line; it sits about 1 cm above it.",
+  "added_by": "claude 2026-12-11, needs surgeon confirmation",
+  "replace": [
+   {
+    "match": "inside-out (gold standard for posterior horn, requires safety incision)",
+    "text": "Repair techniques and closure: all-inside (fast, best for posterior horn tears; device cost/neurovascular risk), inside-out (gold standard, best for body and bucket-handle tears; requires safety incision), outside-in (for anterior horn and anterior body). After repair, cycle and check stability; close portals. For select posterior horn/root, mini-open parapatellar or posterior approach may be used."
+   },
+   {
+    "match": "anterolateral (viewing) just lateral to patellar tendon at joint line",
+    "text": "Standard arthroscopic portals: anterolateral (viewing) just lateral to patellar tendon about 1 cm above the joint line; anteromedial (working) under vision. Accessory posteromedial or posterolateral for posterior horn work or all-inside repair."
+   },
+   {
+    "match": "anterolateral viewing portal just lateral to patellar tendon at joint line",
+    "text": "{\"layer_name\": \"Arthroscopic portal placement (skin / capsule / synovium)\", \"what_user_should_know\": \"Anterolateral viewing portal just lateral to patellar tendon about 1 cm above the joint line. Anteromedial working portal under direct vision. Accessory posteromedial or posterolateral portals for posterior horn access or suture retrieval. Protect fat pad and neurovascular branches during portal creation.\", \"key_structures\": [\"Patella"
+   }
+  ]
+ },
+ "monteggia_fracture_orif": {
+  "note": "F4 offers radial neck osteotomy as the acute next step; acute irreducible heads are usually blocked by interposed annular ligament and need open reduction.",
+  "added_by": "claude 2026-12-11, needs surgeon confirmation",
+  "replace": [
+   {
+    "match": "revision ulnar orif should be attempted before radial neck osteotomy",
+    "text": "If the radial head cannot be reduced after ulnar fixation, recheck and revise the ulnar reduction; if the ulna is anatomic, interposed annular ligament or capsule usually blocks reduction and needs open reduction through Kocher. Radial neck osteotomy is reserved for chronic cases."
+   }
+  ]
+ },
+ "periacetabular_osteotomy": {
+  "note": "LCEA 25-45 is the normal-population range; as a correction target it permits overcoverage and pincer FAI. Target about 25-35, avoid over 40.",
+  "added_by": "claude 2026-12-11, needs surgeon confirmation",
+  "replace": [
+   {
+    "match": "lateral coverage target: lateral center-edge angle in the normal 25-45",
+    "text": "Lateral coverage target: lateral center-edge angle about 25-35°, avoiding over 40°, which overcovers and causes pincer impingement."
+   }
+  ]
+ },
+ "periprosthetic_hip_fracture_orif": {
+  "note": "Evidence applies the two-cortical-diameter bypass rule (a revision-stem rule) to periprosthetic plates, which should be long and overlap the stem.",
+  "added_by": "claude 2026-12-11, needs surgeon confirmation",
+  "replace": [
+   {
+    "match": "position the plate to overlap the stem and bypass the fracture by at least 2 cortical diameters",
+    "text": "Position a long plate to overlap the stem and extend well distal to the fracture, ideally to the distal femoral metaphysis."
+   },
+   {
+    "match": "fixation should bypass the fracture by at least 2 cortical diameters, with a minimum of 6-8 locked cortices",
+    "text": "Plate fixation should overlap the stem and extend well distal to the fracture, with a minimum of 6-8 locked cortices distally; two cortical diameters is the revision-stem bypass rule."
+   },
+   {
+    "match": "q: how far must fixation bypass the fracture, and why?",
+    "text": "Q: How far must a revision stem bypass the fracture, and why? A: At least 2 cortical diameters beyond the most distal cortical defect; this restored femoral strength to up to 84% of the contralateral side. Plates should be long and overlap the stem."
+   }
+  ]
+ },
+ "proximal_humerus_fracture_orif": {
+  "note": "D73/D40 call the anterior circumflex ascending branch the main head supply; current perfusion data give the posterior circumflex about 64%.",
+  "added_by": "claude 2026-12-11, needs surgeon confirmation",
+  "replace": [
+   {
+    "match": "q: what is the main blood supply to the humeral head?",
+    "text": "Q: What is the main blood supply to the humeral head? A: The posterior humeral circumflex artery (about 64% of head perfusion). The anterior circumflex ascending (arcuate) branch was the classic answer and is at risk with anterior plating."
+   },
+   {
+    "match": "ascending branch of the anterior humeral circumflex artery: the main humeral head supply",
+    "text": "Ascending (arcuate) branch of the anterior humeral circumflex artery: classically called the main head supply, now second to the posterior circumflex. Placing the plate too anteriorly increases AVN risk."
+   }
+  ]
+ },
+ "quadriceps_tendon_repair": {
+  "note": "D26 says to assess tracking through full ROM after repair; a fresh quadriceps repair is flexed only to the safe arc (often about 90 degrees) to avoid gapping.",
+  "added_by": "claude 2026-12-11, needs surgeon confirmation",
+  "replace": [
+   {
+    "match": "assess patellar tracking through full rom on trochlea",
+    "text": "{\"layer_name\": \"Closure and tracking assessment\", \"what_user_should_know\": \"After repair, assess patellar tracking within a gentle safe flexion arc (stop when the repair tensions or gaps, often about 90 degrees) on trochlea. Close in layers (fascia if possible, subcutaneous, skin). Protect repair post-op (brace in extension or limited flexion, gradual ROM). Monitor for stiffness or tracking issues.\", \"key_structures\": [\"Repaired quad tendon + retinacula\", \"Patella / trochlea (tracking)\", \"Skin/s"
+   }
+  ]
+ },
+ "radial_head_fracture_orif": {
+  "note": "F27 garbles coronoid logic (MCL repaired first); F21 says Mason III gets resection or arthroplasty rather than ORIF; D2/D63/D72 make >2 mm displacement alone an operative indication.",
+  "added_by": "claude 2026-12-11, needs surgeon confirmation",
+  "replace": [
+   {
+    "match": "regan-morrey type i (isolated tip) and type ii",
+    "text": "Small Regan-Morrey type I coronoid tip fragments may be left or lassoed with the anterior capsule if the elbow is stable after radial head and LCL treatment; larger fragments are fixed first, and MCL repair is reserved for residual instability."
+   },
+   {
+    "match": "mason type iii radial head fractures, which are displaced or comminuted, are treated with resection",
+    "text": "Mason type III radial head fractures are fixed if there are 3 or fewer reconstructable fragments and otherwise replaced; resection is reserved for low-demand patients with a stable elbow and intact interosseous membrane and DRUJ."
+   },
+   {
+    "match": "orif is indicated for displacement >2 mm, a mechanical block to motion, or instability",
+    "text": "ORIF is indicated for a mechanical block to motion or instability; a displaced (>2 mm) large articular fragment in an active patient is a relative indication."
+   },
+   {
+    "match": "q: what are the indications for radial head orif? a: displacement >2 mm",
+    "text": "Q: What are the indications for radial head ORIF? A: A mechanical block to motion or elbow/forearm instability; a displaced (>2 mm) large fragment in an active patient is relative. A true block warrants surgery regardless of size."
+   },
+   {
+    "match": "displaced partial articular (mason ii) fractures with a mechanical block to forearm rotation or displacement >2 mm",
+    "text": "Displaced partial articular (Mason II) fractures with a mechanical block to forearm rotation are indicated for ORIF; displacement >2 mm without a block is a relative indication. A true mechanical block warrants surgery regardless of fragment size."
+   }
+  ]
+ },
+ "revision_tha": {
+  "note": "Cerclage cables or wires are standard ETO fixation; a plate is added for poor bone. Paprosky IIIB is associated with, not defined by, pelvic discontinuity.",
+  "added_by": "claude 2026-12-11, needs surgeon confirmation",
+  "replace": [
+   {
+    "match": "fix the eto, preferably with a trochanteric plate plus cables",
+    "text": "Fix the ETO with two or three cerclage cables or wires; add a trochanteric plate for poor bone or comminution, which reduces migration."
+   },
+   {
+    "match": "q: best fixation for an eto and its complications?",
+    "text": "Q: Best fixation for an ETO and its complications? A: Two or three cerclage cables or wires, adding a trochanteric plate for poor bone or comminution. Complications are fragment fracture, nonunion and migration >1 cm."
+   },
+   {
+    "match": "eto aids stem and cement removal and is best fixed with a plate plus cables",
+    "text": "ETO aids stem and cement removal; fix it with cerclage cables or wires, adding a plate for poor bone, to limit migration and nonunion."
+   }
+  ]
+ },
+ "revision_tka": {
+  "note": "Synovial WBC 2,500/60% PMN is outdated; use ICM 2018 chronic PJI cutoffs. VVC inserts do give some AP stability; the limit is gap mismatch.",
+  "added_by": "claude 2026-12-11, needs surgeon confirmation",
+  "replace": [
+   {
+    "match": "aspirate wbc >2,500 cells/mm3 with 60% pmns is highly suggestive",
+    "text": "Chronic PJI synovial thresholds (ICM 2018): WBC over 3,000 cells/uL and PMN over 80%. If the patient has had antibiotics, stop them and repeat the aspiration before ruling infection out."
+   },
+   {
+    "match": "never revise without a confirmed diagnosis, and rule out infection first",
+    "text": "Never revise without a confirmed diagnosis, and rule out infection first with ESR/CRP and aspiration (chronic PJI: synovial WBC over 3,000 and PMN over 80%, ICM 2018)."
+   },
+   {
+    "match": "q: what aspirate values suggest pji in this setting?",
+    "text": "Q: What aspirate values suggest PJI in this setting? A: Chronic: synovial WBC over 3,000 cells/uL with PMN over 80% (ICM 2018); acute postoperative thresholds are higher."
+   },
+   {
+    "match": "a varus-valgus constrained insert limits varus-valgus angulation",
+    "text": "A varus-valgus constrained insert limits varus-valgus angulation to about 2-3 degrees and rotation to about 2 degrees, but cannot compensate for a large flexion-extension gap mismatch; the post can dislocate in a loose flexion gap."
+   },
+   {
+    "match": "q: what does a varus-valgus constrained insert not control",
+    "text": "Q: What can a varus-valgus constrained insert not handle, and when do you need a hinge? A: A large flexion-extension gap mismatch or absent collaterals. Use a hinge for complete collateral or epicondylar bone loss, hyperextension instability, irreconcilable gap mismatch, or AORI 2B/3 femoral loss."
+   }
+  ]
+ },
+ "rotator_cuff_repair": {
+  "note": "D47 and D90 say Hamada <2 for SCR, which excludes Hamada 2 and contradicts the >=3 contraindication; SCR is for Hamada 1-2.",
+  "added_by": "claude 2026-12-11, needs surgeon confirmation",
+  "replace": [
+   {
+    "match": "superior capsular reconstruction (fascia lata autograft) is ",
+    "text": "Superior capsular reconstruction (fascia lata autograft) is for irreparable tears in younger active patients: Hamada 1-2, contraindicated at Hamada ≥3, needs intact/reparable subscapularis and intact deltoid."
+   },
+   {
+    "match": "q: requirements for superior capsular reconstruction? a: irr",
+    "text": "Q: Requirements for superior capsular reconstruction? A: Irreparable tear, minimal arthritis (Hamada 1-2; ≥3 contraindicated), intact/reparable subscapularis and intact deltoid."
+   }
+  ]
+ },
+ "subtrochanteric_femur_fracture_im_nail": {
+  "note": "D53 is correct; the writer reversed it (no override). D47 implies a short nail is acceptable for subtrochanteric fractures; D19 puts the portal incision 10-15 cm proximal to the tip for an average patient.",
+  "added_by": "claude 2026-12-11, needs surgeon confirmation",
+  "replace": [
+   {
+    "match": "use a long cephalomedullary nail, statically locked distally, when the fracture extends more distally",
+    "text": "Use a long, statically locked cephalomedullary nail for every subtrochanteric fracture; a short nail ends near the fracture and risks stress-riser fracture and failure."
+   },
+   {
+    "match": "make a 3–5 cm incision about 10–15 cm proximal",
+    "text": "Make a 3–5 cm incision about 3–8 cm proximal to the trochanter tip (farther in obesity), along the proximal extension of the femoral axis."
+   }
+  ]
+ },
+ "supracondylar_humerus_fracture_pediatric": {
+  "note": "The brachioradialis-brachialis interval is lateral (radial nerve); the brachial artery and median nerve are found medial to the biceps tendon under the lacertus fibrosus.",
+  "added_by": "claude 2026-12-11, needs surgeon confirmation",
+  "replace": [
+   {
+    "match": "interval between brachioradialis and brachialis or through brachialis split",
+    "text": "Open reduction (vascular or irreducible cases): anterior antecubital approach, transverse or lazy-S incision extended medially, dividing the lacertus fibrosus to find the brachial artery and median nerve medial to the biceps tendon. Allows direct reduction of the anterior spike and vascular repair if needed. A posterior triceps approach is less commonly used acutely."
+   }
+  ]
+ },
+ "tendon_transfer_hand": {
+  "note": "D52 says all four opposition transfers use a pisiform pulley; Camitz and Huber do not.",
+  "added_by": "claude 2026-12-11, needs surgeon confirmation",
+  "replace": [
+   {
+    "match": "opposition transfers are fds (ring/long), eip, camitz pl and huber adm to the apb, with a pulley",
+    "text": "Opposition transfers are FDS (ring/long), EIP, Camitz PL and Huber ADM to the APB; FDS and EIP use a pulley toward the pisiform, Camitz and Huber do not."
+   }
+  ]
+ },
+ "tha_posterior": {
+  "note": "Bleeding at quadratus femoris is the MFCA, not the inferior gluteal bundle; the inferior gluteal nerve is at risk with a proximal maximus split.",
+  "added_by": "claude 2026-12-11, needs surgeon confirmation",
+  "replace": [
+   {
+    "match": "inferior gluteal artery and nerve travel with the sciatic nerve",
+    "text": "Inferior gluteal artery and nerve exit the greater sciatic foramen below piriformis with the sciatic nerve; they are at risk when the gluteus maximus split is carried too far proximally."
+   },
+   {
+    "match": "inferior gluteal artery / nerve (near quadratus femoris)",
+    "text": "Medial femoral circumflex artery (deep to quadratus femoris); inferior gluteal nerve and artery (proximal maximus split)"
+   },
+   {
+    "match": "inferior gluteal artery/nerve near quadratus femoris",
+    "text": "MFCA deep to quadratus femoris - coagulate when releasing quadratus; limit the proximal maximus split to protect the inferior gluteal nerve."
+   }
+  ]
+ },
+ "tibial_shaft_fracture_orif": {
+  "note": "Volkmann contracture is a forearm term; leg compartment syndrome sequelae are muscle necrosis, equinus and claw-toe contractures and sensory loss.",
+  "added_by": "claude 2026-12-11, needs surgeon confirmation",
+  "replace": [
+   {
+    "match": "delayed fasciotomy leads to volkmann contracture",
+    "text": "Missing compartment syndrome (high risk in tibial shaft); delayed fasciotomy leads to muscle necrosis, equinus and claw-toe contractures, sensory loss and severe disability."
+   }
+  ]
+ },
+ "trimalleolar_ankle_orif": {
+  "note": "The sural nerve crosses the posterolateral field obliquely and is often in the wound; 'usually medial to the incision' lowers vigilance.",
+  "added_by": "claude 2026-12-11, needs surgeon confirmation",
+  "replace": [
+   {
+    "match": "it usually lies medial to the posterolateral incision",
+    "text": "Sural nerve: crosses the posterolateral field obliquely from the lateral Achilles border toward the back of the lateral malleolus; find it in the subcutaneous layer and protect it."
+   }
+  ]
+ }
+}

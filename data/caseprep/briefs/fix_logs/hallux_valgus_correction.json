@@ -1,0 +1,47 @@
+{
+ "slug": "hallux_valgus_correction",
+ "fixed": [
+  {
+   "location": "variants[0].critical_moments[0]",
+   "severity": "critical",
+   "before": "{\"step\": \"Make the chevron osteotomy and translate the head medially, leaving a lateral hinge.\", \"check\": \"AP fluoro shows IMA corrected and head congruent with the base, with no shortening.\", \"mistake\": \"Over-translation or shortening causes transfer metatarsalgia under the lesser heads.\"}",
+   "after": "{\"step\": \"Complete the chevron osteotomy and translate the capital fragment laterally, about 3-5 mm or up to half the shaft width, then fix it.\", \"check\": \"AP fluoro shows IMA corrected and head congruent with the base, with no shortening.\", \"mistake\": \"Over-translation or shortening causes transfer metatarsalgia under the lesser heads.\"}"
+  },
+  {
+   "location": "variants[0].approach_notes[0]",
+   "severity": "major",
+   "before": "{\"text\": \"Make the chevron cut at the distal first metatarsal through the medial incision; keep a lateral hinge.\"}",
+   "after": "{\"text\": \"Make a complete apex-distal chevron cut at the distal first metatarsal through the medial incision, then shift the head laterally.\"}"
+  },
+  {
+   "location": "variants[2].decisions[0]",
+   "severity": "minor",
+   "before": "{\"title\": \"McBride as adjunct?\", \"text\": \"Modified McBride is an adjunct to Lapidus for pronation, not a stand-alone procedure.\"}",
+   "after": "{\"title\": \"McBride as adjunct?\", \"text\": \"Modified McBride distal soft-tissue release is an adjunct to Lapidus to realign the sesamoids, not a stand-alone procedure.\"}"
+  },
+  {
+   "location": "common.decisions[4]",
+   "severity": "missing_variant",
+   "before": "",
+   "after": "{\"title\": \"Add an Akin?\", \"text\": \"Add an Akin medial closing wedge phalanx osteotomy for hallux valgus interphalangeus; it is never a stand-alone fix for moderate to severe deformity.\"}"
+  }
+ ],
+ "declined": [
+  {
+   "location": "common.must_know[5]",
+   "severity": "major",
+   "reason": "F10 is a tested board fact (2x) naming fibular sesamoid excision as the most common cause; sources differ, so the brief keeps the board answer."
+  },
+  {
+   "location": "missing_variants[1]",
+   "severity": "missing_variant",
+   "reason": "Akin is an adjunct added to whichever correction is done, so it is covered as a common decision rather than a separate variant."
+  }
+ ],
+ "variants_added": [
+  "first_mtp_arthrodesis (First MTP arthrodesis (severe deformity, MTP arthritis, inflammatory arthritis, revision))"
+ ],
+ "structural": [
+  "Akin added as a common decision (an adjunct to any variant), not as its own variant, so match terms do not pull chevron+Akin cases away from the main operation."
+ ]
+}

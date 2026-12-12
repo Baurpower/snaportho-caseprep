@@ -1,0 +1,38 @@
+{
+ "slug": "patella_fracture_orif",
+ "fixed": [
+  {
+   "location": "common.steps[3]",
+   "severity": "minor",
+   "before": "Pass stainless wire or heavy braided nonabsorbable suture in figure-of-8 over anterior surface, through quadriceps and tendon close to bone. Tension.",
+   "after": "Pass wire or heavy braided suture in figure-of-8 over the anterior surface, deep to the K-wire ends and against bone at both poles. Tension both sides evenly."
+  },
+  {
+   "location": "common.postop.motion",
+   "severity": "minor",
+   "before": "Splint 4-6 weeks, then range of motion program with physical therapy. Early motion before healing risks laxity and extensor lag.",
+   "after": "Motion timing depends on construct stability; stable fixation often allows early protected range of motion. Weak fixation moved early risks extensor lag. Confirm with attending."
+  },
+  {
+   "location": "common.danger[2]",
+   "severity": "minor",
+   "before": "Lateral dissection of fascia.",
+   "after": "The midline incision usually crosses it."
+  },
+  {
+   "location": "common.danger[2]",
+   "severity": "minor",
+   "before": "Expect minor lateral sensory loss. Respect medial distal femur to protect saphenous trunk.",
+   "after": "Preserve it if seen; counsel about lateral numbness. Respect the medial distal femur to protect the saphenous trunk."
+  }
+ ],
+ "declined": [
+  {
+   "location": "common.oral_questions[5]",
+   "severity": "major",
+   "reason": "Anterior reattachment is the tested answer (Marder biomechanics, evidence D40/D78); posterior-margin teaching is older and debated, so not clearly wrong."
+  }
+ ],
+ "variants_added": [],
+ "structural": []
+}

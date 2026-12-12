@@ -762,6 +762,20 @@
    "source": [
     "Board fact: Anterosuperior chondrolabral junction is most common tear site"
    ]
+  },
+  "R1": {
+   "text": "The labrum is usually repaired under traction in the central compartment before traction is released for femoral osteoplasty; some surgeons use a periphery-first sequence.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "Over-resecting the acetabular rim creates iatrogenic dysplasia and instability; recheck LCEA after rim trim and avoid dropping it below about 25 degrees. Retroversion with posterior wall deficiency needs PAO, not rim trim.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
@@ -965,11 +979,12 @@
   "danger": [
    {
     "structure": "Lateral femoral cutaneous nerve",
-    "when": "Anterior portal, even when correctly placed; worse if placed medially.",
-    "protect": "Place the anterior portal slightly lateral under direct vision.",
+    "when": "Anterior portal, even when correctly placed; medial drift also endangers the femoral neurovascular bundle and ascending LFCA branch.",
+    "protect": "Place the anterior portal slightly lateral under direct vision; never drift medially.",
     "cite": [
      "D29",
-     "D19"
+     "D19",
+     "D30"
     ]
    },
    {
@@ -1090,10 +1105,11 @@
   "oral_questions": [
    {
     "q": "What is the most common cause of failed hip arthroscopy?",
-    "a": "Residual unaddressed deformity, including an incompletely resected AIIS spur or subspine.",
+    "a": "Residual unaddressed deformity, most often an under-resected cam, also missed pincer or AIIS/subspine lesions.",
     "cite": [
      "F4",
-     "D78"
+     "D78",
+     "D44"
     ]
    },
    {
@@ -1240,21 +1256,22 @@
      ]
     },
     {
+     "step": "Repair the chondrolabral junction under traction before releasing it for osteoplasty, unless the attending uses a periphery-first sequence.",
+     "check": "Anchors clear cartilage; suture tension confirmed.",
+     "mistake": "Anchor placed through cartilage.",
+     "cite": [
+      "D43",
+      "D25",
+      "R1"
+     ]
+    },
+    {
      "step": "Femoral osteoplasty after traction release.",
      "check": "Offset and sphericity restored on fluoroscopy and dynamic exam.",
      "mistake": "Aggressive posterosuperior resection injures the lateral retinacular vessels.",
      "cite": [
       "D26",
       "D35"
-     ]
-    },
-    {
-     "step": "Repair the chondrolabral junction after osteoplasty.",
-     "check": "Anchors clear cartilage; suture tension confirmed.",
-     "mistake": "Anchor placed through cartilage.",
-     "cite": [
-      "D43",
-      "D25"
      ]
     }
    ],
@@ -1298,7 +1315,6 @@
     "overcoverage",
     "crossover",
     "rim trim",
-    "protrusio",
     "acetabular"
    ],
    "is_default": false,
@@ -1307,13 +1323,14 @@
    "approach_notes": [],
    "critical_moments": [
     {
-     "step": "Rim trim to resect overhang at the anterosuperior quadrant.",
-     "check": "Resection confirmed on fluoroscopy and dynamic exam, especially at the AIIS and subspine.",
-     "mistake": "Incomplete rim or AIIS resection leaves residual impingement.",
+     "step": "Trim only the measured anterosuperior overhang; recheck LCEA on fluoroscopy and do not drop it below about 25 degrees.",
+     "check": "Resection confirmed on fluoroscopy and dynamic exam, including AIIS and subspine; retroversion with posterior wall deficiency goes to PAO instead.",
+     "mistake": "Over-resection creates iatrogenic dysplasia and instability; under-resection leaves impingement.",
      "cite": [
       "D24",
       "D41",
-      "F12"
+      "F12",
+      "R2"
      ]
     },
     {
@@ -1363,5 +1380,12 @@
   "No rehabilitation timeline or return-to-activity milestones.",
   "No anchor count or labral repair technique specifics beyond suture anchors along the rim.",
   "No intraoperative alpha-angle target for femoroplasty."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 5
+  }
  ]
 }

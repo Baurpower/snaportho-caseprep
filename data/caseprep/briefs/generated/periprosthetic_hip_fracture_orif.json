@@ -1066,6 +1066,41 @@
    "source": [
     "Board fact: Vancouver A2 calcar fracture: no weightbearing restriction after cerclage"
    ]
+  },
+  "R1": {
+   "text": "Periprosthetic femoral plates should be long, overlapping the stem and extending well distal to the fracture, ideally to the distal femoral metaphysis; the two-cortical-diameter bypass rule applies to revision stems.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "For Vancouver C fractures the plate must extend proximally to overlap the stem; any gap between the stem tip and the plate end leaves a stress riser and refracture.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R3": {
+   "text": "Displaced greater trochanter fractures around a THA are reduced with the abductors attached and fixed with a trochanteric claw or hook plate and cables tensioned with the hip abducted; active abduction is avoided for about 6 weeks.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R4": {
+   "text": "Greater trochanter fractures through wear-related osteolysis need bearing exchange and bone grafting along with fixation.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R5": {
+   "text": "In loose-stem revision the fracture is used as the window for stem and cement removal, proximal fragments are cabled around the long stem, and hip stability is trialed because dislocation is a common complication.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
@@ -1213,11 +1248,11 @@
    },
    {
     "title": "Apply the plate",
-    "text": "Apply a long lateral femoral locking plate that overlaps the stem and bypasses the fracture by at least 2 cortical diameters.",
+    "text": "Apply a long lateral locking plate that overlaps the stem and extends well distal to the fracture, ideally to the distal femoral metaphysis, to avoid a new stress riser.",
     "cite": [
+     "R1",
      "D22",
-     "D23",
-     "D61"
+     "D49"
     ]
    },
    {
@@ -1382,8 +1417,9 @@
     ]
    },
    {
-    "text": "Bypass the fracture by at least 2 cortical diameters, with 6-8 locked cortices distally.",
+    "text": "Use a long plate overlapping the stem and reaching the distal metaphysis, with 6-8 locked cortices distally; two cortical diameters is the revision-stem bypass rule.",
     "cite": [
+     "R1",
      "D61",
      "F17"
     ]
@@ -1436,11 +1472,11 @@
     ]
    },
    {
-    "q": "How far must fixation bypass the fracture, and how many distal cortices?",
-    "a": "At least 2 cortical diameters. A minimum of 6-8 locked cortices distally.",
+    "q": "How long should the plate be, and how many distal cortices?",
+    "a": "Long: overlap the stem and extend to the distal femoral metaphysis, with at least 6-8 locked cortices distally. Two cortical diameters is the revision-stem bypass rule.",
     "cite": [
-     "D72",
-     "D71",
+     "R1",
+     "D61",
      "F17"
     ]
    },
@@ -1472,12 +1508,11 @@
     "vancouver b1",
     "stable stem",
     "well fixed",
-    "well-fixed",
     "around the stem",
     "lateral plate"
    ],
    "is_default": true,
-   "plan": "Retain the stable stem. Use a long lateral locking plate with cables, overlapping the stem and bypassing the fracture by at least 2 cortical diameters.",
+   "plan": "Retain the stable stem. Use a long lateral locking plate with cables, overlapping the stem and extending well distal to the fracture, ideally to the distal metaphysis.",
    "approach_name": "",
    "approach_notes": [
     {
@@ -1490,14 +1525,13 @@
    ],
    "critical_moments": [
     {
-     "step": "Overlap the plate with the stem and bypass the fracture by at least 2 cortical diameters.",
+     "step": "Overlap the plate with the stem and extend it well distal to the fracture, ideally to the distal metaphysis.",
      "check": "Fluoroscopy AP and lateral of the whole femur shows no gap or stress riser between plate end and stem.",
      "mistake": "A stress riser between plate and stem tip leads to refracture.",
      "cite": [
-      "D23",
-      "D46",
+      "R1",
       "D49",
-      "D61"
+      "D46"
      ]
     },
     {
@@ -1555,15 +1589,13 @@
    "label": "Vancouver C, well distal to stem",
    "your_case": "Fracture well below a well-fixed stem tip, with components retained.",
    "match_terms": [
-    "c",
     "vancouver c",
     "distal to stem",
-    "below stem",
-    "well distal",
-    "distal femur"
+    "below stem tip",
+    "well distal to stem"
    ],
    "is_default": false,
-   "plan": "Retain both well-fixed components. Use a locking plate with or without cerclage, bypassing the fracture on both sides.",
+   "plan": "Retain the well-fixed stem. Use a long lateral locking plate that bridges the fracture and overlaps the stem proximally, leaving no unprotected bone between stem tip and plate.",
    "approach_name": "",
    "approach_notes": [
     {
@@ -1576,12 +1608,12 @@
    ],
    "critical_moments": [
     {
-     "step": "Lay the plate to bypass the fracture by at least 2 cortical diameters and fix the distal cortices.",
-     "check": "Fluoroscopy hip to knee shows the fracture bridged, with no unprotected gap.",
-     "mistake": "A short plate leaves a stress riser and refracture.",
+     "step": "Lay a long plate that bridges the fracture and overlaps the stem proximally, then fix the distal cortices.",
+     "check": "Fluoroscopy hip to knee shows no unprotected bone between stem tip and plate end.",
+     "mistake": "A plate stopping short of the stem leaves a stress riser and refracture.",
      "cite": [
-      "D61",
-      "D2",
+      "R2",
+      "D49",
       "D46"
      ]
     },
@@ -1730,6 +1762,231 @@
      ]
     }
    ]
+  },
+  {
+   "id": "b2_b3_revision",
+   "label": "Vancouver B2/B3: loose stem, femoral revision",
+   "your_case": "Fracture around or below a loose stem: B2 with good proximal bone stock, B3 with poor stock; may be found loose on the intraoperative stress test.",
+   "match_terms": [
+    "b2",
+    "b3",
+    "vancouver b2",
+    "vancouver b3",
+    "loose stem",
+    "femoral revision",
+    "revision stem",
+    "tapered fluted",
+    "fluted tapered",
+    "proximal femoral replacement"
+   ],
+   "is_default": false,
+   "plan": "Remove the loose stem and cement, reduce and cable the fracture, and revise to a long cementless tapered fluted or diaphyseal-engaging stem bypassing the fracture by two cortical diameters.",
+   "approach_name": "Extensile lateral or posterior approach, using the fracture (or an extended trochanteric osteotomy) for stem removal",
+   "approach_notes": [
+    {
+     "text": "Use the fracture fragments as the window to remove the stem and cement; an extended trochanteric osteotomy is an option.",
+     "cite": [
+      "R5"
+     ]
+    },
+    {
+     "text": "Revision stems, cables and, for B3, a proximal femoral replacement should be in the room.",
+     "cite": [
+      "D13",
+      "D41"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Remove the loose stem and all distal cement.",
+     "check": "Canal clear on fluoroscopy before reaming.",
+     "mistake": "Retained cement deflects the reamer and stem, perforating the cortex.",
+     "cite": [
+      "R5"
+     ]
+    },
+    {
+     "step": "Ream and seat a long cementless stem past the fracture.",
+     "check": "Stem engages intact diaphysis at least two cortical diameters beyond the most distal fracture or defect.",
+     "mistake": "Short diaphyseal engagement leads to subsidence and failure.",
+     "cite": [
+      "F2",
+      "F17",
+      "D39",
+      "D68"
+     ]
+    },
+    {
+     "step": "Cable proximal fragments around the stem and trial for stability.",
+     "check": "Length, offset and hip stability confirmed with trials before final implants.",
+     "mistake": "Dislocation after revision from lost offset or abductor tension.",
+     "cite": [
+      "R5"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Stem type?",
+     "text": "Tapered fluted (modular or monoblock) or diaphyseal-engaging coated stem; proximally coated stems are unsuitable. Uncemented is preferred; cement can impair fracture healing.",
+     "cite": [
+      "D39",
+      "D40",
+      "F13",
+      "F14"
+     ]
+    },
+    {
+     "title": "B3 with unreconstructable proximal bone?",
+     "text": "Proximal femoral replacement in older patients; allograft-prosthesis composite in younger patients.",
+     "cite": [
+      "D41",
+      "D69",
+      "F12"
+     ]
+    },
+    {
+     "title": "Stem stable after all?",
+     "text": "If the stem is stable on stress test, treat as B1 with ORIF.",
+     "cite": [
+      "D20",
+      "D42"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Femoral cortex",
+     "when": "Reaming past retained cement or across the fracture.",
+     "protect": "Remove all cement and ream under fluoroscopy, cabling the fracture first if needed.",
+     "cite": [
+      "R5"
+     ]
+    },
+    {
+     "structure": "Deep femoral artery",
+     "when": "Passing cerclage around the proximal femur.",
+     "protect": "Pass cable passers subperiosteally, hugging the bone.",
+     "cite": [
+      "D28",
+      "D30"
+     ]
+    }
+   ],
+   "weight_bearing": "Often toe-touch to partial weight bearing for about 6 weeks, then advance; confirm with attending.",
+   "postop_notes": [
+    {
+     "text": "Watch for dislocation and stem subsidence on serial films.",
+     "cite": [
+      "R5",
+      "D55"
+     ]
+    },
+    {
+     "text": "B2/B3 fractures treated without revision have higher reoperation rates.",
+     "cite": [
+      "F26"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ag_trochanter",
+   "label": "Vancouver AG: displaced greater trochanter fracture",
+   "your_case": "Greater trochanter fracture around a THA displaced more than 2 cm, threatening abductor function; stem well fixed.",
+   "match_terms": [
+    "ag",
+    "vancouver ag",
+    "greater trochanter",
+    "trochanter fracture",
+    "trochanteric fracture",
+    "claw plate",
+    "trochanteric claw",
+    "cable grip"
+   ],
+   "is_default": false,
+   "plan": "Reduce the trochanter with the abductors attached and fix it with a trochanteric claw or hook plate and cables tensioned around the stem; treat osteolysis if present.",
+   "approach_name": "Direct lateral approach over the greater trochanter",
+   "approach_notes": [
+    {
+     "text": "Lateral incision over the trochanter; open the fascia lata and expose the fragment, keeping gluteus medius and vastus lateralis attached.",
+     "cite": [
+      "R3",
+      "D18"
+     ]
+    },
+    {
+     "text": "The superior gluteal nerve crosses 3-5 cm proximal to the trochanter tip; do not split gluteus medius beyond this.",
+     "cite": [
+      "D31"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Reduce the fragment distally against abductor pull with the hip abducted.",
+     "check": "Trochanter seated in its bed on AP fluoroscopy.",
+     "mistake": "Fixing a malreduced fragment under tension, leading to escape and abductor limp.",
+     "cite": [
+      "R3"
+     ]
+    },
+    {
+     "step": "Seat the claw plate and pass cables around the femur, tensioning with the hip abducted.",
+     "check": "Claw hooks over the trochanter tip; cables snug on bone and clear of the bearing.",
+     "mistake": "Cables loosen or fray, causing trochanteric escape or nonunion.",
+     "cite": [
+      "R3",
+      "D30"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Fix or treat nonoperatively?",
+     "text": "Displaced over 2 cm: wires, cables or claw plate. Under 2 cm: nonoperative with protected weight bearing.",
+     "cite": [
+      "D4",
+      "D73"
+     ]
+    },
+    {
+     "title": "Osteolysis present?",
+     "text": "A fracture through wear-related osteolysis needs bearing exchange and grafting with the fixation.",
+     "cite": [
+      "R4"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Superior gluteal nerve",
+     "when": "Splitting gluteus medius more than 3-5 cm above the trochanter tip.",
+     "protect": "Limit the split.",
+     "cite": [
+      "D31"
+     ]
+    },
+    {
+     "structure": "Deep femoral vessels",
+     "when": "Passing cables around the proximal femur.",
+     "protect": "Pass cable passers subperiosteally, hugging the bone.",
+     "cite": [
+      "D28",
+      "D30"
+     ]
+    }
+   ],
+   "weight_bearing": "Protected weight bearing with no active abduction for about 6 weeks; confirm with attending.",
+   "postop_notes": [
+    {
+     "text": "Avoid active abduction early and watch for trochanteric escape on serial films.",
+     "cite": [
+      "R3"
+     ]
+    }
+   ]
   }
  ],
  "gaps": [
@@ -1740,5 +1997,12 @@
   "Proximal cables for B1 (D24) versus midshaft cerclage (D28) need attending confirmation of placement.",
   "No C-variant or interprosthetic-specific postoperative weight-bearing evidence.",
   "Landmark conflict: D14 says lateral femoral epicondyle, A3 says lateral femoral condyle."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 11
+  }
  ]
 }

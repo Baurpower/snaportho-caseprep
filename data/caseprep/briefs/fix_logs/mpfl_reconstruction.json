@@ -1,0 +1,55 @@
+{
+ "slug": "mpfl_reconstruction",
+ "fixed": [
+  {
+   "location": "common.steps[3].text",
+   "severity": "major",
+   "before": "Under true lateral fluoroscopy, place the femoral guide pin at Schottle's point.",
+   "after": "Under true lateral fluoroscopy, place the femoral guide pin at Schottle's point. In open physes, find the physis on AP and lateral views; stay distal and angle distally and anteriorly."
+  },
+  {
+   "location": "common.steps[3].cite",
+   "severity": "major",
+   "before": "[\"D21\", \"D22\", \"D52\"]",
+   "after": "[\"D21\", \"D22\", \"D52\", \"R1\"]"
+  },
+  {
+   "location": "variants[2].danger[1]",
+   "severity": "major",
+   "before": "{\"structure\": \"Tubercle osteotomy site\", \"when\": \"Osteotomy and fixation.\", \"protect\": \"Stable fixation to reduce fracture and nonunion risk.\", \"cite\": [\"D45\", \"F27\"]}",
+   "after": "{\"structure\": \"Deep peroneal nerve and anterior tibial artery\", \"when\": \"Oblique osteotomy cut exiting the posterolateral tibia; drilling for screws.\", \"protect\": \"Retractor along the posterolateral tibia, controlled saw exit, measured screw lengths.\", \"cite\": [\"R3\"]}"
+  },
+  {
+   "location": "variants[1].approach_notes[0]",
+   "severity": "minor",
+   "before": "{\"text\": \"Trochleoplasty is added to the medial approach; the groove is deepened under direct visualisation.\", \"cite\": [\"D8\", \"F21\"]}",
+   "after": "{\"text\": \"Trochleoplasty needs a midline incision and arthrotomy (lateral or medial parapatellar per surgeon); the MPFL graft is placed through the same exposure.\", \"cite\": [\"R2\", \"D8\", \"F21\"]}"
+  },
+  {
+   "location": "variants[2].critical_moments[2].check",
+   "severity": "minor",
+   "before": "Tubercle shift measured and kept within the intended range, with no more than 1 cm anteriorisation.",
+   "after": "Tubercle shift measured and kept within the planned range."
+  },
+  {
+   "location": "variants[2].critical_moments[2].mistake",
+   "severity": "minor",
+   "before": "Anteriorisation >1 cm risks skin necrosis; fracture or nonunion at the osteotomy site.",
+   "after": "Excessive anteriorisation (classically over 1 cm) risks skin necrosis; fracture or nonunion at the osteotomy site."
+  },
+  {
+   "location": "variants[0].match_terms (routing)",
+   "severity": "structural",
+   "before": "[\"recurrent\", \"isolated mpfl\", \"normal anatomy\", \"mpfl reconstruction\", \"isolated\", \"default\"]",
+   "after": "[\"isolated mpfl\", \"normal anatomy\", \"isolated\", \"normal bony anatomy\"]"
+  }
+ ],
+ "declined": [],
+ "variants_added": [
+  "Skeletally immature MPFL reconstruction (open physes)"
+ ],
+ "structural": [
+  "Dropped generic 'recurrent', 'mpfl reconstruction' and 'default' from the default variant's match terms so adolescent cases reach the new physeal variant.",
+  "Added 'tto' and 'fulkerson' to the tubercle osteotomy variant's match terms."
+ ]
+}

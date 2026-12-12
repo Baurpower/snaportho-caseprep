@@ -789,10 +789,52 @@
    "source": [
     "Board fact: Rigid immobilization preferred over removable splint"
    ]
+  },
+  "R1": {
+   "text": "A dorsal bridge plate holds the wrist spanned until removal after union, typically about 12 weeks; finger, forearm and shoulder motion continue meanwhile.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "A dorsal shear (dorsal Barton) fragment carries the carpus dorsally and needs a dorsal buttress through a dorsal approach; a volar plate cannot hold it.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R3": {
+   "text": "A depressed dorsal lunate facet (die-punch) fragment is elevated under direct view or fluoroscopy and supported with subchondral fixation and graft if the metaphysis is impacted.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R4": {
+   "text": "The terminal PIN on the floor of the fourth compartment is a sensory branch and may be excised during dorsal wrist exposure.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R5": {
+   "text": "Dorsal distal radius plates can irritate or rupture extensor tendons; use low-profile plates and remove them if symptomatic after union.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R6": {
+   "text": "The dorsal approach to the distal radius uses a longitudinal incision just ulnar to Lister's tubercle, opening the third compartment and elevating the second and fourth compartments subperiosteally.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
-  "plan": "Open reduction through the modified Henry (FCR) approach and volar locking plate. Restore length, inclination, volar tilt and the joint surface. Keep the plate proximal to the watershed and confirm screw lengths on a 22-degree lateral and a dorsal tangential view.",
+  "plan": "Restore length, inclination, volar tilt and the joint surface with the fixation the variant calls for; a volar locking plate through the FCR approach is the default.",
   "indication": [
    {
     "text": "Non-geriatric adult with unacceptable post-reduction alignment: radial shortening >3 mm, dorsal tilt >10 degrees, or intra-articular step-off >2 mm.",
@@ -848,7 +890,7 @@
    }
   ],
   "approach": {
-   "name": "Modified Henry (FCR) volar approach",
+   "name": "Modified Henry (FCR) volar approach (default; dorsal variants use their own approach)",
    "incision": {
     "text": "Longitudinal incision along the radial border of the FCR, length tailored to the plate. Angle it at the wrist crease rather than crossing it straight.",
     "cite": [
@@ -910,7 +952,7 @@
   "steps": [
    {
     "title": "Expose",
-    "text": "Use the FCR approach and elevate the PQ to see the fracture and the volar rim. Do not open the volar capsule.",
+    "text": "Expose through the variant's approach. Volar: use the FCR approach and elevate the PQ to see the fracture and volar rim; do not open the volar capsule.",
     "cite": [
      "A17",
      "D28"
@@ -941,7 +983,7 @@
    },
    {
     "title": "Position plate",
-    "text": "Place the plate proximal to the watershed and centered on the shaft. Fix it with one screw in the oblong hole so the height can still be adjusted.",
+    "text": "Volar plate: place it proximal to the watershed and centered on the shaft, with one screw in the oblong hole so height can still be adjusted.",
     "cite": [
      "D32",
      "F3",
@@ -950,7 +992,7 @@
    },
    {
     "title": "Distal fixation",
-    "text": "Place distal locking screws parallel to the joint. Then lag the plate to the shaft to restore volar tilt.",
+    "text": "Volar plate: place distal locking screws parallel to the joint, then lag the plate to the shaft to restore volar tilt.",
     "cite": [
      "K"
     ]
@@ -975,9 +1017,10 @@
    },
    {
     "title": "Close",
-    "text": "Repair the PQ over the plate when feasible. Close the FCR sheath without trapping the palmar cutaneous branch, then close skin.",
+    "text": "Volar: repair the PQ when feasible and close the FCR sheath without trapping the palmar cutaneous branch. Dorsal: repair the retinaculum with EPL left transposed.",
     "cite": [
-     "A22"
+     "A22",
+     "A11"
     ]
    }
   ],
@@ -1085,7 +1128,7 @@
   "postop": {
    "immobilization": "Well-padded volar resting splint, wrist neutral, applied in the OR. Change to a removable splint at the first visit.",
    "weight_bearing": "No weight bearing or lifting through the operative hand; light hand use only until union.",
-   "motion": "Active finger, elbow and shoulder motion immediately. Start wrist motion when the attending clears it.",
+   "motion": "Active finger, elbow and shoulder motion immediately. Start wrist motion when the attending clears it; a bridge plate holds the wrist until removal.",
    "dvt": "Early ambulation. No routine chemoprophylaxis for an isolated wrist fracture unless other risk factors.",
    "follow_up": "First visit for wound check, splint change and PA, lateral and tilted lateral radiographs. Then serial radiographs to union.",
    "red_flags": [
@@ -1392,7 +1435,7 @@
     "distraction plate"
    ],
    "is_default": false,
-   "plan": "Span from the radial shaft to the third metacarpal deep to the fourth compartment, using ligamentotaxis to restore length. Remove the plate after union.",
+   "plan": "Span from the radial shaft to the third metacarpal deep to the fourth compartment, using ligamentotaxis. The wrist stays spanned until removal after union, about 12 weeks.",
    "approach_name": "Dorsal approach for wrist-spanning bridge plate",
    "approach_notes": [
     {
@@ -1478,6 +1521,12 @@
      "text": "In cadaveric testing, a 3.5 mm plate without central holes resisted loads above 22% body weight, about front-wheel walker tripod ambulation.",
      "cite": [
       "F22"
+     ]
+    },
+    {
+     "text": "Wrist motion waits for plate removal; push finger, forearm and shoulder motion meanwhile.",
+     "cite": [
+      "R1"
      ]
     }
    ]
@@ -1572,6 +1621,94 @@
    ],
    "weight_bearing": "",
    "postop_notes": []
+  },
+  {
+   "id": "dorsal_plate",
+   "label": "Dorsal shear or die-punch fragment: dorsal plating",
+   "your_case": "Dorsal Barton (dorsal shear) or depressed dorsal lunate facet (die-punch) fragment that a volar plate cannot reduce or hold.",
+   "match_terms": [
+    "dorsal barton",
+    "dorsal shear",
+    "die punch",
+    "dorsal rim",
+    "dorsal lunate facet",
+    "dorsal plate",
+    "dorsal plating"
+   ],
+   "is_default": false,
+   "plan": "Dorsal approach through the third compartment; reduce the dorsal rim or die-punch fragment under direct view, graft any void, and buttress with low-profile dorsal plates.",
+   "approach_name": "Dorsal approach through the third extensor compartment",
+   "approach_notes": [
+    {
+     "text": "Longitudinal incision just ulnar to Lister's tubercle; raise flaps carefully to protect superficial radial nerve branches.",
+     "cite": [
+      "R6",
+      "A4"
+     ]
+    },
+    {
+     "text": "Open the third compartment, transpose EPL radially, and elevate the second and fourth compartments subperiosteally.",
+     "cite": [
+      "R6",
+      "A5"
+     ]
+    },
+    {
+     "text": "The terminal PIN on the floor of the fourth compartment is sensory and may be excised.",
+     "cite": [
+      "R4"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Reduce the dorsal rim or die-punch fragment under direct view.",
+     "check": "Lateral shows the carpus centered and the dorsal rim congruent; PA shows no lunate facet step-off.",
+     "mistake": "Leaving dorsal carpal subluxation or a depressed lunate facet leaves the radiocarpal joint incongruent.",
+     "cite": [
+      "R2",
+      "R3"
+     ]
+    },
+    {
+     "step": "Buttress with low-profile dorsal plates, grafting any impacted metaphyseal void.",
+     "check": "Plates sit flush on bone and the extensor tendons glide freely over them.",
+     "mistake": "Prominent dorsal plates irritate or rupture extensor tendons.",
+     "cite": [
+      "R5",
+      "R3"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Volar or dorsal?",
+     "text": "A dorsal shear fragment needs a dorsal buttress; a volar plate cannot hold it.",
+     "cite": [
+      "R2"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "EPL and extensor tendons",
+     "when": "Third-compartment release, plate placement and closure",
+     "protect": "Open the sheath in line, leave EPL transposed, and repair the retinaculum without constriction.",
+     "cite": [
+      "A7",
+      "A11"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Watch for extensor tendon irritation; dorsal plates may need removal after union.",
+     "cite": [
+      "R5"
+     ]
+    }
+   ]
   }
  ],
  "gaps": [
@@ -1582,5 +1719,12 @@
   "No evidence on bridge plate removal timing or union expectations.",
   "No evidence on intraoperative DRUJ instability management beyond leaving the ulnar styloid unfixed when stable.",
   "D30 (PIN at the supinator) applies to the proximal Henry approach, not the distal FCR approach. D20 (lateral approach) appears unrelated."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 10
+  }
  ]
 }

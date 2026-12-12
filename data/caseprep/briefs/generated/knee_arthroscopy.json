@@ -794,6 +794,13 @@
    "source": [
     "Board fact: Femoral condyle flattening contraindicates allograft transplant"
    ]
+  },
+  "R1": {
+   "text": "Septic knee: aspirate for cell count, Gram stain, crystals and culture before antibiotics when the patient is stable; do large-volume arthroscopic irrigation and debridement of fibrin and infected synovium in all compartments, repeat the washout or convert to arthrotomy if there is no clinical or CRP improvement, then give culture-directed antibiotics with early motion.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
@@ -1169,8 +1176,7 @@
     "radial",
     "flap",
     "parrot beak",
-    "oblique",
-    "debridement"
+    "oblique"
    ],
    "is_default": true,
    "plan": "Resect unstable tissue back to a stable, contoured rim, preserving as much meniscus as possible.",
@@ -1641,6 +1647,90 @@
      ]
     }
    ]
+  },
+  {
+   "id": "septic_knee_washout",
+   "label": "Septic knee: arthroscopic irrigation and debridement",
+   "your_case": "Native septic knee needing urgent arthroscopic irrigation, debridement and synovectomy.",
+   "match_terms": [
+    "septic",
+    "septic knee",
+    "septic arthritis",
+    "washout",
+    "irrigation and debridement",
+    "i d",
+    "synovectomy",
+    "infected knee"
+   ],
+   "is_default": false,
+   "plan": "Culture before antibiotics when stable, then large-volume arthroscopic irrigation with debridement of fibrin and infected synovium in every compartment.",
+   "approach_name": "Standard anteromedial and anterolateral portals, plus a superolateral inflow or outflow portal",
+   "approach_notes": [
+    {
+     "text": "Hold antibiotics until joint fluid and tissue cultures are taken, unless the patient is septic.",
+     "cite": [
+      "R1"
+     ]
+    },
+    {
+     "text": "Add a superolateral portal so the suprapatellar pouch and gutters are flushed.",
+     "cite": [
+      "R1"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Take joint fluid and synovial tissue cultures before antibiotics.",
+     "check": "Fluid sent for cell count, Gram stain, crystals and culture.",
+     "mistake": "Antibiotics before cultures leave the organism unknown.",
+     "cite": [
+      "R1"
+     ]
+    },
+    {
+     "step": "Irrigate with large volume and debride fibrin and inflamed synovium in all compartments.",
+     "check": "Effluent clear; pouch, gutters and notch free of fibrin.",
+     "mistake": "Loculated pus left in the pouch or gutters drives persistent infection.",
+     "cite": [
+      "R1"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Repeat washout or arthrotomy?",
+     "text": "Return to the OR if fever, effusion or CRP do not improve; convert to arthrotomy for loculated or advanced infection.",
+     "cite": [
+      "R1"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Articular cartilage",
+     "when": "Shaving synovium and fibrin in an inflamed joint",
+     "protect": "Keep the shaver window away from cartilage and avoid levering.",
+     "cite": [
+      "D43"
+     ]
+    }
+   ],
+   "weight_bearing": "Weight bearing as tolerated with early motion, per attending.",
+   "postop_notes": [
+    {
+     "text": "IV antibiotics guided by cultures, with infectious disease input; follow clinical signs and CRP.",
+     "cite": [
+      "R1"
+     ]
+    },
+    {
+     "text": "Return to the OR if fever, effusion or CRP fail to improve.",
+     "cite": [
+      "R1"
+     ]
+    }
+   ]
   }
  ],
  "gaps": [
@@ -1651,5 +1741,12 @@
   "No evidence for lateral root tear handling; only medial root tears covered.",
   "No rehabilitation timeline beyond general stages.",
   "No evidence for tourniquet inflation choice; left to surgeon preference."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 2
+  }
  ]
 }

@@ -399,15 +399,36 @@
    "source": [
     "Board fact: Lateral femoral cutaneous nerve runs under inguinal ligament"
    ]
+  },
+  "R1": {
+   "text": "Typical cup targets are about 40 degrees inclination and 15-20 degrees anteversion, within the Lewinnek zone (40 +/- 10 inclination, 15 +/- 10 anteversion), judged on a C-arm-aligned AP pelvis.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "Primary THA is indicated for end-stage hip arthritis or osteonecrosis with disabling pain despite nonoperative care and joint-space loss on radiographs.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R3": {
+   "text": "DA femoral release sequence: superolateral capsule first, then conjoint tendon and piriformis only as needed, preserving obturator externus.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
   "plan": "Supine primary total hip arthroplasty through the TFL-sartorius interval. No abductor split and no external rotator release. Fluoro-guided cup and stem, then trial for leg length and stability before final implants.",
   "indication": [
    {
-    "text": "Confirm the booked case is a direct anterior primary THA, not a posterior or lateral approach.",
+    "text": "End-stage hip arthritis or osteonecrosis with disabling pain despite nonoperative care, and joint-space loss on AP pelvis and lateral hip films.",
     "cite": [
-     "D36"
+     "R2"
     ]
    },
    {
@@ -555,16 +576,18 @@
    },
    {
     "title": "Acetabulum",
-    "text": "Excise the labrum and pulvinar and see the transverse acetabular ligament. Ream under fluoro. Impact the cup and check its position on AP fluoro.",
+    "text": "Excise labrum and pulvinar, see the TAL, and ream under fluoro. Impact the cup at about 40 degrees inclination and 15-20 degrees anteversion on AP fluoro.",
     "cite": [
-     "K"
+     "K",
+     "R1"
     ]
    },
    {
     "title": "Femoral release and elevation",
-    "text": "Externally rotate, extend and adduct the leg. Release the superior capsule and conjoint tendon stepwise until the femur elevates lateral to the acetabulum.",
+    "text": "Externally rotate, extend and adduct the leg. Release the superolateral capsule first, then conjoint tendon and piriformis only if needed. Preserve obturator externus.",
     "cite": [
-     "K"
+     "K",
+     "R3"
     ]
    },
    {
@@ -952,5 +975,12 @@
   "No evidence for weight bearing, hip precautions, VTE agent and duration, or follow-up timing; these were written as typical orders and should be confirmed.",
   "No numeric rates for LFCN injury, femur fracture or dislocation after DA.",
   "Femoral release sequence (capsule, conjoint tendon, piriformis) is not described in the evidence."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 3
+  }
  ]
 }

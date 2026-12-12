@@ -788,6 +788,90 @@
    "source": [
     "Board fact: Grade IV pulley injury needs surgical reconstruction"
    ]
+  },
+  "R1": {
+   "text": "A Leddy-Packer type III fragment is caught at A4; it is retrieved and reduced anatomically to its bed at the volar base of the distal phalanx before screw or K-wire fixation.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "A cut FPL often retracts into the thenar area or proximal to the carpal tunnel; it is retrieved through a separate distal forearm incision and passed back with a catheter.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R3": {
+   "text": "FPL repairs have a higher rerupture rate than finger flexor repairs, so a strong multistrand core and protected motion are used.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R4": {
+   "text": "If the FPL ends cannot be approximated without tension, lengthen at the musculotendinous junction in the forearm or graft rather than force the repair.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R5": {
+   "text": "The recurrent motor branch of the median nerve is at risk when retrieving the FPL through the thenar region.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R6": {
+   "text": "In zone 5 wrist lacerations, every cut structure is identified and tagged, and the median nerve is distinguished from tendon before any repair.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R7": {
+   "text": "In zone 5 the FDS tendons to middle and ring lie superficial to those of index and small, with FDP deepest; tendons are repaired deep to superficial, then nerves and arteries.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R8": {
+   "text": "Median and ulnar nerves cut at the wrist are repaired epineurially under magnification without tension; a gap that will not close with the wrist neutral needs a graft or conduit.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R9": {
+   "text": "A cut radial or ulnar artery is repaired if the hand is poorly perfused or both are cut; a single artery with a well-perfused hand may be ligated.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R10": {
+   "text": "Wound extension at the wrist uses zigzag or Bruner limbs and does not cross the wrist crease perpendicularly; the carpal tunnel is released when needed for exposure.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R11": {
+   "text": "After zone 5 repair, outcome is driven mainly by nerve recovery, which takes months; ulnar nerve recovery is usually worse than median.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R12": {
+   "text": "The thumb radial digital nerve is superficial and crosses the flexor sheath obliquely near the MCP joint.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
@@ -1374,12 +1458,13 @@
      ]
     },
     {
-     "step": "Type III fragment: reduce at the A4 level and fix with screw or K-wire.",
-     "check": "Fragment reduced at A4 on fluoro, with no displacement on motion.",
+     "step": "Type III fragment (caught at A4): retrieve, reduce anatomically to the volar base of the distal phalanx, and fix with screw or K-wire.",
+     "check": "Fluoro shows the fragment anatomically reduced at the distal phalanx base, with no displacement on motion.",
      "mistake": "Malreduced fragment hampers gliding and fixation; re-reduce before closing.",
      "cite": [
       "D41",
-      "D80"
+      "D80",
+      "R1"
      ]
     }
    ],
@@ -1429,6 +1514,209 @@
      ]
     }
    ]
+  },
+  {
+   "id": "fpl_thumb",
+   "label": "Thumb FPL laceration",
+   "your_case": "Complete FPL laceration in the thumb; the proximal stump often retracts into the thenar area or forearm.",
+   "match_terms": [
+    "fpl",
+    "flexor pollicis longus",
+    "thumb",
+    "thumb flexor",
+    "thumb ip flexion"
+   ],
+   "is_default": false,
+   "plan": "Retrieve the FPL, through a forearm incision if retracted, then multistrand core plus epitendinous repair with the oblique pulley preserved.",
+   "approach_name": "Thumb Bruner incision, with a separate distal forearm incision for a retracted stump",
+   "approach_notes": [
+    {
+     "text": "The thumb radial digital nerve is superficial and crosses the sheath obliquely near the MCP; find it before opening the sheath.",
+     "cite": [
+      "R12"
+     ]
+    },
+    {
+     "text": "If the stump has retracted, retrieve it through a distal forearm incision and pass it back with a catheter.",
+     "cite": [
+      "R2"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Expose and repair while keeping the oblique pulley.",
+     "check": "Oblique pulley intact and the FPL glides under it.",
+     "mistake": "Losing the oblique pulley with A1 and Av causes FPL bowstringing.",
+     "cite": [
+      "D32",
+      "F28"
+     ]
+    },
+    {
+     "step": "Retrieve the proximal stump without blind grasping and repair without tension.",
+     "check": "Thumb IP rests slightly flexed with the wrist neutral; no gap on passive motion.",
+     "mistake": "Forcing a short tendon together; lengthen in the forearm or graft instead.",
+     "cite": [
+      "R2",
+      "R4",
+      "D46"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Ends will not meet?",
+     "text": "Lengthen at the musculotendinous junction or graft; do not force the repair.",
+     "cite": [
+      "R4"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Thumb oblique pulley",
+     "when": "Sheath opening",
+     "protect": "Open through windows and keep the oblique pulley.",
+     "cite": [
+      "D32",
+      "F28"
+     ]
+    },
+    {
+     "structure": "Recurrent motor branch of the median nerve",
+     "when": "Retrieving the FPL through the thenar region",
+     "protect": "Pass the tendon with a catheter rather than dissecting blindly.",
+     "cite": [
+      "R5"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "FPL repairs rerupture more often than finger repairs; protect the thumb in the dorsal blocking splint.",
+     "cite": [
+      "R3",
+      "D54"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zone5_wrist",
+   "label": "Zone 5 wrist laceration: multiple tendons with nerve injury (spaghetti wrist)",
+   "your_case": "Volar wrist laceration cutting several flexors, often with the median or ulnar nerve and artery.",
+   "match_terms": [
+    "zone 5",
+    "zone v",
+    "spaghetti wrist",
+    "wrist laceration",
+    "volar wrist",
+    "median nerve",
+    "ulnar nerve",
+    "multiple tendons"
+   ],
+   "is_default": false,
+   "plan": "Extend the wound, tag every structure, repair tendons deep to superficial, then repair nerves and arteries under magnification.",
+   "approach_name": "Zigzag extension of the wrist laceration, with carpal tunnel release if needed",
+   "approach_notes": [
+    {
+     "text": "Extend the wound with zigzag limbs; do not cross the wrist crease perpendicularly.",
+     "cite": [
+      "R10"
+     ]
+    },
+    {
+     "text": "Release the carpal tunnel if needed to retrieve distal stumps or see the median nerve.",
+     "cite": [
+      "R10"
+     ]
+    },
+    {
+     "text": "Middle and ring FDS lie superficial to index and small FDS; FDP is deepest.",
+     "cite": [
+      "R7"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Identify and tag every stump before repairing anything.",
+     "check": "Median nerve clearly separated from the tendons; each tendon matched to its digit.",
+     "mistake": "Suturing the median nerve to a tendon, or crossing tendons between digits.",
+     "cite": [
+      "R6",
+      "R7"
+     ]
+    },
+    {
+     "step": "Repair tendons deep to superficial: FDP, then FDS, then wrist flexors.",
+     "check": "Digital cascade restored on wrist tenodesis.",
+     "mistake": "Repairing superficial structures first blocks access to the deep ones.",
+     "cite": [
+      "R7",
+      "D46"
+     ]
+    },
+    {
+     "step": "Repair the median or ulnar nerve epineurially under magnification.",
+     "check": "Fascicles aligned and no tension with the wrist neutral.",
+     "mistake": "Flexing the wrist to close a nerve gap; graft or conduit instead.",
+     "cite": [
+      "R8"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Repair the artery?",
+     "text": "Repair if the hand is poorly perfused or both arteries are cut; a single artery with good perfusion may be ligated.",
+     "cite": [
+      "R9"
+     ]
+    },
+    {
+     "title": "Nerve gap?",
+     "text": "If it will not close with the wrist neutral, use a graft or conduit.",
+     "cite": [
+      "R8"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Median nerve",
+     "when": "Tagging and matching stumps",
+     "protect": "Confirm nerve versus tendon before any suture.",
+     "cite": [
+      "R6"
+     ]
+    },
+    {
+     "structure": "Ulnar nerve and artery",
+     "when": "Ulnar-side wound extension near FCU",
+     "protect": "Identify them before extending the wound ulnarly.",
+     "cite": [
+      "R6"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Dorsal blocking splint and protected motion as for digital repairs.",
+     "cite": [
+      "D54"
+     ]
+    },
+    {
+     "text": "Outcome depends mainly on nerve recovery over months; ulnar recovery is usually worse than median.",
+     "cite": [
+      "R11"
+     ]
+    }
+   ]
   }
  ],
  "gaps": [
@@ -1438,5 +1726,12 @@
   "No evidence for core repair of partial lacerations over 75% width.",
   "Postop protocol for epitendinous-only repair is not specified in the evidence.",
   "Chronic or failed reconstruction (two-stage, silicone rod) is a separate procedure and is not covered by these steps."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 4
+  }
  ]
 }

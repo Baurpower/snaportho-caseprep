@@ -1028,17 +1028,45 @@
    "source": [
     "Board fact: Terrible triad mechanism: axial load, supination, valgus, rotation"
    ]
+  },
+  "R1": {
+   "text": "Radial head ORIF is indicated for a mechanical block, elbow or forearm instability, or a displaced (>2 mm) large articular fragment in an active patient; isolated displaced fractures without a block may be treated nonoperatively.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "Mason III: fix if there are 3 or fewer reconstructable fragments, otherwise replace; resect only in a low-demand patient with a stable elbow and intact interosseous membrane and DRUJ.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R3": {
+   "text": "Terrible triad repair goes deep to superficial: coronoid or anterior capsule first (often through the radial head defect), then radial head fixation or replacement, then LCL repair to the humerus, then MCL repair only for residual instability.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R4": {
+   "text": "Small Regan-Morrey type I coronoid tip fragments may be left or lassoed with the anterior capsule if the elbow is stable after radial head and LCL treatment; larger fragments are fixed first.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
   "plan": "Anatomic open reduction and internal fixation of a displaced radial head fracture through a lateral approach, using headless screws or a safe-zone mini-plate. Convert to arthroplasty if fixation is unreliable or fragments exceed three.",
   "indication": [
    {
-    "text": "Operate for a displaced fracture (>2 mm), a mechanical block to forearm rotation, or elbow or forearm instability.",
+    "text": "Operate for a mechanical block, elbow or forearm instability, or a displaced (>2 mm) large articular fragment in an active patient. Isolated displaced fractures without a block may be treated nonoperatively.",
     "cite": [
      "D1",
-     "D2",
-     "F2"
+     "F2",
+     "R1"
     ]
    },
    {
@@ -1102,7 +1130,7 @@
      ]
     },
     {
-     "text": "Kaplan: ED and ECRB (ED-ECRB per D18; EDC-ECRB per F14). More anterior, lower LUCL risk, PIN still at risk.",
+     "text": "Kaplan: between EDC and ECRB. More anterior, lower LUCL risk, PIN still at risk.",
      "cite": [
       "D18",
       "F14"
@@ -1223,11 +1251,11 @@
    },
    {
     "title": "Mason III fracture",
-    "text": "Board fact says resection or arthroplasty; draft says ORIF beats resection. Decide by reconstructability and fragment count; discuss with attending.",
+    "text": "Fix if 3 or fewer reconstructable fragments, otherwise replace. Resect only in a low-demand patient with a stable elbow and intact IOM and DRUJ.",
     "cite": [
-     "F21",
+     "D3",
      "D8",
-     "D3"
+     "R2"
     ]
    },
    {
@@ -1317,10 +1345,10 @@
   },
   "must_know": [
    {
-    "text": "Operate for displacement >2 mm, mechanical block, or instability.",
+    "text": "Operate for a mechanical block or instability. Displacement >2 mm alone is a relative indication.",
     "cite": [
-     "D63",
-     "F2"
+     "F2",
+     "R1"
     ]
    },
    {
@@ -1370,10 +1398,11 @@
   "oral_questions": [
    {
     "q": "What are the indications for radial head ORIF?",
-    "a": "Displacement >2 mm, a mechanical block to rotation, or elbow/forearm instability. A true block warrants surgery regardless of fragment size.",
+    "a": "A mechanical block to rotation, or elbow/forearm instability. A displaced (>2 mm) large fragment in an active patient is relative. A true block warrants surgery regardless of fragment size.",
     "cite": [
      "F2",
-     "D72"
+     "D2",
+     "R1"
     ]
    },
    {
@@ -1532,7 +1561,7 @@
     "rotatory instability"
    ],
    "is_default": false,
-   "plan": "Fix or replace the radial head first, repair the LUCL to the humerus, address the coronoid as indicated, and add MCL repair only if posteromedial instability persists.",
+   "plan": "Fix the coronoid or anterior capsule first, then fix or replace the radial head, repair the LCL to the humerus, and add MCL repair only for residual instability.",
    "approach_name": "",
    "approach_notes": [
     {
@@ -1551,9 +1580,19 @@
    ],
    "critical_moments": [
     {
-     "step": "Fix non-comminuted head or replace comminuted head.",
-     "check": "Radiocapitellar contact restored; head is stable through a full arc with the elbow held in its reduced position.",
-     "mistake": "Unfixed or unstable head leaves posterolateral rotatory instability.",
+     "step": "Fix the coronoid or lasso the anterior capsule first, often working through the radial head defect.",
+     "check": "Coronoid fragment or capsule secured before the head goes back; sutures or screws clear of the joint on lateral fluoro.",
+     "mistake": "Replacing the head first blocks access to the coronoid and leaves anterior instability.",
+     "cite": [
+      "R3",
+      "D79",
+      "F9"
+     ]
+    },
+    {
+     "step": "Fix a non-comminuted head or replace a comminuted head.",
+     "check": "Radiocapitellar contact restored and the head stable through a full arc.",
+     "mistake": "An unfixed or unstable head leaves posterolateral rotatory instability.",
      "cite": [
       "F29",
       "F28",
@@ -1561,31 +1600,23 @@
      ]
     },
     {
-     "step": "Repair LUCL to the humeral origin with bone tunnels or suture anchors.",
-     "check": "Ligament tensioned at 90° flexion with forearm pronation; stable on pivot shift.",
-     "mistake": "Overtensioned or undertensioned repair leaves residual laxity.",
+     "step": "Repair the LCL to its humeral origin with bone tunnels or anchors, then retest stability.",
+     "check": "Tensioned at 90 degrees flexion with forearm pronation; stable on pivot shift and through an arc. MCL only if still unstable.",
+     "mistake": "A poorly tensioned repair or a skipped retest leaves residual instability.",
      "cite": [
       "D29",
       "F25",
-      "D42"
-     ]
-    },
-    {
-     "step": "Sequence repairs and retest stability.",
-     "check": "Stable after coronoid fixation, head and LUCL in that order; MCL only if still unstable.",
-     "mistake": "Skipping the sequence or the retest misses residual instability.",
-     "cite": [
-      "D79",
-      "F23"
+      "F23",
+      "D79"
      ]
     }
    ],
    "decisions": [
     {
      "title": "Coronoid fixation needed?",
-     "text": "Regan-Morrey I and II tip or small coronoid fractures can often skip coronoid fixation if the MCL is repaired first when stability returns.",
+     "text": "Small type I tip fragments may be left or lassoed with the anterior capsule if the elbow is stable after radial head and LCL treatment. Fix larger fragments first.",
      "cite": [
-      "F27",
+      "R4",
       "D79"
      ]
     },
@@ -1749,5 +1780,12 @@
   "PIN safe-zone distance (about 48 mm from the radiocapitellar joint, A7) is not supported by a board fact; omitted.",
   "Splint vs cast: D56 says avoid casting; D57 allows a brief splint. Used the brief splint.",
   "Lateral epicondylar osteotomy (D21, A31) is an exposure option with no fixation details in evidence; not included in steps."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 10
+  }
  ]
 }

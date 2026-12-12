@@ -789,10 +789,80 @@
    "source": [
     "Board fact: Surgical approach does not affect outcome"
    ]
+  },
+  "R1": {
+   "text": "LFCN injury is the most common nerve complication of the ilioinguinal approach; femoral nerve palsy is uncommon and comes from prolonged iliopsoas retraction in the middle window.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "In a both-column fracture no articular segment remains attached to the intact posterior ilium, which stays connected to the sacrum through the SI joint (floating acetabulum).",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R3": {
+   "text": "Periarticular acetabular screws must be confirmed extra-articular on AP, obturator-oblique and iliac-oblique views, rolling the beam through the joint.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R4": {
+   "text": "Dividing the iliopectineal fascia opens the middle window by separating iliopsoas and femoral nerve from the external iliac vessels, which are kept in their sheath with the lymphatics; distal pulses are checked after prolonged retraction.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R5": {
+   "text": "In most both-column fractures through the ilioinguinal approach the posterior column is reduced through the middle window and fixed with lag screws from the iliac fossa along the brim.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R6": {
+   "text": "Heterotopic ossification risk after the ilioinguinal approach is low because the abductors are not stripped; prophylaxis is mainly for Kocher-Langenbeck and extended iliofemoral approaches.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R7": {
+   "text": "After acetabular ORIF, touch-down weight bearing for about 8-12 weeks, advancing with radiographic healing, plus LMWH chemoprophylaxis is typical.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R8": {
+   "text": "Anterior column and anterior wall fractures fixed with a brim plate from the iliac fossa onto the superior ramus usually need the medial window or work beneath the vessels.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R9": {
+   "text": "In elderly anterior column-posterior hemitransverse fractures the quadrilateral plate and femoral head displace medially; reduction needs a medial (infrapectineal or quadrilateral) buttress, often via a modified Stoppa approach.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R10": {
+   "text": "Superomedial dome impaction (gull sign) in an elderly acetabular fracture predicts fixation failure and supports acute THA.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
-  "plan": "Ilioinguinal ORIF of displaced anterior-column, anterior-wall, or both-column acetabular fracture. Protect femoral nerve, corona mortis, obturator bundle, LFCN, and round ligament or cord.",
+  "plan": "Ilioinguinal or modified Stoppa ORIF of displaced anterior-column, anterior-wall, both-column, or anterior column-posterior hemitransverse fracture. Protect femoral nerve, corona mortis, obturator bundle, LFCN, and cord.",
   "indication": [
    {
     "text": "Displaced acetabular fracture whose dominant component is reached anteriorly: anterior column, anterior wall, or both-column.",
@@ -903,18 +973,17 @@
    },
    {
     "title": "Middle window and femoral nerve",
-    "text": "Develop between iliopsoas and femoral vessels. Retract with limited force and for limited time.",
+    "text": "Divide the iliopectineal fascia under direct vision to separate iliopsoas and femoral nerve from the external iliac vessels. Keep vessels and lymphatics in their sheath; retract gently.",
     "cite": [
      "D9",
-     "D5",
-     "D29"
+     "A31",
+     "R4"
     ]
    },
    {
     "title": "Medial window and corona mortis",
-    "text": "Divide iliopectineal fascia only under direct vision. Identify corona mortis on the superior pubic ramus before deeper dissection; ligate if needed.",
+    "text": "Develop medial to the external iliac vessels. Identify the corona mortis on the superior pubic ramus before deeper dissection; ligate if needed.",
     "cite": [
-     "A31",
      "D10",
      "D4",
      "D28"
@@ -939,17 +1008,18 @@
    },
    {
     "title": "Fix the columns",
-    "text": "Fix with plate along the anterior column and iliac fossa. Check screw paths on iliac oblique inlet view.",
+    "text": "Fix with a pelvic brim plate. Confirm every periarticular screw is extra-articular on AP, obturator-oblique and iliac-oblique views, rolling the beam through the joint.",
     "cite": [
-     "F15",
-     "K"
+     "K",
+     "R3"
     ]
    },
    {
     "title": "Closure",
-    "text": "Reconstruct conjoint tendon and inguinal floor without trapping cord; repair external oblique; reattach abdominal wall to iliac crest.",
+    "text": "Check distal pulses. Reconstruct conjoint tendon and inguinal floor without trapping cord; repair external oblique; reattach abdominal wall to iliac crest.",
     "cite": [
-     "A34"
+     "A34",
+     "R4"
     ]
    }
   ],
@@ -1034,13 +1104,24 @@
      "D24",
      "A34"
     ]
+   },
+   {
+    "structure": "External iliac artery, vein and lymphatics",
+    "when": "Middle and medial window retraction or circumferential dissection.",
+    "protect": "Keep vessels in their sheath with the lymphatics; limit retraction time; check distal pulses after prolonged retraction and at closure.",
+    "cite": [
+     "D5",
+     "A30",
+     "A31",
+     "R4"
+    ]
    }
   ],
   "postop": {
    "immobilization": "Not specified in evidence; confirm protocol with attending.",
-   "weight_bearing": "Not specified in evidence; confirm duration and status with attending.",
+   "weight_bearing": "Typically touch-down weight bearing for 8-12 weeks, advancing with radiographic healing; confirm with attending.",
    "motion": "Not specified in evidence; confirm hip precautions and early motion with attending.",
-   "dvt": "Not specified in evidence; confirm prophylaxis agent and duration with attending.",
+   "dvt": "LMWH chemoprophylaxis is typical; confirm agent, start and duration with attending.",
    "follow_up": "Post-op imaging per attending; confirm timing of plain films and CT.",
    "red_flags": [
     "New foot drop or dorsiflexion weakness: peroneal division of sciatic nerve injury.",
@@ -1062,7 +1143,8 @@
     "D22",
     "D23",
     "D20",
-    "F16"
+    "F16",
+    "R7"
    ]
   },
   "must_know": [
@@ -1073,10 +1155,11 @@
     ]
    },
    {
-    "text": "Femoral nerve palsy is the most common neuropraxia, from medial retraction in the middle window; limit force and duration.",
+    "text": "LFCN injury is the most common nerve complication of the ilioinguinal approach; femoral nerve palsy is uncommon and comes from prolonged iliopsoas retraction in the middle window.",
     "cite": [
-     "D5",
-     "D29"
+     "R1",
+     "D23",
+     "D21"
     ]
    },
    {
@@ -1166,7 +1249,7 @@
   {
    "id": "anterior_column_wall",
    "label": "Anterior column or anterior wall",
-   "your_case": "Isolated anterior column or anterior wall fracture; lateral and middle windows usually suffice.",
+   "your_case": "Isolated anterior column or anterior wall fracture; a brim plate from iliac fossa to superior ramus usually needs lateral, middle and often medial windows.",
    "match_terms": [
     "anterior column",
     "anterior wall",
@@ -1175,8 +1258,8 @@
     "anterior wall fracture"
    ],
    "is_default": true,
-   "plan": "Reduce and fix the anterior column or wall through lateral and middle windows; open the medial window only if the fracture needs it.",
-   "approach_name": "",
+   "plan": "Reduce the anterior column or wall and fix it with a pelvic brim plate from the iliac fossa onto the superior ramus, opening the windows the plate needs.",
+   "approach_name": "Ilioinguinal: lateral and middle windows, usually plus medial",
    "approach_notes": [
     {
      "text": "Lateral window exposes anterior column and iliac fossa; middle window exposes pelvic brim.",
@@ -1186,10 +1269,10 @@
      ]
     },
     {
-     "text": "Limit medial dissection; use medial window only if rami or quadrilateral surface are involved.",
+     "text": "The medial window, or work beneath the vessels, is usually needed to seat the plate on the superior ramus.",
      "cite": [
-      "D10",
-      "A31"
+      "R8",
+      "D10"
      ]
     }
    ],
@@ -1226,16 +1309,18 @@
    "decisions": [
     {
      "title": "Medial window needed?",
-     "text": "Open only for rami, symphysis, or quadrilateral involvement. Corona mortis lies on the superior pubic ramus.",
+     "text": "Usually yes for a brim plate onto the superior ramus and for low anterior column or wall fractures. Corona mortis lies on the superior pubic ramus.",
      "cite": [
+      "R8",
       "D10",
       "D4"
      ]
     },
     {
      "title": "Plan windows from imaging",
-     "text": "Default lateral plus middle. Add medial only if the CT shows the fracture reaches the medial wall or rami.",
+     "text": "High anterior column fractures may need only lateral and middle windows; fractures reaching the ramus or anterior wall need the medial window.",
      "cite": [
+      "R8",
       "D8",
       "D9",
       "D10"
@@ -1280,10 +1365,9 @@
   {
    "id": "both_column",
    "label": "Both-column (ilioinguinal standard)",
-   "your_case": "Both anterior and posterior columns fractured; hemipelvis disconnected from the sacrum. Ilioinguinal is the standard exposure.",
+   "your_case": "Both columns fractured; no articular segment remains attached to the intact posterior ilium and sacrum (floating acetabulum). Spur sign on obturator oblique. Ilioinguinal is the standard exposure.",
    "match_terms": [
     "both column",
-    "both-column",
     "pelvic spur"
    ],
    "is_default": false,
@@ -1298,8 +1382,9 @@
      ]
     },
     {
-     "text": "Both-column fractures lose the sacral connection; column reduction needs stable, broad exposure.",
+     "text": "The whole articular surface is detached from the intact ilium; reduce from the iliac crest down to the columns, building the acetabulum back onto the intact ilium.",
      "cite": [
+      "R2",
       "F5"
      ]
     }
@@ -1337,8 +1422,9 @@
    "decisions": [
     {
      "title": "Posterior column route?",
-     "text": "The ilioinguinal alone may not reach posterior column fixation. Confirm the plan with the attending before incision.",
+     "text": "Usually reduced through the middle window and fixed with lag screws from the iliac fossa along the brim; add a posterior approach only if it cannot be reduced.",
      "cite": [
+      "R5",
       "F22"
      ]
     },
@@ -1377,7 +1463,7 @@
      ]
     }
    ],
-   "weight_bearing": "Not specified in evidence; confirm with the attending.",
+   "weight_bearing": "Typically touch-down weight bearing for 8-12 weeks; confirm with the attending.",
    "postop_notes": [
     {
      "text": "Post-op CT to confirm column reduction, per attending.",
@@ -1386,9 +1472,149 @@
      ]
     },
     {
-     "text": "Heterotopic ossification risk; radiation timing per attending.",
+     "text": "HO risk is low with the ilioinguinal approach; prophylaxis is usually reserved for posterior or extensile approaches. Confirm with attending.",
      "cite": [
+      "R6",
       "F16"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "acpht_quadrilateral",
+   "label": "Anterior column-posterior hemitransverse, quadrilateral plate displaced",
+   "your_case": "Anterior column-posterior hemitransverse, often an elderly fall, with the quadrilateral plate and femoral head displaced medially, sometimes with dome impaction (gull sign).",
+   "match_terms": [
+    "posterior hemitransverse",
+    "hemitransverse",
+    "acpht",
+    "quadrilateral",
+    "quadrilateral plate",
+    "stoppa",
+    "modified stoppa",
+    "anterior intrapelvic",
+    "aip",
+    "infrapectineal",
+    "geriatric",
+    "elderly"
+   ],
+   "is_default": false,
+   "plan": "Through a modified Stoppa (anterior intrapelvic) approach with a lateral window, or the ilioinguinal, reduce the anterior column and buttress the quadrilateral plate with an infrapectineal plate.",
+   "approach_name": "Modified Stoppa (anterior intrapelvic) plus lateral window, or ilioinguinal",
+   "approach_notes": [
+    {
+     "text": "Pfannenstiel just above the symphysis; open the linea alba, separate the rectus bellies and stay preperitoneal, protecting the bladder.",
+     "cite": [
+      "A3",
+      "A4",
+      "A11"
+     ]
+    },
+    {
+     "text": "Follow the brim laterally: control the corona mortis, protect the obturator bundle with a malleable, and elevate obturator internus off the quadrilateral surface.",
+     "cite": [
+      "A5",
+      "A8",
+      "A39"
+     ]
+    },
+    {
+     "text": "Add the lateral window to reach the upper anterior column and iliac fossa.",
+     "cite": [
+      "A3",
+      "A9"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Control the corona mortis and protect the external iliac vein before mobilizing laterally along the brim.",
+     "check": "Corona vessels ligated; external iliac vein retracted gently, elevator kept off it.",
+     "mistake": "Corona mortis or external iliac vein torn, causing catastrophic bleeding.",
+     "cite": [
+      "A8",
+      "A39",
+      "A42"
+     ]
+    },
+    {
+     "step": "Lateralize the quadrilateral plate and femoral head, then buttress with an infrapectineal plate.",
+     "check": "Quadrilateral surface and brim reduced on AP and obturator-oblique views; head no longer medialized.",
+     "mistake": "Quadrilateral plate left medial, so the head drifts into protrusio.",
+     "cite": [
+      "R9",
+      "A10"
+     ]
+    },
+    {
+     "step": "Confirm all screws near the joint are extra-articular.",
+     "check": "AP and both Judet views, rolling the beam through the joint.",
+     "mistake": "Unrecognized intra-articular screw damages the femoral head.",
+     "cite": [
+      "R3"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Acute THA?",
+     "text": "Consider combined fixation and acute THA in elderly patients with femoral head damage, marginal or dome (gull sign) impaction.",
+     "cite": [
+      "F1",
+      "R10"
+     ]
+    },
+    {
+     "title": "Stoppa or ilioinguinal?",
+     "text": "Stoppa gives direct medial buttress access to the quadrilateral surface; ilioinguinal suits fractures that extend high into the iliac wing.",
+     "cite": [
+      "A10",
+      "A44",
+      "D3"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Corona mortis and external iliac vein",
+     "when": "Retropubic and brim dissection with elevators.",
+     "protect": "Ligate corona vessels early; keep elevators off the vein.",
+     "cite": [
+      "A42",
+      "A7"
+     ]
+    },
+    {
+     "structure": "Obturator neurovascular bundle",
+     "when": "Elevating obturator internus and placing the quadrilateral buttress.",
+     "protect": "Protect with a malleable retractor; do not capture it under the plate.",
+     "cite": [
+      "A8",
+      "D6"
+     ]
+    },
+    {
+     "structure": "Bladder and peritoneum",
+     "when": "Retropubic dissection and closure.",
+     "protect": "Stay preperitoneal; protect the bladder when closing the linea alba.",
+     "cite": [
+      "A7",
+      "A11"
+     ]
+    }
+   ],
+   "weight_bearing": "Typically touch-down weight bearing for 8-12 weeks; confirm with attending, especially if the patient cannot protect weight bearing.",
+   "postop_notes": [
+    {
+     "text": "Post-op CT to confirm quadrilateral reduction and extra-articular screws, per attending.",
+     "cite": [
+      "R3"
+     ]
+    },
+    {
+     "text": "Check for adductor weakness or medial thigh numbness (obturator nerve).",
+     "cite": [
+      "D22"
      ]
     }
    ]
@@ -1398,8 +1624,15 @@
   "D16-D19 are placeholder entries with no content; not used.",
   "No evidence gives weight-bearing duration, DVT prophylaxis, immobilization, or follow-up schedule; confirm with attending.",
   "No evidence gives plate or screw specifics, or the posterior column fixation route for both-column via ilioinguinal.",
-  "F11 (obturator oblique shows posterior wall) and F13 (iliac oblique shows anterior wall and posterior column) are not reconciled; verify Judet view assignments.",
+  "F11 and F13 agree with standard teaching: obturator oblique shows the anterior column and posterior wall; iliac oblique shows the posterior column and anterior wall.",
   "F30 (approach not shown to change outcome) sits alongside approach-specific claims; not resolved.",
-  "A-lines describing the modified Stoppa and extended iliofemoral approaches were excluded; they do not describe this ilioinguinal case."
+  "Modified Stoppa A-lines are used only in the anterior column-posterior hemitransverse variant; extended iliofemoral lines are not used."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 24
+  }
  ]
 }

@@ -464,6 +464,69 @@
    "source": [
     "Board fact: Irreparable subscapularis increases dislocation risk"
    ]
+  },
+  "R1": {
+   "text": "Over-lengthening the arm in RSA risks acromial or scapular spine stress fracture and brachial plexus traction palsy; tension the deltoid only enough for stability.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "Acromial or scapular spine stress fracture after RSA presents weeks postop with new focal acromial pain and loss of elevation.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R3": {
+   "text": "In the deltopectoral approach the axillary nerve is palpated at the inferior subscapularis border (tug test) and the inferior capsule is released close to bone with the arm externally rotated and a retractor protecting the nerve.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R4": {
+   "text": "In the superolateral approach the humeral head is delivered through the superior cuff defect and the subscapularis is usually preserved.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R5": {
+   "text": "Fracture RSA in the elderly: tag tuberosities at the tendon-bone junction, restore humeral height using the pectoralis major insertion or medial calcar (gothic arch), often cement the stem, and repair tuberosities around the stem with graft.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R6": {
+   "text": "RSA is favored over hemiarthroplasty for complex proximal humerus fractures in elderly patients because it relies less on tuberosity healing.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R7": {
+   "text": "Severe glenoid erosion or retroversion in RSA is planned on 3D CT and corrected with an augmented baseplate or humeral head autograft (BIO-RSA), keeping the central peg in native bone.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R8": {
+   "text": "Over-reaming to correct glenoid version removes subchondral bone and medializes the joint line; augment or graft instead.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R9": {
+   "text": "Revision of a failed hemiarthroplasty or anatomic TSA to RSA requires infection workup with multiple deep cultures held about 2 weeks for C. acnes, controlled stem removal (convertible stem, window or osteotomy), and glenoid reconstruction as needed.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
@@ -651,9 +714,11 @@
    },
    {
     "title": "Stem version and height",
-    "text": "Set stem height and version so the deltoid is tensioned and the implant is stable at trial.",
+    "text": "Tension the deltoid enough for stability without over-lengthening. Excess lengthening risks acromial or scapular spine stress fracture and plexus traction palsy.",
     "cite": [
-     "D19"
+     "D19",
+     "R1",
+     "F14"
     ]
    },
    {
@@ -677,11 +742,12 @@
    {
     "structure": "Axillary nerve",
     "when": "Deep inferior retraction; inferior capsular release; glenoid prep",
-    "protect": "Retract with care inferiorly; keep retractors superficial to the nerve on the deep deltoid surface.",
+    "protect": "Palpate the nerve at the inferior subscapularis border (tug test). Release the inferior capsule close to bone, arm externally rotated, retractor protecting the nerve.",
     "cite": [
      "D5",
      "A8",
-     "F15"
+     "F15",
+     "R3"
     ]
    },
    {
@@ -730,6 +796,7 @@
    "follow_up": "Clinic follow-up with imaging per attending protocol.",
    "red_flags": [
     "New axillary nerve deficit or deltoid weakness",
+    "New focal acromial or scapular spine pain with loss of elevation weeks postop: acromial stress fracture",
     "Dislocation or subluxation, especially in extension, adduction, internal rotation",
     "Wound drainage, erythema, or fever",
     "Calf pain or dyspnoea"
@@ -744,7 +811,8 @@
     "D5",
     "F3",
     "F11",
-    "K"
+    "K",
+    "R2"
    ]
   },
   "must_know": [
@@ -907,11 +975,12 @@
    "danger": [
     {
      "structure": "Axillary nerve",
-     "when": "Inferior retraction under the deep deltoid",
-     "protect": "Keep retractors superficial and inferior retraction minimal.",
+     "when": "Inferior capsular release and inferior retraction",
+     "protect": "Tug test at the inferior subscapularis border; release capsule close to bone with the arm externally rotated.",
      "cite": [
       "D5",
-      "A8"
+      "A8",
+      "R3"
      ]
     }
    ],
@@ -964,10 +1033,11 @@
      ]
     },
     {
-     "step": "Subscapularis and humeral exposure through split",
+     "step": "Deliver the humeral head through the superior cuff defect, preserving the subscapularis where possible",
      "check": "Adequate humeral and glenoid exposure through split before head resection.",
      "mistake": "Inadequate exposure leads to malpositioned glenosphere or poor decompression.",
      "cite": [
+      "R4",
       "D16",
       "D13"
      ]
@@ -1012,6 +1082,309 @@
      ]
     }
    ]
+  },
+  {
+   "id": "proximal_humerus_fracture",
+   "label": "RSA for proximal humerus fracture",
+   "your_case": "Elderly patient with a displaced 3- or 4-part proximal humerus fracture, head-split or fracture-dislocation, treated with RSA.",
+   "match_terms": [
+    "proximal humerus fracture",
+    "humerus fracture",
+    "4 part",
+    "four part",
+    "3 part",
+    "three part",
+    "head split",
+    "fracture dislocation"
+   ],
+   "is_default": false,
+   "plan": "Deltopectoral fracture RSA: tag the tuberosities, restore height from the pectoralis major insertion or gothic arch, cement in poor bone, and repair tuberosities around the stem.",
+   "approach_name": "",
+   "approach_notes": [
+    {
+     "text": "Deltopectoral approach. Use the bicipital groove to find the tuberosity fracture lines.",
+     "cite": [
+      "A10",
+      "R5"
+     ]
+    },
+    {
+     "text": "Tag greater and lesser tuberosities with heavy sutures at the tendon-bone junction before removing the head.",
+     "cite": [
+      "R5"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Tag and mobilize the tuberosities.",
+     "check": "Both tuberosities tagged through tendon at the bone junction and mobile.",
+     "mistake": "Sutures through fragile bone cut out; lost tuberosities weaken rotation and stability.",
+     "cite": [
+      "R5",
+      "F24"
+     ]
+    },
+    {
+     "step": "Set stem height and version with no intact landmarks.",
+     "check": "Height restored from the pectoralis major insertion or gothic arch; trial stable without over-lengthening.",
+     "mistake": "Stem too low dislocates; too high over-lengthens and risks acromial fracture.",
+     "cite": [
+      "R5",
+      "R1"
+     ]
+    },
+    {
+     "step": "Repair tuberosities to the stem and shaft with graft from the head.",
+     "check": "Tuberosities reduced and secured with horizontal and vertical sutures.",
+     "mistake": "Malreduced tuberosities fail to heal, reducing rotation and raising dislocation risk.",
+     "cite": [
+      "R5",
+      "F24"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Cemented or press-fit?",
+     "text": "Cement in osteoporotic bone or with lost metaphyseal support. Press-fit fracture stem if bone allows.",
+     "cite": [
+      "R5"
+     ]
+    },
+    {
+     "title": "RSA or hemiarthroplasty?",
+     "text": "RSA in the elderly. Hemiarthroplasty depends on tuberosity healing and does worse in older patients.",
+     "cite": [
+      "R6"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Axillary nerve",
+     "when": "Dissection in displaced fracture hematoma and inferior capsule.",
+     "protect": "Tug test at the inferior subscapularis border before inferior work.",
+     "cite": [
+      "R3"
+     ]
+    },
+    {
+     "structure": "Humeral shaft",
+     "when": "Stem insertion in osteoporotic bone.",
+     "protect": "Gentle broaching; cement rather than impact a tight press-fit stem.",
+     "cite": [
+      "R5"
+     ]
+    }
+   ],
+   "weight_bearing": "Non-weight bearing in a sling while the tuberosities heal; confirm duration with the attending.",
+   "postop_notes": [
+    {
+     "text": "Delay active rotation until the tuberosities heal, per attending.",
+     "cite": [
+      "R5"
+     ]
+    },
+    {
+     "text": "Start osteoporosis workup and treatment.",
+     "cite": [
+      "R6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "glenoid_bone_loss",
+   "label": "Glenoid bone loss or severe retroversion",
+   "your_case": "Severe glenoid erosion or retroversion needing bone graft or an augmented baseplate.",
+   "match_terms": [
+    "glenoid bone loss",
+    "glenoid erosion",
+    "augmented baseplate",
+    "bio rsa",
+    "retroverted glenoid",
+    "glenoid deficiency"
+   ],
+   "is_default": false,
+   "plan": "Plan on 3D CT. Correct version and inclination with an augmented baseplate or humeral head graft, keeping the central peg in native bone.",
+   "approach_name": "",
+   "approach_notes": [
+    {
+     "text": "Deltopectoral approach. Bring the CT plan or patient-specific guide; it sets the central pin trajectory and augment size.",
+     "cite": [
+      "R7"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Place the central guide pin to the planned version and inclination.",
+     "check": "Pin follows the plan along the scapular axis with inferior tilt, aimed into native vault.",
+     "mistake": "Following the eroded face leaves the baseplate retroverted or superiorly tilted.",
+     "cite": [
+      "R7"
+     ]
+    },
+    {
+     "step": "Ream minimally, then fill the defect with augment or graft.",
+     "check": "Baseplate seated on native bone plus augment or compressed graft.",
+     "mistake": "Over-reaming removes subchondral bone and medializes the joint line.",
+     "cite": [
+      "R8"
+     ]
+    },
+    {
+     "step": "Fix the baseplate with the central peg in native bone and peripheral screws.",
+     "check": "Central peg in native vault; screws in good bone.",
+     "mistake": "A central peg in graft alone leads to baseplate failure.",
+     "cite": [
+      "F16",
+      "R7"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Augment or graft?",
+     "text": "Augmented baseplate or humeral head autograft per defect and system. Massive loss may need staged structural graft.",
+     "cite": [
+      "R7"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Suprascapular nerve",
+     "when": "Long superior or posterior screws, or drilling through the vault.",
+     "protect": "Keep screws within the vault; superior screw toward the coracoid base.",
+     "cite": [
+      "R7"
+     ]
+    },
+    {
+     "structure": "Axillary nerve",
+     "when": "Inferior glenoid exposure and inferior screw placement.",
+     "protect": "Tug test; retractor under the inferior glenoid.",
+     "cite": [
+      "R3"
+     ]
+    }
+   ],
+   "weight_bearing": "Per attending; progression may be slower when bone graft is used.",
+   "postop_notes": [
+    {
+     "text": "Follow graft incorporation and baseplate position on serial films.",
+     "cite": [
+      "R7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "revision_to_rsa",
+   "label": "Revision of failed hemiarthroplasty or TSA to RSA",
+   "your_case": "Failed hemiarthroplasty or anatomic TSA (cuff failure, instability, glenoid loosening) converted to RSA.",
+   "match_terms": [
+    "revision",
+    "failed hemiarthroplasty",
+    "failed tsa",
+    "failed arthroplasty",
+    "conversion to reverse"
+   ],
+   "is_default": false,
+   "plan": "Exclude infection, remove components while preserving bone, and convert to RSA with glenoid reconstruction as needed.",
+   "approach_name": "",
+   "approach_notes": [
+    {
+     "text": "Deltopectoral approach through the prior incision, extensile distally.",
+     "cite": [
+      "A10"
+     ]
+    },
+    {
+     "text": "Know the existing implant and whether the stem is convertible. Have extraction tools and humeral window or osteotomy plan.",
+     "cite": [
+      "R9"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Send multiple deep cultures before antibiotics; hold them about 2 weeks.",
+     "check": "Five or more specimens sent before antibiotics.",
+     "mistake": "Missing low-grade C. acnes infection leads to early failure.",
+     "cite": [
+      "R9"
+     ]
+    },
+    {
+     "step": "Remove or convert the humeral stem without fracturing the shaft.",
+     "check": "Convertible stem kept, or stem removed through a controlled window or osteotomy.",
+     "mistake": "Twisting out a well-fixed stem fractures the humerus.",
+     "cite": [
+      "R9"
+     ]
+    },
+    {
+     "step": "Assess glenoid bone and fix the baseplate in native bone.",
+     "check": "Central peg in native vault, graft or augment where needed.",
+     "mistake": "Unaddressed glenoid loss causes baseplate loosening, the most common revision complication.",
+     "cite": [
+      "F13",
+      "F16"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Why RSA?",
+     "text": "Failed hemiarthroplasty with cuff deficiency: RSA, because anatomic TSA needs a working cuff.",
+     "cite": [
+      "F5"
+     ]
+    },
+    {
+     "title": "Single or staged?",
+     "text": "Contained glenoid defect: single stage with graft. Massive loss or infection: stage it.",
+     "cite": [
+      "R9"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Humeral shaft and radial nerve",
+     "when": "Humeral window, osteotomy or cerclage.",
+     "protect": "Limit the window; pass cerclage on bone.",
+     "cite": [
+      "R9"
+     ]
+    },
+    {
+     "structure": "Axillary nerve",
+     "when": "Scarred inferior capsule release.",
+     "protect": "Tug test; release close to bone.",
+     "cite": [
+      "R3"
+     ]
+    }
+   ],
+   "weight_bearing": "Per attending; protected after humeral osteotomy or graft.",
+   "postop_notes": [
+    {
+     "text": "Follow final cultures at about 2 weeks.",
+     "cite": [
+      "R9"
+     ]
+    },
+    {
+     "text": "Revision RSA has higher instability and dislocation risk than primary RSA.",
+     "cite": [
+      "F8"
+     ]
+    }
+   ]
   }
  ],
  "gaps": [
@@ -1019,6 +1392,13 @@
   "Humeral stem version and height target values are not in the evidence.",
   "Glenoid inferior tilt degree and baseplate target placement are not given numerically.",
   "Subscapularis management specifics for this design are not in evidence.",
-  "Musculocutaneous nerve distance conflicts: D11 says 5-8 cm below coracoid; A5 says as close as 2.5 cm. A5 used for the deltopectoral approach."
+  "Musculocutaneous nerve distance conflicts: one line says 5-8 cm below the coracoid, another as close as 2.5 cm. The closer figure is used for the deltopectoral approach."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 9
+  }
  ]
 }

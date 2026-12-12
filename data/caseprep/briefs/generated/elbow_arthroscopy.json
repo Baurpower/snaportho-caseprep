@@ -677,6 +677,27 @@
    "source": [
     "Board fact: Distal anterolateral portal risks radial nerve; place proximally"
    ]
+  },
+  "R1": {
+   "text": "In arthroscopic contracture release the ulnar nerve is decompressed (usually open) before posterior MCL release and routinely when preoperative flexion is under about 100 degrees, to prevent delayed ulnar neuritis.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "For capitellar OCD, small contained lesions get debridement and marrow stimulation; large or uncontained lesions involving the lateral capitellar wall get osteochondral autograft (OATS).",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R3": {
+   "text": "Valgus extension overload in throwers causes a posteromedial olecranon osteophyte impinging in the fossa; resect only the osteophyte, since resecting normal olecranon raises UCL strain, and assess the UCL.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
@@ -1255,10 +1276,11 @@
     {
      "structure": "Ulnar nerve",
      "when": "Posterior MCL release near the posteromedial gutter.",
-     "protect": "Locate the nerve before release; work gently in the gutter.",
+     "protect": "Decompress the ulnar nerve before posterior MCL release, and routinely when preop flexion is under about 100 degrees, to prevent delayed ulnar neuritis.",
      "cite": [
       "D43",
-      "D66"
+      "D66",
+      "R1"
      ]
     }
    ],
@@ -1355,9 +1377,10 @@
     },
     {
      "title": "Marrow stimulation or graft?",
-     "text": "Both are options for the lesion bed; choice depends on the lesion.",
+     "text": "Small contained lesions: marrow stimulation. Large or uncontained lesions involving the lateral capitellar wall: osteochondral autograft (OATS).",
      "cite": [
-      "D45"
+      "D45",
+      "R2"
      ]
     }
    ],
@@ -1395,6 +1418,101 @@
      ]
     }
    ]
+  },
+  {
+   "id": "valgus_extension_overload",
+   "label": "Thrower's posteromedial impingement (valgus extension overload)",
+   "your_case": "Thrower with posteromedial pain at release from a posteromedial olecranon osteophyte impinging in the fossa; the UCL may be attenuated.",
+   "match_terms": [
+    "valgus extension overload",
+    "valgus extension",
+    "veo",
+    "posteromedial impingement",
+    "posteromedial olecranon",
+    "thrower",
+    "throwers",
+    "pitcher",
+    "baseball"
+   ],
+   "is_default": false,
+   "plan": "Posterior compartment arthroscopy: resect only the posteromedial olecranon osteophyte, clear the fossa and loose bodies, and assess the UCL.",
+   "approach_name": "Posterior compartment portals (direct posterior and posterolateral)",
+   "approach_notes": [
+    {
+     "text": "Work through direct posterior and posterolateral portals; never use a posteromedial portal.",
+     "cite": [
+      "D27",
+      "F1"
+     ]
+    },
+    {
+     "text": "The ulnar nerve lies directly on the capsule in the posteromedial gutter, right next to the osteophyte.",
+     "cite": [
+      "D34",
+      "D43"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Resect only the posteromedial olecranon osteophyte, not native olecranon.",
+     "check": "Normal olecranon contour restored; extension no longer impinges in the fossa.",
+     "mistake": "Resecting normal olecranon raises UCL strain and can unmask valgus instability.",
+     "cite": [
+      "R3",
+      "D34"
+     ]
+    },
+    {
+     "step": "Debride the posteromedial gutter with the shaver facing away from the medial capsule.",
+     "check": "Gutter cleared with no suction or blade toward the capsule.",
+     "mistake": "Aggressive shaving through the capsule injures the ulnar nerve.",
+     "cite": [
+      "D34",
+      "D43",
+      "F4"
+     ]
+    },
+    {
+     "step": "Assess the UCL before closing.",
+     "check": "Medial ulnohumeral gapping under valgus stress documented.",
+     "mistake": "Missing UCL insufficiency lets symptoms recur after osteophyte resection.",
+     "cite": [
+      "R3"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "UCL insufficient?",
+     "text": "Discuss UCL reconstruction with the attending; osteophyte resection alone does not treat valgus instability.",
+     "cite": [
+      "R3"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Ulnar nerve",
+     "when": "Osteophyte resection and debridement in the posteromedial gutter.",
+     "protect": "Avoid posteromedial portals and keep the shaver facing away from the medial capsule.",
+     "cite": [
+      "D43",
+      "D59",
+      "F1"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Early motion, then a staged return-to-throwing program per attending; document a full neuro exam.",
+     "cite": [
+      "D64",
+      "D63"
+     ]
+    }
+   ]
   }
  ],
  "gaps": [
@@ -1405,5 +1523,12 @@
   "Capsule transection distance (2-3 cm proximal to the radial head, D33) and the anterior capsule landmark (6 mm distal to coronoid tip, D52) use different references; confirm which the attending uses.",
   "Marrow stimulation versus graft technique, and postoperative weight and motion for OCD, are not in the evidence.",
   "Blocking timing and the postoperative neuro-exam protocol are surgeon-dependent (D13)."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 3
+  }
  ]
 }

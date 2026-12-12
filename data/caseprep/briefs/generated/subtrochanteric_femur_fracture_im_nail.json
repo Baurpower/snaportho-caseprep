@@ -921,10 +921,52 @@
    "source": [
     "Board fact: Bisphosphonate prodromal femur lesion needs prophylactic stabilization"
    ]
+  },
+  "R1": {
+   "text": "Subtrochanteric fractures are fixed with a long, statically locked cephalomedullary nail; a short nail ends near the fracture and risks a stress-riser fracture and failure.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "For trochanteric-entry nailing the portal incision usually starts about 3-8 cm proximal to the greater trochanter tip on the femoral axis line, farther proximal in obesity.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R3": {
+   "text": "A solitary destructive lesion without a known primary needs staging and biopsy before fixation, because reaming a primary bone sarcoma contaminates the canal and can cost the limb.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R4": {
+   "text": "Hypervascular metastases (renal cell, thyroid) are embolized preoperatively, ideally within about 48 hours of surgery, to limit blood loss.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R5": {
+   "text": "Pathologic proximal femur fractures are fixed with a long cephalomedullary nail protecting the whole femur, or resected and replaced with a proximal femoral endoprosthesis when bone loss is extensive or healing is unlikely; postop radiation follows wound healing.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R6": {
+   "text": "Reaming and nailing a pathologic femur can cause fat and tumour embolization with hypotension and hypoxia; ream gently and keep anesthesia informed.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
-  "plan": "{'text': 'Reduce the proximal fragment out of flexion, abduction and external rotation before guidewire passage, then place a reamed, statically locked long cephalomedullary nail through a trochanteric entry.', 'cite': ['D27', 'D2', 'D3', 'D47', 'D80']}",
+  "plan": "Reduce the proximal fragment out of flexion, abduction and external rotation before guidewire passage, then place a reamed, statically locked long cephalomedullary nail through a trochanteric entry.",
   "indication": [
    {
     "text": "Displaced subtrochanteric femur fracture, the area between the lesser trochanter and 5 cm distal to it, needs intramedullary fixation.",
@@ -989,9 +1031,9 @@
   "approach": {
    "name": "Antegrade gluteal split with trochanteric entry",
    "incision": {
-    "text": "Make a 3-5 cm incision about 10-15 cm proximal to the trochanter tip, farther in obesity, along the proximal extension of the femoral axis.",
+    "text": "Make a 3-5 cm incision starting about 3-8 cm proximal to the trochanter tip, farther in obesity, along the proximal extension of the femoral axis.",
     "cite": [
-     "D19"
+     "R2"
     ]
    },
    "intervals": [
@@ -1108,10 +1150,11 @@
   ],
   "decisions": [
    {
-    "title": "Long vs standard nail",
-    "text": "Use a long cephalomedullary nail, statically locked distally, when the fracture extends more distally. Reconstruction nails suit fractures without intertrochanteric extension.",
+    "title": "Long nail always",
+    "text": "Use a long cephalomedullary nail, statically locked distally, for every subtrochanteric fracture. Reconstruction nails suit fractures without intertrochanteric extension.",
     "cite": [
-     "D47",
+     "R1",
+     "D84",
      "D49"
     ]
    },
@@ -1345,7 +1388,7 @@
     "traumatic",
     "displaced",
     "default",
-    "russell-taylor ii",
+    "russell taylor ii",
     "piriformis fossa"
    ],
    "is_default": true,
@@ -1360,9 +1403,10 @@
      ]
     },
     {
-     "text": "Piriformis entry with a straight nail pushes the fracture into varus; trochanteric nails have a proximal lateral bend.",
+     "text": "A straight nail through a trochanteric or lateral start drives varus; use a trochanteric nail with its proximal lateral bend, or a straight nail only through the piriformis fossa.",
      "cite": [
-      "D53"
+      "D53",
+      "D66"
      ]
     }
    ],
@@ -1400,10 +1444,11 @@
    ],
    "decisions": [
     {
-     "title": "Long nail for extension?",
-     "text": "If the fracture extends distally, choose a long nail; its longer lever arm resists displacement.",
+     "title": "Nail length",
+     "text": "Always use a long, statically locked cephalomedullary nail for a subtrochanteric fracture; a short nail ends too close to the fracture and fails.",
      "cite": [
-      "D47"
+      "R1",
+      "D84"
      ]
     },
     {
@@ -1433,11 +1478,10 @@
     "atypical",
     "bisphosphonate",
     "black line",
-    "impending",
-    "prophylactic",
-    "pathologic",
-    "whole femur",
-    "thigh pain"
+    "impending atypical",
+    "prodromal thigh pain",
+    "lateral cortical beaking",
+    "whole femur"
    ],
    "is_default": false,
    "plan": "Prophylactic or definitive long cephalomedullary nail protecting the whole femur, varus-free reduction, bisphosphonate cessation, and contralateral imaging.",
@@ -1633,6 +1677,127 @@
      ]
     }
    ]
+  },
+  {
+   "id": "pathologic_metastatic",
+   "label": "Pathologic (metastatic or tumour) subtrochanteric fracture",
+   "your_case": "Complete or impending subtrochanteric fracture through a metastasis or myeloma lesion; a known primary, or workup needed if none.",
+   "match_terms": [
+    "pathologic",
+    "pathological",
+    "metastatic",
+    "metastasis",
+    "mets",
+    "tumor",
+    "tumour",
+    "lytic",
+    "lesion",
+    "myeloma",
+    "renal cell",
+    "mirels"
+   ],
+   "is_default": false,
+   "plan": "Stage and biopsy if no known primary; embolize renal or thyroid lesions preop; long cephalomedullary nail protecting the whole femur, or proximal femoral replacement for extensive bone loss.",
+   "approach_name": "Long cephalomedullary nail (proximal femoral replacement if bone loss is extensive)",
+   "approach_notes": [
+    {
+     "text": "Never nail an undiagnosed solitary lesion; a primary sarcoma treated as a metastasis contaminates the whole canal.",
+     "cite": [
+      "R3"
+     ]
+    },
+    {
+     "text": "Embolize hypervascular metastases (renal cell, thyroid) within about 48 hours before surgery.",
+     "cite": [
+      "R4"
+     ]
+    },
+    {
+     "text": "Standard antegrade nails do not protect the neck; use a long cephalomedullary nail.",
+     "cite": [
+      "D8",
+      "D84"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Confirm the diagnosis before instrumenting the canal.",
+     "check": "Known primary with staging, or a biopsy result in hand.",
+     "mistake": "Nailing a primary bone sarcoma, spreading tumour along the canal and losing limb salvage.",
+     "cite": [
+      "R3"
+     ]
+    },
+    {
+     "step": "Ream gently and insert the long nail.",
+     "check": "Anesthesia alerted; blood pressure and oxygenation watched during reaming and insertion.",
+     "mistake": "Fat and tumour embolization causes hypotension and hypoxia.",
+     "cite": [
+      "R6"
+     ]
+    },
+    {
+     "step": "Lock the head screw and distal screws.",
+     "check": "Long nail protects the neck and full femoral length; tip-apex distance under 25 mm.",
+     "mistake": "Short or non-cephalomedullary nail leaves the neck and distal femur exposed to later lesions.",
+     "cite": [
+      "D84",
+      "D10"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Nail or proximal femoral replacement?",
+     "text": "Nail if the bone allows stable fixation; endoprosthetic replacement for extensive proximal destruction, failed fixation or expected poor healing.",
+     "cite": [
+      "D10",
+      "R5"
+     ]
+    },
+    {
+     "title": "Embolize first?",
+     "text": "Yes for renal cell and thyroid metastases; coordinate with interventional radiology.",
+     "cite": [
+      "R4"
+     ]
+    },
+    {
+     "title": "Postop radiation",
+     "text": "Radiation to the whole operative field after wound healing reduces local progression and fixation failure.",
+     "cite": [
+      "R5"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Blood loss",
+     "when": "Hypervascular metastases (renal cell, thyroid, myeloma).",
+     "protect": "Preop embolization; blood available.",
+     "cite": [
+      "R4"
+     ]
+    },
+    {
+     "structure": "Cardiopulmonary embolic events",
+     "when": "Reaming and nail insertion in a pathologic femur.",
+     "protect": "Ream gently with sharp reamers and keep anesthesia informed.",
+     "cite": [
+      "R6"
+     ]
+    }
+   ],
+   "weight_bearing": "Usually weight bearing as tolerated to preserve function; confirm with attending.",
+   "postop_notes": [
+    {
+     "text": "Arrange radiation oncology after the wound heals and medical oncology follow-up.",
+     "cite": [
+      "R5"
+     ]
+    }
+   ]
   }
  ],
  "gaps": [
@@ -1644,5 +1809,12 @@
   "No evidence on Russell-Taylor type criteria beyond reliability and piriformis fossa extension.",
   "No evidence on motion restrictions beyond early mobilization.",
   "No evidence on the criteria for choosing reconstruction versus long cephalomedullary nail beyond distal extension."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 8
+  }
  ]
 }

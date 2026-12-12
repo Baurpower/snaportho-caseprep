@@ -1,0 +1,44 @@
+{
+ "slug": "perthes_disease_surgery",
+ "fixed": [
+  {
+   "location": "common.indication[0]",
+   "severity": "major",
+   "before": "Surgical containment helps lateral pillar B or B/C hips in children older than 8 years at onset.",
+   "after": "Containment helps lateral pillar B or B/C hips with onset after age 8, done early (before or in early fragmentation) while the head is still moldable."
+  },
+  {
+   "location": "variants[1].critical_moments[0]",
+   "severity": "major",
+   "before": "{\"step\": \"Make the innominate cut toward the sciatic notch under fluoroscopy, staying clear of the superior gluteal bundle.\", \"check\": \"Fluoroscopy confirms cut position; bundle is seen and protected above piriformis.\", \"mistake\": \"Injury to the superior gluteal vessels or nerve.\", \"cite\": [\"D23\", \"K\"]}",
+   "after": "{\"step\": \"Expose the sciatic notch and make the innominate cut toward it under fluoroscopy.\", \"check\": \"Notch exposed subperiosteally from inner and outer tables, retractors in the notch before the Gigli saw; neurovascular structures stay outside the periosteum.\", \"mistake\": \"Injury to the superior gluteal vessels or nerve, or the sciatic nerve.\", \"cite\": [\"D23\", \"R2\"]}"
+  },
+  {
+   "location": "variants[1].danger[1]",
+   "severity": "minor",
+   "before": "Identify and retract; stay about 10-15 mm medial to the ASIS.",
+   "after": "Identify and retract medially; work through the tensor-sartorius interval lateral to the nerve, which lies about 10-15 mm medial to the ASIS."
+  },
+  {
+   "location": "variants[0].critical_moments[1]",
+   "severity": "minor",
+   "before": "Varus is measured against native neck-shaft angle of about 125 degrees; rotation matches plan.",
+   "after": "Aim about 15-20 degrees of varus, keeping final neck-shaft angle no less than about 110-115 degrees to limit shortening and abductor weakness."
+  },
+  {
+   "location": "variants[2].critical_moments[0]",
+   "severity": "minor",
+   "before": "Flattened lateral head impinging on the lateral acetabular lip.",
+   "after": "Arthrogram: abduction hinges laterally with medial dye pooling; adduction gives best congruency, which the valgus osteotomy reproduces."
+  }
+ ],
+ "declined": [],
+ "variants_added": [
+  "Shelf acetabuloplasty (labral support) for an older child or extruded head"
+ ],
+ "structural": [
+  "Added the timing rule to common.must_know[0] for consistency with indication[0].",
+  "Corrected variants[1].danger[0], which said to stay clear of the notch the cut must enter.",
+  "Replaced writer-knowledge citation in variants[2].critical_moments[1] with a reviewer evidence line."
+ ]
+}

@@ -553,6 +553,55 @@
    "source": [
     "Board fact: Anconeus epitrochlearis causes cubital tunnel syndrome by mass effect"
    ]
+  },
+  "R1": {
+   "text": "For an unstable idiopathic ulnar nerve, both anterior subcutaneous and submuscular transposition are accepted; submuscular is favored for revision or thin patients.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "Anterior transposition requires excising the distal medial intermuscular septum and releasing distal FCU and flexor-pronator fascia; these are the common sites of new kinking and failure.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R3": {
+   "text": "In revision cubital tunnel surgery, the nerve is found in unscarred tissue proximal and distal to the prior field and traced into the scar.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R4": {
+   "text": "Revision cubital tunnel surgery is usually neurolysis with submuscular transposition deep to a step-lengthened flexor-pronator origin.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R5": {
+   "text": "After submuscular transposition the elbow is splinted at about 90 degrees for about 2-3 weeks to protect the flexor-pronator repair.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R6": {
+   "text": "A symptomatic MABC neuroma found at revision is resected and the proximal stump buried in muscle.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R7": {
+   "text": "The median nerve and brachial artery lie next to the submuscular bed and are at risk when lengthening the flexor-pronator origin.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
@@ -737,7 +786,7 @@
    },
    {
     "title": "Transposition when not needed?",
-    "text": "Adding transposition without indication raises complication rates. Subcutaneous transposition is not recommended for idiopathic disease.",
+    "text": "Adding transposition without indication raises complication rates. Routine transposition of a stable nerve is not recommended for idiopathic disease.",
     "cite": [
      "D42",
      "D33",
@@ -840,7 +889,7 @@
     ]
    },
    {
-    "text": "Anterior transposition adds complications without improving outcomes in idiopathic disease; submuscular transposition is reserved for revision or instability.",
+    "text": "Transposing a stable nerve adds complications without improving outcomes in idiopathic disease; submuscular transposition is reserved for revision or instability.",
     "cite": [
      "D49",
      "D33",
@@ -1021,10 +1070,10 @@
      ]
     },
     {
-     "text": "Submuscular transposition is generally reserved for revision or instability. Subcutaneous transposition is not recommended for idiopathic disease.",
+     "text": "Subcutaneous or submuscular transposition both suit an unstable nerve; submuscular is favored for revision or thin patients.",
      "cite": [
       "D35",
-      "D33"
+      "R1"
      ]
     }
    ],
@@ -1050,23 +1099,23 @@
      ]
     },
     {
-     "step": "Check for tethering or a kink after transposition.",
+     "step": "Excise the distal medial intermuscular septum and release distal FCU and flexor-pronator fascia, then check for tethering or kink through full motion.",
      "check": "Full range of motion without tension; no band across the nerve.",
      "mistake": "A residual tether or kink causes persistent symptoms.",
      "cite": [
       "D38",
-      "D37"
+      "D37",
+      "R2"
      ]
     }
    ],
    "decisions": [
     {
      "title": "Submuscular or subcutaneous?",
-     "text": "Submuscular is generally reserved for revision or instability; subcutaneous is not recommended for idiopathic disease. Confirm the choice with the attending.",
+     "text": "Both subcutaneous and submuscular anterior transposition are accepted for an unstable nerve; submuscular is favored for revision or thin patients. Confirm with the attending.",
      "cite": [
       "D35",
-      "D33",
-      "D49"
+      "R1"
      ]
     }
    ],
@@ -1167,6 +1216,113 @@
      ]
     }
    ]
+  },
+  {
+   "id": "revision",
+   "label": "Revision after failed release or transposition",
+   "your_case": "Persistent or recurrent ulnar symptoms after a prior in situ release or transposition.",
+   "match_terms": [
+    "revision",
+    "recurrent",
+    "failed release",
+    "failed transposition",
+    "prior transposition",
+    "previous transposition",
+    "prior anterior transposition",
+    "submuscular"
+   ],
+   "is_default": false,
+   "plan": "Find the nerve in normal tissue, neurolyse it, release residual tethers and kinks, and usually transpose submuscularly.",
+   "approach_name": "Extended medial elbow incision through the prior scar",
+   "approach_notes": [
+    {
+     "text": "Extend the incision beyond the scar to find the nerve in unoperated tissue proximally and distally.",
+     "cite": [
+      "D44",
+      "R3"
+     ]
+    },
+    {
+     "text": "Look for an MABC neuroma in the old scar; it can mimic recurrence.",
+     "cite": [
+      "D51",
+      "D40"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Identify the nerve proximally and distally in normal tissue before entering scar.",
+     "check": "Nerve traced from both ends into the scar.",
+     "mistake": "Dissecting straight into scar can cut a nerve displaced by the prior transposition.",
+     "cite": [
+      "D44",
+      "R3"
+     ]
+    },
+    {
+     "step": "Release the usual failure sites: residual medial intermuscular septum, distal FCU and flexor-pronator fascia, and any kink.",
+     "check": "Nerve runs straight and untethered through full elbow motion.",
+     "mistake": "A missed septum or distal fascial kink leaves the cause of failure in place.",
+     "cite": [
+      "R2",
+      "D38"
+     ]
+    },
+    {
+     "step": "Submuscular transposition deep to a step-lengthened flexor-pronator origin, repaired over the nerve.",
+     "check": "Nerve lies beside the median nerve without compression at the repaired origin.",
+     "mistake": "A tight lengthening repair compresses the nerve.",
+     "cite": [
+      "R4",
+      "R7"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "MABC neuroma found?",
+     "text": "Resect it and bury the proximal stump in muscle.",
+     "cite": [
+      "R6",
+      "D40"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Ulnar nerve in scar",
+     "when": "Entering the prior field",
+     "protect": "Find it in normal tissue first and trace it into the scar.",
+     "cite": [
+      "D44",
+      "R3"
+     ]
+    },
+    {
+     "structure": "Median nerve and brachial artery",
+     "when": "Lengthening the flexor-pronator origin for the submuscular bed",
+     "protect": "Identify both before cutting the origin.",
+     "cite": [
+      "R7"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "After submuscular transposition, splint the elbow at about 90 degrees for about 2-3 weeks to protect the flexor-pronator repair.",
+     "cite": [
+      "R5"
+     ]
+    },
+    {
+     "text": "Intrinsic atrophy predicts poorer recovery; set expectations before revision.",
+     "cite": [
+      "D53"
+     ]
+    }
+   ]
   }
  ],
  "gaps": [
@@ -1179,5 +1335,12 @@
   "Postoperative restrictions after transposition are not specified.",
   "Follow-up schedule beyond the 10-14 day visit is not specified.",
   "Anesthesia choice is left to surgeon preference."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 6
+  }
  ]
 }

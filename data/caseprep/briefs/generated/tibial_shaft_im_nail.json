@@ -861,6 +861,27 @@
    "source": [
     "Board fact: Distal plafond fixation: percutaneous plating radiation exposure"
    ]
+  },
+  "R1": {
+   "text": "New EHL weakness or first web-space numbness after tibial nailing is anterior compartment syndrome until proven otherwise; screw injury or traction neurapraxia is a diagnosis of exclusion.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "Overlong proximal mediolateral or oblique interlocking screws near the fibular head or into the proximal tibiofibular joint risk the common peroneal nerve.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R3": {
+   "text": "suspect deep infection; call the attending for cultures and debridement rather than continuing empiric antibiotics.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
@@ -1036,11 +1057,12 @@
    },
    {
     "title": "Lock distal then proximal",
-    "text": "Lock distally freehand with perfect circles. Backslap to close any gap, then lock proximally through the jig.",
+    "text": "Confirm rotation against the contralateral leg (foot position, cortical widths). Lock distally with perfect circles, backslap, then lock proximally through the jig.",
     "cite": [
      "D34",
      "D43",
-     "D51"
+     "D51",
+     "D52"
     ]
    },
    {
@@ -1100,12 +1122,14 @@
   ],
   "danger": [
    {
-    "structure": "Deep peroneal nerve branches",
-    "when": "Interlocking screw placement",
-    "protect": "Place screws carefully. EHL weakness and first webspace numbness signal neurapraxia.",
+    "structure": "Deep and common peroneal nerves",
+    "when": "Anterior distal screws; overlong proximal lateral or oblique screws near the fibular head",
+    "protect": "Blunt dissection to bone; measure length; avoid the tibiofibular joint. New EHL weakness: rule out compartment syndrome first.",
     "cite": [
      "D36",
-     "D89"
+     "D39",
+     "R2",
+     "R1"
     ]
    },
    {
@@ -1152,8 +1176,8 @@
    "follow_up": "Serial radiographs until union, typically around 2, 6 and 12 weeks, then as needed.",
    "red_flags": [
     "Tense or painful compartment, especially anterior: check serially.",
-    "New EHL weakness or first webspace numbness: deep peroneal neurapraxia.",
-    "Wound drainage or fever after open fracture: infection, continue antibiotics per protocol.",
+    "New EHL weakness or first web-space numbness: assume anterior compartment syndrome; examine, measure pressures, call the attending now.",
+    "Wound drainage or fever after open fracture: suspect deep infection; call the attending for cultures and debridement rather than continuing empiric antibiotics.",
     "No progressive healing by 3 months, or no union at 20-26 weeks: delayed or nonunion work-up."
    ],
    "ask_attending": [
@@ -1171,7 +1195,9 @@
     "D66",
     "D71",
     "D67",
-    "D68"
+    "D68",
+    "R1",
+    "R3"
    ]
   },
   "must_know": [
@@ -1271,9 +1297,11 @@
    },
    {
     "q": "What is the cause of EHL weakness and first webspace numbness after nailing?",
-    "a": "Peroneal neurapraxia of the deep peroneal branch, which interlocking screw placement can cause.",
+    "a": "Anterior compartment syndrome until proven otherwise; once excluded, deep peroneal injury from an interlocking screw or traction neurapraxia.",
     "cite": [
-     "D89",
+     "R1",
+     "D61",
+     "D90",
      "D36"
     ]
    }
@@ -1455,14 +1483,12 @@
     "distal third",
     "lower third",
     "spiral distal",
-    "plafond",
-    "pilon",
     "distal tibia",
     "metaphyseal",
     "distal shaft"
    ],
    "is_default": false,
-   "plan": "Image the ankle. Fix plafond or posterior malleolus fragment and fibula first, then nail with lateral blocking screws. Consider plating instead.",
+   "plan": "Image the ankle. Fix any posterior malleolus fragment, and a simple fibula fracture if chosen, then nail with lateral blocking screws. Consider plating instead.",
    "approach_name": "",
    "approach_notes": [
     {
@@ -1485,9 +1511,9 @@
      ]
     },
     {
-     "step": "Plate the fibula before nailing, then reduce the tibia.",
+     "step": "If the fibula fracture is simple and near the tibial fracture, consider plating it first; confirm with attending.",
      "check": "Length, coronal and rotational alignment restored on fluoroscopy before nail passage.",
-     "mistake": "Without fibular plate, distal screw toggle causes late loss of alignment.",
+     "mistake": "Fibular malreduction locks in tibial malalignment; without fibular support distal screw toggle can lose alignment.",
      "cite": [
       "D27",
       "F10"
@@ -1561,5 +1587,17 @@
   "Screw number and exact nail diameter not specified beyond general rules.",
   "No evidence on duration of compartment monitoring after nailing.",
   "Tourniquet evidence is partly from multitrauma femoral nailing, not isolated tibia."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 8
+  },
+  {
+   "at": "2026-12-11",
+   "by": "claude regrade fixes, needs surgeon confirmation",
+   "changes": 1
+  }
  ]
 }

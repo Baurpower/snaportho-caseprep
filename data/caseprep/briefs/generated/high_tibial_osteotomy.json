@@ -611,10 +611,38 @@
    "source": [
     "Board fact: Femoral component parallel to transepicondylar axis for rectangular gap"
    ]
+  },
+  "R1": {
+   "text": "In lateral closing wedge HTO the fibula is released by a shaft osteotomy in the middle-distal third, well below the fibular neck, or by PTFJ release; the common peroneal nerve wraps the fibular neck.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "Large deformity contraindicates valgus HTO; common texts use a required correction over about 15-20 degrees, and lateral tibial subluxation over 1 cm is a contraindication.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R3": {
+   "text": "Opening wedge: the medial approach keeps clear of the peroneal nerve and PTFJ; the lateral closing wedge puts the peroneal nerve at risk (see variant).",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R4": {
+   "text": "Overcorrect to about 8-10 degrees of anatomic valgus (about 3-5 degrees mechanical valgus, axis near 62% of plateau width)",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
-  "plan": "{'text': 'Valgus-producing HTO for isolated medial compartment OA with varus. Overcorrect to 8-10 degrees of valgus and check the sagittal slope as well.', 'cite': ['D2', 'F7', 'F12']}",
+  "plan": "Valgus-producing HTO for isolated medial compartment OA with varus. Overcorrect to 8-10 degrees of valgus and check the sagittal slope as well.",
   "indication": [
    {
     "text": "Symptomatic varus knee with isolated medial compartment OA in a young, active patient who is not a good UKA or TKA candidate.",
@@ -687,9 +715,10 @@
      ]
     },
     {
-     "text": "Medial approach keeps clear of the peroneal nerve and proximal tibiofibular joint.",
+     "text": "Opening wedge: the medial approach keeps clear of the peroneal nerve and PTFJ; the lateral closing wedge puts the peroneal nerve at risk (see variant).",
      "cite": [
-      "D16"
+      "D16",
+      "R3"
      ]
     }
    ],
@@ -788,11 +817,12 @@
    },
    {
     "title": "Coronal correction target",
-    "text": "Overcorrect into 8-10 degrees of valgus, with the mechanical axis shifted to the downslope of the lateral tibial spine.",
+    "text": "Overcorrect to about 8-10 degrees of anatomic valgus (about 3-5 degrees mechanical valgus, axis near 62% of plateau width), with the mechanical axis shifted to the downslope of the lateral tibial spine.",
     "cite": [
      "F7",
      "D35",
-     "D58"
+     "D58",
+     "R4"
     ]
    },
    {
@@ -921,11 +951,19 @@
     ]
    },
    {
-    "text": "Varus over 10 degrees is a contraindication (board fact). Varus thrust and lateral tibial subluxation are also contraindications.",
+    "text": "Large deformity is a contraindication: required correction over about 15-20 degrees. One tested board answer uses varus over 10 degrees.",
     "cite": [
+     "D10",
      "F17",
+     "R2"
+    ]
+   },
+   {
+    "text": "Varus thrust and lateral tibial subluxation over 1 cm are also contraindications.",
+    "cite": [
      "F16",
-     "D11"
+     "D11",
+     "R2"
     ]
    },
    {
@@ -963,12 +1001,13 @@
    },
    {
     "q": "Name the contraindications to valgus HTO.",
-    "a": "Lateral, patellofemoral or tricompartmental arthritis; flexion contracture over 15 or flexion under 90; BMI over 35; inflammatory arthritis; lateral tibial subluxation; varus thrust; varus over 10 degrees.",
+    "a": "Lateral, patellofemoral or tricompartmental arthritis; flexion contracture over 15 or flexion under 90; BMI over 35; inflammatory arthritis; lateral tibial subluxation over 1 cm; varus thrust; correction over 15-20 degrees.",
     "cite": [
      "D57",
      "F14",
      "F3",
-     "F17"
+     "F16",
+     "R2"
     ]
    },
    {
@@ -1135,9 +1174,9 @@
      ]
     },
     {
-     "text": "Fibular osteotomy at the level of the planned wedge allows the lateral wedge to close.",
+     "text": "Release the fibula by a separate shaft osteotomy at the middle-distal third, or by PTFJ release. Never cut at the fibular neck (peroneal nerve).",
      "cite": [
-      "K"
+      "R1"
      ]
     },
     {
@@ -1208,11 +1247,12 @@
      ]
     },
     {
-     "structure": "Proximal tibiofibular joint",
-     "when": "Fibular work near the PTFJ.",
-     "protect": "Avoid unnecessary disruption of the PTFJ during fibular osteotomy.",
+     "structure": "Proximal tibiofibular joint and fibular neck",
+     "when": "Fibular release for the closing wedge.",
+     "protect": "Release the PTFJ deliberately or cut the fibular shaft distally. Never osteotomize at the fibular neck.",
      "cite": [
-      "D16"
+      "D16",
+      "R1"
      ]
     }
    ],
@@ -1236,11 +1276,23 @@
   }
  ],
  "gaps": [
-  "D10 says correction over 20 degrees is a contraindication for opening wedge, but F17 (board fact) says varus over 10 degrees. Plan follows F17; confirm threshold with attending.",
+  "Contraindication threshold differs: required correction over 15-20 degrees in texts versus varus over 10 degrees in one board item. Confirm with attending.",
   "No evidence on lateral closing wedge technique: fibular osteotomy level, wedge size, hinge and fixation details, and plate choice.",
   "No evidence on bone graft type, volume or fixation construct for the opening wedge.",
   "No evidence on exact weight bearing durations or VTE prophylaxis length for either variant.",
-  "Herman slope threshold (13 degrees with 10 mm more translation) appears only in draft D64; confirm source before relying on it.",
+  "Herman slope threshold (13 degrees with 10 mm more translation) appears only in a draft line; confirm source before relying on it.",
   "No evidence on post-op patella height targets beyond Insall-Salvati 0.8 cutoff."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 8
+  },
+  {
+   "at": "2026-12-11",
+   "by": "claude regrade fixes, needs surgeon confirmation",
+   "changes": 2
+  }
  ]
 }

@@ -492,6 +492,27 @@
    "source": [
     "Board fact: No nonoperative treatment beats observation or placebo"
    ]
+  },
+  "R1": {
+   "text": "In arthroscopic ECRB release the distal anterolateral portal lies closest to the radial nerve; view from a proximal anteromedial portal and work through a proximal anterolateral portal.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "Arthroscopic release resects the lateral capsule and ECRB undersurface until ECRL muscle fibres are seen, staying anterior to the radial head midline to spare the LUCL; the capsule is not closed.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R3": {
+   "text": "Radial tunnel syndrome is distinguished by tenderness over the supinator about 4 cm distal to the epicondyle; thumb paresthesias and relief with shoulder abduction point to C6 radiculopathy.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
@@ -513,10 +534,11 @@
     ]
    },
    {
-    "text": "Exclude radial tunnel syndrome (pain on resisted supination), thumb paresthesias, and pain relief with shoulder abduction before operating.",
+    "text": "Exclude radial tunnel syndrome (tenderness over the supinator about 4 cm distal) and C6 radiculopathy (thumb paresthesias, relief with shoulder abduction).",
     "cite": [
      "D5",
-     "D6"
+     "D6",
+     "R3"
     ]
    }
   ],
@@ -936,29 +958,30 @@
     {
      "step": "Establish portals and identify the capitellum and radial head.",
      "check": "Capitellum and radial head are identified, and the ECRB is seen through the lateral capsule.",
-     "mistake": "Proximal anterolateral portal injures the radial nerve. Distal anterolateral portal injures the lateral antebrachial cutaneous nerve.",
+     "mistake": "Distal anterolateral portals sit closest to the radial nerve; view from the proximal anteromedial portal and work through a proximal anterolateral portal.",
      "cite": [
-      "D27",
+      "R1",
       "D18"
      ]
     },
     {
-     "step": "Debride degenerative ECRB from inside the joint, staying anterior to the LUCL.",
-     "check": "Scratch test is negative, and the posterior LUCL is intact.",
+     "step": "Resect the lateral capsule and release the ECRB undersurface from inside the joint, staying anterior to the LUCL.",
+     "check": "ECRB released until ECRL muscle fibres are seen, and resection stays anterior to the radial head midline to spare the LUCL.",
      "mistake": "Posterior straying injures the LUCL, causing PLRI.",
      "cite": [
+      "R2",
       "D21",
       "D25",
       "D38"
      ]
     },
     {
-     "step": "Close the capsule and portals.",
-     "check": "Capsule is closed, with no fluid leak.",
-     "mistake": "Inadequate closure causes a synovial fistula.",
+     "step": "Close portals only; the resected lateral capsule is left open.",
+     "check": "LUCL intact posterior to the radial head midline before leaving the joint.",
+     "mistake": "Resecting posterior to the radial head midline injures the LUCL, causing PLRI.",
      "cite": [
-      "D35",
-      "D39"
+      "R2",
+      "D25"
      ]
     }
    ],
@@ -984,10 +1007,10 @@
     },
     {
      "structure": "Radial nerve",
-     "when": "Proximal anterolateral portal placement.",
-     "protect": "Place the portal under direct visualization, away from the radial nerve.",
+     "when": "Anterolateral portals, especially a distal anterolateral portal, which sits closest to the nerve.",
+     "protect": "Distend the joint and make a proximal anterolateral working portal under direct vision from the anteromedial side.",
      "cite": [
-      "D27"
+      "R1"
      ]
     },
     {
@@ -1017,5 +1040,12 @@
   "No specifics on transosseous suture or suture anchor selection for ECRB reattachment.",
   "No evidence on DVT prophylaxis, lifting restrictions, or arthroscopic portal dimensions.",
   "Surgical threshold conflicts: D1/D46 say after a prolonged course, while D2 frames surgery for symptoms over 1 year. Confirm the threshold with the attending."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 5
+  }
  ]
 }

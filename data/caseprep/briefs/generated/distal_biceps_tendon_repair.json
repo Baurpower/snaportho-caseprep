@@ -669,10 +669,38 @@
    "source": [
     "Board fact: Distal biceps repair needs volar approach to the tuberosity"
    ]
+  },
+  "R1": {
+   "text": "In the two-incision technique the tendon is passed between radius and ulna to the posterolateral wound with the forearm pronated; the PIN is protected by pronation and staying on the tuberosity, not by exposing it.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "PIN palsy causes loss of finger and thumb MCP extension, with radial deviation on wrist extension because ECRL is spared.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R3": {
+   "text": "In chronic irreparable distal biceps tears, a graft (commonly Achilles allograft, or hamstring) is fixed to the ulnar aspect of the radial tuberosity, woven into the stump and tensioned with the forearm supinated and the elbow flexed.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R4": {
+   "text": "Single incision: with forearm maximally supinated, prepare the footprint on the ulnar aspect of the tuberosity; two incision: prepare it posterolaterally with the forearm fully pronated.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
-  "plan": "Anatomic reattachment of the ruptured distal biceps to the ulnar tuberosity with a button-based construct, protecting LABCN, PIN and recurrent radial vessels, followed by splint then progressive motion and delayed loading.",
+  "plan": "Anatomic reattachment of the ruptured distal biceps to the ulnar aspect of the radial tuberosity with a button-based construct, protecting LABCN, PIN and recurrent radial vessels, followed by splint then progressive motion and delayed loading.",
   "indication": [
    {
     "text": "Complete distal biceps rupture in an active adult is generally repaired, ideally early.",
@@ -811,11 +839,12 @@
    },
    {
     "title": "Prepare footprint",
-    "text": "With forearm maximally supinated, prepare the footprint on the ulnar aspect of the tuberosity, as ulnar as safely feasible.",
+    "text": "Single incision: with forearm maximally supinated, prepare the footprint on the ulnar aspect of the tuberosity; two incision: prepare it posterolaterally with the forearm fully pronated.",
     "cite": [
      "D20",
      "F8",
-     "D64"
+     "D64",
+     "R4"
     ]
    },
    {
@@ -931,7 +960,7 @@
     "Expanding swelling or hematoma at the antecubital fossa (recurrent radial artery).",
     "Sudden pain, gap or bulge at the elbow, especially within 2 weeks (re-rupture).",
     "Numbness over lateral volar forearm (LABCN); expected to recover over months.",
-    "Wrist extension weakness with radial deviation (possible PIN injury)."
+    "Loss of finger and thumb MCP extension, with radial deviation on wrist extension (PIN injury)."
    ],
    "ask_attending": [
     "Splint duration 1 or 2 weeks before motion?",
@@ -987,10 +1016,11 @@
     ]
    },
    {
-    "text": "Hyperflexion for primary fixation is acceptable; mentally verify tendon docking on ulnar tuberosity.",
+    "text": "Hyperflexion for primary fixation is acceptable; verify tendon docking on the ulnar aspect of the radial tuberosity.",
     "cite": [
      "D24",
-     "D38"
+     "D38",
+     "D55"
     ]
    },
    {
@@ -1097,7 +1127,7 @@
      ]
     },
     {
-     "step": "Dock the tendon on the ulnar tuberosity with forearm supinated and elbow flexed.",
+     "step": "Dock the tendon on the ulnar aspect of the radial tuberosity with forearm supinated and elbow flexed.",
      "check": "Lateral fluoro shows flush button; tendon docked on ulnar aspect; pull test and passive pronation-supination satisfactory.",
      "mistake": "Anterior docking or reduced tuberosity height loses supination strength.",
      "cite": [
@@ -1189,13 +1219,12 @@
      ]
     },
     {
-     "step": "Pass the tendon and button through the posterolateral view while keeping PIN in view.",
-     "check": "Lateral fluoro confirms button position and tunnel direction away from PIN.",
-     "mistake": "Blind drilling from posterolateral misdirects the tunnel and endangers the PIN.",
+     "step": "Pass the tendon between radius and ulna to the posterolateral wound with the forearm pronated.",
+     "check": "Footprint prepared on the tuberosity; PIN protected by pronation and staying on bone, not by exposing it.",
+     "mistake": "Dissecting off the tuberosity or supinating during exposure endangers the PIN.",
      "cite": [
-      "D21",
-      "D28",
-      "D37"
+      "D17",
+      "R1"
      ]
     },
     {
@@ -1246,6 +1275,104 @@
      ]
     }
    ]
+  },
+  {
+   "id": "chronic_graft",
+   "label": "Chronic retracted rupture with graft reconstruction",
+   "your_case": "Chronic tear whose stump will not reach the tuberosity even in flexion; reconstruct with a tendon graft such as Achilles allograft or hamstring.",
+   "match_terms": [
+    "graft",
+    "allograft",
+    "achilles allograft",
+    "hamstring graft",
+    "semitendinosus",
+    "graft reconstruction",
+    "irreparable",
+    "chronic retracted",
+    "reconstruction"
+   ],
+   "is_default": false,
+   "plan": "Extended volar exposure to find the scarred stump; fix a graft to the ulnar aspect of the radial tuberosity, weave it into the stump and tension in supination.",
+   "approach_name": "Extended volar approach with proximal extension",
+   "approach_notes": [
+    {
+     "text": "Extend the volar incision proximally to find the retracted stump in scar; a more extensile exposure is expected.",
+     "cite": [
+      "D5",
+      "D12"
+     ]
+    },
+    {
+     "text": "Find the LABCN in normal tissue first, then follow it into the scar before mobilising the stump.",
+     "cite": [
+      "D13",
+      "D26"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Mobilise the stump and test whether it reaches the tuberosity with the elbow flexed.",
+     "check": "If it reaches, even in hyperflexion, do a primary repair; graft only if it does not reach.",
+     "mistake": "Grafting a tendon that would reach, or forcing a short tendon so the repair gaps.",
+     "cite": [
+      "D5",
+      "D24",
+      "F26",
+      "D71"
+     ]
+    },
+    {
+     "step": "Fix the graft to the ulnar aspect of the radial tuberosity with the forearm maximally supinated.",
+     "check": "Same footprint, ulnar drill angle and button check as a primary repair.",
+     "mistake": "Radially directed drilling or radially based retractors injure the PIN.",
+     "cite": [
+      "D20",
+      "D21",
+      "D28",
+      "R3"
+     ]
+    },
+    {
+     "step": "Weave the graft through the stump and set tension with the forearm supinated and elbow flexed.",
+     "check": "Weave secure under tension; elbow extension not blocked beyond what the attending accepts.",
+     "mistake": "Loose graft leaves weakness; overtensioning leaves a flexion contracture.",
+     "cite": [
+      "R3"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Graft or brachialis transfer?",
+     "text": "Graft reconstruction aims to restore supination; transfer to the brachialis restores flexion only.",
+     "cite": [
+      "D36",
+      "D71"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "LABCN in scar",
+     "when": "Proximal extension through scarred tissue around the retracted stump.",
+     "protect": "Identify it in normal tissue first and follow it through the scar; limit retraction.",
+     "cite": [
+      "D13",
+      "D26",
+      "D40"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Graft reconstruction usually gets longer protection than primary repair; confirm splint and extension limits with the attending.",
+     "cite": [
+      "R3"
+     ]
+    }
+   ]
   }
  ],
  "gaps": [
@@ -1253,5 +1380,17 @@
   "Conflicting LABCN recovery timelines: F19 says about 3 months, F16 says by 6 months (up to 2 years), D49 says 3-6 months. Use F values for board questions.",
   "No exact splint duration beyond 1-2 weeks, or exact weight-bearing restriction beyond resisted use and lifting.",
   "No specific drill diameters, button model, or suture size in evidence."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 6
+  },
+  {
+   "at": "2026-12-11",
+   "by": "claude regrade fixes, needs surgeon confirmation",
+   "changes": 1
+  }
  ]
 }

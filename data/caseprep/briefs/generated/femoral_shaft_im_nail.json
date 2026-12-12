@@ -920,6 +920,20 @@
    "source": [
     "Board fact: Retrograde nailing causes interlocking screw irritation"
    ]
+  },
+  "R1": {
+   "text": "For antegrade nailing the portal incision usually starts about 3-8 cm proximal to the greater trochanter tip in line with the femoral axis, farther proximal in obesity.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "Open femoral shaft fractures need IV antibiotics within 1 hour and formal debridement before reamed nailing; a retrograde portal through a contaminated knee wound is avoided.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
@@ -1127,6 +1141,13 @@
     "cite": [
      "D51"
     ]
+   },
+   {
+    "title": "Open fracture?",
+    "text": "Antibiotics within 1 hour and formal debridement before reamed nailing; avoid a retrograde portal through a contaminated knee wound.",
+    "cite": [
+     "R2"
+    ]
    }
   ],
   "danger": [
@@ -1325,9 +1346,9 @@
    "approach_name": "Proximal percutaneous trochanteric/piriformis portal",
    "approach_notes": [
     {
-     "text": "Make a 3-5 cm incision about 10-15 cm proximal to the trochanter tip, in line with the femoral bow. Go farther proximal in obesity.",
+     "text": "Make a 3-5 cm incision about 3-8 cm proximal to the trochanter tip, in line with the femoral axis. Go farther proximal in obesity.",
      "cite": [
-      "D24"
+      "R1"
      ]
     },
     {
@@ -1648,5 +1669,12 @@
   "No open fracture management (antibiotic duration, debridement timing).",
   "No guidance on intraoperative fat embolism prevention beyond reaming technique.",
   "No detail on retrograde nail length or proximal tip position relative to the lesser trochanter."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 2
+  }
  ]
 }

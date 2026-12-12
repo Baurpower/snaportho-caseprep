@@ -1,0 +1,38 @@
+{
+ "slug": "lateral_epicondylitis_release",
+ "fixed": [
+  {
+   "location": "variants[1].critical_moments[0]",
+   "severity": "major",
+   "before": "{\"step\": \"Establish portals and identify the capitellum and radial head.\", \"check\": \"Capitellum and radial head are identified, and the ECRB is seen through the lateral capsule.\", \"mistake\": \"Proximal anterolateral portal injures the radial nerve. Distal anterolateral portal injures the lateral antebrachial cutaneous nerve.\"}",
+   "after": "{\"step\": \"Establish portals and identify the capitellum and radial head.\", \"check\": \"Capitellum and radial head are identified, and the ECRB is seen through the lateral capsule.\", \"mistake\": \"Distal anterolateral portals sit closest to the radial nerve; view from the proximal anteromedial portal and work through a proximal anterolateral portal.\"}"
+  },
+  {
+   "location": "variants[1].critical_moments[2]",
+   "severity": "major",
+   "before": "{\"step\": \"Close the capsule and portals.\", \"check\": \"Capsule is closed, with no fluid leak.\", \"mistake\": \"Inadequate closure causes a synovial fistula.\"}",
+   "after": "{\"step\": \"Close portals only; the resected lateral capsule is left open.\", \"check\": \"LUCL intact posterior to the radial head midline before leaving the joint.\", \"mistake\": \"Resecting posterior to the radial head midline injures the LUCL, causing PLRI.\"}"
+  },
+  {
+   "location": "variants[1].critical_moments[1]",
+   "severity": "minor",
+   "before": "{\"step\": \"Debride degenerative ECRB from inside the joint, staying anterior to the LUCL.\", \"check\": \"Scratch test is negative, and the posterior LUCL is intact.\", \"mistake\": \"Posterior straying injures the LUCL, causing PLRI.\"}",
+   "after": "{\"step\": \"Resect the lateral capsule and release the ECRB undersurface from inside the joint, staying anterior to the LUCL.\", \"check\": \"ECRB released until ECRL muscle fibres are seen, and resection stays anterior to the radial head midline to spare the LUCL.\", \"mistake\": \"Posterior straying injures the LUCL, causing PLRI.\"}"
+  },
+  {
+   "location": "variants[1].danger[1]",
+   "severity": "major",
+   "before": "{\"structure\": \"Radial nerve\", \"when\": \"Proximal anterolateral portal placement.\", \"protect\": \"Place the portal under direct visualization, away from the radial nerve.\"}",
+   "after": "{\"structure\": \"Radial nerve\", \"when\": \"Anterolateral portals, especially a distal anterolateral portal, which sits closest to the nerve.\", \"protect\": \"Distend the joint and make a proximal anterolateral working portal under direct vision from the anteromedial side.\"}"
+  },
+  {
+   "location": "common.indication[2]",
+   "severity": "minor",
+   "before": "{\"text\": \"Exclude radial tunnel syndrome (pain on resisted supination), thumb paresthesias, and pain relief with shoulder abduction before operating.\"}",
+   "after": "{\"text\": \"Exclude radial tunnel syndrome (tenderness over the supinator about 4 cm distal) and C6 radiculopathy (thumb paresthesias, relief with shoulder abduction).\"}"
+  }
+ ],
+ "declined": [],
+ "variants_added": [],
+ "structural": []
+}

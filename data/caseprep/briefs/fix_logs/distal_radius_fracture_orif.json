@@ -1,0 +1,77 @@
+{
+ "slug": "distal_radius_fracture_orif",
+ "fixed": [
+  {
+   "location": "common.plan",
+   "severity": "major",
+   "before": "Open reduction through the modified Henry (FCR) approach and volar locking plate. Restore length, inclination, volar tilt and the joint surface. Keep the plate proximal to the watershed and confirm screw lengths on a 22-degree lateral and a dorsal tangential view.",
+   "after": "Restore length, inclination, volar tilt and the joint surface with the fixation the variant calls for; a volar locking plate through the FCR approach is the default."
+  },
+  {
+   "location": "common.approach.name",
+   "severity": "major",
+   "before": "Modified Henry (FCR) volar approach",
+   "after": "Modified Henry (FCR) volar approach (default; dorsal variants use their own approach)"
+  },
+  {
+   "location": "common.steps[0].text",
+   "severity": "major",
+   "before": "Use the FCR approach and elevate the PQ to see the fracture and the volar rim. Do not open the volar capsule.",
+   "after": "Expose through the variant's approach. Volar: use the FCR approach and elevate the PQ to see the fracture and volar rim; do not open the volar capsule."
+  },
+  {
+   "location": "common.steps[4].text",
+   "severity": "major",
+   "before": "Place the plate proximal to the watershed and centered on the shaft. Fix it with one screw in the oblong hole so the height can still be adjusted.",
+   "after": "Volar plate: place it proximal to the watershed and centered on the shaft, with one screw in the oblong hole so height can still be adjusted."
+  },
+  {
+   "location": "common.steps[5].text",
+   "severity": "major",
+   "before": "Place distal locking screws parallel to the joint. Then lag the plate to the shaft to restore volar tilt.",
+   "after": "Volar plate: place distal locking screws parallel to the joint, then lag the plate to the shaft to restore volar tilt."
+  },
+  {
+   "location": "common.steps[8].text",
+   "severity": "major",
+   "before": "Repair the PQ over the plate when feasible. Close the FCR sheath without trapping the palmar cutaneous branch, then close skin.",
+   "after": "Volar: repair the PQ when feasible and close the FCR sheath without trapping the palmar cutaneous branch. Dorsal: repair the retinaculum with EPL left transposed."
+  },
+  {
+   "location": "common.postop.motion",
+   "severity": "major",
+   "before": "Active finger, elbow and shoulder motion immediately. Start wrist motion when the attending clears it.",
+   "after": "Active finger, elbow and shoulder motion immediately. Start wrist motion when the attending clears it; a bridge plate holds the wrist until removal."
+  },
+  {
+   "location": "variants[2].plan",
+   "severity": "minor",
+   "before": "Span from the radial shaft to the third metacarpal deep to the fourth compartment, using ligamentotaxis to restore length. Remove the plate after union.",
+   "after": "Span from the radial shaft to the third metacarpal deep to the fourth compartment, using ligamentotaxis. The wrist stays spanned until removal after union, about 12 weeks."
+  },
+  {
+   "location": "variants[2].postop_notes[2]",
+   "severity": "minor",
+   "before": "",
+   "after": "{\"text\": \"Wrist motion waits for plate removal; push finger, forearm and shoulder motion meanwhile.\", \"cite\": [\"R1\"]}"
+  }
+ ],
+ "declined": [
+  {
+   "location": "common.must_know[5]",
+   "severity": "minor",
+   "reason": "Vitamin C for CRPS is a tested board fact (cited F4, F9, tested 3x core); grader confidence low; left as standard teaching."
+  },
+  {
+   "location": "common.indication[2]",
+   "severity": "minor",
+   "reason": "Age 60 cutoff is the tested board fact cited (F17) and matches meta-analyses using age 60; AAOS 65 is an alternative, not an error."
+  }
+ ],
+ "variants_added": [
+  "dorsal_plate"
+ ],
+ "structural": [
+  "Labeled volar-only lines in common (plan, approach name, steps, closure, wrist motion) so they no longer claim to cover the dorsal variants."
+ ]
+}

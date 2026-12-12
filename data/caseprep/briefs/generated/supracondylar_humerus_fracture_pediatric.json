@@ -469,6 +469,41 @@
    "source": [
     "Board fact: Vascular compromise after SCH pinning needs emergent surgery"
    ]
+  },
+  "R1": {
+   "text": "Anterior exploration uses a transverse or lazy-S antecubital incision extended medially; divide the lacertus fibrosus to find the brachial artery and median nerve medial to the biceps tendon.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "After revascularization or prolonged ischemia (over about 6 hours), forearm fasciotomy is considered at the index operation.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R3": {
+   "text": "A pink pulseless hand with a median nerve deficit or worsening perfusion raises concern for artery or nerve entrapment, and many surgeons explore.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R4": {
+   "text": "Gartland IV fractures are unstable in flexion and extension after loss of the periosteal hinge; pins are placed into the distal fragment first, the AP is reduced, then the C-arm, not the arm, is rotated for the lateral and the pins advanced.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R5": {
+   "text": "Gartland IV fractures have higher rates of open reduction, nerve injury and compartment syndrome than type III fractures.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
@@ -670,9 +705,10 @@
    },
    {
     "title": "Pink pulseless hand",
-    "text": "Absent pulse with a pink hand, brisk capillary refill or Doppler signal is not an absolute indication for exploration. Admit and observe closely.",
+    "text": "A pink pulseless hand is not an absolute indication to explore; a median nerve deficit or worsening perfusion raises concern for entrapment, and many explore.",
     "cite": [
-     "F11"
+     "F11",
+     "R3"
     ]
    },
    {
@@ -978,9 +1014,9 @@
    "approach_name": "Anterior approach to antecubital fossa (if exploration needed)",
    "approach_notes": [
     {
-     "text": "Use the interval between brachioradialis and brachialis, or split the brachialis, to reach the brachial artery, median nerve and anterior spike.",
+     "text": "Transverse or lazy-S antecubital incision extended medially; divide the lacertus fibrosus and find the brachial artery and median nerve medial to the biceps tendon.",
      "cite": [
-      "D26"
+      "R1"
      ]
     },
     {
@@ -1045,10 +1081,11 @@
    "weight_bearing": "",
    "postop_notes": [
     {
-     "text": "Admit for frequent vascular and compartment checks. Track analgesic requirement closely.",
+     "text": "Admit for frequent checks. After revascularization or prolonged ischemia (over about 6 hours), consider forearm fasciotomy at the index operation.",
      "cite": [
       "F24",
-      "F30"
+      "F30",
+      "R2"
      ]
     },
     {
@@ -1135,6 +1172,85 @@
      ]
     }
    ]
+  },
+  {
+   "id": "gartland_iv",
+   "label": "Gartland IV (multidirectionally unstable)",
+   "your_case": "Fracture unstable in both flexion and extension after loss of the periosteal hinge, often recognized under anesthesia.",
+   "match_terms": [
+    "gartland iv",
+    "type 4",
+    "type iv",
+    "multidirectional",
+    "multidirectionally unstable",
+    "unstable in flexion and extension"
+   ],
+   "is_default": false,
+   "plan": "Pin the distal fragment first, reduce on the AP, rotate the C-arm rather than the arm for the lateral, then drive the pins across the fracture.",
+   "approach_name": "",
+   "approach_notes": [
+    {
+     "text": "Rotate the C-arm, not the arm, for the lateral view; rotating the arm displaces this fracture.",
+     "cite": [
+      "R4"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Recognize multidirectional instability under fluoroscopy.",
+     "check": "Distal fragment flips into flexion with elbow flexion and into extension with extension.",
+     "mistake": "Repeated flexion reductions flip the fragment anteriorly and add soft tissue and nerve injury.",
+     "cite": [
+      "R4"
+     ]
+    },
+    {
+     "step": "Place two lateral pins into the distal fragment first, then reduce on the AP.",
+     "check": "Pins seated in the distal fragment; coronal alignment and Baumann angle restored on AP.",
+     "mistake": "Rotating the arm for a lateral loses the reduction.",
+     "cite": [
+      "R4"
+     ]
+    },
+    {
+     "step": "Rotate the C-arm for the lateral, correct sagittal alignment using the pins as joysticks, then advance them across the fracture.",
+     "check": "Anterior humeral line through the capitellum; divergent bicortical pins; perfusion rechecked.",
+     "mistake": "Accepting malalignment, or not opening a fracture that will not reduce.",
+     "cite": [
+      "R4",
+      "R5"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Open reduction?",
+     "text": "Gartland IV fractures need open reduction more often; open if closed technique fails.",
+     "cite": [
+      "R5"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Median, radial and ulnar nerves and brachial artery",
+     "when": "Gross instability and repeated manipulation.",
+     "protect": "Document neurovascular status before and after, minimize manipulation, and recheck perfusion after pinning.",
+     "cite": [
+      "R5"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Higher risk of nerve injury and compartment syndrome; admit for neurovascular and compartment checks.",
+     "cite": [
+      "R5"
+     ]
+    }
+   ]
   }
  ],
  "gaps": [
@@ -1143,5 +1259,12 @@
   "No evidence on timing of first post-op visit or x-rays before 3-4 week pin removal.",
   "No evidence on fixation technique for the forearm in floating elbow.",
   "No evidence on threshold for prophylactic fasciotomy after revascularization."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 4
+  }
  ]
 }

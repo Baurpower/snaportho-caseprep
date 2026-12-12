@@ -455,6 +455,27 @@
    "source": [
     "Board fact: Superficial peroneal nerve neurapraxia from inversion sprain"
    ]
+  },
+  "R1": {
+   "text": "The anterior drawer in slight plantarflexion tests the ATFL; the CFL is tested by talar tilt (inversion stress) in neutral or dorsiflexion, not by an anterior drawer.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "Brostrom sutures are tied with the ankle in neutral dorsiflexion and slight eversion to avoid over-tightening.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R3": {
+   "text": "Anatomic graft reconstruction (hamstring auto- or allograft through talar, fibular and calcaneal tunnels, CFL limb deep to the peroneal tendons) is used for revision, poor or absent ligament tissue, generalized ligamentous laxity and high BMI.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
@@ -487,9 +508,9 @@
     ]
    },
    {
-    "text": "Stress exam under anesthesia: anterior drawer in plantarflexion (ATFL) and in dorsiflexion (CFL), and talar tilt compared with the contralateral side.",
+    "text": "Stress exam under anesthesia: anterior drawer in slight plantarflexion (ATFL) and talar tilt in dorsiflexion (CFL), compared with the contralateral side.",
     "cite": [
-     "F2",
+     "R1",
      "F8"
     ]
    },
@@ -597,10 +618,11 @@
    },
    {
     "title": "Repair ligament",
-    "text": "Imbricate the ligament or reattach it to the fibula with anchors or transosseous sutures.",
+    "text": "Imbricate or reattach to the fibula with anchors or transosseous sutures; tie with the ankle in neutral dorsiflexion and slight eversion.",
     "cite": [
      "D4",
-     "D20"
+     "D20",
+     "R2"
     ]
    },
    {
@@ -750,9 +772,10 @@
     ]
    },
    {
-    "text": "Anterior drawer in plantarflexion tests ATFL. In dorsiflexion it tests CFL.",
+    "text": "Anterior drawer in slight plantarflexion tests the ATFL. Talar tilt (inversion stress) in neutral or dorsiflexion tests the CFL.",
     "cite": [
-     "F2"
+     "R1",
+     "F8"
     ]
    },
    {
@@ -791,9 +814,9 @@
   "oral_questions": [
    {
     "q": "What test tests the ATFL?",
-    "a": "Anterior drawer in plantarflexion. Dorsiflexion tests the CFL.",
+    "a": "Anterior drawer in slight plantarflexion. The CFL is tested by talar tilt (inversion stress) in dorsiflexion.",
     "cite": [
-     "F2"
+     "R1"
     ]
    },
    {
@@ -958,10 +981,10 @@
    "critical_moments": [
     {
      "step": "Expose the CFL at the fibular tip and repair it to the fibula and calcaneal footprint, protecting the peroneal tendons.",
-     "check": "Anterior drawer in dorsiflexion stable. Peroneal tendons visible and intact behind the repair.",
+     "check": "Inversion stress (talar tilt) in dorsiflexion stable. Peroneal tendons visible and intact behind the repair.",
      "mistake": "Peroneal tendon injury or subluxation causes post-op pain and instability.",
      "cite": [
-      "F2",
+      "R1",
       "D27",
       "D19"
      ]
@@ -1025,6 +1048,106 @@
      ]
     }
    ]
+  },
+  {
+   "id": "graft_reconstruction",
+   "label": "Anatomic graft reconstruction (revision, poor tissue, laxity)",
+   "your_case": "Revision, poor or absent ligament tissue, generalized ligamentous laxity or high BMI; ATFL with or without CFL reconstructed with a tendon graft.",
+   "match_terms": [
+    "graft",
+    "allograft",
+    "autograft",
+    "tendon graft",
+    "graft reconstruction",
+    "anatomic reconstruction",
+    "hamstring",
+    "gracilis",
+    "semitendinosus",
+    "revision",
+    "failed brostrom",
+    "ligamentous laxity",
+    "ehlers danlos"
+   ],
+   "is_default": false,
+   "plan": "Reconstruct the ATFL and CFL with a tendon graft through talar, fibular and calcaneal tunnels, tensioned in neutral and slight eversion; correct any hindfoot varus.",
+   "approach_name": "Extended curvilinear lateral incision over the distal fibula",
+   "approach_notes": [
+    {
+     "text": "Extend the curvilinear incision around the fibular tip to reach the talar neck, fibula and calcaneal CFL footprint.",
+     "cite": [
+      "D13",
+      "R3"
+     ]
+    },
+    {
+     "text": "The calcaneal tunnel and CFL limb work sits near the peroneal tendons and sural nerve.",
+     "cite": [
+      "D25",
+      "D27"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Drill tunnels at the anatomic ATFL and CFL footprints on talus, fibula and calcaneus.",
+     "check": "Fluoroscopy confirms footprint positions with no breach into the ankle or subtalar joint.",
+     "mistake": "Nonanatomic tunnels stiffen the subtalar joint or let the graft fail.",
+     "cite": [
+      "R3"
+     ]
+    },
+    {
+     "step": "Route the CFL limb deep to the peroneal tendons.",
+     "check": "Peroneal tendons glide freely over the graft.",
+     "mistake": "Passing it superficial to the tendons tethers them and leaves lateral pain.",
+     "cite": [
+      "R3",
+      "D19"
+     ]
+    },
+    {
+     "step": "Tension and fix the graft with the ankle in neutral and slight eversion.",
+     "check": "Stable drawer and talar tilt; dorsiflexion and subtalar motion preserved.",
+     "mistake": "Over-tensioning limits dorsiflexion and inversion.",
+     "cite": [
+      "R2",
+      "F11"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Graft or Brostrom?",
+     "text": "Graft when native tissue is poor or absent, in revision, generalized laxity or high BMI; still correct hindfoot varus.",
+     "cite": [
+      "R3",
+      "F3"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Sural nerve and peroneal tendons",
+     "when": "Calcaneal tunnel and CFL limb passage.",
+     "protect": "Identify the nerve, keep the tendons in view and pass the graft deep to them.",
+     "cite": [
+      "D25",
+      "D27",
+      "R3"
+     ]
+    }
+   ],
+   "weight_bearing": "Usually longer protection than a Brostrom repair; confirm with attending.",
+   "postop_notes": [
+    {
+     "text": "Watch for peroneal pain, sural numbness and stiffness from an over-tensioned graft.",
+     "cite": [
+      "D19",
+      "D25",
+      "F11"
+     ]
+    }
+   ]
   }
  ],
  "gaps": [
@@ -1034,5 +1157,12 @@
   "Tourniquet use and DVT prophylaxis protocol not in evidence.",
   "Talar tilt threshold for CFL repair decision beyond the 15-degree board cutoff not in evidence.",
   "Arthroscopy details for intra-articular pathology not in evidence."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 6
+  }
  ]
 }

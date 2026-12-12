@@ -469,6 +469,34 @@
    "source": [
     "Board fact: Anterior tibial tunnel: impingement and vertical graft"
    ]
+  },
+  "R1": {
+   "text": "The popliteal artery and tibial nerve lie directly posterior to the tibial ACL footprint; the tibial guide pin or reamer advanced past the footprint can injure them, so cap the pin with a curette.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "The anterolateral viewing portal sits just lateral to the patellar tendon about 1 cm above the joint line, near the inferior patellar pole; a joint-line portal risks the lateral meniscus anterior horn.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R3": {
+   "text": "Adolescents with little growth remaining (about Tanner 3 and up) usually get transphyseal or partial transphyseal soft-tissue autograft through small central tunnels, with bone blocks and fixation kept off the physes, fluoroscopic checks and growth follow-up to maturity.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R4": {
+   "text": "Quadriceps tendon autograft is a central strip about 10 mm wide from the superior patellar pole, full or partial thickness, with or without a patellar bone block; an entered suprapatellar pouch should be closed, a bone block risks patellar fracture, and early quad weakness is expected.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
@@ -532,10 +560,10 @@
   "approach": {
    "name": "Arthroscopic: anterolateral and anteromedial portals, plus a graft harvest incision and a tibial tunnel incision",
    "incision": {
-    "text": "Anterolateral portal just lateral to the patellar tendon at the joint line (soft spot). Anteromedial portal made under direct vision.",
+    "text": "Anterolateral portal just lateral to the patellar tendon, about 1 cm above the joint line at the inferior patellar pole. Anteromedial portal made under direct vision.",
     "cite": [
-     "D8",
-     "D25"
+     "D25",
+     "R2"
     ]
    },
    "intervals": [
@@ -720,12 +748,11 @@
     ]
    },
    {
-    "structure": "MCL and medial capsule",
-    "when": "Tibial tunnel drilling and notch work",
-    "protect": "Keep the tibial start anteromedial and avoid over-retraction, which causes medial laxity or pain.",
+    "structure": "Popliteal artery and tibial nerve",
+    "when": "Advancing the tibial guide pin and reamer",
+    "protect": "Cap the guide pin with a curette under direct view; never advance pin or reamer past the footprint.",
     "cite": [
-     "D13",
-     "D31"
+     "R1"
     ]
    },
    {
@@ -1038,16 +1065,15 @@
   {
    "id": "physeal_sparing_peds",
    "label": "Skeletally immature (physeal-sparing)",
-   "your_case": "Prepubescent child with an ACL rupture (boys 12 or younger, girls 11 or younger).",
+   "your_case": "Prepubescent child (Tanner 1-2; boys 12 or younger, girls 11 or younger) with an ACL rupture.",
    "match_terms": [
-    "pediatric",
     "skeletally immature",
     "open physes",
     "physeal sparing",
     "kocher",
     "itb",
     "iliotibial band",
-    "adolescent"
+    "prepubescent"
    ],
    "is_default": false,
    "plan": "Physeal-sparing combined intra- and extra-articular reconstruction with autogenous iliotibial band; no transphyseal tunnels.",
@@ -1124,6 +1150,177 @@
      ]
     }
    ]
+  },
+  {
+   "id": "adolescent_transphyseal",
+   "label": "Adolescent near skeletal maturity (transphyseal soft-tissue graft)",
+   "your_case": "Adolescent with little growth left (about Tanner 3 and up); transphyseal or partial transphyseal soft-tissue autograft.",
+   "match_terms": [
+    "adolescent",
+    "transphyseal",
+    "partial transphyseal",
+    "pediatric",
+    "teenager",
+    "near skeletal maturity"
+   ],
+   "is_default": false,
+   "plan": "Confirm remaining growth, then reconstruct with soft-tissue autograft through small, central transphyseal tunnels, keeping bone and hardware off the physes.",
+   "approach_name": "Arthroscopic portals plus soft-tissue graft harvest incision; fluoroscopy in the room",
+   "approach_notes": [
+    {
+     "text": "Confirm Tanner stage and bone age before the case. Prepubescent patients go to the physeal-sparing ITB technique.",
+     "cite": [
+      "R3",
+      "F14"
+     ]
+    },
+    {
+     "text": "Use fluoroscopy to see both physes before drilling and before fixation.",
+     "cite": [
+      "R3"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Drill small, central tibial and femoral tunnels across the physes for a soft-tissue graft.",
+     "check": "Tunnels are small and central through the physis on fluoroscopy; no bone block crosses a physis.",
+     "mistake": "Large, oblique or peripheral tunnels, or a bone plug across the physis, cause a bony bar and growth disturbance.",
+     "cite": [
+      "R3",
+      "F13"
+     ]
+    },
+    {
+     "step": "Fix the graft away from the physes with suspensory femoral and metaphyseal tibial fixation.",
+     "check": "Fluoroscopy shows no screw or hardware across either physis.",
+     "mistake": "An interference screw across the physis tethers growth and causes angular deformity or length discrepancy.",
+     "cite": [
+      "R3",
+      "F13"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Graft choice",
+     "text": "Soft-tissue autograft (hamstring or quad tendon without bone block). Allograft fails more often in active adolescents.",
+     "cite": [
+      "R3",
+      "F9"
+     ]
+    },
+    {
+     "title": "Transphyseal or physeal-sparing?",
+     "text": "Decide by remaining growth: prepubescent patients get physeal-sparing ITB; near-mature adolescents get transphyseal or partial transphyseal.",
+     "cite": [
+      "F14",
+      "R3"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Distal femoral and proximal tibial physes",
+     "when": "Tunnel drilling and fixation",
+     "protect": "Small central tunnels, soft tissue only across the physis, fluoroscopic check of tunnels and hardware.",
+     "cite": [
+      "R3",
+      "F13"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Follow leg length and alignment until skeletal maturity.",
+     "cite": [
+      "R3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quadriceps_tendon_autograft",
+   "label": "Quadriceps tendon autograft",
+   "your_case": "Adult or near-mature adolescent; central quadriceps tendon autograft, all soft tissue or with a patellar bone block.",
+   "match_terms": [
+    "quadriceps tendon",
+    "quad tendon",
+    "qt autograft",
+    "quadriceps autograft"
+   ],
+   "is_default": false,
+   "plan": "Harvest a central strip of quadriceps tendon from the superior patellar pole, with or without bone block, then do anatomic single-bundle reconstruction.",
+   "approach_name": "Short longitudinal incision over the superior patellar pole, plus arthroscopic portals",
+   "approach_notes": [
+    {
+     "text": "Take a central strip about 10 mm wide, full or partial thickness, running proximally from the superior pole.",
+     "cite": [
+      "R4"
+     ]
+    },
+    {
+     "text": "Partial-thickness harvest can spare the suprapatellar pouch. If the pouch is entered, close it before the scope.",
+     "cite": [
+      "R4"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Harvest a measured central strip of quadriceps tendon.",
+     "check": "Graft width and length are adequate; medial and lateral tendon remain intact.",
+     "mistake": "An off-center or over-wide harvest weakens the extensor mechanism.",
+     "cite": [
+      "R4"
+     ]
+    },
+    {
+     "step": "Check for and close any capsular breach into the suprapatellar pouch.",
+     "check": "No arthroscopic fluid leaks into the harvest incision.",
+     "mistake": "An open pouch extravasates fluid into the thigh during arthroscopy.",
+     "cite": [
+      "R4"
+     ]
+    },
+    {
+     "step": "If a bone block is taken, cut it with controlled saw depth.",
+     "check": "Patellar cortex intact beyond the block; no crack on inspection.",
+     "mistake": "Levering or overcutting the block fractures the patella.",
+     "cite": [
+      "R4"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Bone block or all soft tissue?",
+     "text": "A bone block allows aperture screw fixation. All soft tissue avoids patellar fracture risk and uses suspensory fixation.",
+     "cite": [
+      "R4"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Patella and remaining quadriceps tendon",
+     "when": "Graft harvest",
+     "protect": "Measured central harvest, controlled saw depth for any bone block, defect closed per attending.",
+     "cite": [
+      "R4"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Early quad activation and patellar mobility. Expect a temporary quad strength deficit.",
+     "cite": [
+      "R4"
+     ]
+    }
+   ]
   }
  ],
  "gaps": [
@@ -1132,5 +1329,12 @@
   "D21 (anterior femoral tunnel causes rotational instability or extension loss) conflicts with F27 (it causes a knee tight in flexion); F27 was used.",
   "D28 (anteromedial leg numbness) and F17 (anterolateral knee and proximal leg numbness) differ on the sensory territory of the infrapatellar branch.",
   "No evidence for BTB-specific complications (patella fracture rate, graft-tunnel mismatch), anterolateral ligament augmentation indications, or physeal-sparing technique details beyond F13/F14."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 6
+  }
  ]
 }

@@ -578,24 +578,86 @@
    "source": [
     "Board fact: Hyperbaric oxygen contraindicated with pneumothorax"
    ]
+  },
+  "R1": {
+   "text": "Before hip disarticulation for recurrent hip PJI, the usual salvage steps are repeated debridement, staged revision and resection arthroplasty (Girdlestone); hip arthrodesis is rarely used. Life-threatening sepsis can force earlier disarticulation.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "In hip disarticulation the LFCN territory is removed, so the nerve is identified, placed under gentle traction and transected sharply so its end retracts away from the scar.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R3": {
+   "text": "Traumatic disarticulation through a contaminated zone of injury is debrided and left open or under negative pressure, with planned second-look debridement and delayed closure using atypical flaps as needed.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R4": {
+   "text": "Warm ischemia over about 6 hours is the commonly taught threshold favoring amputation in the mangled limb.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R5": {
+   "text": "In amputation for bone sarcoma, the biopsy tract is excised en bloc with the specimen, and flaps are designed around the tract and tumor.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R6": {
+   "text": "Necrotizing soft-tissue infection or life-threatening limb sepsis needs emergent open amputation or disarticulation during resuscitation, debridement to bleeding viable tissue, an open wound and repeat debridement every 24-48 hours before delayed closure.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R7": {
+   "text": "Empiric antibiotics for necrotizing soft-tissue infection are broad-spectrum with clindamycin added for toxin suppression; surgery is not delayed for imaging.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R8": {
+   "text": "In paraplegic patients with nonhealing ischial, trochanteric or perineal pressure ulcers and hip or femoral osteomyelitis, hip disarticulation with a filleted total-thigh flap pedicled on the femoral vessels covers the defects.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R9": {
+   "text": "Pressure ulcer reconstruction needs prior optimization of nutrition, spasticity, continence or diversion and offloading, plus excision of ulcers, bursae and infected bone; otherwise ulcers recur.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
   "plan": "Hip disarticulation via racquet incision with posterior gluteal flap. No tourniquet: ligate femoral vessels proximal to profunda early. Last-resort salvage level.",
   "indication": [
    {
-    "text": "Last-resort salvage for recurrent hip periprosthetic infection that repeatedly fails treatment, after options such as arthrodesis.",
+    "text": "Last-resort salvage for recurrent hip PJI failing debridement, staged revision and resection arthroplasty (Girdlestone), or with life-threatening sepsis.",
     "cite": [
-     "D5",
      "D39",
-     "D50"
+     "R1"
     ]
    },
    {
-    "text": "Trauma: nonviable limb, irreparable vascular injury, warm ischemia over 8 hours, or severe crush with minimal viable tissue favors amputation.",
+    "text": "Trauma: nonviable limb, irreparable vascular injury, warm ischemia over 6 hours, or severe crush with minimal viable tissue favors amputation.",
     "cite": [
-     "D2",
-     "D38"
+     "D38",
+     "R4"
     ]
    },
    {
@@ -665,10 +727,11 @@
    ],
    "exposure": [
     {
-     "text": "Expose femoral triangle; identify the lateral femoral cutaneous nerve about 10-15 mm medial to the ASIS and protect it.",
+     "text": "Expose femoral triangle; identify the LFCN about 10-15 mm medial to the ASIS and transect it sharply under gentle traction.",
      "cite": [
       "D14",
-      "D25"
+      "D25",
+      "R2"
      ]
     },
     {
@@ -681,11 +744,12 @@
   },
   "steps": [
    {
-    "title": "Raise anterior flap and find LFCN",
-    "text": "Incise racquet, raise skin. Identify LFCN near the anterior limb and protect it.",
+    "title": "Raise anterior flap and cut LFCN",
+    "text": "Incise racquet, raise skin. Identify the LFCN near the anterior limb and transect it under gentle traction.",
     "cite": [
      "D12",
-     "D14"
+     "D14",
+     "R2"
     ]
    },
    {
@@ -802,11 +866,11 @@
    },
    {
     "structure": "Lateral femoral cutaneous nerve",
-    "when": "Near anterior incision, about 10-15 mm medial to ASIS.",
-    "protect": "Identify early and retract; avoid sectioning during flap raise.",
+    "when": "Anterior limb of the incision near the ASIS.",
+    "protect": "Identify, place under gentle traction and transect sharply so the end retracts away from the scar.",
     "cite": [
      "D14",
-     "D25"
+     "R2"
     ]
    },
    {
@@ -970,7 +1034,7 @@
   {
    "id": "trauma",
    "label": "Severe trauma: nonviable limb",
-   "your_case": "Nonviable limb, irreparable vascular injury, warm ischemia over 8 hours, or severe crush with minimal viable tissue.",
+   "your_case": "Nonviable limb, irreparable vascular injury, warm ischemia over 6 hours, or severe crush with minimal viable tissue.",
    "match_terms": [
     "trauma",
     "crush",
@@ -981,7 +1045,7 @@
     "mangled"
    ],
    "is_default": true,
-   "plan": "Disarticulate through damaged tissue with early proximal femoral control and a flap viability check before closure.",
+   "plan": "Disarticulate with early proximal femoral control, debride to viable tissue, and leave open or under NPWT for second-look debridement and delayed closure with the best available flap.",
    "approach_name": "",
    "approach_notes": [
     {
@@ -1021,6 +1085,13 @@
       "D38",
       "D3"
      ]
+    },
+    {
+     "title": "Close now or stage?",
+     "text": "Contaminated or doubtful tissue: leave open or NPWT, second look in 24-48 hours, delayed closure.",
+     "cite": [
+      "R3"
+     ]
     }
    ],
    "danger": [
@@ -1054,14 +1125,15 @@
   {
    "id": "recurrent_pji",
    "label": "Recurrent hip PJI failing treatment",
-   "your_case": "Recurrent hip periprosthetic joint infection that repeatedly fails treatment, after options such as arthrodesis.",
+   "your_case": "Recurrent hip PJI that fails debridement, staged revision and resection arthroplasty (Girdlestone).",
    "match_terms": [
     "pji",
     "periprosthetic",
     "hip infection",
     "infected",
-    "failed arthrodesis",
-    "recurrent infection"
+    "failed girdlestone",
+    "recurrent infection",
+    "resection arthroplasty"
    ],
    "is_default": false,
    "plan": "Disarticulate as last-resort infection control; take deep cultures and keep infected tissue away from the flap.",
@@ -1097,10 +1169,9 @@
    "decisions": [
     {
      "title": "Salvage options exhausted?",
-     "text": "Disarticulation only after arthrodesis or similar salvage has been considered and failed.",
+     "text": "Disarticulation only after debridement, staged revision and resection arthroplasty have failed, or for life-threatening sepsis.",
      "cite": [
-      "D5",
-      "D50"
+      "R1"
      ]
     }
    ],
@@ -1160,12 +1231,12 @@
      ]
     },
     {
-     "step": "Dissect in tumor-free planes and avoid spilling tumor during removal.",
-     "check": "Specimen intact; no tumor spillage into wound.",
+     "step": "Excise the biopsy tract en bloc with the specimen and dissect in tumor-free planes, designing flaps around the tract and tumor.",
+     "check": "Specimen intact with biopsy tract attached; no tumor spillage into the wound.",
      "mistake": "Local recurrence and need for further surgery.",
      "cite": [
       "D1",
-      "K"
+      "R5"
      ]
     }
    ],
@@ -1205,6 +1276,205 @@
      ]
     }
    ]
+  },
+  {
+   "id": "nsti_sepsis",
+   "label": "Necrotizing infection or sepsis: emergent open disarticulation",
+   "your_case": "Necrotizing soft-tissue infection, gas gangrene or uncontrolled limb sepsis threatening life; emergent disarticulation.",
+   "match_terms": [
+    "necrotizing",
+    "nsti",
+    "necrotizing fasciitis",
+    "gas gangrene",
+    "sepsis",
+    "guillotine"
+   ],
+   "is_default": false,
+   "plan": "Emergent open disarticulation during resuscitation: debride to bleeding viable tissue, leave the wound open, and return for second look within 24-48 hours.",
+   "approach_name": "",
+   "approach_notes": [
+    {
+     "text": "Flaps follow viable tissue; a standard posterior flap may not exist. Extend debridement onto the trunk if fascia is necrotic.",
+     "cite": [
+      "R6"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Control the femoral vessels proximally first.",
+     "check": "Artery and vein ligated separately proximal to the profunda.",
+     "mistake": "Uncontrolled bleeding in a septic, coagulopathic patient.",
+     "cite": [
+      "D15",
+      "R6"
+     ]
+    },
+    {
+     "step": "Debride all necrotic skin, fascia and muscle to bleeding margins.",
+     "check": "Fascia adherent, muscle contractile and bleeding at every margin.",
+     "mistake": "Leaving necrotic fascia lets infection spread proximally and raises mortality.",
+     "cite": [
+      "R6"
+     ]
+    },
+    {
+     "step": "Leave the wound open and send tissue for culture and pathology.",
+     "check": "Packed or NPWT, cultures sent, second look booked.",
+     "mistake": "Primary closure of an infected field brings back sepsis.",
+     "cite": [
+      "R6"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Operate or wait?",
+     "text": "Do not delay for imaging. Operate during resuscitation with broad-spectrum antibiotics plus clindamycin.",
+     "cite": [
+      "R7"
+     ]
+    },
+    {
+     "title": "When to close?",
+     "text": "Delayed closure or flap once repeat debridements show clean, viable margins.",
+     "cite": [
+      "R6"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Femoral artery and vein",
+     "when": "Dissection through inflamed, friable tissue.",
+     "protect": "Proximal control first; ligate artery and vein separately.",
+     "cite": [
+      "D15"
+     ]
+    },
+    {
+     "structure": "Hemodynamic stability",
+     "when": "Septic shock with ongoing blood loss.",
+     "protect": "Blood ready, close talk with anesthesia, work quickly.",
+     "cite": [
+      "R6"
+     ]
+    }
+   ],
+   "weight_bearing": "Not applicable early; mobilize once physiologically stable.",
+   "postop_notes": [
+    {
+     "text": "ICU care. Repeat debridement every 24-48 hours until margins are clean.",
+     "cite": [
+      "R6"
+     ]
+    },
+    {
+     "text": "Culture-directed antibiotics with infectious disease.",
+     "cite": [
+      "R7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paraplegic_pressure_ulcer",
+   "label": "Paraplegic with pressure ulcers and osteomyelitis",
+   "your_case": "Paraplegic patient with nonhealing ischial, trochanteric or perineal pressure ulcers and septic hip or femoral osteomyelitis, often after failed flaps.",
+   "match_terms": [
+    "paraplegic",
+    "paraplegia",
+    "spinal cord injury",
+    "pressure ulcer",
+    "pressure sore",
+    "decubitus ulcer",
+    "total thigh flap"
+   ],
+   "is_default": false,
+   "plan": "Excise ulcers, bursae and infected bone, disarticulate, and fillet the thigh as a total-thigh flap on the femoral vessels to cover the ulcers and acetabulum.",
+   "approach_name": "",
+   "approach_notes": [
+    {
+     "text": "Design incisions around the ulcers. Fillet the femur out and keep thigh skin and muscle as the flap.",
+     "cite": [
+      "R8"
+     ]
+    },
+    {
+     "text": "Do not ligate the femoral vessels proximally; they are the flap pedicle. Plan with plastics.",
+     "cite": [
+      "R8"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Excise ulcers, bursae and sinus tracts and debride infected pelvic bone.",
+     "check": "Clean margins; cultures and bone biopsy sent.",
+     "mistake": "Retained bursa or osteomyelitis leads to flap failure and recurrent ulcer.",
+     "cite": [
+      "R9"
+     ]
+    },
+    {
+     "step": "Fillet the femur while preserving the femoral vessels as the pedicle.",
+     "check": "Femoral vessels intact; flap edges bleed.",
+     "mistake": "Routine proximal femoral ligation devascularizes the total-thigh flap.",
+     "cite": [
+      "R8"
+     ]
+    },
+    {
+     "step": "Inset the flap over the ulcer defects and acetabulum with drains.",
+     "check": "Tension-free cover with dead space obliterated.",
+     "mistake": "Tension or dead space leads to dehiscence and recurrence.",
+     "cite": [
+      "R8"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Optimized?",
+     "text": "Nutrition, spasticity, continence or diversion and offloading are addressed before surgery, or ulcers recur.",
+     "cite": [
+      "R9"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Femoral vessels (flap pedicle)",
+     "when": "Anterior dissection and femoral filleting.",
+     "protect": "Preserve and protect; do not follow the standard proximal ligation step.",
+     "cite": [
+      "R8"
+     ]
+    },
+    {
+     "structure": "Pelvic bone bed",
+     "when": "Debriding osteomyelitic ischium or acetabulum.",
+     "protect": "Debride to bleeding bone; control oozing before inset.",
+     "cite": [
+      "R9"
+     ]
+    }
+   ],
+   "weight_bearing": "Not applicable; strict pressure offloading and turning schedule.",
+   "postop_notes": [
+    {
+     "text": "Pressure-relieving mattress and turns; no sitting on the flap until plastics clears it.",
+     "cite": [
+      "R9"
+     ]
+    },
+    {
+     "text": "Bowel and bladder management to keep the wound clean.",
+     "cite": [
+      "R9"
+     ]
+    }
+   ]
   }
  ],
  "gaps": [
@@ -1216,5 +1486,12 @@
   "Flap design specifics are per surgeon preference; not defined in evidence.",
   "Variant case mix and most-common version not verified; trauma chosen as default for clinical frequency.",
   "Syme, Lisfranc, Chopart, transfemoral and knee disarticulation lines excluded as other procedures."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 14
+  }
  ]
 }

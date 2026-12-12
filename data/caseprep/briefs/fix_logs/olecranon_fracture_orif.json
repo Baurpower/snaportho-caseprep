@@ -1,0 +1,22 @@
+{
+ "slug": "olecranon_fracture_orif",
+ "fixed": [
+  {
+   "location": "variants[0].match_terms",
+   "severity": "minor",
+   "before": "[\"tension band\", \"tbw\", \"transverse\", \"simple\", \"mayo ii\", \"k-wire\", \"figure of eight\"]",
+   "after": "[\"tension band\", \"tbw\", \"transverse\", \"simple\", \"mayo iia\", \"k-wire\", \"figure of eight\"]"
+  },
+  {
+   "location": "variants[1].match_terms",
+   "severity": "minor",
+   "before": "[\"plate\", \"comminuted\", \"oblique\", \"fracture dislocation\", \"trans-olecranon\", \"mayo iii\", \"unstable\", \"bridge plate\", \"coronoid\"]",
+   "after": "[\"plate\", \"comminuted\", \"oblique\", \"fracture dislocation\", \"trans-olecranon\", \"mayo iib\", \"mayo iii\", \"unstable\", \"bridge plate\", \"coronoid\"]"
+  }
+ ],
+ "declined": [],
+ "variants_added": [],
+ "structural": [
+  "Routed Mayo IIA to tension band and Mayo IIB (comminuted) to the plate variant."
+ ]
+}

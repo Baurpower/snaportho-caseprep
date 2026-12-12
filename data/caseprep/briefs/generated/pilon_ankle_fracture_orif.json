@@ -867,6 +867,20 @@
    "source": [
     "Board fact: Spanning external fixation restores pilon length and alignment"
    ]
+  },
+  "R1": {
+   "text": "The anterolateral approach to the plafond exposes Chaput and the central and lateral plafond well, but access to the medial malleolus and medial column is limited.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "The anteromedial approach to the distal tibia has no true internervous plane; it runs medial to tibialis anterior without entering its sheath.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
@@ -949,10 +963,11 @@
      ]
     },
     {
-     "text": "Anteromedial: between the deep peroneal and tibial nerves, along the medial border of tibialis anterior.",
+     "text": "Anteromedial: medial to tibialis anterior without entering its sheath; no true internervous plane, though the board answer calls it deep peroneal-tibial.",
      "cite": [
       "F20",
-      "D22"
+      "D22",
+      "R2"
      ]
     },
     {
@@ -1318,10 +1333,11 @@
      ]
     },
     {
-     "text": "Board answer: it allows visualization and reduction of the entire articular surface. Extend distally or elevate the EDB for a talar-neck distractor pin.",
+     "text": "Board answer: whole articular surface; in practice medial column access is limited and may need a medial window. Extend distally or elevate EDB for a talar-neck pin.",
      "cite": [
       "F21",
-      "D21"
+      "D21",
+      "R1"
      ]
     }
    ],
@@ -1591,5 +1607,12 @@
   "Prone positioning for the posterolateral approach is based on standard technique (K), not evidence.",
   "Tourniquet time limits and regional block choice not specified.",
   "Fixation strategy for simple intra-articular patterns (IM nail plus percutaneous articular fixation, F19/D51) not developed as a variant because it is not ORIF."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 2
+  }
  ]
 }

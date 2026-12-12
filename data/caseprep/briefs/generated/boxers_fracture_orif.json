@@ -689,6 +689,20 @@
    "source": [
     "Board fact: ECU pulls fifth metacarpal dorsally and proximally in ulnar CMC injury"
    ]
+  },
+  "R1": {
+   "text": "Fight-bite wounds need IV antibiotics covering Eikenella corrodens, streptococci, Staphylococcus aureus and anaerobes, usually ampicillin-sulbactam.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "The Jahss position (PIP flexed 90 degrees) is for reduction only; immobilizing the PIP flexed causes contracture, so splint intrinsic plus.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
@@ -788,10 +802,12 @@
    },
    {
     "title": "Jahss reduction",
-    "text": "Flex MCP and PIP to 90 degrees, then push dorsally on the metacarpal head through the proximal phalanx.",
+    "text": "Flex MCP and PIP to 90 degrees and push dorsally through the proximal phalanx. Never immobilize in this position; splint intrinsic plus.",
     "cite": [
      "D20",
-     "D64"
+     "D64",
+     "D45",
+     "R2"
     ]
    },
    {
@@ -879,7 +895,7 @@
    },
    {
     "title": "Shortening acceptable?",
-    "text": "About 2-5 mm is tolerable without scissoring. Restore length: shortening causes MCP extensor lag.",
+    "text": "About 2-5 mm of shortening is tolerable; more causes MCP extensor lag, about 7 degrees per 2 mm. Rotation, not shortening, causes scissoring.",
     "cite": [
      "D5",
      "F6",
@@ -1201,7 +1217,7 @@
    "critical_moments": [
     {
      "step": "Incision and nerve mobilization.",
-     "check": "Dorsal sensory branch identified and mobilized. Extensor mechanism lies ulnar to dissection.",
+     "check": "Dorsal sensory branch identified and mobilized. Dissection stays ulnar to EDM; the extensor mechanism lies radial to it.",
      "mistake": "Nerve retracted under tension or cut, causing numbness or painful neuroma.",
      "cite": [
       "A4",
@@ -1314,11 +1330,11 @@
     },
     {
      "step": "Antibiotics and closure decision.",
-     "check": "Antibiotics per protocol started. Closure choice documented.",
+     "check": "IV ampicillin-sulbactam (covers Eikenella, strep, staph and anaerobes) started. Closure choice documented.",
      "mistake": "Closing a contaminated wound tight invites infection.",
      "cite": [
       "D71",
-      "K"
+      "R1"
      ]
     }
    ],
@@ -1362,5 +1378,12 @@
   "D12 contains an unclear phrase about prepping both hands; not used.",
   "Screw diameter, pin number and pin diameter are not in the evidence. Use surgeon preference.",
   "Plate type and removal policy after open fixation are not in the evidence."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 4
+  }
  ]
 }

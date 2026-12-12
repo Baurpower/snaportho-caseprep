@@ -823,6 +823,27 @@
    "source": [
     "Board fact: Coracoacromial ligament absence does not worsen tendon transfer"
    ]
+  },
+  "R1": {
+   "text": "During subscapularis mobilization the axillary nerve runs along the inferior border of the subscapularis and the musculocutaneous nerve and brachial plexus lie medial to the coracoid; releases stay superior, anterior and lateral to the coracoid.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "Superior capsular reconstruction is for Hamada grade 1-2 shoulders; Hamada 3 or more is a contraindication.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R3": {
+   "text": "Dyspnea after an interscalene block is most often ipsilateral phrenic nerve palsy, which occurs in nearly all patients; pneumothorax is rare but should be excluded with a chest X-ray.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
@@ -1112,9 +1133,10 @@
    {
     "structure": "Lung",
     "when": "Interscalene or supraclavicular block; arthroscopy",
-    "protect": "Recognize post-op dyspnea; get a chest X-ray for pneumothorax.",
+    "protect": "Post-op dyspnea is usually phrenic palsy from the block; get a chest X-ray to rule out pneumothorax.",
     "cite": [
-     "D38"
+     "D38",
+     "R3"
     ]
    }
   ],
@@ -1126,7 +1148,7 @@
    "follow_up": "Wound check and suture removal at 10-14 days, then roughly 6 weeks, 3 months, 6 months and 1 year.",
    "red_flags": [
     "Wound drainage, fever or late pain: think infection, including Cutibacterium acnes; hold cultures 7-21 days",
-    "Shortness of breath after block: rule out pneumothorax",
+    "Shortness of breath after block: usually phrenic nerve palsy, but get a chest X-ray to rule out pneumothorax",
     "Sudden loss of motion or a pop with weakness: suspect early repair failure"
    ],
    "ask_attending": [
@@ -1402,11 +1424,12 @@
     },
     {
      "title": "SCR candidate?",
-     "text": "Requires a younger active patient, Hamada under 2 (3 or more is a contraindication), intact/reparable subscapularis and intact deltoid.",
+     "text": "Requires a younger active patient, Hamada 1-2 (3 or more is a contraindication), intact or reparable subscapularis and intact deltoid.",
      "cite": [
       "D47",
       "D90",
-      "F10"
+      "F10",
+      "R2"
      ]
     },
     {
@@ -1584,7 +1607,24 @@
      ]
     }
    ],
-   "danger": [],
+   "danger": [
+    {
+     "structure": "Axillary nerve",
+     "when": "Releasing or mobilizing the inferior subscapularis",
+     "protect": "Release superior and anterior only; stay off the inferior border of the muscle.",
+     "cite": [
+      "R1"
+     ]
+    },
+    {
+     "structure": "Musculocutaneous nerve and brachial plexus",
+     "when": "Releases or instruments medial to the coracoid",
+     "protect": "Stay lateral to the coracoid during releases and portal work.",
+     "cite": [
+      "R1"
+     ]
+    }
+   ],
    "weight_bearing": "",
    "postop_notes": [
     {
@@ -1601,5 +1641,12 @@
   "No evidence for specific ER limits after subscapularis repair.",
   "No evidence on structures at risk specific to anterior subscapularis work (e.g. musculocutaneous nerve).",
   "No evidence on lateral decubitus setup details or traction weights."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 6
+  }
  ]
 }

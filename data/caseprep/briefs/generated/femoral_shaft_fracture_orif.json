@@ -789,6 +789,41 @@
    "source": [
     "Board fact: Retrograde nailing causes interlocking screw irritation"
    ]
+  },
+  "R1": {
+   "text": "Adult femoral shaft plating uses a broad 4.5 mm plate, long enough for at least 8 cortices (4 bicortical screws) on each side in compression plating; a narrow plate is reserved for a small femur.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "Simple femoral shaft patterns are fixed with absolute stability (lag screw plus neutralization plate, or compression plating) with the plate on the lateral tension side.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R3": {
+   "text": "In the lateral approach vastus lateralis is retracted anteriorly and retractors stay on bone, so the medially placed femoral vessels are never exposed.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R4": {
+   "text": "Bridge plating of comminuted femoral shaft fractures uses a long plate (plate span ratio about 3 or more), screw density under 0.5, and empty holes over the comminution for an adequate working length.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R5": {
+   "text": "After femoral shaft plating, protected (touch-down to partial) weight bearing is usual until callus forms, typically 6-12 weeks, unlike after statically locked nailing.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
@@ -931,11 +966,11 @@
    },
    {
     "title": "Protect neurovascular bundles",
-    "text": "Keep retractors lateral on bone. Retract the femoral bundle anteromedially gently. Protect the sciatic nerve posteriorly; use hip extension and knee flexion to relax.",
+    "text": "Retract vastus lateralis anteriorly and keep retractors on bone so the medial femoral vessels are never reached. Protect the sciatic nerve posteriorly; hip extension and knee flexion relax it.",
     "cite": [
-     "D29",
-     "D30",
-     "D9"
+     "R3",
+     "D9",
+     "D30"
     ]
    },
    {
@@ -977,9 +1012,10 @@
     ]
    },
    {
-    "title": "Broad or narrow plate?",
-    "text": "Evidence allows either broad or narrow lateral plate. Choice is attending-dependent; confirm before the case.",
+    "title": "Plate choice",
+    "text": "Adult femur: broad 4.5 mm plate, long enough for at least 8 cortices (4 bicortical screws) each side in compression plating; narrow plate only for a small femur.",
     "cite": [
+     "R1",
      "D10"
     ]
    },
@@ -1061,7 +1097,7 @@
   ],
   "postop": {
    "immobilization": "Typically none after plate fixation; confirm with attending.",
-   "weight_bearing": "Confirm with attending (see ask_attending).",
+   "weight_bearing": "Typically touch-down to partial weight bearing for 6-12 weeks after plating, advancing with callus; confirm with attending.",
    "motion": "Knee and hip motion protocol per attending.",
    "dvt": "Prophylaxis agent and duration per attending.",
    "follow_up": "Full-length femur radiographs at follow-up; interval per attending.",
@@ -1081,7 +1117,8 @@
     "D31",
     "D30",
     "D29",
-    "D7"
+    "D7",
+    "R5"
    ]
   },
   "must_know": [
@@ -1191,7 +1228,7 @@
     "simple"
    ],
    "is_default": true,
-   "plan": "Direct lateral exposure, anatomic reduction, and lateral plate fixation.",
+   "plan": "Direct lateral exposure, anatomic reduction, interfragmentary compression (lag screw or compression plating) with a broad lateral plate on the tension side.",
    "approach_name": "",
    "approach_notes": [],
    "critical_moments": [
@@ -1227,9 +1264,10 @@
    ],
    "decisions": [
     {
-     "title": "Broad or narrow plate?",
-     "text": "Attending-dependent; evidence allows either broad or narrow lateral plate.",
+     "title": "Plate choice",
+     "text": "Broad 4.5 mm lateral plate for the adult femur; narrow plate only for a small femur.",
      "cite": [
+      "R1",
       "D10"
      ]
     },
@@ -1309,12 +1347,13 @@
     },
     {
      "step": "Indirect reduction and rotation check before locking",
-     "check": "Length, alignment, and rotation confirmed on fluoroscopy and against the contralateral femur before locking screws.",
+     "check": "Length, alignment and rotation match the contralateral femur on fluoroscopy before any screw; the plate spans well beyond the comminution.",
      "mistake": "Comminution with indirect reduction increases malrotation risk; the deformity is locked in.",
      "cite": [
       "F6",
       "F1",
-      "D24"
+      "D24",
+      "R4"
      ]
     },
     {
@@ -1334,6 +1373,13 @@
      "cite": [
       "A44",
       "F6"
+     ]
+    },
+    {
+     "title": "Bridge construct",
+     "text": "Long plate (span ratio about 3), screw density under 0.5, holes left empty over the comminution so the construct stays relatively flexible.",
+     "cite": [
+      "R4"
      ]
     }
    ],
@@ -1365,7 +1411,7 @@
      ]
     }
    ],
-   "weight_bearing": "Confirm with attending; comminuted bridge-plating protocol is not in evidence.",
+   "weight_bearing": "Typically touch-down to partial weight bearing until callus, often 6-12 weeks; confirm with attending.",
    "postop_notes": [
     {
      "text": "Monitor thigh compartments as for open plating; comminuted and closed fractures bleed.",
@@ -1390,5 +1436,12 @@
   "Post-op compartment check frequency and duration are not in the evidence.",
   "Most F-series board facts concern intramedullary nailing and were not used except where they apply to any fixation (rotation, fracture table, neck fracture, comminution).",
   "Damage-control external fixation pin technique (A24-A34) is not part of this ORIF case and was not used."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 9
+  }
  ]
 }

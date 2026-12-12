@@ -1,0 +1,25 @@
+{
+ "slug": "metacarpal_fracture_orif",
+ "fixed": [
+  {
+   "location": "variants[2].match_terms",
+   "severity": "major",
+   "before": "[\"baby bennett\", \"bennett\", \"fifth base\", \"5th base\", \"cmc\", \"carpometacarpal\", \"fracture-dislocation\", \"base\", \"ulnar cmc\", \"reverse bennett\"]",
+   "after": "[\"baby bennett\", \"reverse bennett\", \"fifth base\", \"5th base\", \"fifth cmc\", \"5th cmc\", \"small finger cmc\", \"ulnar cmc\", \"carpometacarpal\", \"hamatometacarpal\"]"
+  },
+  {
+   "location": "common.steps[1].text",
+   "severity": "minor",
+   "before": "Use the Jahss maneuver: MCP and PIP flexed to 90 degrees, dorsal force on the metacarpal head through the proximal phalanx. Reassess rotation.",
+   "after": "Neck: Jahss maneuver. Shaft: traction, rotation correction and direct pressure. CMC: longitudinal traction with pressure over the dorsal base. Reassess rotation."
+  }
+ ],
+ "declined": [],
+ "variants_added": [
+  "transverse_shaft",
+  "thumb_base"
+ ],
+ "structural": [
+  "Replaced bare 'bennett', 'cmc', 'base' and unmatchable 'fracture-dislocation' terms in the fifth-base variant so thumb fractures no longer route there."
+ ]
+}

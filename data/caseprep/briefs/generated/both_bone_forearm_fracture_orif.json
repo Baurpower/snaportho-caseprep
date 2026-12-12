@@ -1135,6 +1135,13 @@
    "source": [
     "Board fact: Superficial radial nerve course along brachioradialis dorsal side"
    ]
+  },
+  "R1": {
+   "text": "An unstable DRUJ after forearm fixation is commonly transfixed with K-wires in its most stable position (usually supination) for about 4-6 weeks; duration varies by surgeon.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
@@ -1618,11 +1625,11 @@
    "decisions": [
     {
      "title": "Pin the DRUJ?",
-     "text": "If it is unstable, K-wire in the most stable position for about 3 weeks. If irreducible, open the DRUJ and repair the capsule.",
+     "text": "If it is unstable, K-wire the DRUJ in its most stable position (usually supination) for about 4-6 weeks; confirm duration with the attending. If irreducible, open the DRUJ and repair the capsule.",
      "cite": [
       "D51",
       "A21",
-      "A22"
+      "R1"
      ]
     }
    ],
@@ -1719,7 +1726,7 @@
     "thompson",
     "dorsal",
     "supinator",
-    "pin"
+    "posterior interosseous nerve"
    ],
    "is_default": false,
    "plan": "Proximal Henry in full supination, or Thompson dorsal, protecting the PIN; plate the ulna through its own incision.",
@@ -1891,5 +1898,12 @@
   "No evidence on splint duration or specific return-to-activity timing.",
   "No evidence on routine heterotopic ossification prophylaxis at index surgery.",
   "D41 (six cortices) and F22 (eight cortices for immediate WBAT) define different thresholds; clarify the construct goal."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 2
+  }
  ]
 }

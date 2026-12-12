@@ -1,0 +1,42 @@
+{
+ "slug": "cubital_tunnel_release",
+ "fixed": [
+  {
+   "location": "variants[1].decisions[0].text",
+   "severity": "major",
+   "before": "Submuscular is generally reserved for revision or instability; subcutaneous is not recommended for idiopathic disease. Confirm the choice with the attending.",
+   "after": "Both subcutaneous and submuscular anterior transposition are accepted for an unstable nerve; submuscular is favored for revision or thin patients. Confirm with the attending."
+  },
+  {
+   "location": "variants[1].approach_notes[1].text",
+   "severity": "major",
+   "before": "Submuscular transposition is generally reserved for revision or instability. Subcutaneous transposition is not recommended for idiopathic disease.",
+   "after": "Subcutaneous or submuscular transposition both suit an unstable nerve; submuscular is favored for revision or thin patients."
+  },
+  {
+   "location": "common.decisions[2].text",
+   "severity": "minor",
+   "before": "Adding transposition without indication raises complication rates. Subcutaneous transposition is not recommended for idiopathic disease.",
+   "after": "Adding transposition without indication raises complication rates. Routine transposition of a stable nerve is not recommended for idiopathic disease."
+  },
+  {
+   "location": "common.must_know[2].text",
+   "severity": "minor",
+   "before": "Anterior transposition adds complications without improving outcomes in idiopathic disease; submuscular transposition is reserved for revision or instability.",
+   "after": "Transposing a stable nerve adds complications without improving outcomes in idiopathic disease; submuscular transposition is reserved for revision or instability."
+  },
+  {
+   "location": "variants[1].critical_moments[2]",
+   "severity": "major",
+   "before": "Check for tethering or a kink after transposition.",
+   "after": "Excise the distal medial intermuscular septum and release distal FCU and flexor-pronator fascia, then check for tethering or kink through full motion."
+  }
+ ],
+ "declined": [],
+ "variants_added": [
+  "revision"
+ ],
+ "structural": [
+  "override written: D33 and D60 read as if subcutaneous transposition is never indicated in idiopathic disease; the evidence is against routine transposition of a stable nerve."
+ ]
+}

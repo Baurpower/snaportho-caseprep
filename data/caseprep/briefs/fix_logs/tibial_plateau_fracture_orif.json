@@ -1,0 +1,38 @@
+{
+ "slug": "tibial_plateau_fracture_orif",
+ "fixed": [
+  {
+   "location": "common.oral_questions[1]",
+   "severity": "minor",
+   "before": "Saphenous nerve and vein and the posterior tibial recurrent artery. The popliteal bundle lies behind popliteus.",
+   "after": "Saphenous nerve and vein and the inferior medial genicular artery; the popliteal artery and tibial nerve lie behind popliteus and medial gastrocnemius."
+  },
+  {
+   "location": "variants[1].match_terms",
+   "severity": "minor",
+   "before": "[\"medial\", \"schatzker iv\", \"schatzker 4\", \"posteromedial\", \"medial plateau\", \"shear\"]",
+   "after": "[\"medial plateau\", \"medial condyle\", \"medial tibial plateau\", \"schatzker iv\", \"schatzker 4\", \"posteromedial shear\"]"
+  },
+  {
+   "location": "variants[0].match_terms (bare 'lateral', 'split', 'depression' pulled bicondylar prompts to the default lateral variant)",
+   "severity": "minor",
+   "before": "[\"lateral\", \"schatzker i\", \"schatzker ii\", \"schatzker iii\", \"split depression\", \"split\", \"depression\", \"lateral plateau\"]",
+   "after": "[\"lateral plateau\", \"lateral tibial plateau\", \"schatzker i\", \"schatzker ii\", \"schatzker iii\", \"split depression\", \"pure depression\"]"
+  },
+  {
+   "location": "variants[2].decisions[0]",
+   "severity": "minor",
+   "before": "Omit it only if the medial plateau and anteromedial cortex are intact and connected to the shaft (AO B pattern).",
+   "after": "Omit it only for a simple, noncomminuted medial line without a posteromedial fragment that reduces anatomically and is held by lateral locking screws."
+  }
+ ],
+ "declined": [
+  {
+   "location": "variants[0].decisions[0]",
+   "severity": "major",
+   "reason": "Depression >10 mm (Ringus) is the tested board fact F9; Gardner's >6 mm is a second accepted threshold, so >10 mm is not wrong."
+  }
+ ],
+ "variants_added": [],
+ "structural": []
+}

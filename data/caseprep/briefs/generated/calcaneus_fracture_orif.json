@@ -1095,6 +1095,34 @@
    "source": [
     "Board fact: Sanders grading uses posterior facet fracture lines"
    ]
+  },
+  "R1": {
+   "text": "Displaced tongue-type fractures are treated urgently, ideally within about 24 hours, by Essex-Lopresti reduction: a posterior Schanz pin levers the tongue down with the foot plantarflexed, then posterior-to-anterior lag screws.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "Residual calcaneal tuberosity varus overloads the lateral foot; an unreduced lateral wall blowout leaves a wide heel with peroneal and subfibular impingement.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R3": {
+   "text": "Subtalar arthrodesis is positioned in about 5 degrees of hindfoot valgus with talar declination restored; varus or equinus fusion overloads the lateral foot.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R4": {
+   "text": "After percutaneous tongue-type fixation, watch posterior heel skin and early radiographs; Achilles pull can displace the fragment, and prominent posterior screw heads can erode skin.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
@@ -1270,11 +1298,12 @@
   "decisions": [
    {
     "title": "Urgent or delayed fixation?",
-    "text": "Tongue-type displacement needs urgent fixation. Otherwise wait for soft tissue. Reduction delayed beyond 14 days is associated with poorer outcomes.",
+    "text": "Displaced tongue-type: urgent Essex-Lopresti percutaneous reduction and lag screws, ideally within 24 hours, to save posterior skin. Otherwise wait for soft tissue; beyond 14 days does worse.",
     "cite": [
      "D5",
      "D49",
-     "F2"
+     "F2",
+     "R1"
     ]
    },
    {
@@ -1546,11 +1575,12 @@
     {
      "step": "Apply Schanz pin traction and valgus before final fixation.",
      "check": "Height, length and tuberosity varus corrected on lateral and Harris axial views.",
-     "mistake": "Missed tuberosity varus gives a wide, shoe-wear-prone heel.",
+     "mistake": "Missed tuberosity varus overloads the lateral foot; an unreduced lateral wall leaves a wide heel with peroneal and subfibular impingement.",
      "cite": [
       "D24",
       "D44",
-      "D52"
+      "D52",
+      "R2"
      ]
     }
    ],
@@ -1744,12 +1774,12 @@
      ]
     },
     {
-     "step": "Position the subtalar fusion in neutral hindfoot alignment.",
-     "check": "Hindfoot neutral on Harris view. Fusion surfaces congruent.",
+     "step": "Position the subtalar fusion in about 5 degrees of hindfoot valgus with talar declination restored.",
+     "check": "Slight hindfoot valgus on Harris view. Fusion surfaces congruent.",
      "mistake": "Varus or equinus fusion causes shoe wear and malalignment.",
      "cite": [
       "D52",
-      "K"
+      "R3"
      ]
     },
     {
@@ -1801,6 +1831,131 @@
      ]
     }
    ]
+  },
+  {
+   "id": "tongue_type_percutaneous",
+   "label": "Displaced tongue-type: urgent Essex-Lopresti percutaneous fixation",
+   "your_case": "Displaced tongue-type or tuberosity fracture threatening the posterior heel skin; fixed urgently rather than waiting for swelling.",
+   "match_terms": [
+    "tongue",
+    "tongue type",
+    "essex lopresti",
+    "tuberosity fracture",
+    "tuberosity avulsion",
+    "beak fracture",
+    "posterior skin",
+    "skin tenting"
+   ],
+   "is_default": false,
+   "plan": "Urgent, ideally within 24 hours: lever the tongue down with a posterior Schanz pin, foot plantarflexed, then fix with posterior-to-anterior lag screws.",
+   "approach_name": "Percutaneous posterior (Essex-Lopresti) reduction",
+   "approach_notes": [
+    {
+     "text": "Prone or lateral with the heel free; stab incision beside, not over, the lateral Achilles border, posterior to the sural nerve.",
+     "cite": [
+      "A36",
+      "A37"
+     ]
+    },
+    {
+     "text": "Plantarflex the foot to relax the Achilles while levering the tongue fragment down to restore the posterior facet.",
+     "cite": [
+      "R1",
+      "A36"
+     ]
+    },
+    {
+     "text": "If the facet will not reduce closed, open through a sinus tarsi or posterior window.",
+     "cite": [
+      "A44",
+      "A33"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Check the posterior heel skin first.",
+     "check": "Blanching or tenting over the tuberosity: plantarflexion splint and urgent OR.",
+     "mistake": "Waiting for the wrinkle sign lets posterior skin necrose and turns a closed fracture open.",
+     "cite": [
+      "F2",
+      "D5",
+      "D78"
+     ]
+    },
+    {
+     "step": "Lever the tongue down with a posterior Schanz pin, foot plantarflexed.",
+     "check": "Lateral and Broden views show the posterior facet and Böhler angle restored.",
+     "mistake": "Levering against a tight Achilles, or a pin in the wrong fragment, fails to reduce the tongue.",
+     "cite": [
+      "R1"
+     ]
+    },
+    {
+     "step": "Fix with posterior-to-anterior lag screws perpendicular to the fracture line.",
+     "check": "Screws below the posterior facet on lateral and axial views, compressing the fracture.",
+     "mistake": "Intra-articular screws, or too little fixation, so Achilles pull redisplaces the fragment.",
+     "cite": [
+      "D39",
+      "R1"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Percutaneous or open?",
+     "text": "Percutaneous for a simple tongue that reduces closed; open through a small window if the facet is comminuted or will not reduce.",
+     "cite": [
+      "A44",
+      "A33",
+      "R1"
+     ]
+    },
+    {
+     "title": "Timing",
+     "text": "Do not wait for swelling to settle; skin threat makes this the exception to delayed calcaneal fixation.",
+     "cite": [
+      "F2",
+      "D5"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Posterior heel skin",
+     "when": "Displaced tongue fragment before reduction, or prominent screw heads",
+     "protect": "Plantarflexion splint, urgent reduction, countersink posterior screw heads.",
+     "cite": [
+      "F2",
+      "D5",
+      "R4"
+     ]
+    },
+    {
+     "structure": "Sural nerve and Achilles tendon",
+     "when": "Posterolateral stab incisions and screw insertion",
+     "protect": "Incise beside the Achilles, posterior to the sural nerve; blunt spread to bone; drill sleeve.",
+     "cite": [
+      "A37",
+      "A41"
+     ]
+    }
+   ],
+   "weight_bearing": "Non-weight bearing; duration per attending. Avoid forceful push-off until the tongue fragment has healed.",
+   "postop_notes": [
+    {
+     "text": "Check the posterior heel skin at every visit; a prominent screw head can erode it.",
+     "cite": [
+      "R4"
+     ]
+    },
+    {
+     "text": "Early radiographs: Achilles pull can redisplace the fragment.",
+     "cite": [
+      "R4"
+     ]
+    }
+   ]
   }
  ],
  "gaps": [
@@ -1811,5 +1966,12 @@
   "Subtalar arthrodesis technique (decortication, graft, positioning numbers) not in evidence.",
   "Compartment syndrome monitoring thresholds not in evidence.",
   "Timing window for minimally invasive fixation: within 2 weeks (D38) vs delay past 7-10 days raises wound risk (D49); confirm local practice."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 5
+  }
  ]
 }

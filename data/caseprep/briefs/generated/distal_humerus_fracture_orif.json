@@ -1117,10 +1117,45 @@
    "source": [
     "Board fact: PABCN locates radial nerve proximally in posterolateral approach"
    ]
+  },
+  "R1": {
+   "text": "Olecranon osteotomy is indicated for articular comminution (AO C3) or when the articular surface cannot be seen; paratricipital exposure suits extra-articular and simple articular (C1, selected C2) fractures.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "Low extra-articular supracondylar (transcondylar) distal humerus fractures still need a plate on each column; a single plate suits single-column (Milch) or partial articular fractures.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R3": {
+   "text": "Coronal shear capitellum/trochlea fractures (double-arc sign) are fixed supine through a lateral (Kocher or extensile lateral column) approach with anterior-to-posterior headless compression screws, adding a posterolateral buttress plate for posterior comminution.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R4": {
+   "text": "In the lateral elbow approach, keep the forearm pronated and avoid dissection distal to the annular ligament anteriorly to protect the PIN; preserve the LUCL origin to avoid posterolateral instability.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R5": {
+   "text": "Large trochlear extension of a coronal shear fracture may not be reachable laterally and may need olecranon osteotomy or an added medial exposure.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
-  "plan": "Dual-plate ORIF of a bicolumnar intra-articular distal humerus fracture: reconstruct the articular block, reattach it to the shaft, and fix each column with its own plate, compressing through the supracondylar region.",
+  "plan": "ORIF of a distal humerus fracture: reconstruct the articular surface, reattach it to the shaft, and plate each involved column with compression through the supracondylar region.",
   "indication": [
    {
     "text": "Displaced bicolumnar intra-articular fractures (AO/OTA C, complete articular) in adults are generally treated with ORIF using a separate plate on each column.",
@@ -1153,9 +1188,10 @@
     ]
    },
    {
-    "text": "Position lateral or prone with the arm supported, elbow free to flex, and posterior humerus accessible to fluoroscopy.",
+    "text": "Posterior approaches: lateral or prone with the arm supported and elbow free to flex. Lateral approach for coronal shear: supine with the arm on a hand table.",
     "cite": [
-     "D9"
+     "D9",
+     "R3"
     ]
    },
    {
@@ -1231,7 +1267,7 @@
   "steps": [
    {
     "title": "Protect and release the ulnar nerve",
-    "text": "Find the ulnar nerve proximally, release it through the cubital tunnel to the first FCU motor branch, and keep perineural vessels intact.",
+    "text": "Posterior approaches: find the ulnar nerve proximally, release it through the cubital tunnel to the first FCU motor branch, and keep perineural vessels intact.",
     "cite": [
      "D17",
      "A4"
@@ -1260,12 +1296,13 @@
     ]
    },
    {
-    "title": "Apply the two column plates",
-    "text": "Place a separate plate on each column, parallel or orthogonal. Pass every distal screw through a plate and use the longest screws that fit.",
+    "title": "Apply the column plates",
+    "text": "Plate each involved column, both for bicolumnar and low supracondylar fractures, parallel or orthogonal. Pass every distal screw through a plate and use the longest screws that fit.",
     "cite": [
      "D27",
      "D39",
-     "D41"
+     "D41",
+     "R2"
     ]
    },
    {
@@ -1315,10 +1352,11 @@
    },
    {
     "title": "Osteotomy or paratricipital?",
-    "text": "Use paratricipital for simple bicolumnar fractures; switch to olecranon osteotomy if anterior comminution or poor articular view.",
+    "text": "Paratricipital for extra-articular and simple articular (C1, selected C2) fractures. Olecranon osteotomy for articular comminution (C3) or when the articular surface cannot be seen.",
     "cite": [
-     "D18",
-     "D50"
+     "A32",
+     "D50",
+     "R1"
     ]
    },
    {
@@ -1543,21 +1581,23 @@
  "variants": [
   {
    "id": "bicolumnar_no_anterior_comminution",
-   "label": "Bicolumnar intra-articular, no anterior comminution (paratricipital)",
-   "your_case": "AO/OTA C fracture with both columns displaced, articular surface visible through paratricipital windows, no anterior comminution.",
+   "label": "Bicolumnar simple articular or low supracondylar (paratricipital dual plating)",
+   "your_case": "Bicolumnar fracture, simple articular (C1, selected C2) or low extra-articular supracondylar, with the joint visible through paratricipital windows.",
    "match_terms": [
     "bicolumnar",
     "c1",
     "c2",
-    "c3",
+    "simple articular",
     "complete articular",
-    "intra-articular",
+    "supracondylar",
+    "transcondylar",
+    "extra-articular",
+    "extraarticular",
+    "ao a",
     "paratricipital",
-    "no anterior comminution",
     "dual plate",
     "t fracture",
-    "y fracture",
-    "schatzker"
+    "y fracture"
    ],
    "is_default": true,
    "plan": "Paratricipital dual-plate fixation of both columns after articular block reconstruction, keeping the olecranon intact as a template.",
@@ -1642,16 +1682,18 @@
   },
   {
    "id": "anterior_comminution_osteotomy",
-   "label": "Bicolumnar with anterior comminution or poor visualization (olecranon osteotomy)",
-   "your_case": "Bicolumnar fracture with anterior comminution, or articular surface not visible through paratricipital windows, requiring olecranon osteotomy.",
+   "label": "Articular comminution (C3) or joint not visible (olecranon osteotomy)",
+   "your_case": "Bicolumnar fracture with articular comminution (C3), or an articular surface not visible through paratricipital windows, requiring olecranon osteotomy.",
    "match_terms": [
-    "anterior comminution",
+    "c3",
+    "articular comminution",
+    "comminuted articular",
+    "multifragmentary",
     "olecranon osteotomy",
     "poor visualization",
     "osteotomy",
     "chevron",
     "coronoid",
-    "anterior comminution",
     "bryan morrey"
    ],
    "is_default": false,
@@ -1722,10 +1764,10 @@
     },
     {
      "title": "Osteotomy or triceps-sparing?",
-     "text": "Choose osteotomy when anterior comminution or poor articular view makes paratricipital inadequate.",
+     "text": "Choose osteotomy for articular comminution (C3) or when the articular surface cannot be seen through paratricipital windows.",
      "cite": [
-      "D18",
-      "D50"
+      "D50",
+      "R1"
      ]
     }
    ],
@@ -1769,31 +1811,26 @@
   },
   {
    "id": "single_column_extra_articular",
-   "label": "Single-column or extra-articular (AO A or B, Milch) with simple articular extension",
-   "your_case": "Single-column or extra-articular fracture, or simple partial articular fracture, fixed with one plate through a paratricipital approach.",
+   "label": "Single-column or partial articular (AO B, Milch): one column plate",
+   "your_case": "Single-column (Milch) or partial articular fracture fixed with one column plate. Low extra-articular supracondylar fractures still get a plate on each column.",
    "match_terms": [
     "single column",
     "milch",
-    "extra-articular",
-    "extraarticular",
-    "ao a",
     "ao b",
     "partial articular",
     "lateral column",
     "medial column",
-    "simple",
-    "capitellum",
-    "trochlea"
+    "condyle"
    ],
    "is_default": false,
-   "plan": "Single plate fixation of the involved column or extra-articular fracture through paratricipital exposure; nondisplaced Milch I can be managed in a cast.",
+   "plan": "Single plate on the involved column through paratricipital exposure; nondisplaced Milch I can be managed in a cast.",
    "approach_name": "",
    "approach_notes": [
     {
      "text": "Paratricipital approach is appropriate for extra-articular and simple intra-articular fractures, including selected C1-C2 patterns.",
      "cite": [
       "A32",
-      "D18"
+      "R2"
      ]
     }
    ],
@@ -1847,6 +1884,115 @@
      ]
     }
    ]
+  },
+  {
+   "id": "coronal_shear",
+   "label": "Coronal shear capitellum or trochlea fracture (lateral approach, headless screws)",
+   "your_case": "Coronal-plane shear fracture of the capitellum, with or without trochlear extension (double-arc sign), fixed through a lateral approach.",
+   "match_terms": [
+    "capitellum",
+    "capitellar",
+    "trochlea",
+    "coronal shear",
+    "double arc",
+    "dubberley",
+    "hahn-steinthal",
+    "kocher"
+   ],
+   "is_default": false,
+   "plan": "Supine on a hand table. Lateral approach, reduce the anterior articular fragment, fix with headless compression screws, and buttress the lateral column if the posterior condyle is comminuted.",
+   "approach_name": "Lateral (Kocher or extensile lateral column) approach",
+   "approach_notes": [
+    {
+     "text": "Supine with the arm on a hand table. This variant does not use lateral or prone positioning.",
+     "cite": [
+      "R3"
+     ]
+    },
+    {
+     "text": "Use the Kocher interval, or elevate brachioradialis and ECRL off the lateral supracondylar ridge to open the anterior capsule.",
+     "cite": [
+      "R3",
+      "D5"
+     ]
+    },
+    {
+     "text": "Stay anterior to the LUCL and keep the forearm pronated to move the PIN away.",
+     "cite": [
+      "R4"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Open the anterior capsule above the lateral collateral complex.",
+     "check": "LUCL origin intact on the lateral epicondyle, forearm pronated, no anterior dissection distal to the annular ligament.",
+     "mistake": "Releasing the LUCL causes posterolateral instability. Distal anterior dissection injures the PIN.",
+     "cite": [
+      "R4"
+     ]
+    },
+    {
+     "step": "Reduce the anterior articular fragment and fix with two or more anterior-to-posterior headless compression screws.",
+     "check": "Lateral fluoro shows the double arc gone and screw heads buried below cartilage.",
+     "mistake": "Proud screw heads damage the radial head. An unrecognized trochlear piece loses reduction.",
+     "cite": [
+      "R3",
+      "D5"
+     ]
+    },
+    {
+     "step": "Look for posterior condylar comminution before closing.",
+     "check": "Fragment stable through full flexion and extension under fluoro; lateral column buttressed if the posterior condyle is comminuted.",
+     "mistake": "Screws alone across posterior comminution lose fixation.",
+     "cite": [
+      "R3"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Screws alone or plate?",
+     "text": "Screws alone with an intact posterior condyle. Add a posterolateral buttress plate for posterior comminution.",
+     "cite": [
+      "R3"
+     ]
+    },
+    {
+     "title": "Large trochlear extension?",
+     "text": "If the trochlear fragment cannot be reached laterally, add a medial exposure or convert to olecranon osteotomy.",
+     "cite": [
+      "R5"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Posterior interosseous nerve",
+     "when": "Anterior capsular dissection distal to the radiocapitellar joint",
+     "protect": "Keep the forearm pronated and stay above the annular ligament anteriorly.",
+     "cite": [
+      "R4"
+     ]
+    },
+    {
+     "structure": "LUCL",
+     "when": "Lateral exposure and capsular release",
+     "protect": "Stay anterior to it and preserve its epicondylar origin; repair it if released.",
+     "cite": [
+      "R4"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Early protected motion once the wound allows. Stiffness is the most common complication.",
+     "cite": [
+      "F4"
+     ]
+    }
+   ]
   }
  ],
  "gaps": [
@@ -1855,5 +2001,12 @@
   "No evidence on exact plate system, screw lengths, or K-wire diameters.",
   "No evidence on postoperative sling duration or return-to-activity timing.",
   "Ulnar nerve transposition outcome data not in evidence; only indications given."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 17
+  }
  ]
 }

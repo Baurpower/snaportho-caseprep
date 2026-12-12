@@ -915,6 +915,20 @@
    "source": [
     "Board fact: Figure A shows buttress plate on posteromedial fracture"
    ]
+  },
+  "R1": {
+   "text": "In the posteromedial approach the saphenous nerve and vein and the inferior medial genicular artery are at risk; the popliteal artery and tibial nerve lie behind popliteus and medial gastrocnemius.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "In a bicondylar plateau fracture a lateral locking plate alone is acceptable only for a simple, noncomminuted medial fracture line without a posteromedial fragment that reduces anatomically.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
@@ -1266,10 +1280,11 @@
    },
    {
     "q": "What is at risk in the posteromedial approach?",
-    "a": "Saphenous nerve and vein and the posterior tibial recurrent artery. The popliteal bundle lies behind popliteus.",
+    "a": "Saphenous nerve and vein and the inferior medial genicular artery; the popliteal artery and tibial nerve lie behind popliteus and medial gastrocnemius.",
     "cite": [
      "D34",
-     "D36"
+     "D36",
+     "R1"
     ]
    },
    {
@@ -1313,14 +1328,13 @@
    "label": "Lateral split / split-depression (Schatzker I-III)",
    "your_case": "Lateral plateau split and/or depression with the medial plateau intact and connected to the shaft.",
    "match_terms": [
-    "lateral",
+    "lateral plateau",
+    "lateral tibial plateau",
     "schatzker i",
     "schatzker ii",
     "schatzker iii",
     "split depression",
-    "split",
-    "depression",
-    "lateral plateau"
+    "pure depression"
    ],
    "is_default": true,
    "plan": "Anterolateral approach, submeniscal arthrotomy, elevate and raft the depression, fill the void, apply a lateral buttress plate, repair the meniscus.",
@@ -1395,12 +1409,12 @@
    "label": "Medial plateau / posteromedial shear (Schatzker IV)",
    "your_case": "Medial condyle or posteromedial shear fracture, a fracture-dislocation equivalent.",
    "match_terms": [
-    "medial",
+    "medial plateau",
+    "medial condyle",
+    "medial tibial plateau",
     "schatzker iv",
     "schatzker 4",
-    "posteromedial",
-    "medial plateau",
-    "shear"
+    "posteromedial shear"
    ],
    "is_default": false,
    "plan": "Through the posteromedial interval, reduce the posteromedial fragment directly and buttress it at the apex with a T small fragment plate.",
@@ -1580,11 +1594,11 @@
    "decisions": [
     {
      "title": "Medial plate needed?",
-     "text": "Omit it only if the medial plateau and anteromedial cortex are intact and connected to the shaft (AO B pattern).",
+     "text": "Omit it only for a simple, noncomminuted medial line without a posteromedial fragment that reduces anatomically and is held by lateral locking screws.",
      "cite": [
-      "D47",
       "F1",
-      "F28"
+      "F28",
+      "R2"
      ]
     },
     {
@@ -1631,5 +1645,12 @@
   "Specific ROM limits and brace settings are not specified.",
   "A-lines describe the proximal fibula approach, which is not used here; they are cited only for peroneal nerve risk.",
   "No numbers for weight-bearing progression after calcium phosphate use."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 4
+  }
  ]
 }

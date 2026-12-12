@@ -1,0 +1,50 @@
+{
+ "slug": "rotator_cuff_repair",
+ "fixed": [
+  {
+   "location": "variants[3].danger (was empty)",
+   "severity": "major",
+   "before": "[]",
+   "after": "[{\"structure\": \"Axillary nerve\", \"when\": \"Releasing or mobilizing the inferior subscapularis\", \"protect\": \"Release superior and anterior only; stay off the inferior border of the muscle.\", \"cite\": [\"R1\"]}, {\"structure\": \"Musculocutaneous nerve and brachial plexus\", \"when\": \"Releases or instruments medial to the coracoid\", \"protect\": \"Stay lateral to the coracoid during releases and portal work.\", \"cite\": [\"R1\"]}]"
+  },
+  {
+   "location": "variants[1].decisions[1].text",
+   "severity": "minor",
+   "before": "Requires a younger active patient, Hamada under 2 (3 or more is a contraindication), intact/reparable subscapularis and intact deltoid.",
+   "after": "Requires a younger active patient, Hamada 1-2 (3 or more is a contraindication), intact or reparable subscapularis and intact deltoid."
+  },
+  {
+   "location": "variants[1].decisions[1].cite",
+   "severity": "minor",
+   "before": "[\"D47\", \"D90\", \"F10\"]",
+   "after": "[\"D47\", \"D90\", \"F10\", \"R2\"]"
+  },
+  {
+   "location": "common.postop.red_flags[1]",
+   "severity": "minor",
+   "before": "Shortness of breath after block: rule out pneumothorax",
+   "after": "Shortness of breath after block: usually phrenic nerve palsy, but get a chest X-ray to rule out pneumothorax"
+  },
+  {
+   "location": "common.danger[5].protect (same point)",
+   "severity": "minor",
+   "before": "Recognize post-op dyspnea; get a chest X-ray for pneumothorax.",
+   "after": "Post-op dyspnea is usually phrenic palsy from the block; get a chest X-ray to rule out pneumothorax."
+  },
+  {
+   "location": "common.danger[5].cite",
+   "severity": "minor",
+   "before": "[\"D38\"]",
+   "after": "[\"D38\", \"R3\"]"
+  }
+ ],
+ "declined": [
+  {
+   "location": "common.decisions[0]",
+   "severity": "minor",
+   "reason": "The 12-15 mm AP threshold is repeated across the evidence (three lines) and the grader's confidence is low; double-row in a 15 mm tear is not harmful. Left for surgeon review."
+  }
+ ],
+ "variants_added": [],
+ "structural": []
+}

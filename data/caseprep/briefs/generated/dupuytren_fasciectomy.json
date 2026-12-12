@@ -526,6 +526,13 @@
    "source": [
     "Board fact: Collagenase manipulation timing: next day equals day seven"
    ]
+  },
+  "R1": {
+   "text": "Release extension into some flexion, warm, and wait; if perfusion does not return, explore the digital artery and repair any injury, or use topical vasodilator for spasm.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
@@ -587,10 +594,11 @@
    },
    "intervals": [
     {
-     "text": "Develop the plane with blunt subcutaneous dissection centrally over the phalanx to avoid the neurovascular bundles.",
+     "text": "Raise full-thickness flaps with care; a spiral cord can pull the bundle midline and superficial, so trace it from proximal normal tissue first.",
      "cite": [
-      "D13",
-      "K"
+      "D22",
+      "D16",
+      "D14"
      ]
     },
     {
@@ -698,9 +706,10 @@
    },
    {
     "title": "Digit white after deflation?",
-    "text": "Ease extension by allowing some flexion and warming before closure, per surgeon preference.",
+    "text": "Release extension into some flexion, warm, and wait; if perfusion does not return, explore the digital artery and repair any injury, or use topical vasodilator for spasm.",
     "cite": [
-     "D34"
+     "D34",
+     "R1"
     ]
    }
   ],
@@ -718,10 +727,11 @@
    {
     "structure": "Digital nerve near palmodigital junction",
     "when": "Bundle position is aberrant near the palmodigital junction.",
-    "protect": "Expect the bundle lateral and deep to the spiral cord distal to the MCP; verify its position before cutting.",
+    "protect": "Distal to the MCP the cord runs lateral and deep, pulling the bundle midline and superficial; verify its position before cutting.",
     "cite": [
      "D23",
-     "F1"
+     "F1",
+     "D22"
     ]
    },
    {
@@ -909,11 +919,12 @@
     },
     {
      "step": "Excise the spiral cord distal to the MCP, knowing the bundle's position.",
-     "check": "Bundle lies lateral and deep to the cord distal to the MCP; confirm before cutting.",
+     "check": "The cord runs lateral and deep, so the bundle is displaced midline and superficial near the palmodigital junction; trace it before cutting.",
      "mistake": "Dissecting in the wrong plane near the palmodigital junction injures the bundle.",
      "cite": [
       "D23",
-      "F1"
+      "F1",
+      "D22"
      ]
     },
     {
@@ -1044,5 +1055,17 @@
   "Numeric recurrence and complication rates are not provided.",
   "Graft donor site and graft indications beyond skin tension are not described.",
   "Anesthesia choice is per surgeon; no evidence on preference."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 3
+  },
+  {
+   "at": "2026-12-11",
+   "by": "claude regrade fixes, needs surgeon confirmation",
+   "changes": 1
+  }
  ]
 }

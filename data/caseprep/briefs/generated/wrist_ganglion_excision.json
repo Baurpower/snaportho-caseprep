@@ -500,6 +500,13 @@
    "source": [
     "Board fact: Excise pediatric ganglions only if symptomatic and persistent"
    ]
+  },
+  "R1": {
+   "text": "In Guyon's canal the ulnar nerve and artery are found proximal to the canal, radial to FCU, and traced distally while the roof is released; ganglia there often compress the deep motor branch as it curves around the hook of hamate, where it is easily injured during excision.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
@@ -1070,20 +1077,20 @@
      ]
     },
     {
-     "text": "Identify ulnar nerve and artery within the canal before opening the roof.",
+     "text": "Identify the ulnar nerve and artery proximal to the canal, radial to FCU, and trace them distally as you release the roof.",
      "cite": [
-      "K"
+      "R1"
      ]
     }
    ],
    "critical_moments": [
     {
      "step": "Identify ulnar nerve and artery in the canal before excising the cyst.",
-     "check": "Nerve and artery identified and separated from the cyst.",
+     "check": "Nerve, deep motor branch and artery identified and separated from the cyst.",
      "mistake": "Ulnar nerve or artery injury.",
      "cite": [
       "D26",
-      "K"
+      "R1"
      ]
     },
     {
@@ -1108,12 +1115,12 @@
    ],
    "danger": [
     {
-     "structure": "Ulnar nerve and ulnar artery",
-     "when": "Dissection within Guyon's canal.",
-     "protect": "Identify both before opening the roof and dissect the cyst away from them.",
+     "structure": "Ulnar nerve, deep motor branch and ulnar artery",
+     "when": "Dissection in Guyon's canal and around the hook of hamate.",
+     "protect": "Trace the nerve from proximal; follow the deep motor branch around the hamate hook before excising the cyst.",
      "cite": [
       "D26",
-      "K"
+      "R1"
      ]
     }
    ],
@@ -1141,5 +1148,12 @@
   "F1, F11 and F12 are pediatric facts and were not applied to this adult case.",
   "Arthroscopic technique (D31) is outside this open-excision brief.",
   "No evidence on ulnar nerve recovery timeline or tourniquet time limits."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 4
+  }
  ]
 }

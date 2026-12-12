@@ -1,0 +1,48 @@
+{
+ "slug": "subtrochanteric_femur_fracture_im_nail",
+ "fixed": [
+  {
+   "location": "common.plan",
+   "severity": "minor",
+   "before": "{'text': 'Reduce the proximal fragment out of flexion, abduction and external rotation before guidewire passage, then place a reamed, statically locked long cephalomedullary nail through a trochanteric entry.', 'cite': ['D27', 'D2', 'D3', 'D47', 'D80']}",
+   "after": "Reduce the proximal fragment out of flexion, abduction and external rotation before guidewire passage, then place a reamed, statically locked long cephalomedullary nail through a trochanteric entry."
+  },
+  {
+   "location": "variants[0].approach_notes[1]",
+   "severity": "major",
+   "before": "text: Piriformis entry with a straight nail pushes the fracture into varus; trochanteric nails have a proximal lateral bend.",
+   "after": "text: A straight nail through a trochanteric or lateral start drives varus; use a trochanteric nail with its proximal lateral bend, or a straight nail only through the piriformis fossa."
+  },
+  {
+   "location": "variants[0].decisions[0]",
+   "severity": "major",
+   "before": "title: Long nail for extension? | text: If the fracture extends distally, choose a long nail; its longer lever arm resists displacement.",
+   "after": "title: Nail length | text: Always use a long, statically locked cephalomedullary nail for a subtrochanteric fracture; a short nail ends too close to the fracture and fails."
+  },
+  {
+   "location": "common.decisions[0]",
+   "severity": "major",
+   "before": "title: Long vs standard nail | text: Use a long cephalomedullary nail, statically locked distally, when the fracture extends more distally. Reconstruction nails suit fractures without intertrochanteric extension.",
+   "after": "title: Long nail always | text: Use a long cephalomedullary nail, statically locked distally, for every subtrochanteric fracture. Reconstruction nails suit fractures without intertrochanteric extension."
+  },
+  {
+   "location": "variants[1].match_terms",
+   "severity": "major",
+   "before": "[\"atypical\", \"bisphosphonate\", \"black line\", \"impending\", \"prophylactic\", \"pathologic\", \"whole femur\", \"thigh pain\"]",
+   "after": "[\"atypical\", \"bisphosphonate\", \"black line\", \"impending atypical\", \"prodromal thigh pain\", \"lateral cortical beaking\", \"whole femur\"]"
+  },
+  {
+   "location": "common.approach.incision",
+   "severity": "minor",
+   "before": "text: Make a 3-5 cm incision about 10-15 cm proximal to the trochanter tip, farther in obesity, along the proximal extension of the femoral axis.",
+   "after": "text: Make a 3-5 cm incision starting about 3-8 cm proximal to the trochanter tip, farther in obesity, along the proximal extension of the femoral axis."
+  }
+ ],
+ "declined": [],
+ "variants_added": [
+  "pathologic_metastatic: metastatic or tumour subtrochanteric fracture (staging, biopsy, embolization, long CMN vs proximal femoral replacement)"
+ ],
+ "structural": [
+  "Match terms with hyphens can never match the normalized prompt; rewrote them with spaces: standard_trochanteric: 'russell-taylor ii' -> 'russell taylor ii'"
+ ]
+}

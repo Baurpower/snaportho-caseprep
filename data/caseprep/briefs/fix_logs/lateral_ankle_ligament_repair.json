@@ -1,0 +1,40 @@
+{
+ "slug": "lateral_ankle_ligament_repair",
+ "fixed": [
+  {
+   "location": "common.must_know[1]",
+   "severity": "major",
+   "before": "{\"text\": \"Anterior drawer in plantarflexion tests ATFL. In dorsiflexion it tests CFL.\"}",
+   "after": "{\"text\": \"Anterior drawer in slight plantarflexion tests the ATFL. Talar tilt (inversion stress) in neutral or dorsiflexion tests the CFL.\"}"
+  },
+  {
+   "location": "common.oral_questions[0]",
+   "severity": "major",
+   "before": "{\"q\": \"What test tests the ATFL?\", \"a\": \"Anterior drawer in plantarflexion. Dorsiflexion tests the CFL.\"}",
+   "after": "{\"q\": \"What test tests the ATFL?\", \"a\": \"Anterior drawer in slight plantarflexion. The CFL is tested by talar tilt (inversion stress) in dorsiflexion.\"}"
+  },
+  {
+   "location": "common.setup[1]",
+   "severity": "minor",
+   "before": "{\"text\": \"Stress exam under anesthesia: anterior drawer in plantarflexion (ATFL) and in dorsiflexion (CFL), and talar tilt compared with the contralateral side.\"}",
+   "after": "{\"text\": \"Stress exam under anesthesia: anterior drawer in slight plantarflexion (ATFL) and talar tilt in dorsiflexion (CFL), compared with the contralateral side.\"}"
+  },
+  {
+   "location": "variants[1].critical_moments[0]",
+   "severity": "minor",
+   "before": "{\"step\": \"Expose the CFL at the fibular tip and repair it to the fibula and calcaneal footprint, protecting the peroneal tendons.\", \"check\": \"Anterior drawer in dorsiflexion stable. Peroneal tendons visible and intact behind the repair.\", \"mistake\": \"Peroneal tendon injury or subluxation causes post-op pain and instability.\"}",
+   "after": "{\"step\": \"Expose the CFL at the fibular tip and repair it to the fibula and calcaneal footprint, protecting the peroneal tendons.\", \"check\": \"Inversion stress (talar tilt) in dorsiflexion stable. Peroneal tendons visible and intact behind the repair.\", \"mistake\": \"Peroneal tendon injury or subluxation causes post-op pain and instability.\"}"
+  },
+  {
+   "location": "common.steps[4]",
+   "severity": "minor",
+   "before": "{\"title\": \"Repair ligament\", \"text\": \"Imbricate the ligament or reattach it to the fibula with anchors or transosseous sutures.\"}",
+   "after": "{\"title\": \"Repair ligament\", \"text\": \"Imbricate or reattach to the fibula with anchors or transosseous sutures; tie with the ankle in neutral dorsiflexion and slight eversion.\"}"
+  }
+ ],
+ "declined": [],
+ "variants_added": [
+  "graft_reconstruction (Anatomic graft reconstruction (revision, poor tissue, generalized ligamentous laxity, high BMI))"
+ ],
+ "structural": []
+}

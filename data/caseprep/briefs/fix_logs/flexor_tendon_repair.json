@@ -1,0 +1,29 @@
+{
+ "slug": "flexor_tendon_repair",
+ "fixed": [
+  {
+   "location": "variants[2].critical_moments[1]",
+   "severity": "major",
+   "before": "Type III fragment: reduce at the A4 level and fix with screw or K-wire.",
+   "after": "Type III fragment (caught at A4): retrieve, reduce anatomically to the volar base of the distal phalanx, and fix with screw or K-wire."
+  },
+  {
+   "location": "variants[2].critical_moments[1]",
+   "severity": "major",
+   "before": "Fragment reduced at A4 on fluoro, with no displacement on motion.",
+   "after": "Fluoro shows the fragment anatomically reduced at the distal phalanx base, with no displacement on motion."
+  }
+ ],
+ "declined": [
+  {
+   "location": "variants[1].decisions[0]",
+   "severity": "major",
+   "reason": "Epitendinous-only repair for 60-75% width is a tested board fact (F3, tested 2x core; D40) and is still a repair, so it does not conflict with repairing lacerations over 60%."
+  }
+ ],
+ "variants_added": [
+  "fpl_thumb",
+  "zone5_wrist"
+ ],
+ "structural": []
+}

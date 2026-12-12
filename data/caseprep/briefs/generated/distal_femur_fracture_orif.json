@@ -775,6 +775,13 @@
    "source": [
     "Board fact: Distal femoral replacement for comminuted fracture with OA"
    ]
+  },
+  "R1": {
+   "text": "An overly stiff lateral locked distal femur construct (short working length, screws next to the fracture) suppresses callus and causes nonunion; bridge with a long plate and leave holes empty near the fracture.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
@@ -1175,7 +1182,7 @@
    "label": "Extra-articular supracondylar (AO 33A)",
    "your_case": "Supracondylar or metaphyseal fracture with an intact articular surface, bridged with a lateral locked plate via MIPO.",
    "match_terms": [
-    "extra-articular",
+    "extra articular",
     "supracondylar",
     "33a",
     "metaphyseal",
@@ -1238,10 +1245,11 @@
    "decisions": [
     {
      "title": "Bridge or compress?",
-     "text": "Comminuted metaphyseal or diaphyseal patterns get indirect reduction and locked bridging, especially in osteoporotic bone.",
+     "text": "Bridge metaphyseal comminution with a long plate, leaving holes empty near the fracture for adequate working length; an overly stiff construct is a known cause of lateral-plate nonunion.",
      "cite": [
       "F7",
-      "F23"
+      "F23",
+      "R1"
      ]
     }
    ],
@@ -1272,14 +1280,14 @@
    "label": "Intra-articular intercondylar (AO 33C)",
    "your_case": "Intercondylar split, with or without metaphyseal comminution. Needs direct articular reconstruction, then lateral plating.",
    "match_terms": [
-    "intra-articular",
+    "intra articular",
     "intercondylar",
     "33c",
-    "t-type",
+    "t type",
     "bicondylar",
     "articular split",
     "parapatellar",
-    "comminuted"
+    "articular comminution"
    ],
    "is_default": false,
    "plan": "Lateral parapatellar arthrotomy, anatomic articular reduction with lag screws, then a lateral locked plate to the shaft.",
@@ -1490,5 +1498,12 @@
   "No evidence on tourniquet use, antibiotics or drains.",
   "No evidence on a specific ROM protocol or brace use.",
   "D16-D19 landmark lines contain no usable content."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 3
+  }
  ]
 }

@@ -835,6 +835,48 @@
    "source": [
     "Board fact: Lumbosacral fusion raises dislocation risk more than lumbar"
    ]
+  },
+  "R1": {
+   "text": "Stuck-standing pelvis (cannot tilt posteriorly to sit) risks posterior impingement and dislocation, so add cup anteversion or use dual mobility; stuck-sitting pelvis risks anterior dislocation, so avoid excess anteversion.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "THA is favored over hemiarthroplasty for displaced femoral neck fractures in active, independent, cognitively intact patients; hemiarthroplasty suits lower-demand patients.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R3": {
+   "text": "THA for femoral neck fracture has a higher dislocation risk than elective THA because the capsule and soft tissues are not contracted.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R4": {
+   "text": "In osteoporotic fracture bone a cemented stem lowers intraoperative and postoperative periprosthetic fracture risk; warn anesthesia before cementing because of bone cement implantation syndrome.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R5": {
+   "text": "For fracture THA, template length and offset from the uninjured contralateral hip because the fractured side is shortened and externally rotated.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R6": {
+   "text": "Hip fracture patients need osteoporosis evaluation and treatment, and medical co-management helps prevent delirium.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
@@ -1097,7 +1139,7 @@
    "follow_up": "Wound check and early radiographs per surgeon protocol.",
    "red_flags": [
     "Trendelenburg gait or pelvis sag in stance (superior gluteal nerve or abductor failure)",
-    "Apparent longer operative leg (abductor weakness)",
+    "True limb-length discrepancy on standing films. Early apparent lengthening from pelvic obliquity usually resolves.",
     "Foot drop: keep knee flexed and hip extended on POD1",
     "Sudden instability or dislocation: urgent reduction and AP pelvis imaging"
    ],
@@ -1210,9 +1252,9 @@
    }
   ],
   "gaps": [
-   "D66 says dislocation follows the approach direction, but does not state the Hardinge dislocation direction. Confirm precautions with attending.",
+   "Evidence says dislocation follows the approach direction but does not state the Hardinge dislocation direction. Confirm precautions with attending.",
    "No evidence on immobilization, duration of weight-bearing limits, or abduction pillow use. Ask attending.",
-   "No outcome numbers for Hardinge dislocation rate in the evidence beyond rank order (F10)."
+   "No outcome numbers for Hardinge dislocation rate in the evidence beyond rank order."
   ]
  },
  "variants": [
@@ -1279,12 +1321,13 @@
   {
    "id": "spinal_stiffness_fusion",
    "label": "Spinal stiffness or lumbar fusion (especially sacral)",
-   "your_case": "Lumbar fusion, especially involving sacrum or 3-7 levels, or spinal stiffness with stuck-sitting pelvis.",
+   "your_case": "Lumbar fusion, especially sacral or 3-7 levels, or a stiff spine with abnormal spinopelvic motion (stuck-standing or stuck-sitting) on standing and sitting laterals.",
    "match_terms": [
     "lumbar fusion",
     "fusion",
     "spinal stiffness",
     "stuck sitting",
+    "stuck standing",
     "sacrum",
     "sacral",
     "stiff spine",
@@ -1305,13 +1348,14 @@
    ],
    "critical_moments": [
     {
-     "step": "Set cup version with spinal stiffness in mind.",
-     "check": "Combined anteversion reviewed against standing and sitting pelvic position.",
-     "mistake": "Excess combined anteversion with a stuck-sitting pelvis increases anterior dislocation risk.",
+     "step": "Set cup version from the spinopelvic pattern on standing and sitting films.",
+     "check": "Stuck-standing: more anteversion. Stuck-sitting: no excess anteversion. Combined version checked against both films.",
+     "mistake": "Too little anteversion when stuck-standing dislocates posteriorly; too much when stuck-sitting dislocates anteriorly.",
      "cite": [
       "D43",
       "D89",
-      "F24"
+      "F24",
+      "R1"
      ]
     },
     {
@@ -1347,11 +1391,13 @@
      ]
     },
     {
-     "title": "More anteversion?",
-     "text": "Spinal stiffness may justify more anteversion to avoid femoral neck impingement, but excess combined version raises anterior risk.",
+     "title": "Which way to adjust version?",
+     "text": "Stuck-standing (cannot tilt back to sit): posterior risk, add anteversion or use dual mobility. Stuck-sitting: anterior risk, avoid excess anteversion.",
      "cite": [
       "D43",
-      "F24"
+      "F24",
+      "D89",
+      "R1"
      ]
     }
    ],
@@ -1400,7 +1446,122 @@
      ]
     }
    ]
+  },
+  {
+   "id": "femoral_neck_fracture",
+   "label": "THA for displaced femoral neck fracture",
+   "your_case": "Active, independent, cognitively intact older patient with a displaced femoral neck fracture treated with THA through the direct lateral approach.",
+   "match_terms": [
+    "femoral neck fracture",
+    "neck fracture",
+    "hip fracture",
+    "displaced femoral neck",
+    "garden"
+   ],
+   "is_default": false,
+   "plan": "Hardinge THA for fracture: template from the other hip, consider a cemented stem in osteoporotic bone, and confirm stability because the soft tissues are lax.",
+   "approach_name": "",
+   "approach_notes": [
+    {
+     "text": "Same Hardinge approach. No contracture or osteophytes, so the hip dislocates easily and soft tissues are lax.",
+     "cite": [
+      "R3"
+     ]
+    },
+    {
+     "text": "Recut the neck at the templated level and extract the head with a corkscrew.",
+     "cite": [
+      "R5"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Template from the contralateral hip.",
+     "check": "Neck cut, offset and leg length planned from the uninjured side.",
+     "mistake": "Templating the shortened, externally rotated fracture side gives the wrong length and offset.",
+     "cite": [
+      "R5"
+     ]
+    },
+    {
+     "step": "Choose stem fixation for the bone quality.",
+     "check": "Cemented stem in osteoporotic bone; gentle, in-line broaching if press-fit.",
+     "mistake": "Press-fit stem in poor bone causes calcar fracture or subsidence.",
+     "cite": [
+      "R4",
+      "D57"
+     ]
+    },
+    {
+     "step": "Trial stability through range with lax soft tissues.",
+     "check": "Stable in extension with external rotation and in flexion with internal rotation; adjust offset or head size.",
+     "mistake": "Accepting a marginal trial in a fracture hip leads to early dislocation.",
+     "cite": [
+      "R3",
+      "D40",
+      "D41"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "THA or hemiarthroplasty?",
+     "text": "THA for active, independent, cognitively intact patients. Hemiarthroplasty for lower-demand patients.",
+     "cite": [
+      "R2"
+     ]
+    },
+    {
+     "title": "Cemented or press-fit stem?",
+     "text": "Cement in osteoporotic bone to lower periprosthetic fracture risk. Warn anesthesia before cementing.",
+     "cite": [
+      "R4"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Proximal femur (calcar and shaft)",
+     "when": "Broaching or press-fit stem insertion in osteoporotic bone.",
+     "protect": "Broach gently in line with the canal; consider cement; cerclage a calcar crack.",
+     "cite": [
+      "R4",
+      "D57"
+     ]
+    },
+    {
+     "structure": "Cardiopulmonary status (bone cement implantation syndrome)",
+     "when": "Cement pressurization and stem insertion.",
+     "protect": "Tell anesthesia before cementing. Lavage and dry the canal.",
+     "cite": [
+      "R4"
+     ]
+    }
+   ],
+   "weight_bearing": "Weight bearing as tolerated, per surgeon.",
+   "postop_notes": [
+    {
+     "text": "Fracture THA has a higher dislocation risk than elective THA. Ask attending about precautions.",
+     "cite": [
+      "R3"
+     ]
+    },
+    {
+     "text": "Start osteoporosis workup and treatment, and prevent delirium with medical co-management.",
+     "cite": [
+      "R6"
+     ]
+    }
+   ]
   }
  ],
- "gaps": []
+ "gaps": [],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 8
+  }
+ ]
 }

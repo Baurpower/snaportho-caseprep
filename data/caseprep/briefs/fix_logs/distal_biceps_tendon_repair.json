@@ -1,0 +1,40 @@
+{
+ "slug": "distal_biceps_tendon_repair",
+ "fixed": [
+  {
+   "location": "common.plan",
+   "severity": "critical",
+   "before": "Anatomic reattachment of the ruptured distal biceps to the ulnar tuberosity with a button-based construct, protecting LABCN, PIN and recurrent radial vessels, followed by splint then progressive motion and delayed loading.",
+   "after": "Anatomic reattachment of the ruptured distal biceps to the ulnar aspect of the radial tuberosity with a button-based construct, protecting LABCN, PIN and recurrent radial vessels, followed by splint then progressive motion and delayed loading."
+  },
+  {
+   "location": "variants[0].critical_moments[1]",
+   "severity": "critical",
+   "before": "{\"step\": \"Dock the tendon on the ulnar tuberosity with forearm supinated and elbow flexed.\", \"check\": \"Lateral fluoro shows flush button; tendon docked on ulnar aspect; pull test and passive pronation-supination satisfactory.\", \"mistake\": \"Anterior docking or reduced tuberosity height loses supination strength.\"}",
+   "after": "{\"step\": \"Dock the tendon on the ulnar aspect of the radial tuberosity with forearm supinated and elbow flexed.\", \"check\": \"Lateral fluoro shows flush button; tendon docked on ulnar aspect; pull test and passive pronation-supination satisfactory.\", \"mistake\": \"Anterior docking or reduced tuberosity height loses supination strength.\"}"
+  },
+  {
+   "location": "common.must_know[5]",
+   "severity": "major",
+   "before": "{\"text\": \"Hyperflexion for primary fixation is acceptable; mentally verify tendon docking on ulnar tuberosity.\"}",
+   "after": "{\"text\": \"Hyperflexion for primary fixation is acceptable; verify tendon docking on the ulnar aspect of the radial tuberosity.\"}"
+  },
+  {
+   "location": "variants[1].critical_moments[1]",
+   "severity": "minor",
+   "before": "{\"step\": \"Pass the tendon and button through the posterolateral view while keeping PIN in view.\", \"check\": \"Lateral fluoro confirms button position and tunnel direction away from PIN.\", \"mistake\": \"Blind drilling from posterolateral misdirects the tunnel and endangers the PIN.\"}",
+   "after": "{\"step\": \"Pass the tendon between radius and ulna to the posterolateral wound with the forearm pronated.\", \"check\": \"Footprint prepared on the tuberosity; PIN protected by pronation and staying on bone, not by exposing it.\", \"mistake\": \"Dissecting off the tuberosity or supinating during exposure endangers the PIN.\"}"
+  },
+  {
+   "location": "common.postop.red_flags[3]",
+   "severity": "minor",
+   "before": "Wrist extension weakness with radial deviation (possible PIN injury).",
+   "after": "Loss of finger and thumb MCP extension, with radial deviation on wrist extension (PIN injury)."
+  }
+ ],
+ "declined": [],
+ "variants_added": [
+  "chronic_graft (Chronic retracted rupture needing graft reconstruction (e.g., Achilles or hamstring allograft))"
+ ],
+ "structural": []
+}

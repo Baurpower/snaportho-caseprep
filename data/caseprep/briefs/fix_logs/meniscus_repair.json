@@ -1,0 +1,92 @@
+{
+ "slug": "meniscus_repair",
+ "fixed": [
+  {
+   "location": "common.decisions[1].text",
+   "severity": "major",
+   "before": "Inside-out is standard for posterior horn and bucket-handle tears; all-inside suits smaller, accessible tears.",
+   "after": "Inside-out is the gold standard, best for body and bucket-handle tears. All-inside suits posterior horn tears. Outside-in suits anterior horn tears."
+  },
+  {
+   "location": "common.decisions[1].cite",
+   "severity": "major",
+   "before": "[\"D10\", \"F25\"]",
+   "after": "[\"F25\", \"R1\"]"
+  },
+  {
+   "location": "common.must_know[4]",
+   "severity": "major",
+   "before": "{\"text\": \"Inside-out is standard for bucket-handle and posterior horn tears.\", \"cite\": [\"F25\", \"D10\"]}",
+   "after": "{\"text\": \"Inside-out is the gold standard for bucket-handle and body tears; all-inside devices reach posterior horn tears best.\", \"cite\": [\"F25\", \"R1\"]}"
+  },
+  {
+   "location": "variants[0].plan",
+   "severity": "major",
+   "before": "Repair the medial tear with all-inside for accessible body tears, or inside-out through a posteromedial safety incision for posterior horn or bucket-handle tears.",
+   "after": "Repair with all-inside devices for posterior horn tears, or inside-out through a posteromedial safety incision for body and bucket-handle tears."
+  },
+  {
+   "location": "variants[0].approach_notes[0]",
+   "severity": "major",
+   "before": "{\"text\": \"Posterior horn or bucket-handle tears: inside-out through posteromedial safety incision with saphenous protection.\", \"cite\": [\"D10\", \"D9\", \"F25\"]}",
+   "after": "{\"text\": \"Body or bucket-handle tears: inside-out through a posteromedial safety incision with saphenous protection. Posterior horn tears: all-inside from anterior portals.\", \"cite\": [\"F25\", \"R1\", \"D9\"]}"
+  },
+  {
+   "location": "variants[0].decisions[0]",
+   "severity": "major",
+   "before": "{\"title\": \"Inside-out versus all-inside\", \"text\": \"Choose inside-out for posterior horn or bucket-handle tears; choose all-inside for accessible smaller body tears.\", \"cite\": [\"F25\", \"D10\"]}",
+   "after": "{\"title\": \"Inside-out versus all-inside\", \"text\": \"Inside-out for body and bucket-handle tears; all-inside for posterior horn tears, with depth control.\", \"cite\": [\"F25\", \"R1\"]}"
+  },
+  {
+   "location": "variants[2].match_terms",
+   "severity": "major",
+   "before": "[\"root\", \"posterior root\", \"medial root\", \"root tear\", \"extrusion\", \"root repair\", \"ramp\"]",
+   "after": "[\"root\", \"posterior root\", \"medial root\", \"root tear\", \"extrusion\", \"root repair\", \"medial meniscus root\", \"medial posterior root\"]"
+  },
+  {
+   "location": "variants[1].critical_moments[0]",
+   "severity": "major",
+   "before": "{\"step\": \"Identify the common peroneal nerve posterior and lateral to the fibular head before posterolateral dissection.\", \"check\": \"Nerve identified and protected away from the working field; no suture or device passes near it.\", \"mistake\": \"Peroneal injury causes foot drop; over-penetration with all-inside devices is a known cause.\", \"cite\": [\"D29\", \"D21\", \"D12\"]}",
+   "after": "{\"step\": \"Develop the posterolateral interval anterior to the biceps femoris; the peroneal nerve lies posterior and medial to the biceps.\", \"check\": \"Retractor sits between lateral gastrocnemius and posterolateral capsule; every needle exits onto the retractor.\", \"mistake\": \"Dissecting behind the biceps or passing needles blind injures the peroneal nerve and causes foot drop.\", \"cite\": [\"R2\", \"F8\", \"D21\"]}"
+  },
+  {
+   "location": "common.approach.incision",
+   "severity": "minor",
+   "before": "{\"text\": \"Anterolateral viewing portal just lateral to patellar tendon at joint line; anteromedial working portal under vision.\", \"cite\": [\"D3\", \"D15\", \"D16\"]}",
+   "after": "{\"text\": \"Anterolateral viewing portal just lateral to the patellar tendon, about 1 cm above the joint line; anteromedial working portal under vision.\", \"cite\": [\"R3\"]}"
+  },
+  {
+   "location": "variants[2].critical_moments[1]",
+   "severity": "minor",
+   "before": "{\"step\": \"Place the anchor or tunnel exit at the footprint under fluoroscopy, controlling depth before drilling.\", \"check\": \"Drill and guide position confirmed on fluoroscopy; no drilling beyond posterior cortex.\", \"mistake\": \"Posterior over-penetration risks popliteal neurovascular injury.\", \"cite\": [\"D30\", \"D13\", \"K\"]}",
+   "after": "{\"step\": \"Aim the transtibial guide at the root footprint under arthroscopic and fluoroscopic view.\", \"check\": \"Guide pin exits at the root footprint on the plateau, capped with a curette so it cannot advance.\", \"mistake\": \"An uncapped pin advances into the posterior capsule and popliteal neurovascular bundle.\", \"cite\": [\"R4\", \"D30\"]}"
+  },
+  {
+   "location": "variants[2].danger[0].protect",
+   "severity": "minor",
+   "before": "Fluoroscopic depth control; avoid drilling beyond the posterior cortex.",
+   "after": "Cap the guide pin with a curette at the footprint; never advance it past the plateau."
+  },
+  {
+   "location": "variants[2].danger[0].cite",
+   "severity": "minor",
+   "before": "[\"D30\", \"D13\"]",
+   "after": "[\"D30\", \"D13\", \"R4\"]"
+  },
+  {
+   "location": "common.postop.dvt",
+   "severity": "minor",
+   "before": "Chemoprophylaxis per attending and institutional protocol.",
+   "after": "Early mobilization; chemoprophylaxis only for patient-specific risk factors, per attending."
+  }
+ ],
+ "declined": [],
+ "variants_added": [
+  "Medial meniscus ramp lesion (meniscocapsular separation)",
+  "Lateral meniscus posterior root tear (usually with ACL tear)"
+ ],
+ "structural": [
+  "Removed 'ramp' from the medial root variant; ramp lesions now route to a dedicated ramp variant.",
+  "Dropped bare 'medial' from the default variant's match terms so ramp and root prompts route correctly; added lateral root repair terms."
+ ]
+}

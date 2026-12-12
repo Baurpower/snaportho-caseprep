@@ -455,6 +455,55 @@
    "source": [
     "Board fact: Oversized implants overstuff joint causing cuff tears"
    ]
+  },
+  "R1": {
+   "text": "For B2/B3 glenoids with retroversion beyond about 15 degrees, options are a posteriorly augmented glenoid, posterior bone graft, or reverse shoulder arthroplasty (favored in older patients), per CT plan.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "The standard anatomic TSA glenoid is a cemented all-polyethylene (usually pegged) component; uncemented metal-backed glenoids have higher failure rates.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R3": {
+   "text": "Anatomic TSA does not release the conjoint tendon; the musculocutaneous nerve is protected by keeping medial retractors superficial to the conjoint and retraction brief and gentle.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R4": {
+   "text": "Capsulorrhaphy arthropathy after Putti-Platt, Magnuson-Stack or Latarjet causes an internal rotation contracture with posterior wear; TSA needs a 360-degree subscapularis release and lengthening or medialized repair to restore external rotation.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R5": {
+   "text": "After Latarjet or Bristow, the conjoint tendon and musculocutaneous nerve are displaced and scarred, and retained coracoid screws may need removal.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R6": {
+   "text": "In young, high-demand patients, humeral hemiarthroplasty or ream-and-run (concentric glenoid reaming without a component) avoids polyethylene glenoid loosening at the cost of glenoid erosion and less predictable pain relief.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R7": {
+   "text": "Hemiarthroplasty requires a concentric glenoid; an eccentric biconcave glenoid erodes early, and the head should restore anatomic height and offset without overstuffing.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
@@ -613,10 +662,11 @@
    },
    {
     "title": "Prepare the glenoid",
-    "text": "Ream the glenoid per the preoperative plan, then cement or press-fit the component.",
+    "text": "Ream to a concentric bed per the CT plan and cement an all-polyethylene pegged glenoid, unless the attending uses a specific alternative design.",
     "cite": [
      "F7",
-     "K"
+     "K",
+     "R2"
     ]
    },
    {
@@ -657,7 +707,7 @@
    },
    {
     "title": "Subscapularis technique",
-    "text": "Tenotomy versus lesser tuberosity peel; no technique is established as superior, so follow attending preference.",
+    "text": "Tenotomy, peel, or lesser tuberosity osteotomy; none is clearly superior, so follow attending preference and get a secure repair.",
     "cite": [
      "F6",
      "D3"
@@ -693,10 +743,11 @@
    {
     "structure": "Musculocutaneous nerve",
     "when": "Prolonged or forceful medial retraction of the conjoint tendon.",
-    "protect": "Identify the nerve before conjoint release; keep retraction brief and gentle.",
+    "protect": "Palpate the nerve on the deep conjoint when needed. Keep medial retractors superficial to the muscle; retract briefly and gently.",
     "cite": [
      "D26",
-     "D18"
+     "D18",
+     "R3"
     ]
    },
    {
@@ -946,7 +997,7 @@
     "glenoid deformity"
    ],
    "is_default": false,
-   "plan": "Correct the glenoid with eccentric reaming or posterior bone graft, depending on retroversion and bone loss, while avoiding vault penetration.",
+   "plan": "Correct the glenoid with eccentric reaming, a posteriorly augmented component or posterior bone graft by retroversion and bone loss; consider RSA in older patients.",
    "approach_name": "",
    "approach_notes": [
     {
@@ -981,12 +1032,13 @@
    ],
    "decisions": [
     {
-     "title": "Reaming or graft",
-     "text": "Eccentric reaming only for mild retroversion; posterior graft for significant retroversion with bone loss.",
+     "title": "Reaming, augment, graft or RSA",
+     "text": "Eccentric reaming up to about 10-15 degrees. Beyond that: posteriorly augmented glenoid, posterior bone graft, or RSA (favored in older patients), per CT plan.",
      "cite": [
       "F7",
+      "F12",
       "F23",
-      "F12"
+      "R1"
      ]
     },
     {
@@ -1021,18 +1073,21 @@
   },
   {
    "id": "prior_magnuson_stack_or_lesser_tuberosity_transfer",
-   "label": "Prior Magnuson-Stack or altered subscapularis anatomy",
-   "your_case": "Subscapularis already transferred lateral to the bicipital groove (Magnuson-Stack) or altered by prior lesser tuberosity surgery.",
+   "label": "Capsulorrhaphy arthropathy or prior instability surgery (Magnuson-Stack, Putti-Platt, Latarjet)",
+   "your_case": "Arthritis after prior instability surgery, with altered subscapularis anatomy, an internal rotation contracture, or a prior coracoid transfer.",
    "match_terms": [
     "magnuson",
     "stack",
-    "prior subscap",
-    "lesser tuberosity osteotomy",
-    "revision",
+    "putti platt",
+    "latarjet",
+    "bristow",
+    "capsulorrhaphy",
+    "prior instability surgery",
+    "prior subscap transfer",
     "altered subscap"
    ],
    "is_default": false,
-   "plan": "Identify the transferred subscapularis before any biceps work, then manage the lesser tuberosity to avoid nonunion and subscapularis injury.",
+   "plan": "Identify the altered subscapularis before biceps work, release the internal rotation contracture, and repair the subscapularis lengthened or medialized.",
    "approach_name": "Deltopectoral with altered subscapularis anatomy",
    "approach_notes": [
     {
@@ -1047,6 +1102,12 @@
      "cite": [
       "F21",
       "K"
+     ]
+    },
+    {
+     "text": "After Latarjet or Bristow, expect a scarred, displaced conjoint and musculocutaneous nerve; plan screw removal if hardware blocks the glenoid.",
+     "cite": [
+      "R5"
      ]
     }
    ],
@@ -1067,6 +1128,14 @@
      "cite": [
       "F27",
       "F6"
+     ]
+    },
+    {
+     "step": "Release the internal rotation contracture: 360-degree subscapularis release, then lengthen or medialize the repair if needed.",
+     "check": "Passive external rotation restored with a tension-free subscapularis repair.",
+     "mistake": "Leaving the contracture loads the posterior glenoid and causes posterior subluxation and stiffness.",
+     "cite": [
+      "R4"
      ]
     }
    ],
@@ -1095,6 +1164,14 @@
      "cite": [
       "F27"
      ]
+    },
+    {
+     "structure": "Musculocutaneous nerve",
+     "when": "Dissection around a scarred, transferred conjoint after Latarjet or Bristow.",
+     "protect": "Identify the nerve in scar before medial retraction; avoid blind release.",
+     "cite": [
+      "R5"
+     ]
     }
    ],
    "weight_bearing": "",
@@ -1107,6 +1184,105 @@
      ]
     }
    ]
+  },
+  {
+   "id": "young_hemi_ream_run",
+   "label": "Young, high-demand patient: hemiarthroplasty or ream-and-run",
+   "your_case": "Young, high-demand patient with glenohumeral arthritis where a polyethylene glenoid is avoided; humeral head replacement with or without glenoid reaming.",
+   "match_terms": [
+    "hemiarthroplasty",
+    "ream and run",
+    "high demand",
+    "humeral head replacement",
+    "young"
+   ],
+   "is_default": false,
+   "plan": "Humeral head replacement through the standard approach. Ream-and-run adds concentric glenoid reaming without a glenoid component.",
+   "approach_name": "",
+   "approach_notes": [
+    {
+     "text": "Same deltopectoral approach and subscapularis management. Expose the glenoid fully to judge and ream it.",
+     "cite": [
+      "R6"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Assess the glenoid for concentricity and the cuff for integrity.",
+     "check": "Glenoid concentric or reamable to concentric; cuff intact; no fixed posterior subluxation.",
+     "mistake": "Hemiarthroplasty on an eccentric biconcave glenoid erodes early and stays painful.",
+     "cite": [
+      "R7",
+      "F4"
+     ]
+    },
+    {
+     "step": "Ream-and-run: ream the glenoid to a single concentric surface.",
+     "check": "Smooth concentric face with subchondral bone preserved.",
+     "mistake": "Reaming through subchondral bone speeds medial erosion.",
+     "cite": [
+      "R6"
+     ]
+    },
+    {
+     "step": "Size and seat the humeral head.",
+     "check": "Head restores anatomic height and offset; joint not overstuffed.",
+     "mistake": "Overstuffing loses motion and loads the cuff; an undersized head is unstable.",
+     "cite": [
+      "R7"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "TSA or hemi?",
+     "text": "TSA gives more predictable pain relief. Hemi or ream-and-run in young, high-demand patients, accepting glenoid erosion and revision risk.",
+     "cite": [
+      "R6"
+     ]
+    },
+    {
+     "title": "Glenoid too deficient?",
+     "text": "Wear to the coracoid level: no glenoid component; hemiarthroplasty.",
+     "cite": [
+      "F9"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Axillary nerve",
+     "when": "Inferior capsular release.",
+     "protect": "Arm abducted and externally rotated; identify the nerve first.",
+     "cite": [
+      "D26"
+     ]
+    },
+    {
+     "structure": "Glenoid subchondral bone",
+     "when": "Ream-and-run reaming.",
+     "protect": "Ream only to a concentric surface; stop at subchondral bone.",
+     "cite": [
+      "R6"
+     ]
+    }
+   ],
+   "weight_bearing": "Not applicable; arm-use restrictions per attending.",
+   "postop_notes": [
+    {
+     "text": "Ream-and-run needs an intensive early stretching program while the glenoid remodels. Ask the attending.",
+     "cite": [
+      "R6"
+     ]
+    },
+    {
+     "text": "Counsel about glenoid erosion and possible later conversion to TSA.",
+     "cite": [
+      "R6"
+     ]
+    }
+   ]
   }
  ],
  "gaps": [
@@ -1114,8 +1290,15 @@
   "Implant, cement, and sizing data are not in the evidence.",
   "Positioning and step order are standard technique (K), not sourced from the evidence.",
   "DVT prophylaxis evidence is not provided.",
-  "Evidence lines D1, D22, D23, and D24 are truncated; full text was not available.",
+  "Several evidence lines were truncated; full text was not available.",
   "No outcome or complication-rate data is included; none is stated here.",
   "Retroversion thresholds are given only as 10-15 degrees and >15 degrees; no evidence on intermediate management."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 14
+  }
  ]
 }

@@ -1,0 +1,178 @@
+{
+ "slug": "humerus_im_nail",
+ "fixed": [
+  {
+   "location": "common.plan",
+   "severity": "minor",
+   "before": "{'plan': 'Stabilize the shaft fracture with an antegrade nail through the superior humeral head once bracing criteria are exceeded. Reduce closed, lock proximally and distally, and repair the supraspinatus split.'}",
+   "after": "Stabilize the shaft with a locked nail, usually antegrade through the superior head once bracing criteria are exceeded. Reduce closed, lock both ends, and repair the entry soft tissue."
+  },
+  {
+   "location": "common.indication[2]",
+   "severity": "minor",
+   "before": "Relative: polytrauma, bilateral or segmental/pathologic fracture, failed closed reduction, intra-articular extension, significant distraction. Transverse or short oblique in an active patient.",
+   "after": "Relative: polytrauma, bilateral, segmental or pathologic fracture, failed closed reduction, significant distraction, transverse or short oblique in an active patient. Intra-articular extension favors plating."
+  },
+  {
+   "location": "common.setup[1]",
+   "severity": "major",
+   "before": "Beach-chair position, arm draped free. Image intensifier needs unobstructed access to shoulder and whole humerus.",
+   "after": "Antegrade: beach-chair, arm draped free. Retrograde: prone or lateral with the arm over a bolster and the elbow flexed. Imaging must reach the shoulder and whole humerus."
+  },
+  {
+   "location": "common.approach.name",
+   "severity": "major",
+   "before": "Antegrade nail through superior humeral head: deltoid split and supraspinatus split",
+   "after": "Antegrade (default): deltoid split and supraspinatus split through the superior humeral head. Retrograde: see variant."
+  },
+  {
+   "location": "common.steps[0].text",
+   "severity": "major",
+   "before": "Open the canal with an awl or guide pin at the medial entry point. Confirm on AP and lateral fluoroscopy and keep it in line with the canal.",
+   "after": "Open the canal with an awl or guide pin at the planned entry. Confirm on AP and lateral fluoroscopy and keep it in line with the canal."
+  },
+  {
+   "location": "common.steps[4].text",
+   "severity": "major",
+   "before": "Insert the nail and countersink it below the cuff surface without distracting the fracture. Confirm the tip on orthogonal views.",
+   "after": "Insert the nail without distracting the fracture. Antegrade: countersink below the cuff surface. Confirm the tip on orthogonal views."
+  },
+  {
+   "location": "common.steps[5]",
+   "severity": "major",
+   "before": "Place proximal interlocking screws through the jig. Confirm rotation, then close the gap by back-slapping before distal locking.",
+   "after": "Place jig-end screws through sleeves after spreading bluntly to bone. Confirm rotation, then close the gap by back-slapping before freehand locking."
+  },
+  {
+   "location": "common.steps[6]",
+   "severity": "major",
+   "before": "Place distal screws freehand through small incisions. Dissect bluntly to bone. Screws should be perfect circles across the nail on orthogonal views.",
+   "after": "Place the other-end screws freehand through small open incisions, blunt to bone, drilling through a sleeve. Screws should be perfect circles across the nail on orthogonal views."
+  },
+  {
+   "location": "common.steps[7]",
+   "severity": "major",
+   "before": "Repair the supraspinatus carefully, drain the subacromial space if needed, then close the deltoid fascia and skin.",
+   "after": "Antegrade: repair the supraspinatus, drain the subacromial space if needed, then close deltoid fascia and skin. Retrograde: close the triceps and skin."
+  },
+  {
+   "location": "common.danger[1].protect",
+   "severity": "major",
+   "before": "Dissect to bone before placing distal screws. Avoid anterior-to-posterior trajectories.",
+   "after": "For AP distal screws, make a small open incision, split brachialis bluntly to bone, protect the nerve, and drill through a sleeve."
+  },
+  {
+   "location": "common.danger[3].when",
+   "severity": "major",
+   "before": "Deltoid split extended too far; nerve runs on the deep deltoid.",
+   "after": "Deltoid split over 5 cm, and lateral-to-medial proximal locking screws."
+  },
+  {
+   "location": "common.danger[3].protect",
+   "severity": "major",
+   "before": "Keep the deltoid split short and within the raphe.",
+   "after": "Split 5 cm or less within the raphe. Spread bluntly to bone and sleeve proximal screws."
+  },
+  {
+   "location": "variants[0].critical_moments[2].mistake",
+   "severity": "major",
+   "before": "Lateral-to-medial or anterior-to-posterior screws injure the radial or musculocutaneous nerve.",
+   "after": "Distal screws placed without blunt dissection to bone injure the radial nerve (lateral-to-medial) or musculocutaneous nerve (anterior-to-posterior)."
+  },
+  {
+   "location": "variants[1].label",
+   "severity": "major",
+   "before": "Retrograde nail, distal olecranon fossa entry",
+   "after": "Retrograde nail, posterior distal humeral entry"
+  },
+  {
+   "location": "variants[1].match_terms",
+   "severity": "minor",
+   "before": "[\"retrograde\", \"olecranon fossa\", \"distal entry\", \"elbow entry\", \"ipsilateral shoulder\", \"proximal entry not usable\"]",
+   "after": "[\"retrograde\", \"distal entry\", \"elbow entry\", \"ipsilateral shoulder\", \"proximal entry not usable\"]"
+  },
+  {
+   "location": "variants[1].plan",
+   "severity": "major",
+   "before": "Retrograde nail through the olecranon fossa, avoiding antegrade shoulder entry.",
+   "after": "Prone or lateral. Retrograde nail through a posterior cortical window above the olecranon fossa, avoiding the shoulder entry."
+  },
+  {
+   "location": "variants[1].approach_name",
+   "severity": "major",
+   "before": "Retrograde distal entry through olecranon fossa (triceps-split or paratricipital, per surgeon)",
+   "after": "Retrograde posterior distal entry (triceps split)"
+  },
+  {
+   "location": "variants[1].approach_notes[1]",
+   "severity": "major",
+   "before": "Standard technique: elbow flexed, triceps split or paratricipital exposure, entry in fossa confirmed under fluoroscopy before reaming.",
+   "after": "Prone or lateral, elbow flexed over a bolster. Split triceps and open an oval window in the posterior cortex about 2-2.5 cm above the olecranon fossa."
+  },
+  {
+   "location": "variants[1].critical_moments[0].step",
+   "severity": "major",
+   "before": "Entry in the olecranon fossa, collinear with the canal before reaming.",
+   "after": "Open an oval entry in the posterior cortex about 2 cm proximal to the olecranon fossa, collinear with the canal, before reaming."
+  },
+  {
+   "location": "variants[1].critical_moments[0].mistake",
+   "severity": "major",
+   "before": "Off-axis entry causes distal humeral fracture or wall blowout.",
+   "after": "An entry too distal or off-axis causes supracondylar fracture or wall blowout."
+  },
+  {
+   "location": "variants[1].critical_moments[2].step",
+   "severity": "major",
+   "before": "Place distal locks freehand, blunt to bone.",
+   "after": "Place elbow-end locks through the jig, then shoulder-end locks freehand, blunt to bone."
+  },
+  {
+   "location": "variants[1].critical_moments[2].check",
+   "severity": "major",
+   "before": "Perfect-circle screws on orthogonal views; radial nerve protected laterally.",
+   "after": "Perfect-circle screws on orthogonal views; drill sleeve on bone at the shoulder."
+  },
+  {
+   "location": "variants[1].critical_moments[2].mistake",
+   "severity": "major",
+   "before": "Lateral-to-medial screw injures the radial nerve.",
+   "after": "Lateral shoulder-end screws injure the axillary nerve; anterior screws injure the biceps tendon."
+  },
+  {
+   "location": "variants[1].danger[0].when",
+   "severity": "major",
+   "before": "Over-reaming or off-axis fossa entry.",
+   "after": "Entry too distal or off-axis, or over-reaming."
+  },
+  {
+   "location": "variants[1].danger[0].protect",
+   "severity": "major",
+   "before": "Confirm entry on AP and lateral before reaming. Ream conservatively.",
+   "after": "Keep the entry about 2-2.5 cm above the fossa and confirm on AP and lateral before reaming. Ream conservatively."
+  },
+  {
+   "location": "variants[1].danger[1]",
+   "severity": "major",
+   "before": "{\"structure\": \"Radial nerve\", \"when\": \"Lateral distal screws near the elbow.\", \"protect\": \"Blunt dissection to bone; avoid lateral-to-medial screw trajectories.\", \"cite\": [\"D28\", \"D65\"]}",
+   "after": "{\"structure\": \"Axillary nerve and biceps tendon\", \"when\": \"Freehand shoulder-end locking screws.\", \"protect\": \"Small incision, blunt dissection to bone and a drill sleeve for each screw.\", \"cite\": [\"R5\", \"R1\"]}"
+  },
+  {
+   "location": "common.postop.ask_attending[5]",
+   "severity": "minor",
+   "before": "Radial palsy exploration at about 3.5-4 months (F28) or later?",
+   "after": "Radial palsy exploration at about 3.5-4 months or later?"
+  }
+ ],
+ "declined": [
+  {
+   "location": "common.indication[1]",
+   "severity": "minor",
+   "reason": "Brachial plexus injury is listed among absolute indications in standard board teaching (D3, F14, F22); brief matches tested fact."
+  }
+ ],
+ "variants_added": [],
+ "structural": [
+  "Made common setup and steps true for both antegrade and retrograde variants (labelled antegrade-only lines; locking described by jig end vs freehand end)."
+ ]
+}

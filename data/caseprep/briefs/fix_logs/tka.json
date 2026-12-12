@@ -1,0 +1,46 @@
+{
+ "slug": "tka",
+ "fixed": [
+  {
+   "location": "common.oral_questions[5]",
+   "severity": "major",
+   "before": "{\"q\": \"How does the distal femoral cut angle relate to the joint line?\", \"a\": \"The joint line averages about 9 degrees valgus (LDFA 81). Set the cut to that angle if you want it parallel to the native joint line.\", \"cite\": [\"F25\", \"F26\"]}",
+   "after": "{\"q\": \"What valgus angle do you set on the distal femoral IM guide?\", \"a\": \"Usually 5-7 degrees, the anatomic-mechanical angle, so the cut is perpendicular to the mechanical axis. Native joint line: anatomic LDFA about 81, mechanical about 87.\", \"cite\": [\"R1\", \"F26\"]}"
+  },
+  {
+   "location": "common.steps[2]",
+   "severity": "minor",
+   "before": "{\"text\": \"Use an IM rod in the femoral canal. Set the valgus angle on the guide and cut the distal femur.\", \"cite\": [\"K\", \"F25\", \"F26\"]}",
+   "after": "{\"text\": \"Enter the canal just anterior to the PCL origin, slightly medial to the notch center. Set 5-7 degrees valgus per long-leg films and cut.\", \"cite\": [\"K\", \"R2\", \"R1\"]}"
+  },
+  {
+   "location": "variants[0].critical_moments[2]",
+   "severity": "minor",
+   "before": "{\"step\": \"Set femoral rotation, adding external rotation if the varus joint line exceeds 4 degrees\", \"check\": \"Cut guide is parallel to the transepicondylar axis and the flexion gap is rectangular.\", \"cite\": [\"F19\", \"F15\"]}",
+   "after": "{\"step\": \"Set femoral rotation about 3 degrees external to the posterior condylar axis; add more if the varus joint line exceeds 4 degrees\", \"check\": \"Cut guide is parallel to the transepicondylar axis, perpendicular to Whiteside's line, and the flexion gap is rectangular.\", \"cite\": [\"R3\", \"F19\", \"F15\"]}"
+  },
+  {
+   "location": "variants[1].critical_moments[1]",
+   "severity": "minor",
+   "before": "{\"step\": \"Selective lateral release. If tight in flexion, release the popliteus tendon in isolation.\", \"cite\": [\"F11\", \"D31\", \"D23\"]}",
+   "after": "{\"step\": \"Selective lateral release: tight in extension, IT band or posterolateral capsule; tight in flexion, popliteus; tight in both, LCL. Recheck after each step.\", \"cite\": [\"F11\", \"R4\", \"D31\", \"D23\"]}"
+  },
+  {
+   "location": "variants[2].match_terms",
+   "severity": "minor",
+   "before": "stiff knee, difficult exposure, rectus snip, quad snip, obese, patella won't evert, tibial tubercle osteotomy, revision",
+   "after": "stiff knee, difficult exposure, rectus snip, quad snip, obese, patella won't evert, tibial tubercle osteotomy, prior knee surgery, ankylosed"
+  },
+  {
+   "location": "variants[2].critical_moments[2]",
+   "severity": "minor",
+   "before": "{\"step\": \"In revision, excise extensor mechanism scar and remove the polyethylene insert to gain room\", \"cite\": [\"F6\", \"F10\"]}",
+   "after": "{\"step\": \"In previously operated knees, excise scar under the extensor mechanism and recreate the gutters\", \"cite\": [\"F6\", \"F10\"]}"
+  }
+ ],
+ "declined": [],
+ "variants_added": [],
+ "structural": [
+  "Stiff-knee variant no longer routes 'revision' cases (separate revision TKA brief); its scar-excision step now reads for previously operated primary knees."
+ ]
+}

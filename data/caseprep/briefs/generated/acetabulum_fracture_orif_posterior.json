@@ -718,6 +718,34 @@
    "source": [
     "Board fact: Surgical approach does not affect outcome"
    ]
+  },
+  "R1": {
+   "text": "In posterior wall fracture-dislocations the head is distracted (traction or femoral Schanz pin), loose bodies are cleared, and marginal impaction is elevated against the femoral head as a template and back-filled with graft before the wall is reduced.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "Posterior wall fixation uses lag screws and an undercontoured buttress plate, with spring plates for small or comminuted peripheral fragments; all periarticular screws are confirmed extra-articular on AP and both Judet views.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R3": {
+   "text": "Posterior hip precautions (avoid deep flexion, adduction and internal rotation) are commonly used early after posterior wall fixation to protect the repair.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R4": {
+   "text": "The Kocher-Langenbeck incision starts a few centimetres distal-lateral to the PSIS, runs to the tip of the greater trochanter, then turns distally along the femoral shaft about 10-15 cm.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
@@ -782,10 +810,10 @@
   "approach": {
    "name": "Posterior acetabular approach (Kocher-Langenbeck)",
    "incision": {
-    "text": "Posterior curved incision from the PSIS or behind the greater trochanter, curving distally along the lateral femoral shaft.",
+    "text": "Incision from just distal-lateral to the PSIS to the greater trochanter tip, then distally along the femoral shaft about 10-15 cm.",
     "cite": [
      "A26",
-     "D8"
+     "R4"
     ]
    },
    "intervals": [
@@ -852,18 +880,20 @@
     ]
    },
    {
-    "title": "Assess the fragment",
-    "text": "Confirm the fracture fragments and articular surface, using palpation of the quadrilateral surface to guide posterior column reduction.",
+    "title": "Clear the joint and impaction",
+    "text": "Distract the head (traction or femoral Schanz pin) and clear loose bodies. Elevate marginal impaction against the head as a template and back-fill with graft before reducing the wall.",
     "cite": [
-     "D15",
-     "D27"
+     "R1",
+     "F24",
+     "F26"
     ]
    },
    {
     "title": "Reduce and fix",
-    "text": "Reduce the articular surface anatomically and fix the posterior wall with plate and screws, checking position on fluoroscopy.",
+    "text": "Reduce the wall anatomically; lag screws, then an undercontoured buttress plate (spring plates for small peripheral fragments). Confirm screws are extra-articular on AP and both Judet views.",
     "cite": [
      "F12",
+     "R2",
      "K"
     ]
    },
@@ -980,7 +1010,7 @@
   "postop": {
    "immobilization": "No immobilization order in the evidence; confirm with attending.",
    "weight_bearing": "Protected weight bearing; exact status and duration per attending.",
-   "motion": "Avoid sustained hip flexion with the knee extended in the early period to limit sciatic tension.",
+   "motion": "Posterior hip precautions early (avoid deep flexion, adduction and internal rotation); confirm duration with attending.",
    "dvt": "Prophylaxis per institutional protocol; duration not in evidence.",
    "follow_up": "Clinical and radiographic review per attending; post-reduction CT if reduction after dislocation was uncertain.",
    "red_flags": [
@@ -998,7 +1028,8 @@
    "cite": [
     "F10",
     "F16",
-    "F20"
+    "F20",
+    "R3"
    ]
   },
   "must_know": [
@@ -1154,7 +1185,7 @@
     "column",
     "transverse",
     "transverse posterior",
-    "t-type"
+    "t type"
    ],
    "is_default": false,
    "plan": "Extend posterior exposure to the lateral posterior column, reduce it first, then fix the column and wall with fluoroscopic confirmation.",
@@ -1248,5 +1279,12 @@
   "Evidence lines A1 to A23 describe extended iliofemoral and trochanteric flip approaches; excluded as not the specific approach.",
   "Judet view assignments taken as stated in board facts; verify against your atlas.",
   "Management of an incarcerated dislocation fragment is only partly covered."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 6
+  }
  ]
 }

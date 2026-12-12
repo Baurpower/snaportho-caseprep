@@ -754,15 +754,72 @@
    "source": [
     "Board fact: Asymptomatic bunions are not an indication for surgery"
    ]
+  },
+  "R1": {
+   "text": "The distal chevron is a complete apex-distal V osteotomy; the capital fragment is translated laterally (about 3-5 mm, up to about half the shaft width) to reduce the IMA, then fixed.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "First MTP arthrodesis is indicated for severe hallux valgus, first MTP arthritis, inflammatory arthritis and failed prior bunion surgery; the IMA usually improves after fusion without a basal procedure.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R3": {
+   "text": "First MTP fusion position is about 10-15 degrees valgus, about 10-15 degrees dorsiflexion relative to the floor and neutral rotation, fixed with a compression screw plus dorsal plate.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R4": {
+   "text": "Joint preparation for first MTP fusion uses cup-and-cone reamers or flat cuts down to bleeding subchondral bone while conserving length.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R5": {
+   "text": "Medial approach over the first metatarsal head and medial eminence (osteotomy and Lapidus variants; first MTP fusion uses the dorsal approach and skips these soft-tissue steps)",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R6": {
+   "text": "with radiographic hallux valgus (HVA over 15, IMA over 9 degrees); angles guide procedure choice, not the indication.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R7": {
+   "text": "excessive medial eminence resection and overcorrection are most common.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R8": {
+   "text": "tmt arthritis",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
   "plan": "Symptomatic hallux valgus failing nonoperative care: correct IM and HVA, recentralize the sesamoids, release lateral soft tissue selectively, and protect the first MT head and nerves.",
   "indication": [
    {
-    "text": "Symptomatic hallux valgus that failed conservative treatment, with IMA greater than 10 and HVA greater than 20 degrees.",
+    "text": "Symptomatic hallux valgus that failed conservative treatment, with radiographic hallux valgus (HVA over 15, IMA over 9 degrees); angles guide procedure choice, not the indication.",
     "cite": [
-     "F17"
+     "F17",
+     "R6"
     ]
    },
    {
@@ -809,7 +866,7 @@
    }
   ],
   "approach": {
-   "name": "Medial approach over the first metatarsal head and medial eminence",
+   "name": "Medial approach over the first metatarsal head and medial eminence (osteotomy and Lapidus variants; first MTP fusion uses the dorsal approach and skips these soft-tissue steps)",
    "incision": {
     "text": "Incision centered over the medial eminence, or slightly dorsal, carried down to full-thickness flaps.",
     "cite": [
@@ -949,6 +1006,14 @@
      "D25",
      "D17"
     ]
+   },
+   {
+    "title": "Add an Akin?",
+    "text": "Add an Akin medial closing wedge phalanx osteotomy for hallux valgus interphalangeus; it is never a stand-alone fix for moderate to severe deformity.",
+    "cite": [
+     "F8",
+     "F26"
+    ]
    }
   ],
   "danger": [
@@ -1065,11 +1130,12 @@
     ]
    },
    {
-    "text": "Overcorrection, complete eminence excision, or fibular sesamoid excision can cause hallux varus; fibular sesamoid excision is most common.",
+    "text": "Overcorrection, complete eminence excision, or fibular sesamoid excision can cause hallux varus; excessive medial eminence resection and overcorrection are most common.",
     "cite": [
      "F10",
      "F14",
-     "D27"
+     "D27",
+     "R7"
     ]
    },
    {
@@ -1151,9 +1217,10 @@
    "approach_name": "",
    "approach_notes": [
     {
-     "text": "Make the chevron cut at the distal first metatarsal through the medial incision; keep a lateral hinge.",
+     "text": "Make a complete apex-distal chevron cut at the distal first metatarsal through the medial incision, then shift the head laterally.",
      "cite": [
-      "K"
+      "F27",
+      "R1"
      ]
     },
     {
@@ -1166,12 +1233,13 @@
    ],
    "critical_moments": [
     {
-     "step": "Make the chevron osteotomy and translate the head medially, leaving a lateral hinge.",
+     "step": "Complete the chevron osteotomy and translate the capital fragment laterally, about 3-5 mm or up to half the shaft width, then fix it.",
      "check": "AP fluoro shows IMA corrected and head congruent with the base, with no shortening.",
      "mistake": "Over-translation or shortening causes transfer metatarsalgia under the lesser heads.",
      "cite": [
-      "D20",
-      "K"
+      "F27",
+      "R1",
+      "D20"
      ]
     },
     {
@@ -1334,7 +1402,7 @@
     "tarsometatarsal",
     "hypermobile",
     "hypermobility",
-    "arthritis",
+    "tmt arthritis",
     "fusion",
     "arthrodesis",
     "first ray"
@@ -1397,10 +1465,10 @@
    "decisions": [
     {
      "title": "McBride as adjunct?",
-     "text": "Modified McBride is an adjunct to Lapidus for pronation, not a stand-alone procedure.",
+     "text": "Modified McBride distal soft-tissue release is an adjunct to Lapidus to realign the sesamoids, not a stand-alone procedure.",
      "cite": [
       "F9",
-      "F21"
+      "D5"
      ]
     }
    ],
@@ -1431,6 +1499,101 @@
      ]
     }
    ]
+  },
+  {
+   "id": "first_mtp_arthrodesis",
+   "label": "First MTP arthrodesis (severe, arthritic, inflammatory or revision)",
+   "your_case": "Severe deformity, first MTP arthritis, inflammatory or neuromuscular disease, or failed prior bunion surgery; the first MTP joint is fused.",
+   "match_terms": [
+    "mtp",
+    "mtp fusion",
+    "mtp arthrodesis",
+    "mtp arthritis",
+    "first mtp",
+    "1st mtp",
+    "mtpj",
+    "metatarsophalangeal",
+    "rheumatoid",
+    "inflammatory",
+    "salvage"
+   ],
+   "is_default": false,
+   "plan": "Fuse the first MTP joint in slight valgus and dorsiflexion with neutral rotation, using compression screw plus dorsal plate.",
+   "approach_name": "Dorsal approach to the first MTP joint",
+   "approach_notes": [
+    {
+     "text": "Incise just medial to EHL over the first MTP joint, between the cutaneous nerve branches.",
+     "cite": [
+      "A3",
+      "A1"
+     ]
+    },
+    {
+     "text": "Open the capsule to expose the metatarsal head, the phalanx base and the sesamoids.",
+     "cite": [
+      "A8",
+      "A9"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Prepare both surfaces to bleeding subchondral bone with cup-and-cone reamers.",
+     "check": "Congruent bleeding surfaces with minimal shortening.",
+     "mistake": "Over-reaming shortens the ray and causes transfer metatarsalgia.",
+     "cite": [
+      "R4",
+      "D20"
+     ]
+    },
+    {
+     "step": "Set the position before fixing: about 10-15 degrees valgus, slight dorsiflexion to the floor, neutral rotation.",
+     "check": "With a flat plate under the foot, the hallux pulp just clears it and the nail faces up.",
+     "mistake": "Too much dorsiflexion rubs in shoes; too little overloads the IP joint; varus or rotation look and fit poorly.",
+     "cite": [
+      "R3"
+     ]
+    },
+    {
+     "step": "Fix with a compression screw plus a dorsal plate.",
+     "check": "AP and lateral fluoro show apposed surfaces, the planned angles and screws out of the IP joint.",
+     "mistake": "Fixing before checking position locks in a malunion.",
+     "cite": [
+      "R3"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Need a basal procedure for the IMA?",
+     "text": "Usually not; the IMA usually improves after first MTP fusion.",
+     "cite": [
+      "R2"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Dorsomedial cutaneous nerve and EHL",
+     "when": "Dorsal incision and capsular exposure.",
+     "protect": "Stay just medial to EHL, retract it laterally, and keep full-thickness flaps.",
+     "cite": [
+      "A3",
+      "F4",
+      "D28"
+     ]
+    }
+   ],
+   "weight_bearing": "Per attending; often protected heel weightbearing in a stiff-soled shoe until fusion progresses.",
+   "postop_notes": [
+    {
+     "text": "Watch for nonunion, malposition and IP joint pain on follow-up; confirm fusion on films.",
+     "cite": [
+      "R3",
+      "F7"
+     ]
+    }
+   ]
   }
  ],
  "gaps": [
@@ -1439,5 +1602,17 @@
   "Approach lines A13 (medial approach to hallux) and D22 (incision over medial eminence) differ on incision start; D22 used for placement.",
   "Dorsal approach to the first MTP joint (A1-A10) is for joint-level procedures and is not used for standard bunion correction.",
   "No outcome, recurrence, or complication-rate evidence; none stated."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 5
+  },
+  {
+   "at": "2026-12-11",
+   "by": "claude regrade fixes, needs surgeon confirmation",
+   "changes": 4
+  }
  ]
 }

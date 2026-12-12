@@ -1,0 +1,94 @@
+{
+ "slug": "femoral_neck_fracture_orif_young",
+ "fixed": [
+  {
+   "location": "common.decisions[0]",
+   "severity": "major",
+   "before": "title: Closed or open reduction | text: Accept closed reduction only if malangulation is ≤10° and displacement is <5 mm in every view; otherwise go to open reduction.",
+   "after": "title: Closed or open reduction | text: Goal is anatomic: under 2 mm displacement, under 5 degrees angulation, no varus or posterior sag. If closed reduction cannot achieve this, open it."
+  },
+  {
+   "location": "common.must_know[1]",
+   "severity": "major",
+   "before": "text: Unacceptable reduction is >10° malangulation or ≥5 mm displacement in any view; fluoroscopy can underestimate displacement.",
+   "after": "text: Aim for anatomic reduction (under 2 mm, under 5 degrees, no varus); >10 degrees or 5 mm or more is clearly unacceptable; fluoroscopy underestimates displacement."
+  },
+  {
+   "location": "common.oral_questions[1]",
+   "severity": "major",
+   "before": "q: When is closed reduction unacceptable? | a: Malangulation >10° in any plane or ≥5 mm displacement in any view; then open reduction is warranted.",
+   "after": "q: When is closed reduction unacceptable in a young patient? | a: Anything short of anatomic: over 2 mm displacement, over 5 degrees angulation, any varus or posterior sag. Over 10 degrees or 5 mm is clearly unacceptable; open it."
+  },
+  {
+   "location": "variants[0].critical_moments[0]",
+   "severity": "major",
+   "before": "step: Closed reduction on traction table with varus and rotation corrected. | check: AP and lateral views show ≤10° malangulation and <5 mm displacement, confirmed tangentially. | mistake: Accepting an unacceptable reduction leads to varus collapse, fixation failure and nonunion.",
+   "after": "step: Closed reduction on traction table with varus and rotation corrected. | check: AP and lateral views show anatomic reduction: under 2 mm displacement, under 5 degrees angulation, no varus, confirmed tangentially. | mistake: Accepting an unacceptable reduction leads to varus collapse, fixation failure and nonunion."
+  },
+  {
+   "location": "variants[1].your_case",
+   "severity": "major",
+   "before": "Closed reduction on traction table is unacceptable (>10° malangulation or ≥5 mm displacement); open anterior reduction under vision, then inverted-triangle screws.",
+   "after": "Closed reduction on traction table is not anatomic (any varus, over 2 mm displacement or over 5 degrees angulation); open anterior reduction under vision, then inverted-triangle screws."
+  },
+  {
+   "location": "variants[1].critical_moments[1]",
+   "severity": "major",
+   "before": "step: Reduce under vision with a joystick in the head and pointed clamps across the anterior neck; hold with provisional K-wires. | check: Varus and rotation corrected; malangulation ≤10° and displacement <5 mm on AP and lateral, confirmed tangentially. | mistake: Fluoroscopy underestimates residual displacement; an incomplete reduction leads to varus collapse.",
+   "after": "step: Reduce under vision with a joystick in the head and pointed clamps across the anterior neck; hold with provisional K-wires. | check: Varus and rotation corrected; anatomic on AP and lateral (under 2 mm, under 5 degrees), confirmed tangentially or by direct view. | mistake: Fluoroscopy underestimates residual displacement; an incomplete reduction leads to varus collapse."
+  },
+  {
+   "location": "variants[2].critical_moments[0]",
+   "severity": "major",
+   "before": "step: Confirm reduction with tangential imaging before placing the implant. | check: Malangulation ≤10° and displacement <5 mm on all views. | mistake: Vertical fractures do not compress well; residual shear causes hardware failure.",
+   "after": "step: Confirm reduction with tangential imaging before placing the implant. | check: Anatomic on all views: under 2 mm displacement, under 5 degrees angulation, no varus. | mistake: Vertical fractures do not compress well; residual shear causes hardware failure."
+  },
+  {
+   "location": "variants[2].critical_moments[2]",
+   "severity": "major",
+   "before": "step: Place the derotation screw to control rotation. | check: Derotation screw placed to resist rotation, confirmed on AP and lateral views. | mistake: Without a derotation screw, rotation at the fracture recurs and the construct fails.",
+   "after": "step: Place the anti-rotation wire superior to the guide pin before reaming; insert the lag screw, then convert the wire to a cannulated derotation screw. | check: Anti-rotation wire is in before reaming; final derotation screw parallel and superior on AP and lateral. | mistake: Reaming or inserting the lag screw without an anti-rotation wire spins the head and loses the reduction."
+  },
+  {
+   "location": "common.danger[1]",
+   "severity": "minor",
+   "before": "structure: Posterior-cranial neck and head blood supply | when: A posterior-cranial screw can injure the head supply. | protect: Place screws along the calcar and inferior-posterior neck; avoid the posterior-cranial neck.",
+   "after": "structure: Lateral epiphyseal vessels (posterosuperior head) | when: A screw tip in the posterosuperior quadrant of the femoral head. | protect: Keep the posterior-superior screw against the posterior neck cortex but avoid screw tips in the posterosuperior head quadrant."
+  },
+  {
+   "location": "variants[0].danger[0]",
+   "severity": "minor",
+   "before": "structure: Posterior-cranial neck | when: Screw placed in the posterior-cranial neck. | protect: Keep screws calcar-based and posterior-inferior.",
+   "after": "structure: Lateral epiphyseal vessels (posterosuperior head) | when: Screw tip placed in the posterosuperior head quadrant. | protect: Keep screws calcar- and posterior-cortex-based; no screw tip in the posterosuperior head quadrant."
+  },
+  {
+   "location": "variants[0].critical_moments[2]",
+   "severity": "minor",
+   "before": "step: Seat screws so shafts abut inferior and posterior cortex; confirm with rolling fluoroscopy. | check: No head penetration on rotation views; screws touch inferior and posterior cortex. | mistake: Head penetration or posterior-cranial placement threatens the femoral head supply and articular surface.",
+   "after": "step: Seat screws so shafts abut inferior and posterior cortex; confirm with rolling fluoroscopy. | check: No head penetration on rotation views; screws touch inferior and posterior cortex. | mistake: Head penetration, or a screw tip in the posterosuperior head quadrant, threatens the articular surface and the lateral epiphyseal vessels."
+  },
+  {
+   "location": "variants[2].critical_moments[1]",
+   "severity": "minor",
+   "before": "step: Place the lag screw and check its depth and position. | check: Tip-apex distance (sum of AP and lateral tip-to-apex) indicates deep central position. | mistake: A superficial lag screw loses fixation; check TAD before final seating.",
+   "after": "step: Place the lag screw and check its depth and position. | check: Tip-apex distance under 25 mm, lag screw center-center or center-inferior on AP and center on lateral. | mistake: A superficial lag screw loses fixation; check TAD before final seating."
+  },
+  {
+   "location": "common.decisions[3]",
+   "severity": "minor",
+   "before": "title: Timing | text: Fixation within 24 hours; delay beyond 4 days is associated with higher mortality, so do not defer without reason.",
+   "after": "title: Timing | text: Fix urgently (ideally within 24 hours) to restore head perfusion; delay is linked to worse reduction and possibly higher AVN risk."
+  },
+  {
+   "location": "common.indication[4]",
+   "severity": "minor",
+   "before": "text: Fixation is urgent because head blood supply is at risk; resuscitation takes precedence. Surgery within 24 hours is associated with lower mortality and complications.",
+   "after": "text: Fixation is urgent because head blood supply is at risk; resuscitation of life-threatening injuries takes precedence."
+  }
+ ],
+ "declined": [],
+ "variants_added": [],
+ "structural": [
+  "Match terms with hyphens can never match the normalized prompt; rewrote them with spaces: open_reduction: 'smith-petersen' -> 'smith petersen'"
+ ]
+}

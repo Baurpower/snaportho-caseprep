@@ -1,0 +1,22 @@
+{
+ "slug": "distal_biceps_tenodesis_proximal",
+ "fixed": [
+  {
+   "location": "variants[0].approach_notes[0]",
+   "severity": "minor",
+   "before": "{\"text\": \"Arthroscopic suprapectoral tenodesis is an alternative. Pooled data suggest more persistent groove pain with it.\"}",
+   "after": "{\"text\": \"Arthroscopic suprapectoral tenodesis is an alternative; outcomes are broadly similar, though some pooled data show more persistent groove pain.\"}"
+  },
+  {
+   "location": "common.postop.red_flags[0]",
+   "severity": "minor",
+   "before": "New numbness or weakness over the lateral forearm (musculocutaneous nerve).",
+   "after": "New lateral forearm numbness or elbow flexion weakness (musculocutaneous nerve)."
+  }
+ ],
+ "declined": [],
+ "variants_added": [
+  "arthroscopic_suprapectoral (All-arthroscopic suprapectoral tenodesis)"
+ ],
+ "structural": []
+}

@@ -684,6 +684,13 @@
    "source": [
     "Board fact: Inferior pole fractures favor ORIF over pole resection"
    ]
+  },
+  "R1": {
+   "text": "In tension-band wiring, the figure-of-8 wire or suture must pass deep to the protruding K-wire ends, directly against bone at both poles, or the construct loosens.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
@@ -838,10 +845,11 @@
    },
    {
     "title": "Tension band",
-    "text": "Pass stainless wire or heavy braided nonabsorbable suture in figure-of-8 over anterior surface, through quadriceps and tendon close to bone. Tension.",
+    "text": "Pass wire or heavy braided suture in figure-of-8 over the anterior surface, deep to the K-wire ends and against bone at both poles. Tension both sides evenly.",
     "cite": [
      "D23",
-     "D34"
+     "D34",
+     "R1"
     ]
    },
    {
@@ -933,8 +941,8 @@
    },
    {
     "structure": "Infrapatellar branches of saphenous nerve",
-    "when": "Lateral dissection of fascia.",
-    "protect": "Expect minor lateral sensory loss. Respect medial distal femur to protect saphenous trunk.",
+    "when": "The midline incision usually crosses it.",
+    "protect": "Preserve it if seen; counsel about lateral numbness. Respect the medial distal femur to protect the saphenous trunk.",
     "cite": [
      "D29",
      "A4"
@@ -972,7 +980,7 @@
   "postop": {
    "immobilization": "Extension splint.",
    "weight_bearing": "Weight bearing in full extension allowed immediately.",
-   "motion": "Splint 4-6 weeks, then range of motion program with physical therapy. Early motion before healing risks laxity and extensor lag.",
+   "motion": "Motion timing depends on construct stability; stable fixation often allows early protected range of motion. Weak fixation moved early risks extensor lag. Confirm with attending.",
    "dvt": "Not covered by evidence set. Use institutional VTE protocol.",
    "follow_up": "Wound check about 2 weeks. Serial radiographs until union.",
    "red_flags": [
@@ -1322,5 +1330,12 @@
   "Dorsal plate fixation technique and plate position not detailed.",
   "Tourniquet time limits not specified.",
   "Timing of isometric quadriceps start not standardized."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 4
+  }
  ]
 }

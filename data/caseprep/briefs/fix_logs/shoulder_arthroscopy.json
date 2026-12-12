@@ -1,0 +1,54 @@
+{
+ "slug": "shoulder_arthroscopy",
+ "fixed": [
+  {
+   "location": "variants[1].match_terms",
+   "severity": "major",
+   "before": "[\"slap\", \"type ii slap\", \"slap repair\", \"biceps anchor\", \"superior labrum\", \"labral tear\", \"biceps anchor detached\"]",
+   "after": "[\"slap\", \"type ii slap\", \"slap repair\", \"biceps anchor\", \"superior labrum\", \"biceps anchor detached\"]"
+  },
+  {
+   "location": "common.plan (instability now a variant)",
+   "severity": "major",
+   "before": "Diagnostic arthroscopy first, then treat what is found. Rotator cuff repair is the most common case; SLAP and subacromial work are variants.",
+   "after": "Diagnostic arthroscopy first, then treat what is found. Rotator cuff repair is the most common case; SLAP, Bankart, subacromial and capsular release work are variants."
+  },
+  {
+   "location": "variants[2].approach_notes[1]",
+   "severity": "minor",
+   "before": "{\"text\": \"Release the coracoacromial ligament cautiously when instability is present.\", \"cite\": [\"D68\"]}",
+   "after": "{\"text\": \"Preserve the coracoacromial ligament when the cuff is massive or irreparable; release risks anterosuperior escape.\", \"cite\": [\"R6\", \"D68\"]}"
+  },
+  {
+   "location": "variants[2].critical_moments[2] (same CA ligament point)",
+   "severity": "minor",
+   "before": "{\"step\": \"Release CA ligament cautiously and coagulate bleeding.\", \"check\": \"Bleeder controlled before proceeding; shoulder stable on drive-through check.\", \"mistake\": \"Hemorrhage, or instability from over-release.\", \"cite\": [\"D44\", \"D68\"]}",
+   "after": "{\"step\": \"Decide whether to release the CA ligament, and coagulate the acromial branch.\", \"check\": \"Bleeder controlled; CA ligament kept when the cuff is massive or irreparable.\", \"mistake\": \"Hemorrhage, or anterosuperior escape after release in a cuff-deficient shoulder.\", \"cite\": [\"D44\", \"R6\"]}"
+  },
+  {
+   "location": "variants[2].plan",
+   "severity": "minor",
+   "before": "Subacromial decompression only when indicated. Acromioplasty helps type 2 or 3 acromia, not as a routine add-on.",
+   "after": "Subacromial decompression only when indicated; placebo-controlled trials showed isolated decompression for impingement no better than diagnostic arthroscopy."
+  }
+ ],
+ "declined": [
+  {
+   "location": "common.decisions[1]",
+   "severity": "minor",
+   "reason": "The 12-15 mm AP threshold appears in the evidence and grader confidence is low; double-row for a 15 mm tear is not harmful. Same line in variants[0].decisions[0] left too. For surgeon review."
+  },
+  {
+   "location": "missing_variants: Distal clavicle excision / isolated biceps tenodesis",
+   "severity": "variant",
+   "reason": "Five-variant cap; Bankart and capsular release change the operation more, and proximal biceps tenodesis has its own brief."
+  }
+ ],
+ "variants_added": [
+  "Anterior instability: arthroscopic Bankart repair",
+  "Adhesive capsulitis: arthroscopic capsular release"
+ ],
+ "structural": [
+  "Removed 'labral tear' from the SLAP variant; labral tears and instability now route to a new Bankart variant."
+ ]
+}

@@ -930,6 +930,13 @@
    "source": [
     "Board fact: Relative stability methods produce secondary bone healing"
    ]
+  },
+  "R1": {
+   "text": "In the posterolateral ankle approach the sural nerve crosses the field obliquely from the lateral Achilles toward the back of the lateral malleolus and is often in the wound.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
@@ -1428,10 +1435,10 @@
     {
      "structure": "Sural nerve",
      "when": "Superficial dissection of the posterolateral incision",
-     "protect": "It runs parallel to the lateral Achilles and usually lies medial to the incision. Protect it if seen.",
+     "protect": "It crosses the field obliquely from the lateral Achilles toward the lateral malleolus; find it in the subcutaneous layer and retract it with a flap.",
      "cite": [
-      "D34",
-      "D15"
+      "D15",
+      "R1"
      ]
     },
     {
@@ -1722,5 +1729,12 @@
   "Open fracture management (debridement, timing, antibiotics) not covered.",
   "Deltoid repair technique and implants not described.",
   "Exact timing of boot transition and ROM start beyond 'after wound heals' not specified."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 1
+  }
  ]
 }

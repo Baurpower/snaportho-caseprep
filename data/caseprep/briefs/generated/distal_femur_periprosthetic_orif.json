@@ -792,10 +792,38 @@
    "source": [
     "Board fact: Stable patellar fracture with intact mechanism managed nonoperatively"
    ]
+  },
+  "R1": {
+   "text": "In retrograde nailing through a CR notch, an anterior start strikes the femoral component and burring sheds metal debris, while the obligatory posterior start tends to leave the distal fragment in extension.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "Periprosthetic distal femur plates span most of the femur; with an ipsilateral hip stem the plate overlaps the stem to avoid an interprosthetic stress riser.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R3": {
+   "text": "Every periprosthetic fracture gets a preoperative ESR and CRP, with aspiration if elevated or if there was pre-injury pain, before committing to fixation.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R4": {
+   "text": "Lewis-Rorabeck classification: type I nondisplaced with a well-fixed component, type II displaced with a well-fixed component (fix), type III loose or failing component (revise or distal femoral replacement).",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
-  "plan": "Fix a displaced periprosthetic distal femur fracture around a well-fixed TKA component with an indirectly reduced, submuscular locked lateral plate spanning the full femoral stem.",
+  "plan": "Fix a displaced periprosthetic distal femur fracture around a well-fixed TKA component with an indirectly reduced, submuscular locked lateral plate spanning most of the femur, overlapping any ipsilateral hip stem.",
   "indication": [
    {
     "text": "Displaced fracture with a well-fixed femoral component and adequate bone stock is fixed, not revised.",
@@ -1020,8 +1048,9 @@
    },
    {
     "title": "Infection screen first?",
-    "text": "If hardware is failing with pain, effusion or limited motion, rule out periprosthetic joint infection before revision.",
+    "text": "Check ESR and CRP preop for every periprosthetic fracture; aspirate if elevated or if there was pre-injury pain, before committing to fixation.",
     "cite": [
+     "R3",
      "F28",
      "D9"
     ]
@@ -1111,9 +1140,11 @@
   },
   "must_know": [
    {
-    "text": "Well-fixed component with adequate stock is fixed; loose component or poor stock is revised or replaced (DFR).",
+    "text": "Lewis-Rorabeck: I nondisplaced, II displaced with a well-fixed component (fix), III loose component (revise or distal femoral replacement).",
     "cite": [
-     "D63"
+     "R4",
+     "D63",
+     "D73"
     ]
    },
    {
@@ -1341,11 +1372,12 @@
     {
      "step": "Start point in notch or open box",
      "check": "Lateral fluoro: start point posterior in the CR notch, nail centered in the canal.",
-     "mistake": "Anterior start point or burring an undersized box puts metal debris in the joint; extension deformity follows.",
+     "mistake": "An anterior start strikes the femoral component and burring sheds metal debris; the obligatory posterior start tends to leave the distal fragment in extension, so check the lateral.",
      "cite": [
       "F10",
       "D54",
-      "D56"
+      "D56",
+      "R1"
      ]
     },
     {
@@ -1545,5 +1577,12 @@
   "No evidence on tourniquet use beyond surgeon preference.",
   "Conflict: D35 favors unicortical fixation at the stem, while D36 says unicortical screws are weaker in torsion. Clarify with attending.",
   "No evidence defining Su II explicitly; variant 2 relies on Su I/II grouping from D40 and F24."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 4
+  }
  ]
 }

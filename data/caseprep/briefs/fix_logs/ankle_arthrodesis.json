@@ -1,0 +1,18 @@
+{
+ "slug": "ankle_arthrodesis",
+ "fixed": [
+  {
+   "location": "variants[0].approach_notes[0]",
+   "severity": "missing_variant",
+   "before": "{\"text\": \"Arthroscopic or mini-open fusion suits minimal preexisting deformity, e.g. coronal under 15°.\"}",
+   "after": "{\"text\": \"Open anterior approach handles deformity and gives direct joint preparation; minimal-deformity ankles may suit the arthroscopic variant.\"}"
+  }
+ ],
+ "declined": [],
+ "variants_added": [
+  "arthroscopic (Arthroscopic ankle arthrodesis)"
+ ],
+ "structural": [
+  "ankle_arthrodesis: arthroscopic fusion note moved out of the default open variant into its own arthroscopic variant."
+ ]
+}

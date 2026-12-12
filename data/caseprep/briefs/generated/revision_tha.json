@@ -1141,6 +1141,48 @@
    "source": [
     "Board fact: CT angiogram defines vessels relative to IIIB implants"
    ]
+  },
+  "R1": {
+   "text": "Modular fluted tapered stems for Paprosky IIIB femora need about 3-4 cm of diaphyseal scratch fit below the damaged segment for axial and rotational stability.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "ETOs are commonly fixed with two or three cerclage cables or wires; a trochanteric plate is added for poor bone or comminution and reduces migration.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R3": {
+   "text": "Isolated head and liner exchange suits polyethylene wear, osteolysis or trunnionosis when the shell and stem are well fixed and well positioned; accessible lytic lesions are grafted through the shell.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R4": {
+   "text": "With a damaged or corroded taper, a ceramic head with a titanium sleeve is used; trunnionosis presents with raised cobalt and chromium levels and adverse local tissue reaction on MARS MRI.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R5": {
+   "text": "Recurrent instability workup includes CT for cup and stem version; impingement from osteophytes, cement, heterotopic bone or a prominent cup edge is removed before adding head size or constraint.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R6": {
+   "text": "Lengthening a chronically shortened, scarred hip to gain stability stretches the sciatic nerve; limit lengthening and check nerve function.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
@@ -1291,11 +1333,11 @@
    },
    {
     "title": "Fix ETO and close",
-    "text": "Fix the ETO with a trochanteric plate plus cables. Place a cable distal to the transverse cut. Repair short rotators and capsule through posterior trochanter drill holes. Close in layers.",
+    "text": "Fix the ETO with cerclage cables or wires, adding a trochanteric plate for poor bone. Cable distal to the transverse cut. Repair rotators and capsule. Close in layers.",
     "cite": [
-     "D34",
-     "D35",
-     "A11"
+     "A11",
+     "R2",
+     "D35"
     ]
    },
    {
@@ -1490,7 +1532,7 @@
   "oral_questions": [
    {
     "q": "Paprosky IIIA versus IIIB acetabulum?",
-    "a": "IIIA is superolateral, up and out, 10-2 o'clock, more than 3 cm migration, needing augments or allograft. IIIB is up and in, 9-5, with pelvic discontinuity.",
+    "a": "IIIA is superolateral, up and out, 10-2 o'clock, over 3 cm migration, needing augments or allograft. IIIB is up and in, 9-5 o'clock, Kohler's line breached, often with pelvic discontinuity to exclude.",
     "cite": [
      "D99",
      "F13",
@@ -1532,9 +1574,10 @@
    },
    {
     "q": "Best fixation for an ETO and its complications?",
-    "a": "Trochanteric plate with cables is first choice, with less migration than cables alone. Complications: fragment fracture, nonunion, migration over 1 cm.",
+    "a": "Two or three cerclage cables or wires are standard; add a trochanteric plate for poor bone or comminution. Complications: fragment fracture, nonunion, migration over 1 cm.",
     "cite": [
-     "D107",
+     "R2",
+     "A11",
      "D77"
     ]
    }
@@ -1556,7 +1599,7 @@
     "uncemented stem"
    ],
    "is_default": true,
-   "plan": "Exchange the cup with a hemispherical porous cup and screws. Exchange the stem with an uncemented fully porous-coated stem, through an ETO if the stem must come out.",
+   "plan": "Exchange the cup with a hemispherical porous cup and screws. Exchange the loose stem for an uncemented fully porous-coated stem; ETO only for cement, varus remodeling or a stuck stem.",
    "approach_name": "",
    "approach_notes": [
     {
@@ -1587,12 +1630,12 @@
      ]
     },
     {
-     "step": "Extract the femoral stem through the ETO. Protect the distal transverse end with a cable.",
-     "check": "Stem is free under direct canal vision and the osteotomy fragment is stable.",
+     "step": "Extract the loose stem. Add an ETO only for retained cement, varus remodeling or a stem that will not come out; cable its distal end.",
+     "check": "Stem is out, the canal is clear, and any osteotomy fragment is stable.",
      "mistake": "Distal femoral fracture or fragment fracture, leading to nonunion or migration over 1 cm.",
      "cite": [
+      "D26",
       "A8",
-      "A9",
       "D77"
      ]
     },
@@ -1630,12 +1673,11 @@
      ]
     }
    ],
-   "weight_bearing": "Protected weight bearing, toe-touch to partial, for several weeks after ETO. Duration per attending.",
+   "weight_bearing": "Protected weight bearing, toe-touch to partial, for several weeks, longer after an ETO. Duration per attending.",
    "postop_notes": [
     {
-     "text": "ETO fixed with plate plus cables. Protected weight bearing until serial films show union.",
+     "text": "If an ETO was done, protected weight bearing until serial films show union.",
      "cite": [
-      "D34",
       "D85",
       "D88"
      ]
@@ -1816,12 +1858,12 @@
     },
     {
      "step": "Femoral reconstruction by isthmus: IIIB modular fluted tapered stem; IV salvage. Confirm engagement.",
-     "check": "Stem is stable with at least 4 cm of isthmus engaged, or a salvage option is chosen.",
+     "check": "Stem is axially and rotationally stable with about 3-4 cm of diaphyseal scratch fit, or a salvage option is chosen.",
      "mistake": "Metaphyseal-engaging stem in IIIB fails.",
      "cite": [
       "D59",
-      "D60",
-      "F23"
+      "F23",
+      "R1"
      ]
     }
    ],
@@ -1882,6 +1924,230 @@
      ]
     }
    ]
+  },
+  {
+   "id": "head_liner_exchange",
+   "label": "Isolated head and liner exchange, well-fixed components",
+   "your_case": "Well-fixed, well-positioned cup and stem with polyethylene wear, osteolysis or trunnionosis; head and liner exchange only.",
+   "match_terms": [
+    "liner exchange",
+    "head and liner",
+    "poly wear",
+    "polyethylene wear",
+    "trunnionosis",
+    "taper corrosion",
+    "trunnion"
+   ],
+   "is_default": false,
+   "plan": "Exchange the head and liner, graft accessible lysis through the shell, and keep the well-fixed shell and stem. Ceramic head with titanium sleeve on a damaged taper.",
+   "approach_name": "",
+   "approach_notes": [
+    {
+     "text": "Posterolateral approach; no ETO. Confirm both components are fixed and well positioned before committing to a liner exchange.",
+     "cite": [
+      "R3",
+      "D28"
+     ]
+    },
+    {
+     "text": "Identify the shell and its liner options preoperatively. Cement a liner if the lock is broken and a 2-4 mm mantle fits.",
+     "cite": [
+      "D56",
+      "F29"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Remove the head and test each component for fixation and position.",
+     "check": "Shell and stem stable to stress; cup position acceptable on films and in situ.",
+     "mistake": "A liner exchange in a malpositioned cup leaves the cause in place and the hip dislocates.",
+     "cite": [
+      "D28",
+      "D10"
+     ]
+    },
+    {
+     "step": "Inspect and clean the trunnion, then choose the new head.",
+     "check": "Taper clean and dry; titanium-sleeved ceramic head if the taper is damaged.",
+     "mistake": "A bare ceramic head on a damaged taper can fracture; a metal head keeps corroding.",
+     "cite": [
+      "R4"
+     ]
+    },
+    {
+     "step": "Graft lysis through the shell, seat the liner, and trial.",
+     "check": "Liner fully seated and locked; stable in flexion-IR and extension-ER.",
+     "mistake": "Unseated liner dissociates; a small head in lax tissue dislocates.",
+     "cite": [
+      "R3",
+      "D73"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Keep the shell?",
+     "text": "Keep a well-fixed, well-positioned shell with a usable lock or room to cement a liner. Revise it if malpositioned.",
+     "cite": [
+      "D56",
+      "D10"
+     ]
+    },
+    {
+     "title": "Trunnionosis?",
+     "text": "Raised cobalt and chromium with tissue reaction on MARS MRI: debride, then sleeved ceramic head.",
+     "cite": [
+      "R4"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Hip stability",
+     "when": "After liner exchange in scarred, lax tissue.",
+     "protect": "Largest head the shell allows, restore offset, repair the capsule; consider dual mobility.",
+     "cite": [
+      "D73",
+      "D64"
+     ]
+    },
+    {
+     "structure": "Femoral taper",
+     "when": "Head removal and cleaning.",
+     "protect": "Disimpact the head in line with the taper and avoid scratching it.",
+     "cite": [
+      "R4"
+     ]
+    }
+   ],
+   "weight_bearing": "Weight bearing as tolerated with retained well-fixed components, per attending.",
+   "postop_notes": [
+    {
+     "text": "Dislocation is the main complication after liner exchange, about one-fifth to one-quarter in small series. Reinforce precautions.",
+     "cite": [
+      "D73"
+     ]
+    },
+    {
+     "text": "After trunnionosis revision, follow metal ion levels per attending.",
+     "cite": [
+      "R4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "recurrent_instability",
+   "label": "Recurrent instability, well-fixed components",
+   "your_case": "Recurrent dislocation with well-fixed components. Cause may be malposition, impingement, abductor deficiency, lost length or offset, or wear.",
+   "match_terms": [
+    "recurrent dislocation",
+    "instability",
+    "dislocation",
+    "unstable",
+    "dislocating",
+    "abductor deficiency"
+   ],
+   "is_default": false,
+   "plan": "Find the cause, revise any malpositioned component, remove impingement, restore length and offset, then larger head or dual mobility. Constrained liner last.",
+   "approach_name": "",
+   "approach_notes": [
+    {
+     "text": "Posterolateral approach. Assess the abductors and trochanter at exposure.",
+     "cite": [
+      "D74"
+     ]
+    },
+    {
+     "text": "Preop CT measures cup and stem version; plan to revise any malpositioned component.",
+     "cite": [
+      "R5",
+      "D10"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Confirm cup and stem position in situ against the CT.",
+     "check": "Cup inclination and combined version acceptable; otherwise revise that component.",
+     "mistake": "Upsizing the head or constraining around a malpositioned cup fails.",
+     "cite": [
+      "R5",
+      "D10",
+      "D65"
+     ]
+    },
+    {
+     "step": "Remove impingement sources: osteophytes, cement, heterotopic bone or a prominent cup edge.",
+     "check": "No bony or component impingement through range on trials.",
+     "mistake": "Residual impingement levers the hip out despite a bigger head.",
+     "cite": [
+      "R5"
+     ]
+    },
+    {
+     "step": "Restore length and offset, then choose head size or dual mobility; constrain only for abductor deficiency.",
+     "check": "Stable at 90 flexion with IR and in extension with ER; length within plan.",
+     "mistake": "A constrained liner used first fails by ring dissociation or shell loosening.",
+     "cite": [
+      "D64",
+      "D65",
+      "D80"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Dual mobility or constrained?",
+     "text": "Dual mobility first with well-positioned parts. Constrained liner for abductor deficiency, neuromuscular disease or no cause found.",
+     "cite": [
+      "D64",
+      "D65"
+     ]
+    },
+    {
+     "title": "Abductors deficient?",
+     "text": "Consider gluteus maximus transfer to the trochanter; constrained liner if it cannot be restored.",
+     "cite": [
+      "D74",
+      "D65"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Sciatic nerve",
+     "when": "Lengthening a chronically shortened, scarred hip.",
+     "protect": "Limit lengthening; hip extended and knee flexed during retraction.",
+     "cite": [
+      "R6"
+     ]
+    },
+    {
+     "structure": "Pelvis and shell fixation",
+     "when": "Constrained liner placement.",
+     "protect": "Reserve constraint; confirm solid shell fixation first.",
+     "cite": [
+      "D80"
+     ]
+    }
+   ],
+   "weight_bearing": "Weight bearing as tolerated if components are retained; brace or precautions per attending.",
+   "postop_notes": [
+    {
+     "text": "Abduction brace or strict precautions for high-risk instability, per attending.",
+     "cite": [
+      "D86"
+     ]
+    },
+    {
+     "text": "With a constrained liner, watch for ring failure, early loosening and pelvic insufficiency fracture.",
+     "cite": [
+      "D80"
+     ]
+    }
+   ]
   }
  ],
  "gaps": [
@@ -1891,5 +2157,12 @@
   "Coverage threshold of 60-70% rests on one evidence line; confirm with attending.",
   "Subfascial drain, MEP use and cell salvage are surgeon preference.",
   "Follow-up interval timing is approximate and not stated in trial data."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 10
+  }
  ]
 }

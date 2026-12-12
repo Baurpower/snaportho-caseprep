@@ -923,6 +923,13 @@
    "source": [
     "Board fact: Anterior decompression has lower blood loss"
    ]
+  },
+  "R1": {
+   "text": "A new postoperative deltoid or biceps deficit is imaged first to exclude graft, hardware, hematoma or residual compression; if none is found, it is observed as C5 palsy.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
@@ -1223,7 +1230,7 @@
    },
    {
     "structure": "Superior laryngeal and hypoglossal nerves",
-    "when": "High exposures only. SLN palsy impairs the gag reflex; hypoglossal injury deviates the tongue to the injured side.",
+    "when": "High exposures only. SLN palsy causes voice fatigue and loss of high pitch (external branch) or supraglottic numbness and aspiration (internal branch).",
     "protect": "Keep high dissection limited to the level needed.",
     "cite": [
      "D38",
@@ -1241,7 +1248,7 @@
     "Neck swelling or airway compromise: emergent bedside wound opening.",
     "New neurologic deficit: urgent imaging; early evacuation of epidural hematoma aids recovery.",
     "Hoarseness persisting beyond 6 weeks: refer to ENT.",
-    "Deltoid or biceps weakness: observe C5 palsy unless hardware concern, then image."
+    "Deltoid or biceps weakness: image to exclude graft, hardware or hematoma compression; if none, observe as C5 palsy."
    ],
    "ask_attending": [
     "Collar duration in weeks?",
@@ -1256,7 +1263,8 @@
     "D65",
     "D66",
     "D67",
-    "D68"
+    "D68",
+    "R1"
    ]
   },
   "must_know": [
@@ -1345,7 +1353,7 @@
    },
    {
     "q": "When is posterior or combined fixation needed instead of anterior alone?",
-    "a": "With more than two levels and preserved lordosis, posterior fusion is preferred. Combined surgery is favored with kyphosis above +12 degrees and more than two levels.",
+    "a": "Over two levels with preserved lordosis: posterior fusion. Combined surgery: over two levels with fixed kyphosis, roughly over 10-13 degrees; thresholds vary by source.",
     "cite": [
      "F13",
      "F15",
@@ -1378,7 +1386,8 @@
     "c4-5",
     "acdf",
     "disc osteophyte",
-    "radiculopathy"
+    "radiculopathy",
+    "c3-4"
    ],
    "is_default": true,
    "plan": "Standard single or two-level ACDF with allograft and plate or zero-profile cage, confirming the level before any discectomy.",
@@ -1437,11 +1446,12 @@
    "weight_bearing": "",
    "postop_notes": [
     {
-     "text": "Transient C5 palsy usually appears about 2-7 days after surgery; observe if no hardware concern.",
+     "text": "Transient C5 palsy usually appears about 2-7 days after surgery; image to exclude compression, then observe.",
      "cite": [
       "F1",
       "F11",
-      "D66"
+      "D66",
+      "R1"
      ]
     },
     {
@@ -1465,7 +1475,6 @@
     "four level",
     "3-level",
     "c3-c7",
-    "c3-4",
     "c4-7"
    ],
    "is_default": false,
@@ -1585,7 +1594,7 @@
    ],
    "is_default": false,
    "plan": "Scope the vocal cords before incision and approach from the side of any paralysed cord, expecting a scarred plane.",
-   "approach_name": "Revision anterior approach on the side of the paralysed cord",
+   "approach_name": "Revision anterior approach: side of any paralysed cord; if both cords work, prior side or unscarred contralateral side per attending",
    "approach_notes": [
     {
      "text": "Revision or radiated neck may need head-and-neck surgeon involvement.",
@@ -1613,8 +1622,8 @@
      ]
     },
     {
-     "step": "Identify RLN before deep dissection in scar.",
-     "check": "RLN visualized in the tracheoesophageal groove before retractor placement.",
+     "step": "Develop the deep plane in scar before retractor placement.",
+     "check": "Plane developed bluntly medial to the sheath with the esophagus identified on the NG tube; RLN protected in the groove, not routinely dissected.",
      "mistake": "Blind scar dissection injures the RLN or esophagus.",
      "cite": [
       "A5",
@@ -1671,5 +1680,12 @@
   "Drain removal timing and neuromonitoring use are surgeon-dependent.",
   "Corpectomy and hybrid construct technique are not covered; this brief is for ACDF only.",
   "Posterior augmentation technique for multilevel disease is not covered in the evidence."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 7
+  }
  ]
 }

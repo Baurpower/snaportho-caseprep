@@ -453,6 +453,13 @@
    "source": [
     "Board fact: Acute complete patellar tendon rupture requires open repair"
    ]
+  },
+  "R1": {
+   "text": "Chronic patellar tendon ruptures (beyond about 6 weeks) with quadriceps contracture often need quadriceps mobilization or release and graft reconstruction (semitendinosus or allograft such as Achilles) when the patella cannot be brought to normal height.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
@@ -1017,7 +1024,7 @@
     "retracted"
    ],
    "is_default": false,
-   "plan": "Repair with expected contracture: mobilize the retracted stump, shorten nothing, consider augmentation, and set realistic expectations.",
+   "plan": "Mobilize the retracted stump and quadriceps; if the patella cannot reach normal height, plan graft reconstruction (semitendinosus or allograft) per attending.",
    "approach_name": "",
    "approach_notes": [
     {
@@ -1065,10 +1072,11 @@
    "decisions": [
     {
      "title": "Augment for delayed repair?",
-     "text": "Delayed repair carries worse outcome; semitendinosus or cerclage augmentation is an option to protect the construct.",
+     "text": "Delayed repair carries worse outcome. Augment with semitendinosus or cerclage; chronic tears with a patella that will not come down need graft reconstruction.",
      "cite": [
       "D33",
-      "D29"
+      "D29",
+      "R1"
      ]
     }
    ],
@@ -1102,5 +1110,12 @@
   "No numeric gap threshold defining repair failure.",
   "No explicit criteria for augmentation versus primary repair.",
   "Delayed-repair cutoff is given only as about 2 weeks; no further staging is supported."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 3
+  }
  ]
 }

@@ -1,0 +1,56 @@
+{
+ "slug": "posterior_spinal_fusion_scoliosis",
+ "fixed": [
+  {
+   "location": "variants[0].your_case",
+   "severity": "major",
+   "before": "Typical right thoracic or double major curve. LIV at touched vertebra or below, at or below the stable sagittal vertebra.",
+   "after": "Typical right main thoracic (Lenke 1) or double thoracic (Lenke 2) curve. LIV at touched vertebra or below, at or below the stable sagittal vertebra."
+  },
+  {
+   "location": "variants[0].match_terms",
+   "severity": "minor",
+   "before": "[\"right thoracic\", \"lenke 1\", \"lenke 2\", \"double major\", \"isolated long fusion\", \"default\"]",
+   "after": "[\"right thoracic\", \"main thoracic\", \"lenke 1\", \"lenke 2\", \"double thoracic\", \"isolated long fusion\", \"default\"]"
+  },
+  {
+   "location": "variants[0].plan",
+   "severity": "minor",
+   "before": "Long-segment posterior fusion. LIV at the touched vertebra or caudal, at or below the stable sagittal vertebra.",
+   "after": "Long posterior fusion. UIV T2 for Lenke 2 or a high left shoulder, else T3-T5. LIV at touched vertebra or caudal, at or below the stable sagittal vertebra."
+  },
+  {
+   "location": "variants[1].plan",
+   "severity": "major",
+   "before": "Thoracic-only fusion; LIV in the thoracic spine. Preserve lumbar mobile segments.",
+   "after": "Thoracic-only fusion, LIV usually T11-L1. Do not overcorrect the thoracic curve beyond the lumbar curve's spontaneous correction, or the trunk decompensates."
+  },
+  {
+   "location": "variants[2].critical_moments[1] (immature variant removed; corrected content now common.decisions[0])",
+   "severity": "major",
+   "before": "Not routine in AIS. Consider only for curves over 90 degrees, open triradiate cartilage, or stiff curves under 35% flexibility.",
+   "after": "Not routine in AIS; consider for curves over 90 degrees or under 35% flexibility. Segmental pedicle screws largely prevent crankshaft, so anterior fusion is rarely added."
+  },
+  {
+   "location": "variants[2].decisions[0]",
+   "severity": "minor",
+   "before": "Anterior fusion is the option that prevents crankshaft after posterior fusion in an immature spine.",
+   "after": "Moved to common.decisions[4]: Very immature children (Sanders 1-2) may suit growth-friendly surgery instead of definitive fusion. Discuss with the attending. (crankshaft content in common.decisions[0])"
+  },
+  {
+   "location": "common.must_know[4]",
+   "severity": "minor",
+   "before": "MEPs are most sensitive. MEP or SSEP amplitude drop of 50% or more is an alert. Global drop suggests technical cause.",
+   "after": "MEPs are most sensitive. Alerts: SSEP 50% amplitude drop or 10% latency rise; MEP loss or large amplitude drop (often over 50%). Global change suggests a systemic or technical cause."
+  }
+ ],
+ "declined": [],
+ "variants_added": [
+  "Lenke 3/6 double major (fuse both curves, LIV L3 or L4)",
+  "Lenke 5 thoracolumbar/lumbar curve (selective lumbar fusion, LIV L3 or L4)",
+  "Neuromuscular scoliosis with fusion to pelvis (S2AI or iliac fixation)"
+ ],
+ "structural": [
+  "Removed the skeletally immature/crankshaft variant (same operation as the default, built on outdated crankshaft teaching); moved corrected crankshaft and growth-friendly content into common.decisions and must_know to keep 5 variants."
+ ]
+}

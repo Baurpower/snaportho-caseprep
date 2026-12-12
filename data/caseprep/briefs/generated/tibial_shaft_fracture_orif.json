@@ -789,6 +789,83 @@
    "source": [
     "Board fact: Distal plafond fixation: percutaneous plating radiation exposure"
    ]
+  },
+  "R1": {
+   "text": "Tibial nail start point: AP just medial to the lateral tibial spine in line with the canal; lateral at the anterior edge of the articular margin.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "Tibial nailing sequence: ball-tip guidewire centred in the distal fragment, ream to chatter, nail 1-1.5 mm under the last reamer, lock distally with perfect circles, backslap, then lock proximally.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R3": {
+   "text": "Interlocking screw risks: AP distal screws endanger the anterior tibial artery and deep peroneal nerve, medial distal screws the saphenous vein and nerve, and overlong proximal lateral screws near the fibular head the common peroneal nerve.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R4": {
+   "text": "Blocking (Poller) screws or a provisional unicortical plate counter the valgus and procurvatum of proximal-third tibial nailing.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R5": {
+   "text": "Missed leg compartment syndrome causes muscle necrosis, equinus and claw-toe contractures, sensory loss and severe disability.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R6": {
+   "text": "Open fracture care: IV antibiotics and tetanus on arrival, then formal irrigation and thorough debridement of all devitalized tissue before definitive stabilization.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R7": {
+   "text": "Open tibial shaft fractures are usually treated with debridement and reamed or unreamed nailing; a temporary external fixator is used for gross contamination, a poor wound, or an unstable patient.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R8": {
+   "text": "Open fracture antibiotics: cefazolin for all grades, add gram-negative cover for Gustilo III, add penicillin for farm or soil contamination; stop about 24 hours after wound closure.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R9": {
+   "text": "Open tibia wounds are closed primarily only if clean and tension-free; otherwise negative-pressure dressing or antibiotic bead pouch with flap coverage ideally within about 7 days; repeat debridement at 24-72 hours if needed.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R10": {
+   "text": "do not wait for classic signs. Threshold: diastolic minus compartment pressure (delta P) under 30 mm Hg.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R11": {
+   "text": "and rotation checked on fluoroscopy, once swelling allows (wrinkle sign); span with an ex-fix first if the soft tissues are not ready.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
@@ -965,10 +1042,11 @@
    },
    {
     "title": "Fasciotomy needed?",
-    "text": "Fasciotomy if compartment pressures are high or the exam suggests syndrome; do not wait for classic signs.",
+    "text": "Fasciotomy if compartment pressures are high or the exam suggests syndrome; do not wait for classic signs. Threshold: diastolic minus compartment pressure (delta P) under 30 mm Hg.",
     "cite": [
      "D7",
-     "D22"
+     "D22",
+     "R10"
     ]
    },
    {
@@ -1066,9 +1144,11 @@
     ]
    },
    {
-    "text": "Missed compartment syndrome causes Volkmann contracture and severe disability.",
+    "text": "Missed compartment syndrome causes muscle necrosis, equinus and claw-toe contractures, sensory loss and severe disability.",
     "cite": [
-     "D22"
+     "D22",
+     "D32",
+     "R5"
     ]
    },
    {
@@ -1145,9 +1225,11 @@
    },
    {
     "q": "What happens if compartment syndrome is missed?",
-    "a": "Volkmann contracture and severe disability.",
+    "a": "Muscle necrosis, equinus and claw-toe contractures, sensory loss and severe disability.",
     "cite": [
-     "D22"
+     "D22",
+     "D32",
+     "R5"
     ]
    }
   ]
@@ -1168,7 +1250,7 @@
     "suprapatellar"
    ],
    "is_default": true,
-   "plan": "Reamed intramedullary nail through a semi-extended suprapatellar entry, with reduction and rotation checked before reaming.",
+   "plan": "Reamed nail via semi-extended suprapatellar entry: check rotation, centre a ball-tip wire distally, ream to chatter, then interlock distal and proximal.",
    "approach_name": "Semi-extended suprapatellar nail entry",
    "approach_notes": [
     {
@@ -1195,13 +1277,14 @@
    "critical_moments": [
     {
      "step": "Set canal start with sleeve in, checked on AP and lateral images.",
-     "check": "AP: 3 mm medial to crest in line with canal; lateral: just distal to plateau-metaphyseal angle.",
+     "check": "AP: just medial to the lateral tibial spine, in line with the canal; lateral: anterior edge of the articular margin.",
      "mistake": "Start too medial causes valgus malunion; off-axis start endangers cartilage.",
      "cite": [
       "A1",
       "A5",
       "F11",
-      "A8"
+      "A8",
+      "R1"
      ]
     },
     {
@@ -1215,10 +1298,11 @@
     },
     {
      "step": "Control proximal fragment as nail passes through the proximal third.",
-     "check": "Proximal fragment aligned on lateral image; no apex anterior.",
+     "check": "Proximal fragment aligned on AP and lateral; add blocking screws or a unicortical plate if valgus or procurvatum persists.",
      "mistake": "Extensor mechanism and pes forces cause procurvatum and valgus after nail placement.",
      "cite": [
-      "F6"
+      "F6",
+      "R4"
      ]
     }
    ],
@@ -1230,6 +1314,13 @@
       "F4",
       "A1"
      ]
+    },
+    {
+     "title": "Reaming, sizing and locking",
+     "text": "Ream to chatter; nail 1-1.5 mm under the last reamer; lock distally with perfect circles, backslap, then lock proximally.",
+     "cite": [
+      "R2"
+     ]
     }
    ],
    "danger": [
@@ -1240,6 +1331,14 @@
      "cite": [
       "A7",
       "A8"
+     ]
+    },
+    {
+     "structure": "Anterior tibial artery, deep peroneal, saphenous and common peroneal nerves",
+     "when": "Interlocking screws: AP distal, medial distal, and overlong proximal lateral screws near the fibular head.",
+     "protect": "Small incisions with blunt spread to bone; measure length; avoid the proximal tibiofibular joint.",
+     "cite": [
+      "R3"
      ]
     }
    ],
@@ -1273,7 +1372,7 @@
     "distal tibia shaft"
    ],
    "is_default": false,
-   "plan": "Anteromedial plate on the flat face, with the fibula fixed first if fractured and rotation checked on fluoroscopy.",
+   "plan": "Anteromedial plate on the flat face, a simple fibula fracture fixed first if the attending wishes, and rotation checked on fluoroscopy, once swelling allows (wrinkle sign); span with an ex-fix first if the soft tissues are not ready.",
    "approach_name": "Anteromedial",
    "approach_notes": [
     {
@@ -1308,7 +1407,7 @@
      ]
     },
     {
-     "step": "Fix fibula first if fractured, then tibia.",
+     "step": "If the fibula fracture is simple, consider fixing it first, then tibia; confirm with attending.",
      "check": "Length and rotation set against the fibula as reference.",
      "mistake": "Rotation and length lost without a reference; alignment drifts.",
      "cite": [
@@ -1382,21 +1481,20 @@
    ]
   },
   {
-   "id": "anterolateral_open",
-   "label": "Open fracture or compromised medial skin, anterolateral window",
-   "your_case": "Open fracture with medial wound or contused medial skin where a medial plate is not possible.",
+   "id": "anterolateral_plate",
+   "label": "Compromised medial skin, anterolateral plate",
+   "your_case": "Distal-third fracture needing a plate where contused or compromised medial skin rules out a medial plate.",
    "match_terms": [
-    "open",
-    "open fracture",
-    "medial wound",
     "compromised skin",
+    "contused",
+    "contused skin",
     "anterolateral",
     "lateral plate",
-    "grade iii",
-    "contused"
+    "lateral plating",
+    "skin compromise"
    ],
    "is_default": false,
-   "plan": "Anterolateral window with plate or fixation; antibiotics first; close skin and subcutaneous tissue only, leaving fascia open.",
+   "plan": "Anterolateral plate through healthy lateral skin; any open wound is debrided first; close skin and subcutaneous tissue, leaving fascia open.",
    "approach_name": "Anterolateral",
    "approach_notes": [
     {
@@ -1454,15 +1552,16 @@
    ],
    "decisions": [
     {
-     "title": "Antibiotics before incision",
-     "text": "Time to IV antibiotics is the most important factor in preventing open fracture infection.",
+     "title": "Open wound present?",
+     "text": "Antibiotics and tetanus first; formal irrigation and debridement before any plate; most open shaft fractures are nailed instead.",
      "cite": [
-      "F13"
+      "F13",
+      "R6"
      ]
     },
     {
      "title": "Anterolateral when medial wound",
-     "text": "Use anterolateral window when medial soft tissues cannot host a plate, including open medial wounds.",
+     "text": "Use the anterolateral window when contused medial skin or a medial wound cannot host a plate.",
      "cite": [
       "A21",
       "A20"
@@ -1503,7 +1602,7 @@
      ]
     }
    ],
-   "weight_bearing": "Set by open fracture grade and construct; timeline is attending choice (see ask_attending).",
+   "weight_bearing": "Set by construct and fracture pattern; timeline is attending choice (see ask_attending).",
    "postop_notes": [
     {
      "text": "Close only skin and subcutaneous tissue; fascia left open for compartment risk.",
@@ -1519,9 +1618,146 @@
      ]
     },
     {
-     "text": "Antibiotic course and wound check per attending; regimen not in packet.",
+     "text": "Wound check per attending; antibiotic course per attending if the fracture was open.",
      "cite": [
       "F13"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "open_im_nail",
+   "label": "Open fracture: irrigation and debridement plus IM nail",
+   "your_case": "Open tibial shaft fracture, any Gustilo grade, stabilized after formal irrigation and debridement.",
+   "match_terms": [
+    "open",
+    "open fracture",
+    "open tibia",
+    "gustilo",
+    "grade iii",
+    "grade 3",
+    "irrigation",
+    "debridement",
+    "ballistic",
+    "gunshot"
+   ],
+   "is_default": false,
+   "plan": "Antibiotics and tetanus on arrival; formal irrigation and debridement; then reamed nail, or temporary ex-fix if contaminated or unstable; plan closure or flap.",
+   "approach_name": "Wound extension for debridement, then suprapatellar nail entry",
+   "approach_notes": [
+    {
+     "text": "Extend the traumatic wound longitudinally so all contaminated and devitalized tissue can be seen.",
+     "cite": [
+      "R6"
+     ]
+    },
+    {
+     "text": "Excise dead skin, fat, muscle and loose avascular bone back to bleeding tissue, then irrigate with low-pressure saline.",
+     "cite": [
+      "R6"
+     ]
+    },
+    {
+     "text": "Re-prep, re-drape and change gloves and instruments before nailing through the suprapatellar sleeve.",
+     "cite": [
+      "R6",
+      "A1",
+      "A5"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Debride systematically before any fixation.",
+     "check": "Wound extended; nonviable muscle and loose avascular bone removed; wound irrigated.",
+     "mistake": "Irrigating without excising dead tissue leaves a nidus for deep infection.",
+     "cite": [
+      "R6",
+      "F13"
+     ]
+    },
+    {
+     "step": "Choose nail now or temporary ex-fix after debridement.",
+     "check": "Clean wound and stable patient: reamed nail; gross contamination or unstable patient: ex-fix and return.",
+     "mistake": "Nailing a grossly contaminated canal spreads infection along the whole nail.",
+     "cite": [
+      "R7",
+      "F12"
+     ]
+    },
+    {
+     "step": "Plan the wound before leaving the room.",
+     "check": "Primary closure only if clean and tension-free; otherwise negative-pressure dressing or bead pouch and early flap.",
+     "mistake": "Closing a tight or dirty wound, or delaying coverage, raises deep infection.",
+     "cite": [
+      "R9"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Antibiotics and tetanus",
+     "text": "Cefazolin for all; add gram-negative cover for grade III; add penicillin for farm or soil contamination; give tetanus.",
+     "cite": [
+      "F13",
+      "R8"
+     ]
+    },
+    {
+     "title": "Reamed or unreamed open?",
+     "text": "For open tibia fractures treated with nailing, reamed and unreamed nails show no significant difference in adverse outcome or reoperation.",
+     "cite": [
+      "F12"
+     ]
+    },
+    {
+     "title": "Adjunct rhBMP-2?",
+     "text": "Adjunctive rhBMP-2 in grade III open fractures treated with nailing reduces grafting and nail exchange.",
+     "cite": [
+      "F1"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Anterior tibial vessels and deep peroneal nerve",
+     "when": "Extending or debriding an anterolateral wound in the distal third.",
+     "protect": "Extend wounds longitudinally; identify the bundle before excising deep tissue.",
+     "cite": [
+      "D11",
+      "D21",
+      "R6"
+     ]
+    },
+    {
+     "structure": "Patellar and distal femoral articular cartilage",
+     "when": "Suprapatellar nailing after debridement.",
+     "protect": "Keep the protective sleeve in for the whole case.",
+     "cite": [
+      "A7",
+      "A8"
+     ]
+    }
+   ],
+   "weight_bearing": "Set by fracture pattern, construct and soft tissue; timeline is attending choice (see ask_attending).",
+   "postop_notes": [
+    {
+     "text": "Plan repeat debridement at 24-72 hours if contamination or doubtful tissue remains.",
+     "cite": [
+      "R9"
+     ]
+    },
+    {
+     "text": "Antibiotics stop about 24 hours after wound closure; confirm the regimen with the attending.",
+     "cite": [
+      "R8"
+     ]
+    },
+    {
+     "text": "Serial compartment checks; open fractures can still develop compartment syndrome.",
+     "cite": [
+      "D7",
+      "D27"
      ]
     }
    ]
@@ -1536,5 +1772,17 @@
   "Patient-specific fluoroscopy and approach details unconfirmed (D37).",
   "Evidence lines D15-D19 are placeholders with no content.",
   "Lateral parapatellar and semi-extended lateral nail approaches (A34-A44) not used as variants; confirm if needed."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 18
+  },
+  {
+   "at": "2026-12-11",
+   "by": "claude regrade fixes, needs surgeon confirmation",
+   "changes": 2
+  }
  ]
 }

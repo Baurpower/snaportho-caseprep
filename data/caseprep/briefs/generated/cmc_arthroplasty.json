@@ -617,10 +617,66 @@
    "source": [
     "Board fact: Thumb MCP arthrodesis is gold standard after failed nonoperative care"
    ]
+  },
+  "R1": {
+   "text": "The radial artery crosses the dorsal trapezium and dives between the first and second metacarpal bases, so dorsal-ulnar dissection at the first metacarpal base can still injure it.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "After CMC arthrodesis the thumb is kept in a spica until radiographic union, often about 6-8 weeks.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R3": {
+   "text": "Eaton I disease or painful CMC hypermobility with preserved cartilage that fails splinting can be treated with volar (beak) ligament reconstruction using a strip of FCR (Eaton-Littler).",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R4": {
+   "text": "A dorsal closing-wedge extension osteotomy of about 30 degrees at the first metacarpal base unloads the volar CMC joint in early (Eaton I-II) disease.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R5": {
+   "text": "In the Eaton-Littler reconstruction, the radial half of FCR, left attached distally, is passed through a drill hole in the first metacarpal base, around the APL and back under FCR.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R6": {
+   "text": "Ligament reconstruction or extension osteotomy fails once cartilage is lost; established Eaton III-IV disease needs trapeziectomy or arthrodesis.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R7": {
+   "text": "After ligament reconstruction or extension osteotomy, the thumb is immobilized in a spica for about 4-6 weeks before therapy.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R8": {
+   "text": "The extension osteotomy is made about 1 cm distal to the CMC joint, keeping the cut out of the joint.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
-  "plan": "Thumb CMC arthroplasty: remove the trapezium with or without ligament reconstruction and address MCP hyperextension. Choice of procedure depends on Eaton stage, STT status and occupation (see variants).",
+  "plan": "Treat basilar thumb arthritis by trapeziectomy (default) or CMC arthrodesis per variant, and address MCP hyperextension. Eaton stage, STT status and occupation decide the operation.",
   "indication": [
    {
     "text": "Pain with axial loading and circumduction of the thumb base (CMC grind test) indicates basilar thumb arthritis.",
@@ -799,7 +855,7 @@
    },
    {
     "title": "MCP hyperextension treatment",
-    "text": "Over 40 degrees, not passively correctable, or degenerative: MCP arthrodesis. Under 30 degrees, correction does not improve function (F4).",
+    "text": "Over 40 degrees, not passively correctable, or degenerative: MCP arthrodesis. Under 30 degrees, correction does not improve function.",
     "cite": [
      "F6",
      "F4",
@@ -832,10 +888,11 @@
    {
     "structure": "Radial artery",
     "when": "Dissecting the dorsoradial capsule proximal to the trapeziometacarpal joint.",
-    "protect": "Stay ulnar and distal to the dorsoradial capsule; the artery is safer at the first metacarpal base.",
+    "protect": "Identify the artery as it crosses the dorsal trapezium toward the first intermetacarpal space; keep dissection subperiosteal there.",
     "cite": [
      "D28",
-     "D55"
+     "D55",
+     "R1"
     ]
    },
    {
@@ -928,7 +985,7 @@
     ]
    },
    {
-    "text": "Uncorrected MCP hyperextension drives recurrent metacarpal subluxation; correction under 30 degrees does not improve function (F4).",
+    "text": "Uncorrected MCP hyperextension drives recurrent metacarpal subluxation; correction under 30 degrees does not improve function.",
     "cite": [
      "D56",
      "D43",
@@ -1017,10 +1074,9 @@
   {
    "id": "trapeziectomy",
    "label": "Trapeziectomy with or without suspensionplasty",
-   "your_case": "Eaton I-III basal arthritis, STT spared, not a young manual laborer. Trapeziectomy is the default.",
+   "your_case": "Eaton II-III basal arthritis, STT spared, not a young manual laborer. Trapeziectomy is the default.",
    "match_terms": [
     "trapeziectomy",
-    "eaton i",
     "eaton ii",
     "eaton iii",
     "lrti",
@@ -1109,9 +1165,10 @@
     {
      "structure": "Radial artery",
      "when": "Dorsoradial capsule dissection proximal to CMC.",
-     "protect": "Stay ulnar and distal to the dorsoradial capsule.",
+     "protect": "Identify the artery crossing the dorsal trapezium toward the first web; stay subperiosteal at the metacarpal base.",
      "cite": [
-      "D28"
+      "D28",
+      "R1"
      ]
     }
    ],
@@ -1142,8 +1199,7 @@
     "cmc fusion",
     "young laborer",
     "manual laborer",
-    "stage iii",
-    "no sst"
+    "no stt arthritis"
    ],
    "is_default": false,
    "plan": "Prepare and fuse the first CMC joint in functional position; no trapeziectomy or implant.",
@@ -1237,8 +1293,10 @@
      ]
     },
     {
-     "text": "Immobilization length after fusion is not in the evidence; ask attending.",
-     "cite": []
+     "text": "Thumb spica until radiographic union, often about 6-8 weeks; confirm with attending.",
+     "cite": [
+      "R2"
+     ]
     }
    ]
   },
@@ -1313,7 +1371,7 @@
     },
     {
      "title": "MCP arthrodesis vs capsulodesis",
-     "text": "Over 40 degrees, not correctable, or degenerative: MCP arthrodesis. Capsulodesis range conflicts with F4; confirm with attending.",
+     "text": "Over 40 degrees, not correctable, or degenerative: MCP arthrodesis. About 30-40 degrees: volar capsulodesis. Under 30 degrees: leave it.",
      "cite": [
       "F6",
       "D68",
@@ -1336,13 +1394,114 @@
    "weight_bearing": "",
    "postop_notes": [
     {
-     "text": "Ask attending whether STT treatment changes immobilization or loading.",
-     "cite": []
+     "text": "Thumb spica about 4-6 weeks with the IP free; ask whether STT treatment changes this.",
+     "cite": [
+      "D49"
+     ]
     },
     {
      "text": "If pins were used, they usually come out at 4-6 weeks.",
      "cite": [
       "D50"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "early_disease",
+   "label": "Early disease (Eaton I-II): ligament reconstruction or extension osteotomy",
+   "your_case": "Younger patient with Eaton I or early II disease or painful CMC hypermobility, cartilage preserved, failed splinting and injection.",
+   "match_terms": [
+    "eaton i",
+    "stage i",
+    "early",
+    "hypermobility",
+    "volar ligament reconstruction",
+    "beak ligament",
+    "eaton littler",
+    "extension osteotomy",
+    "metacarpal osteotomy"
+   ],
+   "is_default": false,
+   "plan": "Keep the trapezium: volar beak ligament reconstruction with an FCR strip, or a dorsal closing-wedge extension osteotomy of the first metacarpal base.",
+   "approach_name": "Wagner incision for ligament reconstruction; dorsoradial incision over the metacarpal base for osteotomy",
+   "approach_notes": [
+    {
+     "text": "Ligament reconstruction: pass the radial half of FCR, attached distally, through a drill hole in the metacarpal base, around APL and back under FCR.",
+     "cite": [
+      "R5"
+     ]
+    },
+    {
+     "text": "Osteotomy: dorsal closing wedge of about 30 degrees, about 1 cm distal to the CMC joint.",
+     "cite": [
+      "R4",
+      "R8"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Confirm the cartilage is preserved before committing.",
+     "check": "Joint surfaces largely intact; no Eaton III-IV changes.",
+     "mistake": "Reconstructing or osteotomizing over established arthritis fails; do trapeziectomy instead.",
+     "cite": [
+      "R6"
+     ]
+    },
+    {
+     "step": "Tension the FCR strip with the CMC joint reduced.",
+     "check": "Fluoroscopy shows the joint reduced and stable to dorsoradial stress.",
+     "mistake": "A loose strip leaves the joint subluxing.",
+     "cite": [
+      "R3",
+      "R5"
+     ]
+    },
+    {
+     "step": "Osteotomy: cut and close the dorsal wedge outside the joint.",
+     "check": "Fluoroscopy shows about 30 degrees of extension correction with the CMC joint untouched.",
+     "mistake": "Entering the CMC joint with the saw.",
+     "cite": [
+      "R4",
+      "R8"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Ligament reconstruction or osteotomy?",
+     "text": "Hypermobility or Eaton I: ligament reconstruction. Early Eaton I-II wear: extension osteotomy is an option. Confirm with the attending.",
+     "cite": [
+      "R3",
+      "R4"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "FCR tendon",
+     "when": "Harvesting the strip for ligament reconstruction",
+     "protect": "Split only the radial half and keep its distal attachment.",
+     "cite": [
+      "R5"
+     ]
+    },
+    {
+     "structure": "Radial artery",
+     "when": "Dorsoradial exposure of the metacarpal base",
+     "protect": "Identify it crossing toward the first web; stay subperiosteal.",
+     "cite": [
+      "R1"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Thumb spica about 4-6 weeks, then therapy.",
+     "cite": [
+      "R7"
      ]
     }
    ]
@@ -1357,5 +1516,12 @@
   "Trapeziectomy weight-bearing and pinch restriction durations are not quantified in the evidence.",
   "Eaton stage II and I management beyond trapeziectomy is not addressed by the evidence.",
   "Dorsal approach technique details are not in the evidence."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 12
+  }
  ]
 }

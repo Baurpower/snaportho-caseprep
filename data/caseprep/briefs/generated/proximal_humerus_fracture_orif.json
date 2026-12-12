@@ -943,6 +943,13 @@
    "source": [
     "Board fact: Persistent pain after shoulder injury warrants MRI for cuff tear"
    ]
+  },
+  "R1": {
+   "text": "Perfusion studies (Hettrich) show the posterior humeral circumflex artery supplies about 64% of humeral head blood flow; the anterior circumflex ascending (arcuate) branch was the classic answer.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
@@ -1335,10 +1342,11 @@
    },
    {
     "q": "What is the blood supply to the humeral head?",
-    "a": "Classic teaching is the ascending branch of the anterior humeral circumflex. Board fact: posterior humeral circumflex injury is most likely to cause AVN.",
+    "a": "The posterior humeral circumflex supplies most of the head (about 64%). The anterior circumflex ascending (arcuate) branch was the classic answer and is at risk with anterior plating.",
     "cite": [
-     "D73",
-     "F21"
+     "R1",
+     "F21",
+     "D40"
     ]
    },
    {
@@ -1683,5 +1691,12 @@
   "No evidence on sling duration or the exact timing for starting passive ROM.",
   "No evidence on the number of calcar screws or the minimum head screw count.",
   "No evidence on head-split fixation technique (countersunk screws, implant choice)."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 1
+  }
  ]
 }

@@ -483,6 +483,34 @@
    "source": [
     "Board fact: Distal femoral cut affects only extension gap"
    ]
+  },
+  "R1": {
+   "text": "For mechanical alignment the distal femoral IM guide is usually set to 5-7 degrees valgus (the anatomic-mechanical angle) so the cut is perpendicular to the mechanical axis; native anatomic LDFA is about 81 and mechanical LDFA about 87 degrees.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "The femoral IM canal entry is just anterior to the PCL origin, slightly medial to the center of the notch.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R3": {
+   "text": "Posterior-referencing femoral guides usually add about 3 degrees of external rotation to the posterior condylar axis, confirmed parallel to the transepicondylar axis and perpendicular to Whiteside's line.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R4": {
+   "text": "Valgus TKA lateral releases: tight in extension, iliotibial band or posterolateral capsule; tight in flexion, popliteus; tight in both, LCL. Release in small steps and recheck gaps.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
@@ -604,11 +632,11 @@
    },
    {
     "title": "Distal femoral cut",
-    "text": "Use an IM rod in the femoral canal. Set the valgus angle on the guide and cut the distal femur.",
+    "text": "Enter the canal just anterior to the PCL origin, slightly medial to the notch center. Set 5-7 degrees valgus per long-leg films and cut.",
     "cite": [
      "K",
-     "F25",
-     "F26"
+     "R2",
+     "R1"
     ]
    },
    {
@@ -867,10 +895,10 @@
     ]
    },
    {
-    "q": "How does the distal femoral cut angle relate to the joint line?",
-    "a": "The joint line averages about 9 degrees valgus (LDFA 81). Set the cut to that angle if you want it parallel to the native joint line.",
+    "q": "What valgus angle do you set on the distal femoral IM guide?",
+    "a": "Usually 5-7 degrees, the anatomic-mechanical angle, so the cut is perpendicular to the mechanical axis. Native joint line: anatomic LDFA about 81, mechanical about 87.",
     "cite": [
-     "F25",
+     "R1",
      "F26"
     ]
    }
@@ -924,10 +952,11 @@
      ]
     },
     {
-     "step": "Set femoral rotation, adding external rotation if the varus joint line exceeds 4 degrees",
-     "check": "Cut guide is parallel to the transepicondylar axis and the flexion gap is rectangular.",
+     "step": "Set femoral rotation about 3 degrees external to the posterior condylar axis; add more if the varus joint line exceeds 4 degrees",
+     "check": "Cut guide is parallel to the transepicondylar axis, perpendicular to Whiteside's line, and the flexion gap is rectangular.",
      "mistake": "Referencing the posterior condyles alone internally rotates the femur, causing a lateral patellar maltracking and an asymmetric flexion gap.",
      "cite": [
+      "R3",
       "F19",
       "F15"
      ]
@@ -989,11 +1018,12 @@
      ]
     },
     {
-     "step": "Selective lateral release. If tight in flexion, release the popliteus tendon in isolation.",
+     "step": "Selective lateral release: tight in extension, IT band or posterolateral capsule; tight in flexion, popliteus; tight in both, LCL. Recheck after each step.",
      "check": "Lateral side opens to match medial on spacer blocks, without an unstable medial side.",
      "mistake": "Releasing the wrong structure leaves flexion imbalance. Medial over-release creates instability needing constraint.",
      "cite": [
       "F11",
+      "R4",
       "D31",
       "D23"
      ]
@@ -1061,7 +1091,8 @@
     "obese",
     "patella won't evert",
     "tibial tubercle osteotomy",
-    "revision"
+    "prior knee surgery",
+    "ankylosed"
    ],
    "is_default": false,
    "plan": "Medial parapatellar arthrotomy, extended with a rectus snip when the patella cannot be subluxed safely, while protecting the patellar tendon insertion.",
@@ -1102,7 +1133,7 @@
      ]
     },
     {
-     "step": "In revision, excise extensor mechanism scar and remove the polyethylene insert to gain room",
+     "step": "In previously operated knees, excise scar under the extensor mechanism and recreate the gutters",
      "check": "Lateral gutter and posterolateral corner are visible, and the patella mobilizes.",
      "mistake": "Leaving scar keeps the patella locked and drives forceful eversion.",
      "cite": [
@@ -1145,5 +1176,12 @@
   "No evidence on CR vs PS implant choice, patellar resurfacing indications, tibial slope or component sizing.",
   "No evidence on numeric gap targets or the specific stepwise medial release sequence in varus knees.",
   "No evidence on management of a fixed flexion contracture beyond its association with peroneal palsy."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 6
+  }
  ]
 }

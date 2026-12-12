@@ -772,6 +772,13 @@
    "source": [
     "Board fact: TAA gives better function than arthrodesis on stairs and hills"
    ]
+  },
+  "R1": {
+   "text": "Arthroscopic ankle arthrodesis uses anteromedial (medial to tibialis anterior) and anterolateral (lateral to peroneus tertius) portals with noninvasive distraction; the superficial peroneal nerve is marked and the portal made by nick-and-spread, and an anterocentral portal is avoided because of the deep peroneal nerve and anterior tibial artery.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
@@ -1129,10 +1136,10 @@
    "approach_name": "",
    "approach_notes": [
     {
-     "text": "Arthroscopic or mini-open fusion suits minimal preexisting deformity, e.g. coronal under 15°.",
+     "text": "Open anterior approach handles deformity and gives direct joint preparation; minimal-deformity ankles may suit the arthroscopic variant.",
      "cite": [
-      "D23",
-      "D77"
+      "D18",
+      "D23"
      ]
     }
    ],
@@ -1322,6 +1329,111 @@
      ]
     }
    ]
+  },
+  {
+   "id": "arthroscopic",
+   "label": "Arthroscopic ankle arthrodesis",
+   "your_case": "Tibiotalar arthritis with minimal deformity (coronal under about 15 degrees), adequate bone stock and a spared subtalar joint.",
+   "match_terms": [
+    "arthroscopic",
+    "arthroscopy",
+    "arthroscopically",
+    "scope",
+    "arthroscopic fusion",
+    "arthroscopic arthrodesis",
+    "mini arthrotomy"
+   ],
+   "is_default": false,
+   "plan": "Anteromedial and anterolateral portals with distraction; remove cartilage to bleeding subchondral bone, then position and fix with two or three percutaneous cannulated screws.",
+   "approach_name": "Anterior ankle arthroscopy (anteromedial and anterolateral portals)",
+   "approach_notes": [
+    {
+     "text": "Anteromedial portal just medial to tibialis anterior; anterolateral portal just lateral to peroneus tertius, both by nick-and-spread.",
+     "cite": [
+      "R1"
+     ]
+    },
+    {
+     "text": "Use noninvasive distraction; no anterocentral portal.",
+     "cite": [
+      "R1"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Mark the superficial peroneal nerve, then make the anterolateral portal by nick-and-spread.",
+     "check": "Nerve course marked on the skin and the portal placed clear of it.",
+     "mistake": "Cutting through the nerve leaves dorsal foot numbness or a painful neuroma.",
+     "cite": [
+      "D31",
+      "R1"
+     ]
+    },
+    {
+     "step": "Remove all cartilage from plafond and talar dome to bleeding subchondral bone, keeping its contour.",
+     "check": "Bleeding surfaces across the whole joint, including the posterior third, seen from both portals.",
+     "mistake": "Leaving posterior cartilage or flattening the contour risks nonunion and malposition.",
+     "cite": [
+      "D24",
+      "D25",
+      "D26",
+      "R1"
+     ]
+    },
+    {
+     "step": "Release distraction, set the position and place two or three percutaneous cannulated screws.",
+     "check": "Neutral, 0-5 degrees valgus, 5-10 degrees external rotation, talus slightly posterior; screws clear of the subtalar joint.",
+     "mistake": "Fixing in plantarflexion or varus gives knee recurvatum or lateral overload.",
+     "cite": [
+      "D28",
+      "D37",
+      "D47",
+      "F2",
+      "D48"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Arthroscopic or open?",
+     "text": "Arthroscopic only with minimal deformity and adequate bone stock; larger deformity needs the open anterior approach.",
+     "cite": [
+      "D23",
+      "D77"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Superficial peroneal nerve",
+     "when": "Anterolateral portal.",
+     "protect": "Mark it before incision and use nick-and-spread.",
+     "cite": [
+      "D31",
+      "R1"
+     ]
+    },
+    {
+     "structure": "Deep peroneal nerve and anterior tibial artery",
+     "when": "Any central anterior portal or instrument drift between the tendons.",
+     "protect": "Avoid an anterocentral portal; stay at the medial and lateral portal sites.",
+     "cite": [
+      "R1",
+      "D32"
+     ]
+    }
+   ],
+   "weight_bearing": "Same protected protocol as open fusion; confirm with attending.",
+   "postop_notes": [
+    {
+     "text": "Like the anterior approach, arthroscopic fusion preserves later TAA conversion.",
+     "cite": [
+      "D19",
+      "D67"
+     ]
+    }
+   ]
   }
  ],
  "gaps": [
@@ -1332,5 +1444,12 @@
   "Nail diameter, entry technique and locking details not in evidence.",
   "Fibular autograft volume and handling not specified.",
   "Talar graft choice for large defects in primary (non-arthroplasty) TTC not specified."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 2
+  }
  ]
 }

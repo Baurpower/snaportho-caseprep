@@ -287,6 +287,41 @@
    "source": [
     "Board fact: Transosseous and anchor repair give comparable clinical outcomes"
    ]
+  },
+  "R1": {
+   "text": "After quadriceps tendon repair, flex the knee gently only until the repair begins to tension or gap (often about 90 degrees) and record that safe arc to guide rehab; taking a fresh repair through full flexion can gap or pull out the sutures.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "V-Y (Codivilla) lengthening is used when the retracted quadriceps tendon cannot reach the patella; graft augmentation is added when tissue is inadequate.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R3": {
+   "text": "A suprapatellar midline incision mainly crosses anterior femoral cutaneous nerve branches; the infrapatellar branch of the saphenous nerve runs below the patella and is at risk if the incision extends distally.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R4": {
+   "text": "Quadriceps tendon rupture typically occurs over age 40; risk factors are chronic kidney disease, diabetes, steroids and fluoroquinolones, and bilateral ruptures suggest systemic disease.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R5": {
+   "text": "Midsubstance quadriceps tendon ruptures are uncommon and are repaired end to end with heavy nonabsorbable locking sutures in each stump, layer by layer, with augmentation considered when tissue is poor.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
@@ -442,10 +477,10 @@
     ]
    },
    {
-    "title": "Check tracking through ROM",
-    "text": "Take knee through full range; assess patellar tracking on trochlea, tension, and stability.",
+    "title": "Find the safe flexion arc",
+    "text": "Flex gently only until the repair begins to tension or gap, often about 90 degrees. Check tracking in that arc and record it for rehab.",
     "cite": [
-     "D10",
+     "R1",
      "D5"
     ]
    },
@@ -493,7 +528,7 @@
    },
    {
     "title": "Tracking acceptable?",
-    "text": "If patella maltracks through ROM, revisit tension and retinacular repair before closing.",
+    "text": "If the patella maltracks within the safe flexion arc, revisit tension and retinacular repair before closing.",
     "cite": [
      "D10",
      "D21"
@@ -523,7 +558,7 @@
    {
     "structure": "Patellofemoral joint and trochlea",
     "when": "Repair overtensioned",
-    "protect": "Assess tracking through full ROM before closure; imbalance causes pain, instability, arthritis.",
+    "protect": "Check tracking within the safe flexion arc before closure; imbalance causes pain, instability, arthritis.",
     "cite": [
      "D13",
      "D21",
@@ -574,6 +609,12 @@
     ]
    },
    {
+    "text": "Typical patient is over 40; risk factors are CKD, diabetes, steroids and fluoroquinolones. Bilateral ruptures suggest systemic disease.",
+    "cite": [
+     "R4"
+    ]
+   },
+   {
     "text": "Patella baja on lateral film; Insall-Salvati below 0.8. Normal range 0.8-1.2; above is patella alta.",
     "cite": [
      "F1",
@@ -582,9 +623,9 @@
     ]
    },
    {
-    "text": "Infrapatellar saphenous branch is at risk in the anterior incision.",
+    "text": "Anterior cutaneous nerve branches cross the incision; the infrapatellar saphenous branch is at risk if it extends below the patella.",
     "cite": [
-     "D11",
+     "R3",
      "D6"
     ]
    },
@@ -611,9 +652,9 @@
     ]
    },
    {
-    "text": "Check patellar tracking through full ROM before closing.",
+    "text": "Flex only to the safe arc before closing, check tracking within it, and record the arc for rehab.",
     "cite": [
-     "D10",
+     "R1",
      "D5"
     ]
    }
@@ -630,8 +671,9 @@
    },
    {
     "q": "Which nerve is at risk in this approach?",
-    "a": "Infrapatellar branch of the saphenous nerve; identify and protect during the anterior incision.",
+    "a": "Anterior femoral cutaneous branches, plus the infrapatellar saphenous branch if the incision extends below the patella.",
     "cite": [
+     "R3",
      "D11"
     ]
    },
@@ -682,7 +724,7 @@
     "standard"
    ],
    "is_default": true,
-   "plan": "Primary multi-layer repair to superior patella with retinacular repair and full ROM tracking check.",
+   "plan": "Primary multi-layer repair to superior patella with retinacular repair and a tracking check within the safe flexion arc.",
    "approach_name": "",
    "approach_notes": [
     {
@@ -714,10 +756,11 @@
      ]
     },
     {
-     "step": "Repair retinacula, then take the knee through full ROM.",
-     "check": "Patella tracks centrally on trochlea without subluxation.",
-     "mistake": "Missed maltracking causes patellofemoral pain or instability.",
+     "step": "Repair retinacula, then flex gently to find the safe arc.",
+     "check": "Patella tracks centrally; repair does not gap; safe flexion angle recorded.",
+     "mistake": "Forcing full flexion gaps the fresh repair; missed maltracking causes patellofemoral pain.",
      "cite": [
+      "R1",
       "D10",
       "D29"
      ]
@@ -758,7 +801,7 @@
     "augment"
    ],
    "is_default": false,
-   "plan": "Mobilise and advance tendon by V-Y or augment with graft, then repair to superior patella with tracking check.",
+   "plan": "Mobilise the tendon, lengthen by V-Y or augment with graft, then repair to superior patella and check tracking within the safe flexion arc.",
    "approach_name": "Same anterior approach with extended proximal exposure for tendon mobilisation.",
    "approach_notes": [
     {
@@ -796,10 +839,11 @@
      ]
     },
     {
-     "step": "Secure to patella, repair retinacula, then check full ROM tracking.",
-     "check": "Stable repair, patella tracks centrally, no extensor lag.",
-     "mistake": "Missed maltracking causes patellofemoral pain and instability.",
+     "step": "Secure to patella, repair retinacula, then flex gently to find the safe arc.",
+     "check": "Stable repair without gapping, patella tracks centrally, safe flexion angle recorded.",
+     "mistake": "Forcing flexion gaps the repair; missed maltracking causes patellofemoral pain and instability.",
      "cite": [
+      "R1",
       "D10",
       "D29"
      ]
@@ -808,9 +852,10 @@
    "decisions": [
     {
      "title": "V-Y or graft?",
-     "text": "Use V-Y advancement if tendon reaches the patella; graft augmentation when tissue is inadequate.",
+     "text": "Use V-Y advancement when the retracted tendon cannot reach the patella; add graft augmentation when tissue is inadequate.",
      "cite": [
-      "D7"
+      "D7",
+      "R2"
      ]
     }
    ],
@@ -835,6 +880,86 @@
      ]
     }
    ]
+  },
+  {
+   "id": "midsubstance_rupture",
+   "label": "Midsubstance rupture: end-to-end repair",
+   "your_case": "Uncommon tear through the tendon substance, with tendon left on the superior pole; repaired end to end.",
+   "match_terms": [
+    "midsubstance",
+    "mid substance",
+    "intrasubstance",
+    "end to end"
+   ],
+   "is_default": false,
+   "plan": "End-to-end layered repair with heavy nonabsorbable locking sutures in each stump, augmenting if tissue is poor.",
+   "approach_name": "",
+   "approach_notes": [
+    {
+     "text": "Confirm on exposure that a usable tendon stump remains on the patella; if not, convert to repair to bone.",
+     "cite": [
+      "R5",
+      "D9"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Identify matching layers on both stumps.",
+     "check": "Rectus, vasti and intermedius layers lined up end to end.",
+     "mistake": "Mismatched layers leave a weak, lagging repair.",
+     "cite": [
+      "R5",
+      "D2"
+     ]
+    },
+    {
+     "step": "Place locking sutures in each stump and tie with the knee in extension.",
+     "check": "Ends apposed without gap or bunching.",
+     "mistake": "Tying in flexion, or poor bites in frayed ends, lets the repair gap.",
+     "cite": [
+      "R5",
+      "D9"
+     ]
+    },
+    {
+     "step": "Repair retinacula and flex gently to find the safe arc.",
+     "check": "Repair does not gap; safe flexion angle recorded.",
+     "mistake": "Forcing flexion pulls the sutures through the tendon.",
+     "cite": [
+      "R1",
+      "R5"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Augment the repair?",
+     "text": "Augment when the tendon ends are frayed or degenerative.",
+     "cite": [
+      "R5"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Tendon ends",
+     "when": "Suturing frayed, degenerative stumps",
+     "protect": "Locking sutures with good bites into healthy tendon; augment if tissue is poor.",
+     "cite": [
+      "R5"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Same brace and staged flexion as primary repair, per attending.",
+     "cite": [
+      "R5"
+     ]
+    }
+   ]
   }
  ],
  "gaps": [
@@ -844,5 +969,12 @@
   "Landmark lines D16-D18 are non-informative placeholders; not used.",
   "Surgical layer lines D24-D26 are truncated; used only for the layer names they support.",
   "Partial rupture pathway is not covered by the evidence and is not a variant here."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 14
+  }
  ]
 }

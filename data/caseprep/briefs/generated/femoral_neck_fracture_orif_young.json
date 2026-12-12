@@ -1052,6 +1052,41 @@
    "source": [
     "Board fact: Said et al: valgus intertrochanteric osteotomy for young neck nonunion"
    ]
+  },
+  "R1": {
+   "text": "In young femoral neck fractures the goal is anatomic reduction (displacement under 2 mm, angulation under 5 degrees, no varus, no posterior sag); 5-10 degrees or 2-5 mm is a fair reduction with higher failure.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "With a sliding hip screw for a vertical or basicervical neck fracture, the anti-rotation wire is placed superior to the guide pin before reaming and lag screw insertion, then converted to a cannulated derotation screw.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R3": {
+   "text": "The AVN risk from screw position is a screw tip in the posterosuperior quadrant of the femoral head, near the lateral epiphyseal vessels; the posterior-superior screw of the inverted triangle stays against the posterior neck cortex.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R4": {
+   "text": "Sliding hip screw lag screw position targets a tip-apex distance under 25 mm with a center-center or center-inferior position on AP and center on lateral.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R5": {
+   "text": "In young femoral neck fractures, urgency aims to restore femoral head perfusion and allow anatomic reduction; mortality-by-timing data come from elderly hip fractures.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
@@ -1086,10 +1121,10 @@
     ]
    },
    {
-    "text": "Fixation is urgent because head blood supply is at risk; resuscitation takes precedence. Surgery within 24 hours is associated with lower mortality and complications.",
+    "text": "Fixation is urgent because head blood supply is at risk; resuscitation of life-threatening injuries takes precedence.",
     "cite": [
      "D4",
-     "F11"
+     "R5"
     ]
    }
   ],
@@ -1231,9 +1266,9 @@
   "decisions": [
    {
     "title": "Closed or open reduction",
-    "text": "Accept closed reduction only if malangulation is ≤10° and displacement is <5 mm in every view; otherwise go to open reduction.",
+    "text": "Goal is anatomic: under 2 mm displacement, under 5 degrees angulation, no varus or posterior sag. If closed reduction cannot achieve this, open it.",
     "cite": [
-     "D43",
+     "R1",
      "D22",
      "D3"
     ]
@@ -1258,10 +1293,9 @@
    },
    {
     "title": "Timing",
-    "text": "Fixation within 24 hours; delay beyond 4 days is associated with higher mortality, so do not defer without reason.",
+    "text": "Fix urgently (ideally within 24 hours) to restore head perfusion; delay is linked to worse reduction and possibly higher AVN risk.",
     "cite": [
-     "F11",
-     "F22",
+     "R5",
      "D4"
     ]
    }
@@ -1278,11 +1312,11 @@
     ]
    },
    {
-    "structure": "Posterior-cranial neck and head blood supply",
-    "when": "A posterior-cranial screw can injure the head supply.",
-    "protect": "Place screws along the calcar and inferior-posterior neck; avoid the posterior-cranial neck.",
+    "structure": "Lateral epiphyseal vessels (posterosuperior head)",
+    "when": "A screw tip in the posterosuperior quadrant of the femoral head.",
+    "protect": "Keep the posterior-superior screw against the posterior neck cortex but avoid screw tips in the posterosuperior head quadrant.",
     "cite": [
-     "D30",
+     "R3",
      "D37"
     ]
    },
@@ -1339,10 +1373,10 @@
     ]
    },
    {
-    "text": "Unacceptable reduction is >10° malangulation or ≥5 mm displacement in any view; fluoroscopy can underestimate displacement.",
+    "text": "Aim for anatomic reduction (under 2 mm, under 5 degrees, no varus); >10 degrees or 5 mm or more is clearly unacceptable; fluoroscopy underestimates displacement.",
     "cite": [
+     "R1",
      "D67",
-     "D43",
      "D44"
     ]
    },
@@ -1385,11 +1419,11 @@
     ]
    },
    {
-    "q": "When is closed reduction unacceptable?",
-    "a": "Malangulation >10° in any plane or ≥5 mm displacement in any view; then open reduction is warranted.",
+    "q": "When is closed reduction unacceptable in a young patient?",
+    "a": "Anything short of anatomic: over 2 mm displacement, over 5 degrees angulation, any varus or posterior sag. Over 10 degrees or 5 mm is clearly unacceptable; open it.",
     "cite": [
-     "D75",
-     "D43"
+     "R1",
+     "D75"
     ]
    },
    {
@@ -1455,11 +1489,11 @@
    "critical_moments": [
     {
      "step": "Closed reduction on traction table with varus and rotation corrected.",
-     "check": "AP and lateral views show ≤10° malangulation and <5 mm displacement, confirmed tangentially.",
+     "check": "AP and lateral views show anatomic reduction: under 2 mm displacement, under 5 degrees angulation, no varus, confirmed tangentially.",
      "mistake": "Accepting an unacceptable reduction leads to varus collapse, fixation failure and nonunion.",
      "cite": [
       "D22",
-      "D43",
+      "R1",
       "D44",
       "D45"
      ]
@@ -1477,11 +1511,11 @@
     {
      "step": "Seat screws so shafts abut inferior and posterior cortex; confirm with rolling fluoroscopy.",
      "check": "No head penetration on rotation views; screws touch inferior and posterior cortex.",
-     "mistake": "Head penetration or posterior-cranial placement threatens the femoral head supply and articular surface.",
+     "mistake": "Head penetration, or a screw tip in the posterosuperior head quadrant, threatens the articular surface and the lateral epiphyseal vessels.",
      "cite": [
       "D26",
       "D48",
-      "D30"
+      "R3"
      ]
     }
    ],
@@ -1497,11 +1531,11 @@
    ],
    "danger": [
     {
-     "structure": "Posterior-cranial neck",
-     "when": "Screw placed in the posterior-cranial neck.",
-     "protect": "Keep screws calcar-based and posterior-inferior.",
+     "structure": "Lateral epiphyseal vessels (posterosuperior head)",
+     "when": "Screw tip placed in the posterosuperior head quadrant.",
+     "protect": "Keep screws calcar- and posterior-cortex-based; no screw tip in the posterosuperior head quadrant.",
      "cite": [
-      "D30",
+      "R3",
       "D37"
      ]
     }
@@ -1520,13 +1554,13 @@
   {
    "id": "open_reduction",
    "label": "Closed reduction unacceptable: open reduction then screws",
-   "your_case": "Closed reduction on traction table is unacceptable (>10° malangulation or ≥5 mm displacement); open anterior reduction under vision, then inverted-triangle screws.",
+   "your_case": "Closed reduction on traction table is not anatomic (any varus, over 2 mm displacement or over 5 degrees angulation); open anterior reduction under vision, then inverted-triangle screws.",
    "match_terms": [
     "open reduction",
     "unacceptable reduction",
     "malreduction",
     "anterior approach",
-    "smith-petersen",
+    "smith petersen",
     "anterolateral",
     "joystick"
    ],
@@ -1569,12 +1603,12 @@
     },
     {
      "step": "Reduce under vision with a joystick in the head and pointed clamps across the anterior neck; hold with provisional K-wires.",
-     "check": "Varus and rotation corrected; malangulation ≤10° and displacement <5 mm on AP and lateral, confirmed tangentially.",
+     "check": "Varus and rotation corrected; anatomic on AP and lateral (under 2 mm, under 5 degrees), confirmed tangentially or by direct view.",
      "mistake": "Fluoroscopy underestimates residual displacement; an incomplete reduction leads to varus collapse.",
      "cite": [
       "D24",
       "D44",
-      "D43"
+      "R1"
      ]
     },
     {
@@ -1685,28 +1719,29 @@
    "critical_moments": [
     {
      "step": "Confirm reduction with tangential imaging before placing the implant.",
-     "check": "Malangulation ≤10° and displacement <5 mm on all views.",
+     "check": "Anatomic on all views: under 2 mm displacement, under 5 degrees angulation, no varus.",
      "mistake": "Vertical fractures do not compress well; residual shear causes hardware failure.",
      "cite": [
-      "D43",
+      "R1",
       "D44",
       "D39"
      ]
     },
     {
      "step": "Place the lag screw and check its depth and position.",
-     "check": "Tip-apex distance (sum of AP and lateral tip-to-apex) indicates deep central position.",
+     "check": "Tip-apex distance under 25 mm, lag screw center-center or center-inferior on AP and center on lateral.",
      "mistake": "A superficial lag screw loses fixation; check TAD before final seating.",
      "cite": [
       "D47",
-      "D38"
+      "R4"
      ]
     },
     {
-     "step": "Place the derotation screw to control rotation.",
-     "check": "Derotation screw placed to resist rotation, confirmed on AP and lateral views.",
-     "mistake": "Without a derotation screw, rotation at the fracture recurs and the construct fails.",
+     "step": "Place the anti-rotation wire superior to the guide pin before reaming; insert the lag screw, then convert the wire to a cannulated derotation screw.",
+     "check": "Anti-rotation wire is in before reaming; final derotation screw parallel and superior on AP and lateral.",
+     "mistake": "Reaming or inserting the lag screw without an anti-rotation wire spins the head and loses the reduction.",
      "cite": [
+      "R2",
       "D38",
       "D71"
      ]
@@ -1755,5 +1790,12 @@
   "Immobilization, motion protocol and weight-bearing durations are not in evidence; asked of attending.",
   "Lateral trochanteric flip approach (A26-A36) is not used for these variants and is not described here.",
   "Bone-healing and specific gait outcomes for SHS versus cannulated screws in this patient group are only partially covered."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 15
+  }
  ]
 }

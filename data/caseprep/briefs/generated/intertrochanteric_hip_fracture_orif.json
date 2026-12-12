@@ -1164,6 +1164,20 @@
    "source": [
     "Board fact: Hip fracture surgery delay of 3+ days raises 1-year mortality"
    ]
+  },
+  "R1": {
+   "text": "An acceptable intertrochanteric reduction has a neck-shaft angle equal to or slightly valgus versus the contralateral side, no varus, no posterior sag on the lateral, and anteromedial cortical contact.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "In the 2018 AO/OTA classification 31A1 fractures are stable with a competent lateral wall (over 20.5 mm); 31A2 is defined by an incompetent lateral wall of 20.5 mm or less.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
@@ -1281,8 +1295,9 @@
    },
    {
     "title": "Confirm reduction",
-    "text": "Check AP and lateral fluoroscopy before any implant goes in. Reduction quality matters more than implant choice.",
+    "text": "Before any implant: neck-shaft angle equal to or slightly valgus versus the other side, no varus, no posterior sag on the lateral, anteromedial cortices in contact.",
     "cite": [
+     "R1",
      "D52",
      "D69"
     ]
@@ -1645,7 +1660,7 @@
   {
    "id": "shs",
    "label": "Sliding hip screw (stable pattern)",
-   "your_case": "Stable IT fracture (31A1 to A2.1) with an intact posteromedial cortex and lateral wall of at least 20.5 mm",
+   "your_case": "Stable IT fracture (AO/OTA 31A1) with an intact posteromedial cortex and lateral wall thickness over 20.5 mm",
    "match_terms": [
     "sliding hip screw",
     "shs",
@@ -1653,7 +1668,7 @@
     "dynamic hip screw",
     "stable",
     "31a1",
-    "two-part",
+    "two part",
     "side plate"
    ],
    "is_default": false,
@@ -1870,5 +1885,12 @@
   "No evidence on nail neck-shaft angle selection or anti-rotation screw use.",
   "No technique detail for the trochanteric stabilizing plate.",
   "No evidence on acceptable reduction parameters (neck-shaft angle, translation limits)."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 3
+  }
  ]
 }

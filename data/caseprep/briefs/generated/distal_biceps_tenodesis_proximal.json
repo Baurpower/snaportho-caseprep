@@ -529,6 +529,13 @@
    "source": [
     "Board fact: Test subscapularis strength in biceps subluxation, even if MRI negative"
    ]
+  },
+  "R1": {
+   "text": "In all-arthroscopic suprapectoral tenodesis the groove sheath is opened and the tendon is fixed in the upper groove with a unicortical anchor or interference screw, usually before the origin is released, to keep length-tension; the ascending branch of the anterior humeral circumflex artery runs along the groove and can bleed.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
@@ -789,7 +796,7 @@
    "dvt": "Not specified in the source evidence. Follow institutional protocol.",
    "follow_up": "Wound check at about 1 to 2 weeks.",
    "red_flags": [
-    "New numbness or weakness over the lateral forearm (musculocutaneous nerve).",
+    "New lateral forearm numbness or elbow flexion weakness (musculocutaneous nerve).",
     "Sudden pain, a palpable change, or loss of contour suggesting tenodesis rupture.",
     "Persistent groove pain beyond expected recovery.",
     "Wound drainage, erythema or fever."
@@ -929,10 +936,11 @@
    "approach_name": "",
    "approach_notes": [
     {
-     "text": "Arthroscopic suprapectoral tenodesis is an alternative. Pooled data suggest more persistent groove pain with it.",
+     "text": "Arthroscopic suprapectoral tenodesis is an alternative; outcomes are broadly similar, though some pooled data show more persistent groove pain.",
      "cite": [
       "D15",
-      "D28"
+      "D28",
+      "F2"
      ]
     }
    ],
@@ -1161,6 +1169,99 @@
      "cite": []
     }
    ]
+  },
+  {
+   "id": "arthroscopic_suprapectoral",
+   "label": "All-arthroscopic suprapectoral tenodesis",
+   "your_case": "Long head tenodesis done entirely arthroscopically, fixed in the upper bicipital groove above pectoralis major, with no axillary incision.",
+   "match_terms": [
+    "suprapectoral",
+    "supra pectoral",
+    "all arthroscopic",
+    "arthroscopic tenodesis",
+    "arthroscopic suprapectoral",
+    "top of groove",
+    "upper groove"
+   ],
+   "is_default": false,
+   "plan": "Arthroscopically open the groove sheath, fix the tendon in the upper groove with a unicortical implant, then release the origin and excise the intra-articular stump.",
+   "approach_name": "Arthroscopic approach to the bicipital groove",
+   "approach_notes": [
+    {
+     "text": "Fixation sits in the bicipital groove above the pectoralis major; there is no axillary incision.",
+     "cite": [
+      "D15"
+     ]
+    },
+    {
+     "text": "Open the groove sheath from the subacromial side to expose the tendon in the upper groove.",
+     "cite": [
+      "R1"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Fix the tendon in the upper groove before releasing its origin.",
+     "check": "Tendon held at its native length-tension while the implant is placed.",
+     "mistake": "Cutting first lets the tendon retract, so tension cannot be set reliably.",
+     "cite": [
+      "R1",
+      "D34"
+     ]
+    },
+    {
+     "step": "Make a unicortical socket in the groove, sized to the tendon and implant.",
+     "check": "Socket in the groove, unicortical, not over-reamed.",
+     "mistake": "Bicortical drilling risks the axillary nerve; over-reaming risks fracture.",
+     "cite": [
+      "D23",
+      "D46",
+      "D30",
+      "R1"
+     ]
+    },
+    {
+     "step": "Release the origin and excise the intra-articular stump, then check the construct.",
+     "check": "No diseased tendon left in the joint; construct holds on probing.",
+     "mistake": "Leaving diseased tendon in the groove can leave groove pain.",
+     "cite": [
+      "D18",
+      "D28"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Suprapectoral or subpectoral?",
+     "text": "Outcomes are broadly similar; suprapectoral avoids the axillary incision and has less transient neuropraxia.",
+     "cite": [
+      "F2",
+      "F6",
+      "D28"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Ascending branch of the anterior humeral circumflex artery",
+     "when": "Opening the groove sheath and preparing the socket.",
+     "protect": "Coagulate it before it bleeds into the field.",
+     "cite": [
+      "R1"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Same sling and 6-week protection of resisted elbow flexion and supination as subpectoral tenodesis.",
+     "cite": [
+      "D39",
+      "D50"
+     ]
+    }
+   ]
   }
  ],
  "gaps": [
@@ -1171,5 +1272,12 @@
   "Postop rehabilitation for irreparable massive cuff tear is not specified.",
   "Tension measurement or method for musculotendinous junction placement is not specified.",
   "Closure details (fascial layers, subcutaneous closure) are not specified."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 3
+  }
  ]
 }

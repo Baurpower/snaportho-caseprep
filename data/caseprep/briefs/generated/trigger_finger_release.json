@@ -575,10 +575,45 @@
    "source": [
     "Board fact: Grade II pulley injury: taping, nonoperative treatment"
    ]
+  },
+  "R1": {
+   "text": "Pediatric trigger thumb presents in toddlers as a fixed or locking thumb IP flexion posture with a palpable FPL nodule (Notta nodule).",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "Many pediatric trigger thumbs resolve with observation or splinting; A1 release is done if the flexion posture persists, usually after about age 1-3.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R3": {
+   "text": "Corticosteroid injection is not used for pediatric trigger thumb.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R4": {
+   "text": "Pediatric trigger thumb release is done under general anesthesia through a transverse incision in the thumb MCP flexion crease; the nodule is left alone.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R5": {
+   "text": "After pediatric trigger thumb release the thumb IP should extend fully; a soft dressing is used and therapy is rarely needed.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
-  "plan": "Open release of the A1 pulley of the triggering digit under local or regional anesthesia, preserving A2 and A4, with the thumb and finger variants differing in nerve and pulley risk.",
+  "plan": "Open release of the A1 pulley of the triggering digit under local or regional anesthesia (general in children), preserving A2 and A4, with the thumb and finger variants differing in nerve and pulley risk.",
   "indication": [
    {
     "text": "Adult trigger digit that has failed splinting, activity modification, NSAIDs and corticosteroid injection is the usual indication for open A1 release.",
@@ -1133,6 +1168,113 @@
      ]
     }
    ]
+  },
+  {
+   "id": "pediatric_thumb",
+   "label": "Pediatric trigger thumb (or finger)",
+   "your_case": "Toddler with a fixed or locking thumb IP flexion posture and a palpable FPL (Notta) nodule.",
+   "match_terms": [
+    "pediatric",
+    "paediatric",
+    "child",
+    "children",
+    "toddler",
+    "infant",
+    "notta",
+    "congenital",
+    "pediatric trigger thumb",
+    "pediatric trigger finger",
+    "child trigger thumb",
+    "child trigger finger",
+    "congenital trigger thumb"
+   ],
+   "is_default": false,
+   "plan": "A1 release under general anesthesia through a transverse MCP-crease incision; leave the nodule and preserve the oblique pulley. No injection.",
+   "approach_name": "Transverse incision in the thumb MCP flexion crease",
+   "approach_notes": [
+    {
+     "text": "Incise skin only; the radial digital nerve lies just under the thin dermis.",
+     "cite": [
+      "D24",
+      "D45",
+      "R4"
+     ]
+    },
+    {
+     "text": "Leave the Notta nodule; releasing A1 lets it glide.",
+     "cite": [
+      "R4"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Identify and retract the radial digital nerve before dividing A1.",
+     "check": "Nerve seen crossing obliquely and held out of the field.",
+     "mistake": "Cutting the radial digital nerve, which is very superficial in a child.",
+     "cite": [
+      "D24",
+      "D55"
+     ]
+    },
+    {
+     "step": "Divide A1 completely, keeping the oblique pulley.",
+     "check": "Thumb IP extends fully and the FPL glides without catching.",
+     "mistake": "Incomplete release leaves the thumb locked; losing the oblique pulley as well causes bowstringing.",
+     "cite": [
+      "R5",
+      "D27",
+      "F7"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Observe or operate?",
+     "text": "Many resolve with observation or splinting; release if the flexion posture persists, usually after about age 1-3. No steroid injection in children.",
+     "cite": [
+      "R2",
+      "R3"
+     ]
+    },
+    {
+     "title": "Pediatric trigger finger, not thumb?",
+     "text": "Use an extensile incision; if triggering persists after A1, resect the ulnar FDS slip, then release A3.",
+     "cite": [
+      "F5",
+      "F1",
+      "F2",
+      "F3"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Radial digital nerve of the thumb",
+     "when": "Skin incision and A1 division",
+     "protect": "Incise skin only, spread bluntly, and retract the nerve before cutting A1.",
+     "cite": [
+      "D24",
+      "D45"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Soft dressing; full thumb IP extension expected and therapy rarely needed.",
+     "cite": [
+      "R5"
+     ]
+    },
+    {
+     "text": "Recheck for full IP extension at the first visit.",
+     "cite": [
+      "R1",
+      "R5"
+     ]
+    }
+   ]
   }
  ],
  "gaps": [
@@ -1143,5 +1285,12 @@
   "Pediatric board facts (F1–F5) excluded because the patient is an adult.",
   "No evidence on suture type, splint duration, or hand therapy protocol beyond D41–D42.",
   "No evidence on exact steroid timing cutoff beyond the 90-day and three-injection thresholds."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 2
+  }
  ]
 }

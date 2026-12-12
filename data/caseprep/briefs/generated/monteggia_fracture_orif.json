@@ -607,10 +607,59 @@
    "source": [
     "Board fact: If radial head unreduced, revise ulna before radial neck osteotomy"
    ]
+  },
+  "R1": {
+   "text": "In an acute Monteggia, a radial head that will not reduce after anatomic ulnar fixation is usually blocked by interposed annular ligament or capsule (occasionally an osteochondral fragment); open-reduce through Kocher, extract the tissue and repair the annular ligament. Radial neck osteotomy is a chronic or pediatric salvage, not an acute step.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "The common adult pattern is posterior Monteggia (Bado II / Jupiter IIA) with radial head and/or coronoid fracture and LCL injury; it needs a dorsal proximal ulna plate, coronoid fixation, radial head ORIF or arthroplasty, and LCL repair.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R3": {
+   "text": "In posterior Monteggia the dorsal plate is contoured around the olecranon to restore ulnar length and the proximal ulnar dorsal angulation, capturing the anterior triangular (ventral cortex) fragment; straight plating leaves the ulna short and the elbow unstable.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R4": {
+   "text": "In posterior Monteggia the coronoid is fixed through the ulnar fracture or radial head defect before definitive ulnar plating; the radial head is fixed or replaced after ulnar length is restored, and the LCL is repaired last.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R5": {
+   "text": "Posterior Monteggia fixation is done supine with the arm across the chest or lateral decubitus over a bolster through one posterior incision, using a lateral full-thickness flap to reach the Kocher interval.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R6": {
+   "text": "If the elbow stays unstable after coronoid, ulna, radial head and LCL treatment, MCL repair or a hinged external fixator is considered.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R7": {
+   "text": "Keep the forearm pronated and stay proximal to the annular ligament; do not dissect or place retractors distal to the radial neck.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
-  "plan": "Anatomic ulnar ORIF first (length, rotation, alignment). Confirm concentric radial head with elbow flexed and forearm cycled. Open Kocher only if it stays unstable.",
+  "plan": "Anatomic ulnar ORIF first (length, rotation, alignment). Confirm a concentric radial head with the elbow flexed and forearm cycled. Open through Kocher if the head stays out or is fractured.",
   "indication": [
    {
     "text": "Ulnar shaft fracture with radial head dislocation (Monteggia). Bado I anterior is most common overall and in children; Bado II posterior predominates in adults.",
@@ -634,10 +683,11 @@
   ],
   "setup": [
    {
-    "text": "Pre-op: confirm Bado type and rule out associated injuries: radial head fracture, olecranon extension, DRUJ injury (Essex-Lopresti).",
+    "text": "Pre-op: confirm Bado type. Rule out radial head and coronoid fractures, olecranon extension, LCL injury and DRUJ injury (Essex-Lopresti).",
     "cite": [
      "D21",
-     "D37"
+     "D37",
+     "R2"
     ]
    },
    {
@@ -647,10 +697,11 @@
     ]
    },
    {
-    "text": "Supine, arm across chest or on hand table; fluoro from the opposite side; image AP and true lateral of elbow and forearm.",
+    "text": "Supine, arm across chest or on hand table, or lateral decubitus over a bolster for posterior fracture-dislocations. Image AP and true lateral of elbow and forearm.",
     "cite": [
      "K",
-     "A2"
+     "A2",
+     "R5"
     ]
    },
    {
@@ -861,10 +912,10 @@
     ]
    },
    {
-    "text": "If the radial head stays unstable after ulnar fixation, revise the ulna before any radial neck osteotomy.",
+    "text": "If the radial head stays out after ulnar fixation, recheck the ulna first. If it is anatomic, open-reduce through Kocher and clear the interposed annular ligament.",
     "cite": [
      "F1",
-     "F4"
+     "R1"
     ]
    },
    {
@@ -908,10 +959,11 @@
    },
    {
     "q": "What if the radial head stays dislocated after ulnar fixation?",
-    "a": "Revise ulnar fixation first. If still unstable, open Kocher reduction. Radial neck osteotomy is last resort.",
+    "a": "Recheck the ulna first. If it is anatomic, the annular ligament or capsule is usually interposed: open Kocher reduction, extract and repair the annular ligament.",
     "cite": [
-     "F4",
-     "D5"
+     "F1",
+     "D5",
+     "R1"
     ]
    },
    {
@@ -932,10 +984,11 @@
    },
    {
     "q": "What associated injuries must you rule out?",
-    "a": "Radial head fracture, olecranon extension, and DRUJ injury (Essex-Lopresti).",
+    "a": "Radial head and coronoid fractures, LCL injury, olecranon extension, and DRUJ injury (Essex-Lopresti).",
     "cite": [
      "D21",
-     "D37"
+     "D37",
+     "R2"
     ]
    }
   ]
@@ -951,7 +1004,7 @@
     "ulna only",
     "closed reduction",
     "stable radial head",
-    "bado i",
+    "bado 1",
     "anterior",
     "isolated ulna"
    ],
@@ -1036,7 +1089,7 @@
   {
    "id": "radial_head_unstable",
    "label": "Radial head unstable or irreducible after ulnar fixation",
-   "your_case": "Radial head stays dislocated or unstable after anatomic ulnar fixation; open radial head reduction required.",
+   "your_case": "Radial head stays dislocated or unstable after anatomic ulnar fixation, usually from an interposed annular ligament; open reduction required.",
    "match_terms": [
     "unstable",
     "irreducible",
@@ -1047,7 +1100,7 @@
     "lateral approach"
    ],
    "is_default": false,
-   "plan": "Revise ulnar fixation first. If still unstable, open Kocher reduction of the radial head, protecting LCL and PIN.",
+   "plan": "Recheck the ulnar reduction first. If anatomic, open Kocher reduction, clear the interposed annular ligament or capsule, and repair the annular ligament.",
    "approach_name": "Kocher lateral interval for radial head, added after ulnar fixation",
    "approach_notes": [
     {
@@ -1070,40 +1123,41 @@
     {
      "step": "Revise ulnar fixation if still malreduced; recheck length and alignment before any radial head surgery.",
      "check": "Radial head stable with elbow flexed and forearm cycled.",
-     "mistake": "Going to radial head or neck osteotomy before revising the ulna. Radial neck osteotomy is last resort.",
+     "mistake": "Opening the radiocapitellar joint before rechecking the ulna. A slightly short or malrotated ulna is the usual cause.",
      "cite": [
-      "F4",
-      "F1"
+      "F1",
+      "R1"
      ]
     },
     {
-     "step": "Kocher: split anconeus and ECU interval; anterior capsulotomy; reduce head under direct view with forearm pronated.",
+     "step": "Kocher: anconeus-ECU interval, anterior capsulotomy, extract interposed annular ligament or capsule, and reduce the head under direct view.",
      "check": "Radial head concentric on capitellum on AP and lateral fluoro; stable in full supination and pronation.",
      "mistake": "Posterior capsulotomy violates the LCL complex, causing posterolateral rotatory instability.",
      "cite": [
       "D5",
       "D20",
       "D30",
-      "D34",
-      "D27"
+      "D27",
+      "R1"
      ]
     },
     {
-     "step": "Keep PIN in view distal to radial head; retract gently while reducing.",
+     "step": "Keep the forearm pronated and stay proximal to the annular ligament; do not dissect or place retractors distal to the radial neck.",
      "check": "Radial head concentric and stable; PIN intact on exam post-op.",
      "mistake": "Forceful retraction injures PIN as it emerges distal to the radial head, causing finger and thumb drop.",
      "cite": [
       "D7",
-      "D28"
+      "D28",
+      "R7"
      ]
     }
    ],
    "decisions": [
     {
-     "title": "Radial neck osteotomy?",
-     "text": "Last resort only, after ulnar revision and open Kocher reduction both fail.",
+     "title": "What blocks reduction?",
+     "text": "Usually interposed annular ligament or capsule, occasionally an osteochondral fragment. Extract it and repair the annular ligament. Radial neck osteotomy is for chronic cases only.",
      "cite": [
-      "F4"
+      "R1"
      ]
     },
     {
@@ -1152,6 +1206,122 @@
      ]
     }
    ]
+  },
+  {
+   "id": "posterior_fracture_dislocation",
+   "label": "Posterior Monteggia (Bado II) with radial head or coronoid fracture",
+   "your_case": "Adult posterior Monteggia with a proximal ulna fracture, radial head and/or coronoid fracture, and LCL injury.",
+   "match_terms": [
+    "bado ii",
+    "bado 2",
+    "posterior monteggia",
+    "jupiter",
+    "radial head fracture",
+    "coronoid",
+    "lcl",
+    "posterior dislocation",
+    "fracture-dislocation"
+   ],
+   "is_default": false,
+   "plan": "One posterior incision. Fix the coronoid, restore the ulna with a contoured dorsal plate, fix or replace the radial head, then repair the LCL.",
+   "approach_name": "Posterior incision to the proximal ulna with lateral flap to the Kocher interval",
+   "approach_notes": [
+    {
+     "text": "Supine with the arm across the chest, or lateral decubitus over a bolster.",
+     "cite": [
+      "R5",
+      "A2"
+     ]
+    },
+    {
+     "text": "Posterior incision along the ulna; raise a lateral full-thickness flap to reach the Kocher interval for the radial head and LCL.",
+     "cite": [
+      "R5",
+      "A36",
+      "A37"
+     ]
+    },
+    {
+     "text": "Reach the coronoid through the ulnar fracture or the radial head defect before plating.",
+     "cite": [
+      "R4"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Reduce and fix the coronoid through the ulnar fracture or radial head defect before definitive ulnar plating.",
+     "check": "Lateral fluoro shows the coronoid restored and the ulnohumeral joint concentric.",
+     "mistake": "An unfixed coronoid lets the elbow sublux posteriorly despite a plated ulna.",
+     "cite": [
+      "R4",
+      "R2"
+     ]
+    },
+    {
+     "step": "Apply a dorsal plate contoured around the olecranon, restoring length and the proximal ulnar dorsal angle and capturing the anterior triangular fragment.",
+     "check": "Lateral fluoro shows ulnar length restored and no apex-posterior angulation.",
+     "mistake": "A straight or short construct leaves the radial head subluxed and the elbow unstable.",
+     "cite": [
+      "R3",
+      "F2"
+     ]
+    },
+    {
+     "step": "Fix or replace the radial head after ulnar length is restored, then repair the LCL to the humerus.",
+     "check": "Radial head concentric through full rotation; elbow stable through an arc with the forearm pronated.",
+     "mistake": "An overstuffed implant or unrepaired LCL leaves stiffness or posterolateral instability.",
+     "cite": [
+      "R4",
+      "D30"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Fix or replace the head?",
+     "text": "Fix 3 or fewer reconstructable fragments. Replace a comminuted head. Never excise it in this injury.",
+     "cite": [
+      "R2"
+     ]
+    },
+    {
+     "title": "Still unstable?",
+     "text": "After coronoid, ulna, head and LCL treatment, discuss MCL repair or a hinged external fixator with the attending.",
+     "cite": [
+      "R6"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Posterior interosseous nerve",
+     "when": "Kocher dissection distal to the radial head",
+     "protect": "Pronate the forearm and limit distal dissection and retraction.",
+     "cite": [
+      "D28",
+      "D7"
+     ]
+    },
+    {
+     "structure": "Lateral collateral ligament complex",
+     "when": "Lateral flap and Kocher exposure",
+     "protect": "Use the traumatic window, tag the torn LCL, and repair it to its humeral origin.",
+     "cite": [
+      "D30",
+      "R4"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Radial head or coronoid involvement carries worse function; counsel and start protected motion as the attending directs.",
+     "cite": [
+      "F3"
+     ]
+    }
+   ]
   }
  ],
  "gaps": [
@@ -1160,5 +1330,17 @@
   "No evidence on radial head fixation technique (screws, plate, replacement) after Kocher reduction.",
   "No evidence on plate selection, screw count, or ulnar plate placement details beyond posterior or lateral surface.",
   "D1 is truncated; radius-component indications for Henry are incompletely specified."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 13
+  },
+  {
+   "at": "2026-12-11",
+   "by": "claude regrade fixes, needs surgeon confirmation",
+   "changes": 1
+  }
  ]
 }

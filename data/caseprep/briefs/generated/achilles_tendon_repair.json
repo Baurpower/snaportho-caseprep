@@ -675,6 +675,20 @@
    "source": [
     "Board fact: Nonop functional rehab is effective for midsubstance Achilles ruptures"
    ]
+  },
+  "R1": {
+   "text": "Insertional Achilles repair excises the retrocalcaneal bursa and Haglund prominence, debrides diseased tendon and reattaches it to the calcaneal footprint with suture anchors, usually with FHL transfer; V-Y lengthening is added only if the tendon will not reach.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "Jig-assisted percutaneous Achilles repair passes locking sutures through a small incision over the gap with the jig inside the paratenon, which keeps the sural nerve out of the suture path; it is used for acute midsubstance ruptures.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
@@ -1026,7 +1040,7 @@
    "approach_name": "",
    "approach_notes": [
     {
-     "text": "Percutaneous repair is an alternative with fewer wound complications but higher sural nerve risk. Technique not in packet.",
+     "text": "Percutaneous repair is an alternative with fewer wound complications but higher sural nerve risk; see the percutaneous variant.",
      "cite": [
       "F1",
       "D28",
@@ -1244,14 +1258,15 @@
     "degenerative"
    ],
    "is_default": false,
-   "plan": "Debride diseased distal tendon, repair with proximal lengthening, and augment with FHL transfer or reconstruction.",
+   "plan": "Debride diseased tendon, excise Haglund prominence and bursa, reattach to the calcaneus with suture anchors, and add FHL transfer; V-Y lengthen only if needed.",
    "approach_name": "Open extended approach with distal debridement",
    "approach_notes": [
     {
-     "text": "Primary end-to-end repair alone is not suited. Needs debridement, proximal lengthening and augmentation or reconstruction.",
+     "text": "Primary end-to-end repair alone is not suited. Excise bursa and Haglund prominence, reattach with anchors and augment; lengthen only if needed.",
      "cite": [
       "D8",
-      "F14"
+      "F14",
+      "R1"
      ]
     },
     {
@@ -1263,20 +1278,22 @@
    ],
    "critical_moments": [
     {
-     "step": "Debride diseased distal tendon back to healthy tissue.",
-     "check": "Bleeding, viable tendon at the edges; diseased tissue removed.",
+     "step": "Excise the retrocalcaneal bursa and Haglund prominence, then debride diseased tendon back to healthy tissue.",
+     "check": "Prominence gone on lateral fluoro; bleeding, viable tendon at the edges.",
      "mistake": "Repairing diseased tendon alone leads to failure.",
      "cite": [
       "D8",
       "F14",
-      "D17"
+      "D17",
+      "R1"
      ]
     },
     {
-     "step": "Proximal lengthening then tension repair.",
+     "step": "Reattach the tendon to the calcaneal footprint with anchors, adding V-Y lengthening only if it will not reach in matched plantarflexion.",
      "check": "Resting plantarflexion matches contralateral; calf squeeze plantarflexes the ankle.",
      "mistake": "Tensioning in maximal plantarflexion risks equinus and recurrent rupture.",
      "cite": [
+      "R1",
       "F14",
       "D38"
      ]
@@ -1323,6 +1340,103 @@
      ]
     }
    ]
+  },
+  {
+   "id": "percutaneous_acute",
+   "label": "Percutaneous or minimally invasive acute repair (jig-assisted)",
+   "your_case": "Acute midsubstance rupture repaired through a small incision over the gap, with a jig passing locking sutures into each stump.",
+   "match_terms": [
+    "percutaneous",
+    "minimally invasive",
+    "mini open",
+    "jig",
+    "pars",
+    "achillon",
+    "limited open",
+    "limited incision"
+   ],
+   "is_default": false,
+   "plan": "Small incision over the gap, jig inside the paratenon to pass locking sutures into each stump, tie in matched plantarflexion, close the paratenon.",
+   "approach_name": "Small incision over the gap with jig-assisted suture passage",
+   "approach_notes": [
+    {
+     "text": "Make a short incision over the palpable gap and open the paratenon as its own layer.",
+     "cite": [
+      "D13",
+      "R2"
+     ]
+    },
+    {
+     "text": "Use only for acute midsubstance ruptures; not for chronic or insertional ruptures.",
+     "cite": [
+      "D44",
+      "F23"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Slide the jig inside the paratenon, hugging the proximal stump.",
+     "check": "Jig arms glide along the tendon; sutures pass through tendon, not subcutaneous tissue.",
+     "mistake": "A jig outside the paratenon can catch the sural nerve in the suture.",
+     "cite": [
+      "R2",
+      "D25"
+     ]
+    },
+    {
+     "step": "Pull each suture before tying and look for lateral skin dimpling or tethering.",
+     "check": "Sutures slide freely with no lateral tethering near the sural nerve course.",
+     "mistake": "Tying over an entrapped sural nerve leaves heel and lateral foot numbness or neuroma.",
+     "cite": [
+      "D54",
+      "D25",
+      "R2"
+     ]
+    },
+    {
+     "step": "Tie the stumps with the foot plantarflexed to match the other side.",
+     "check": "Resting plantarflexion matches the contralateral side; calf squeeze plantarflexes the ankle.",
+     "mistake": "Tying at the wrong tension leaves the tendon long or tight.",
+     "cite": [
+      "D22",
+      "D37"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Percutaneous or open?",
+     "text": "Similar strength, return to sport and re-rupture; fewer wound problems but more sural nerve risk.",
+     "cite": [
+      "D29",
+      "D67",
+      "F1"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Sural nerve",
+     "when": "Proximal lateral suture passes, about 10 cm above the insertion.",
+     "protect": "Keep the jig inside the paratenon and check sutures for tethering before tying.",
+     "cite": [
+      "D54",
+      "D25",
+      "R2"
+     ]
+    }
+   ],
+   "weight_bearing": "Same early functional protocol as open repair; confirm with attending.",
+   "postop_notes": [
+    {
+     "text": "Check and document sural nerve sensation at the first visit.",
+     "cite": [
+      "D25",
+      "D65"
+     ]
+    }
+   ]
   }
  ],
  "gaps": [
@@ -1333,5 +1447,12 @@
   "No numbers for tourniquet time, incision length or FHL graft dimensions.",
   "No outcome data for insertional repairs with augmentation.",
   "Haglund or retrocalcaneal pathology not addressed in packet."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 6
+  }
  ]
 }

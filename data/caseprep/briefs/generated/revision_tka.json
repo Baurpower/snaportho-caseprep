@@ -892,10 +892,52 @@
    "source": [
     "Board fact: Patella baja makes exposure difficult in revision"
    ]
+  },
+  "R1": {
+   "text": "ICM 2018 chronic PJI synovial thresholds: WBC over 3,000 cells/uL and PMN over 80%; acute postoperative thresholds are much higher (about 10,000 and 90%). Alpha-defensin or leukocyte esterase helps when equivocal.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "A varus-valgus constrained insert gives coronal and some AP stability through its post and box, but cannot compensate for a large flexion-extension gap mismatch or absent collaterals; its post can dislocate in a loose flexion gap.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R3": {
+   "text": "Second-stage reimplantation follows the antibiotic course once the wound has healed and inflammatory markers are trending down; deep cultures are sent again at reimplantation.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R4": {
+   "text": "DAIR with modular polyethylene exchange suits acute PJI (within about 4 weeks of surgery, or acute hematogenous infection with symptoms under about 3 weeks) with well-fixed components and a healthy soft-tissue envelope.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R5": {
+   "text": "DAIR needs a thorough synovectomy and debridement, high-volume irrigation and modular poly exchange; retained biofilm on unexchanged surfaces is the main cause of failure.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R6": {
+   "text": "Loose components, a sinus tract or chronic infection make DAIR likely to fail; two-stage exchange is preferred.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
-  "plan": "Confirm the failure mode and infection status first, then revise from a lateral extensile exposure using bone-loss fixation sized to AORI and the least constrained implant that balances.",
+  "plan": "Confirm failure mode and infection status, then revise through the most lateral usable incision and an extensile medial parapatellar arthrotomy, with AORI-sized bone-loss fixation and the least constraint that balances.",
   "indication": [
    {
     "text": "Revise only for a confirmed cause: infection, loosening, instability, or symptomatic osteolysis. A well-fixed, well-positioned TKA does not explain pain.",
@@ -906,11 +948,10 @@
     ]
    },
    {
-    "text": "Rule out infection first with ESR/CRP and aspiration. WBC >2,500 cells/mm3 with 60% PMNs is highly suggestive of infection.",
+    "text": "Rule out infection first with ESR/CRP and aspiration. Chronic PJI: synovial WBC over 3,000 cells/uL and PMN over 80% (ICM 2018).",
     "cite": [
      "D4",
-     "D5",
-     "D76"
+     "R1"
     ]
    },
    {
@@ -1204,7 +1245,7 @@
    ],
    "ask_attending": [
     "Protected weight bearing and duration for this construct?",
-    "Flexion restriction and duration after TTO or quad snip?",
+    "Flexion and active extension restriction and duration after TTO or V-Y turndown? (A quad snip usually needs none.)",
     "Brace or immobilizer and for how long?",
     "Use incisional negative pressure wound therapy in this high-risk revision?",
     "VTE prophylaxis duration and antibiotic plan tailored to cultures?"
@@ -1270,10 +1311,10 @@
   "oral_questions": [
    {
     "q": "How do you rule out infection before revising a painful TKA?",
-    "a": "ESR/CRP and aspiration for cell count, differential and culture. WBC >2,500 with 60% PMNs is highly suggestive. Stop antibiotics and re-aspirate if exposed.",
+    "a": "ESR/CRP and aspiration for cell count, differential and culture. Chronic PJI: WBC over 3,000 with PMN over 80% (ICM 2018). Stop antibiotics and re-aspirate if exposed.",
     "cite": [
      "D85",
-     "D86",
+     "R1",
      "D5",
      "F9"
     ]
@@ -1311,11 +1352,11 @@
    },
    {
     "q": "When do you need a hinge rather than a varus-valgus constrained insert?",
-    "a": "Hinge for complete collateral loss or epicondylar bone loss, hyperextension instability, irreconcilable gap mismatch or AORI 2B/3 femoral loss. Varus-valgus constrained does not control AP translation.",
+    "a": "Hinge for complete collateral loss or epicondylar bone loss, hyperextension instability, irreconcilable gap mismatch or AORI 2B/3 femoral loss. A VVC post can dislocate in a loose flexion gap.",
     "cite": [
      "D95",
      "D47",
-     "D46"
+     "R2"
     ]
    }
   ]
@@ -1332,7 +1373,7 @@
     "cement lucency",
     "smooth lucent",
     "osteolysis",
-    "well fixed"
+    "subsidence"
    ],
    "is_default": true,
    "plan": "Cemented or press-fit revision with bone-loss fixation sized to AORI, using the least constrained implant that balances the gaps.",
@@ -1486,6 +1527,13 @@
      "text": "Antibiotic-loaded cement is indicated in revision arthroplasty for patients at high infection risk.",
      "cite": [
       "D57"
+     ]
+    },
+    {
+     "title": "Second stage later?",
+     "text": "Reimplant after the antibiotic course, with a healed wound and falling markers. Send deep cultures again at reimplantation.",
+     "cite": [
+      "R3"
      ]
     }
    ],
@@ -1722,6 +1770,99 @@
      ]
     }
    ]
+  },
+  {
+   "id": "acute_pji_dair",
+   "label": "Acute PJI: DAIR with modular poly exchange",
+   "your_case": "Acute PJI within about 4 weeks of surgery, or acute hematogenous infection with symptoms under about 3 weeks; components well fixed and soft tissues healthy.",
+   "match_terms": [
+    "dair",
+    "acute pji",
+    "acute infection",
+    "early infection",
+    "hematogenous",
+    "irrigation and debridement"
+   ],
+   "is_default": false,
+   "plan": "Debridement, antibiotics and implant retention: cultures first, radical synovectomy, high-volume irrigation and modular poly exchange, then culture-directed antibiotics.",
+   "approach_name": "",
+   "approach_notes": [
+    {
+     "text": "Reopen the prior incision and arthrotomy. Remove the poly early to reach the posterior capsule and gutters.",
+     "cite": [
+      "R5"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Send multiple deep tissue cultures before any antibiotic.",
+     "check": "Several labeled deep specimens sent before antibiotics are given.",
+     "mistake": "Antibiotics first give false-negative cultures and the wrong antibiotic plan.",
+     "cite": [
+      "R5"
+     ]
+    },
+    {
+     "step": "Check every component for fixation once the poly is out.",
+     "check": "Femoral and tibial components are solidly fixed.",
+     "mistake": "Retaining a loose component guarantees DAIR failure; convert to explant and spacer.",
+     "cite": [
+      "R6"
+     ]
+    },
+    {
+     "step": "Radical synovectomy, debridement of gutters and posterior capsule, high-volume irrigation, then a new poly.",
+     "check": "All inflamed synovium and fibrin removed; new modular insert placed.",
+     "mistake": "Limited debridement or reusing the old insert leaves biofilm and the infection recurs.",
+     "cite": [
+      "R5"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "DAIR or two-stage?",
+     "text": "DAIR only for acute infection with fixed components and a good soft-tissue envelope. Sinus tract, loose implants or chronic infection: two-stage.",
+     "cite": [
+      "R4",
+      "R6"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Popliteal vessels",
+     "when": "Posterior capsular debridement.",
+     "protect": "Stay on the capsule with a retractor just behind it; debride under direct vision.",
+     "cite": [
+      "R5"
+     ]
+    },
+    {
+     "structure": "Anterior skin flaps",
+     "when": "Reopening a fresh or inflamed wound.",
+     "protect": "Use the existing incision with full-thickness flaps.",
+     "cite": [
+      "R5"
+     ]
+    }
+   ],
+   "weight_bearing": "Weight bearing as tolerated is typical because components are retained; confirm with the attending.",
+   "postop_notes": [
+    {
+     "text": "Culture-directed IV then oral antibiotics, often several months; plan with infectious disease.",
+     "cite": [
+      "R4"
+     ]
+    },
+    {
+     "text": "Recurrent drainage or rising markers mean DAIR failure; plan two-stage exchange.",
+     "cite": [
+      "R6"
+     ]
+    }
+   ]
   }
  ],
  "gaps": [
@@ -1732,5 +1873,12 @@
   "No numeric flexion restriction duration after TTO or quad snip; ask attending.",
   "No evidence on specific hinge or DFR implant brand, sizing or extension-block details.",
   "No evidence on drain use or closure specifics beyond per-surgeon preference."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 8
+  }
  ]
 }

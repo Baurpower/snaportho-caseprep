@@ -798,6 +798,97 @@
    "source": [
     "Board fact: Physical exam components for scoliosis evaluation"
    ]
+  },
+  "R1": {
+   "text": "Double major (Lenke 3) and Lenke 6 curves fuse both structural curves; LIV is usually L3 or L4, and the Lenke 1-2 touched-vertebra rule does not apply.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "UIV: Lenke 2 or a high left shoulder needs the structural proximal thoracic curve fused, UIV T2; otherwise the UIV is usually T3-T5.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R3": {
+   "text": "Selective thoracic fusion: LIV usually T11-L1; do not correct the thoracic curve beyond what the unfused lumbar curve can follow, or the trunk decompensates.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R4": {
+   "text": "Segmental pedicle screw constructs control the anterior column and largely prevent crankshaft, so anterior fusion is rarely added; very immature children (Sanders 1-2) may suit growth-friendly surgery.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R5": {
+   "text": "Neuromonitoring alert criteria vary by institution: SSEP 50% amplitude drop or 10% latency rise; MEP loss or a large amplitude drop, commonly over 50%.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R6": {
+   "text": "LIV in double major and Lenke 5 curves: L3 if it crosses the CSVL, is not rotated and the L3-4 disc is neutral or opens on bending; otherwise L4.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R7": {
+   "text": "Lenke 5: structural thoracolumbar/lumbar curve with a nonstructural thoracic curve (bends below 25 degrees, T10-L2 kyphosis under 20 degrees); fuse the lumbar curve end vertebra to end vertebra, often T10-T11 to L3 or L4.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R8": {
+   "text": "In selective lumbar fusion, overcorrecting the lumbar curve beyond what the unfused thoracic curve can follow causes coronal decompensation; anterior thoracoabdominal fusion is an alternative that may save a level.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R9": {
+   "text": "Rods must restore thoracic kyphosis and lumbar lordosis; flattening lumbar lordosis causes flatback and junctional degeneration.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R10": {
+   "text": "Nonambulatory neuromuscular scoliosis with pelvic obliquity is fused from T2 to the pelvis with S2AI or iliac screws; ambulators usually stop at L5; a mid-thoracic UIV risks proximal junctional kyphosis.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R11": {
+   "text": "S2AI screws start about 1 mm lateral and 1 mm caudal to the S1 dorsal foramen and aim toward the anterior inferior iliac spine above the sciatic notch; caudal or anterior breach risks the notch and pelvic vessels.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R12": {
+   "text": "Neuromuscular fusion has higher blood loss (worse in DMD and with valproate), more gram-negative and polymicrobial infection, pulmonary risk with low FVC, and less reliable neuromonitoring in CP.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R13": {
+   "text": "Pain or rod fracture: consider pseudarthrosis. Bilious vomiting or postprandial pain after correction: suspect SMA syndrome; NPO, NG decompression, call the attending.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
@@ -965,20 +1056,23 @@
   "decisions": [
    {
     "title": "Anterior release needed?",
-    "text": "Not routine in AIS. Consider only for curves over 90 degrees, open triradiate cartilage, or stiff curves under 35% flexibility.",
+    "text": "Not routine in AIS; consider for curves over 90 degrees or under 35% flexibility. Segmental pedicle screws largely prevent crankshaft, so anterior fusion is rarely added.",
     "cite": [
      "D37",
-     "D80"
+     "D80",
+     "R4"
     ]
    },
    {
     "title": "LIV selection",
-    "text": "Lenke 1-2: LIV at the touched vertebra or caudal to it. Place LIV at or below the stable sagittal vertebra.",
+    "text": "Lenke 1-2: LIV at or caudal to the touched vertebra, at or below the stable sagittal vertebra. Double major and Lenke 5: LIV usually L3 or L4.",
     "cite": [
      "D38",
      "D40",
      "F18",
-     "F19"
+     "F19",
+     "R1",
+     "R6"
     ]
    },
    {
@@ -995,6 +1089,13 @@
      "D47",
      "D48",
      "D69"
+    ]
+   },
+   {
+    "title": "Very immature spine?",
+    "text": "Very immature children (Sanders 1-2) may suit growth-friendly surgery instead of definitive fusion. Discuss with the attending.",
+    "cite": [
+     "R4"
     ]
    }
   ],
@@ -1052,7 +1153,7 @@
     "New or worsening motor or sensory deficit, return to OR if signals or exam suggest cord injury.",
     "Rising CRP, WBC or temperature after days 4-7 may signal infection.",
     "Wound drainage or fever: early infection most often S. aureus.",
-    "Pain or rod fracture: consider pseudarthrosis."
+    "Pain or rod fracture: consider pseudarthrosis. Bilious vomiting or postprandial pain after correction: suspect SMA syndrome; NPO, NG decompression, call the attending."
    ],
    "ask_attending": [
     "Drain removal threshold?",
@@ -1065,7 +1166,8 @@
     "D58",
     "D59",
     "D53",
-    "D62"
+    "D62",
+    "R13"
    ]
   },
   "must_know": [
@@ -1096,12 +1198,13 @@
     ]
    },
    {
-    "text": "MEPs are most sensitive. MEP or SSEP amplitude drop of 50% or more is an alert. Global drop suggests technical cause.",
+    "text": "MEPs are most sensitive. Alerts: SSEP 50% amplitude drop or 10% latency rise; MEP loss or large amplitude drop (often over 50%). Global change suggests a systemic or technical cause.",
     "cite": [
      "D68",
      "D44",
      "D45",
-     "D46"
+     "D46",
+     "R5"
     ]
    },
    {
@@ -1115,6 +1218,14 @@
     "cite": [
      "D71",
      "D58"
+    ]
+   },
+   {
+    "text": "Crankshaft is rotation from continued anterior growth after posterior fusion; segmental pedicle screws largely prevent it.",
+    "cite": [
+     "D50",
+     "D84",
+     "R4"
     ]
    }
   ],
@@ -1164,18 +1275,19 @@
  "variants": [
   {
    "id": "isolated_long_fusion",
-   "label": "Isolated long-segment posterior fusion (Lenke 1-2 or typical right thoracic)",
-   "your_case": "Typical right thoracic or double major curve. LIV at touched vertebra or below, at or below the stable sagittal vertebra.",
+   "label": "Main thoracic or double thoracic posterior fusion (Lenke 1-2)",
+   "your_case": "Typical right main thoracic (Lenke 1) or double thoracic (Lenke 2) curve. LIV at touched vertebra or below, at or below the stable sagittal vertebra.",
    "match_terms": [
     "right thoracic",
+    "main thoracic",
     "lenke 1",
     "lenke 2",
-    "double major",
+    "double thoracic",
     "isolated long fusion",
     "default"
    ],
    "is_default": true,
-   "plan": "Long-segment posterior fusion. LIV at the touched vertebra or caudal, at or below the stable sagittal vertebra.",
+   "plan": "Long posterior fusion. UIV T2 for Lenke 2 or a high left shoulder, else T3-T5. LIV at touched vertebra or caudal, at or below the stable sagittal vertebra.",
    "approach_name": "",
    "approach_notes": [],
    "critical_moments": [
@@ -1241,10 +1353,11 @@
     "lumbar minor",
     "avt ratio",
     "thoracic dominant",
-    "flexible lumbar"
+    "flexible lumbar",
+    "lenke 1c"
    ],
    "is_default": false,
-   "plan": "Thoracic-only fusion; LIV in the thoracic spine. Preserve lumbar mobile segments.",
+   "plan": "Thoracic-only fusion, LIV usually T11-L1. Do not overcorrect the thoracic curve beyond the lumbar curve's spontaneous correction, or the trunk decompensates.",
    "approach_name": "",
    "approach_notes": [
     {
@@ -1303,6 +1416,14 @@
      "cite": [
       "D34"
      ]
+    },
+    {
+     "structure": "Coronal balance",
+     "when": "Thoracic curve corrected more than the unfused lumbar curve can follow.",
+     "protect": "Match thoracic correction to the lumbar curve's bending correction; check trunk balance on the final AP.",
+     "cite": [
+      "R3"
+     ]
     }
    ],
    "weight_bearing": "",
@@ -1317,74 +1438,290 @@
    ]
   },
   {
-   "id": "skeletally_immature",
-   "label": "Skeletally immature (Risser 0-2, open triradiate) with crankshaft risk",
-   "your_case": "Skeletally immature adolescent (Risser 0-2, open triradiate) with posterior-only fusion. Crankshaft risk from continued anterior growth.",
+   "id": "double_major_lenke_3_6",
+   "label": "Double major (Lenke 3 or 6): fuse thoracic and lumbar curves",
+   "your_case": "Structural main thoracic and thoracolumbar/lumbar curves (Lenke 3, or Lenke 6 when the lumbar curve is larger); both curves are fused.",
    "match_terms": [
-    "risser 0",
-    "risser 1",
-    "risser 2",
-    "open triradiate",
-    "skeletally immature",
-    "crankshaft",
-    "growing spine"
+    "double major",
+    "lenke 3",
+    "lenke 3c",
+    "lenke 6",
+    "lenke 6c",
+    "both curves"
    ],
    "is_default": false,
-   "plan": "Long posterior fusion in a skeletally immature patient. Decide before incision whether anterior release or fusion is needed to limit crankshaft.",
-   "approach_name": "",
+   "plan": "Posterior fusion of both structural curves. UIV usually T3-T5 (T2 if the left shoulder is high); LIV usually L3 or L4 by bending films.",
+   "approach_name": "Midline posterior approach, upper thoracic to L3 or L4",
    "approach_notes": [
     {
-     "text": "Anterior release or fusion is a separate exposure. Plan staging or same-setting per attending.",
+     "text": "Expose lumbar facets and transverse processes to the planned LIV; preserve the facet capsule below the LIV.",
      "cite": [
-      "D37",
-      "D50"
+      "D34",
+      "R1"
+     ]
+    },
+    {
+     "text": "Build lumbar lordosis into the rod; the lumbar segments set sagittal balance.",
+     "cite": [
+      "R9"
      ]
     }
    ],
    "critical_moments": [
     {
-     "step": "Anterior release decision before incision",
-     "check": "Curve over 90 degrees, open triradiate cartilage, or flexibility under 35%.",
-     "mistake": "Stiff curve left under-corrected, or release added without indication.",
+     "step": "Choose LIV, L3 or L4, on standing and bending films before incision.",
+     "check": "L3 only if it crosses the CSVL, is not rotated and the L3-4 disc is neutral or opens on bending; otherwise L4.",
+     "mistake": "Applying the touched-vertebra rule or stopping short leaves a tilted LIV and adding-on.",
      "cite": [
-      "D37",
-      "D80"
+      "R1",
+      "R6"
      ]
     },
     {
-     "step": "Posterior-only fusion extent",
-     "check": "Plan decides whether anterior fusion is added to prevent crankshaft.",
-     "mistake": "Posterior-only fusion in a growing spine. Consequence: progressive rotation and deformity.",
+     "step": "Contour rods for thoracic kyphosis and lumbar lordosis.",
+     "check": "Lateral film shows restored thoracic kyphosis and lumbar lordosis.",
+     "mistake": "A straight lumbar rod causes flatback and junctional degeneration.",
      "cite": [
-      "D50",
-      "D84"
+      "R9"
+     ]
+    },
+    {
+     "step": "Final AP and lateral films.",
+     "check": "LIV level and centered over the sacrum; trunk balanced over the pelvis.",
+     "mistake": "A tilted or rotated LIV leads to adding-on and decompensation.",
+     "cite": [
+      "R6"
      ]
     }
    ],
    "decisions": [
     {
-     "title": "Add anterior fusion to prevent crankshaft?",
-     "text": "Anterior fusion is the option that prevents crankshaft after posterior fusion in an immature spine.",
+     "title": "LIV L3 or L4?",
+     "text": "L3 if it crosses the CSVL and the L3-4 disc is neutral or opens on bending; otherwise L4. Each lower level costs motion.",
      "cite": [
-      "D50"
+      "R6"
      ]
     }
    ],
-   "danger": [],
+   "danger": [
+    {
+     "structure": "Lumbar roots and dura",
+     "when": "Medial or inferior lumbar pedicle breach.",
+     "protect": "Palpate, test with triggered EMG and image; revise any low-threshold screw.",
+     "cite": [
+      "D32",
+      "D43"
+     ]
+    }
+   ],
    "weight_bearing": "",
    "postop_notes": [
     {
-     "text": "Monitor for progressive deformity on serial films if no anterior fusion was done.",
+     "text": "Follow standing films for adding-on and disc degeneration below an L3 or L4 LIV.",
      "cite": [
-      "D50",
-      "D84"
+      "R6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "selective_lumbar_lenke_5",
+   "label": "Selective thoracolumbar/lumbar fusion (Lenke 5)",
+   "your_case": "Structural thoracolumbar or lumbar major curve with a nonstructural thoracic curve; only the lumbar curve is fused.",
+   "match_terms": [
+    "lenke 5",
+    "lenke 5c",
+    "thoracolumbar",
+    "lumbar major",
+    "selective lumbar",
+    "selective thoracolumbar"
+   ],
+   "is_default": false,
+   "plan": "Fuse the thoracolumbar/lumbar curve end vertebra to end vertebra, often T10-T11 to L3 or L4. Leave the thoracic curve unfused.",
+   "approach_name": "Midline posterior approach over the thoracolumbar/lumbar curve, end vertebra to end vertebra",
+   "approach_notes": [
+    {
+     "text": "Expose only the instrumented curve; preserve facet capsules above the UIV and below the LIV.",
+     "cite": [
+      "D34",
+      "R7"
      ]
     },
     {
-     "text": "Staged anterior-posterior surgery raises infection risk. Track CRP.",
+     "text": "Anterior thoracoabdominal fusion is an alternative that may save a distal level; attending preference.",
      "cite": [
-      "D54",
-      "D58"
+      "R8"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Confirm Lenke 5 on bending films before incision.",
+     "check": "Thoracic curve bends below 25 degrees and T10-L2 kyphosis is under 20 degrees.",
+     "mistake": "Selective lumbar fusion with a structural thoracic curve leaves the trunk decompensated.",
+     "cite": [
+      "R7"
+     ]
+    },
+    {
+     "step": "Select LIV, L3 or L4, on bending films.",
+     "check": "L3 only if it crosses the CSVL and the L3-4 disc is neutral or opens on bending; otherwise L4.",
+     "mistake": "Stopping short leaves a tilted LIV and adding-on.",
+     "cite": [
+      "R6"
+     ]
+    },
+    {
+     "step": "Correct the lumbar curve.",
+     "check": "Correction matches what the unfused thoracic curve can follow; LIV level and trunk balanced on the final AP.",
+     "mistake": "Overcorrecting the lumbar curve causes coronal decompensation.",
+     "cite": [
+      "R8"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "UIV and LIV",
+     "text": "End vertebra to end vertebra of the lumbar curve: UIV often T10-T11, LIV L3 or L4 by bending films.",
+     "cite": [
+      "R7",
+      "R6"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Lumbar roots and dura",
+     "when": "Medial or inferior lumbar pedicle breach.",
+     "protect": "Palpate, test with triggered EMG and image; revise any low-threshold screw.",
+     "cite": [
+      "D32",
+      "D43"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Follow standing films for the unfused thoracic curve and for adding-on below the LIV.",
+     "cite": [
+      "R7",
+      "R8"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "neuromuscular_to_pelvis",
+   "label": "Neuromuscular scoliosis with fusion to pelvis",
+   "your_case": "Nonambulatory neuromuscular patient (for example CP, DMD or SMA) with a long curve and pelvic obliquity; fusion from T2 to the pelvis.",
+   "match_terms": [
+    "neuromuscular",
+    "cerebral palsy",
+    "duchenne",
+    "dmd",
+    "spinal muscular atrophy",
+    "sma",
+    "myelomeningocele",
+    "pelvic obliquity",
+    "to pelvis",
+    "s2ai",
+    "iliac screw",
+    "iliac fixation",
+    "galveston",
+    "nonambulatory"
+   ],
+   "is_default": false,
+   "plan": "Posterior fusion from T2 to the pelvis with S2AI or iliac screws, leveling the pelvis. Optimize lungs, nutrition and blood loss plan first.",
+   "approach_name": "Midline posterior approach, T2 to sacrum, with posterior iliac exposure for iliac screws",
+   "approach_notes": [
+    {
+     "text": "Extend the exposure to the sacrum and S1 dorsal foramina; for iliac screws expose the PSIS.",
+     "cite": [
+      "R10",
+      "R11"
+     ]
+    },
+    {
+     "text": "Expect high blood loss: antifibrinolytic, cell saver and coagulation checks, especially with valproate or DMD.",
+     "cite": [
+      "R12"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Place S2AI screws.",
+     "check": "Start about 1 mm lateral and 1 mm caudal to the S1 dorsal foramen, aiming at the AIIS above the sciatic notch on fluoro.",
+     "mistake": "Too caudal a trajectory enters the sciatic notch; anterior breach endangers pelvic vessels.",
+     "cite": [
+      "R11"
+     ]
+    },
+    {
+     "step": "Level the pelvis with the construct.",
+     "check": "Pelvic obliquity corrected on AP; trunk balanced over a level pelvis for sitting.",
+     "mistake": "Stopping short of the pelvis in a nonambulatory patient leaves progressive obliquity and sitting imbalance.",
+     "cite": [
+      "R10"
+     ]
+    },
+    {
+     "step": "Set the UIV high enough.",
+     "check": "UIV at about T2, above the kyphosis, on the lateral film.",
+     "mistake": "A mid-thoracic UIV causes proximal junctional kyphosis.",
+     "cite": [
+      "R10"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Fuse to pelvis?",
+     "text": "Nonambulatory with pelvic obliquity: fuse to the pelvis. Ambulatory patients usually stop at L5 to preserve gait.",
+     "cite": [
+      "R10"
+     ]
+    },
+    {
+     "title": "Neuromonitoring reliable?",
+     "text": "Signals may be absent or unreliable in CP; agree a plan with neurophysiology and the attending before incision.",
+     "cite": [
+      "R12"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Sciatic notch and pelvic vessels",
+     "when": "S2AI or iliac screw trajectory too caudal or anterior.",
+     "protect": "Confirm trajectory on teardrop and lateral views or navigation; stay above the notch between the iliac tables.",
+     "cite": [
+      "R11"
+     ]
+    },
+    {
+     "structure": "Blood loss and coagulopathy",
+     "when": "Long fusions in CP, DMD or valproate users.",
+     "protect": "Antifibrinolytic, cell saver and early lab-guided product replacement.",
+     "cite": [
+      "R12"
+     ]
+    }
+   ],
+   "weight_bearing": "Return to baseline seating and transfers; confirm any limits with the attending.",
+   "postop_notes": [
+    {
+     "text": "Infection risk is higher, with more gram-negative and polymicrobial organisms; watch the lower wound in incontinent patients.",
+     "cite": [
+      "R12"
+     ]
+    },
+    {
+     "text": "Pulmonary care and nutrition drive recovery; low-FVC DMD patients may need planned postoperative ventilation.",
+     "cite": [
+      "R12"
      ]
     }
    ]
@@ -1400,5 +1737,17 @@
   "No neuromonitoring criteria for stopping the case or screw sizing.",
   "No technique detail for anterior release or anterior fusion.",
   "No operative technique for selective thoracic fusion beyond candidacy."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 10
+  },
+  {
+   "at": "2026-12-11",
+   "by": "claude regrade fixes, needs surgeon confirmation",
+   "changes": 1
+  }
  ]
 }

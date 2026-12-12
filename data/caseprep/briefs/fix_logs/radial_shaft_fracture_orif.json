@@ -1,0 +1,50 @@
+{
+ "slug": "radial_shaft_fracture_orif",
+ "fixed": [
+  {
+   "location": "variants[2].match_terms",
+   "severity": "minor",
+   "before": "[\"galeazzi\", \"druj\", \"distal radioulnar\", \"drug\", \"ulnar head\", \"sigmoid notch\", \"distal third with dislocation\", \"distal ulna unstable\"]",
+   "after": "[\"galeazzi\", \"druj\", \"distal radioulnar\", \"ulnar head\", \"sigmoid notch\", \"distal third with dislocation\", \"distal ulna unstable\"]"
+  },
+  {
+   "location": "variants[3].your_case",
+   "severity": "minor",
+   "before": "Proximal-third radial shaft fracture, where PRUJ dislocation and PIN injury are the main risks.",
+   "after": "Proximal-third radial shaft fracture within or near the supinator, where PIN injury is the main risk. Confirm the radial head is reduced."
+  },
+  {
+   "location": "variants[3].match_terms",
+   "severity": "minor",
+   "before": "[\"proximal third\", \"proximal\", \"proximal radius\", \"prui\", \"pruj\", \"radial head\", \"supinator\", \"elbow\"]",
+   "after": "[\"proximal third\", \"proximal\", \"proximal radius\", \"pruj\", \"radial head\", \"supinator\", \"elbow\"]"
+  },
+  {
+   "location": "variants[3].plan",
+   "severity": "minor",
+   "before": "Confirm the PRUJ is reduced before fixing the shaft. Use Henry with full supination to protect the PIN. Thompson is acceptable but carries higher PIN risk.",
+   "after": "Confirm the radial head is reduced before fixing the shaft. Use Henry with full supination to protect the PIN. Thompson is acceptable but carries higher PIN risk."
+  },
+  {
+   "location": "variants[3].critical_moments[0].step",
+   "severity": "minor",
+   "before": "Check the PRUJ on elbow films and fluoroscopy before shaft fixation.",
+   "after": "Confirm the radial head is reduced on elbow films and fluoroscopy before shaft fixation."
+  },
+  {
+   "location": "variants[3].critical_moments[0].check",
+   "severity": "minor",
+   "before": "Radial head reduced on AP and lateral elbow views.",
+   "after": "Radial head concentric on AP and lateral elbow views, rechecked on fluoro after fixation."
+  },
+  {
+   "location": "variants[3].critical_moments[0].mistake",
+   "severity": "minor",
+   "before": "A missed PRUJ dislocation is not apparent on initial elbow films.",
+   "after": "Relying on initial films alone misses a PRUJ dislocation."
+  }
+ ],
+ "declined": [],
+ "variants_added": [],
+ "structural": []
+}

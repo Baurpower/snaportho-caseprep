@@ -1,0 +1,65 @@
+{
+ "slug": "revision_tka",
+ "fixed": [
+  {
+   "location": "common.plan",
+   "severity": "major",
+   "before": "Confirm the failure mode and infection status first, then revise from a lateral extensile exposure using bone-loss fixation sized to AORI and the least constrained implant that balances.",
+   "after": "Confirm failure mode and infection status, then revise through the most lateral usable incision and an extensile medial parapatellar arthrotomy, with AORI-sized bone-loss fixation and the least constraint that balances."
+  },
+  {
+   "location": "common.indication[1]",
+   "severity": "major",
+   "before": "{\"text\": \"Rule out infection first with ESR/CRP and aspiration. WBC >2,500 cells/mm3 with 60% PMNs is highly suggestive of infection.\", \"cite\": [\"D4\", \"D5\", \"D76\"]}",
+   "after": "{\"text\": \"Rule out infection first with ESR/CRP and aspiration. Chronic PJI: synovial WBC over 3,000 cells/uL and PMN over 80% (ICM 2018).\", \"cite\": [\"D4\", \"R1\"]}"
+  },
+  {
+   "location": "common.oral_questions[0]",
+   "severity": "minor",
+   "before": "{\"a\": \"ESR/CRP and aspiration for cell count, differential and culture. WBC >2,500 with 60% PMNs is highly suggestive. Stop antibiotics and re-aspirate if exposed.\", \"cite\": [\"D85\", \"D86\", \"D5\", \"F9\"]}",
+   "after": "{\"a\": \"ESR/CRP and aspiration for cell count, differential and culture. Chronic PJI: WBC over 3,000 with PMN over 80% (ICM 2018). Stop antibiotics and re-aspirate if exposed.\", \"cite\": [\"D85\", \"R1\", \"D5\", \"F9\"]}"
+  },
+  {
+   "location": "common.oral_questions[5]",
+   "severity": "minor",
+   "before": "{\"a\": \"Hinge for complete collateral loss or epicondylar bone loss, hyperextension instability, irreconcilable gap mismatch or AORI 2B/3 femoral loss. Varus-valgus constrained does not control AP translation.\", \"cite\": [\"D95\", \"D47\", \"D46\"]}",
+   "after": "{\"a\": \"Hinge for complete collateral loss or epicondylar bone loss, hyperextension instability, irreconcilable gap mismatch or AORI 2B/3 femoral loss. A VVC post can dislocate in a loose flexion gap.\", \"cite\": [\"D95\", \"D47\", \"R2\"]}"
+  },
+  {
+   "location": "variants[0].match_terms",
+   "severity": "minor",
+   "before": "loosening, aseptic, late, cement lucency, smooth lucent, osteolysis, well fixed",
+   "after": "loosening, aseptic, late, cement lucency, smooth lucent, osteolysis, subsidence"
+  },
+  {
+   "location": "common.postop.ask_attending[1]",
+   "severity": "minor",
+   "before": "Flexion restriction and duration after TTO or quad snip?",
+   "after": "Flexion and active extension restriction and duration after TTO or V-Y turndown? (A quad snip usually needs none.)"
+  },
+  {
+   "location": "variants[1].decisions[2]",
+   "severity": "minor",
+   "before": "",
+   "after": "Reimplant after the antibiotic course, with a healed wound and falling markers. Send deep cultures again at reimplantation."
+  }
+ ],
+ "declined": [
+  {
+   "location": "variants[0].critical_moments[2]",
+   "severity": "minor",
+   "reason": "Tested board facts in evidence: sleeves need circumferential containment, cones suit uncontained metaphyseal defects; keep."
+  },
+  {
+   "location": "missing_variants: Second-stage reimplantation after spacer",
+   "severity": "missing_variant",
+   "reason": "Brief already at 5 variants after adding DAIR; reimplantation follows the aseptic reconstruction steps, so a decision line was added to the infection variant instead."
+  }
+ ],
+ "variants_added": [
+  "acute_pji_dair"
+ ],
+ "structural": [
+  "Added acute PJI DAIR variant; added a second-stage reimplantation decision to the infection variant."
+ ]
+}

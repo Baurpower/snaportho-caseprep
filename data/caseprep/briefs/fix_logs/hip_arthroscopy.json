@@ -1,0 +1,40 @@
+{
+ "slug": "hip_arthroscopy",
+ "fixed": [
+  {
+   "location": "variants[1].critical_moments[2]",
+   "severity": "major",
+   "before": "{\"step\": \"Repair the chondrolabral junction after osteoplasty.\", \"check\": \"Anchors clear cartilage; suture tension confirmed.\", \"mistake\": \"Anchor placed through cartilage.\"}",
+   "after": "{\"step\": \"Repair the chondrolabral junction under traction before releasing it for osteoplasty, unless the attending uses a periphery-first sequence.\", \"check\": \"Anchors clear cartilage; suture tension confirmed.\", \"mistake\": \"Anchor placed through cartilage.\"}"
+  },
+  {
+   "location": "variants[2].critical_moments[0]",
+   "severity": "major",
+   "before": "{\"step\": \"Rim trim to resect overhang at the anterosuperior quadrant.\", \"check\": \"Resection confirmed on fluoroscopy and dynamic exam, especially at the AIIS and subspine.\", \"mistake\": \"Incomplete rim or AIIS resection leaves residual impingement.\"}",
+   "after": "{\"step\": \"Trim only the measured anterosuperior overhang; recheck LCEA on fluoroscopy and do not drop it below about 25 degrees.\", \"check\": \"Resection confirmed on fluoroscopy and dynamic exam, including AIIS and subspine; retroversion with posterior wall deficiency goes to PAO instead.\", \"mistake\": \"Over-resection creates iatrogenic dysplasia and instability; under-resection leaves impingement.\"}"
+  },
+  {
+   "location": "variants[2].match_terms",
+   "severity": "minor",
+   "before": "pincer, retroversion, overcoverage, crossover, rim trim, protrusio, acetabular",
+   "after": "pincer, retroversion, overcoverage, crossover, rim trim, acetabular"
+  },
+  {
+   "location": "common.danger[0]",
+   "severity": "minor",
+   "before": "{\"structure\": \"Lateral femoral cutaneous nerve\", \"when\": \"Anterior portal, even when correctly placed; worse if placed medially.\", \"protect\": \"Place the anterior portal slightly lateral under direct vision.\"}",
+   "after": "{\"structure\": \"Lateral femoral cutaneous nerve\", \"when\": \"Anterior portal, even when correctly placed; medial drift also endangers the femoral neurovascular bundle and ascending LFCA branch.\", \"protect\": \"Place the anterior portal slightly lateral under direct vision; never drift medially.\"}"
+  },
+  {
+   "location": "common.oral_questions[0]",
+   "severity": "minor",
+   "before": "{\"q\": \"What is the most common cause of failed hip arthroscopy?\", \"a\": \"Residual unaddressed deformity, including an incompletely resected AIIS spur or subspine.\"}",
+   "after": "{\"q\": \"What is the most common cause of failed hip arthroscopy?\", \"a\": \"Residual unaddressed deformity, most often an under-resected cam, also missed pincer or AIIS/subspine lesions.\"}"
+  }
+ ],
+ "declined": [],
+ "variants_added": [],
+ "structural": [
+  "hip_arthroscopy variants[1]: labral repair critical moment moved ahead of the osteoplasty moment to match the traction sequence."
+ ]
+}

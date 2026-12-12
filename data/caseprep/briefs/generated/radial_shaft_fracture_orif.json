@@ -1452,7 +1452,6 @@
     "galeazzi",
     "druj",
     "distal radioulnar",
-    "drug",
     "ulnar head",
     "sigmoid notch",
     "distal third with dislocation",
@@ -1556,19 +1555,18 @@
   {
    "id": "proximal_third",
    "label": "Proximal-third radial shaft fracture",
-   "your_case": "Proximal-third radial shaft fracture, where PRUJ dislocation and PIN injury are the main risks.",
+   "your_case": "Proximal-third radial shaft fracture within or near the supinator, where PIN injury is the main risk. Confirm the radial head is reduced.",
    "match_terms": [
     "proximal third",
     "proximal",
     "proximal radius",
-    "prui",
     "pruj",
     "radial head",
     "supinator",
     "elbow"
    ],
    "is_default": false,
-   "plan": "Confirm the PRUJ is reduced before fixing the shaft. Use Henry with full supination to protect the PIN. Thompson is acceptable but carries higher PIN risk.",
+   "plan": "Confirm the radial head is reduced before fixing the shaft. Use Henry with full supination to protect the PIN. Thompson is acceptable but carries higher PIN risk.",
    "approach_name": "Henry volar (Thompson acceptable with higher PIN risk)",
    "approach_notes": [
     {
@@ -1589,9 +1587,9 @@
    ],
    "critical_moments": [
     {
-     "step": "Check the PRUJ on elbow films and fluoroscopy before shaft fixation.",
-     "check": "Radial head reduced on AP and lateral elbow views.",
-     "mistake": "A missed PRUJ dislocation is not apparent on initial elbow films.",
+     "step": "Confirm the radial head is reduced on elbow films and fluoroscopy before shaft fixation.",
+     "check": "Radial head concentric on AP and lateral elbow views, rechecked on fluoro after fixation.",
+     "mistake": "Relying on initial films alone misses a PRUJ dislocation.",
      "cite": [
       "D54",
       "D7"
@@ -1651,5 +1649,12 @@
   "No evidence for screw count or drilling technique; technique items are cited K.",
   "Two-incision evidence (F6) applies to both-bone fractures and is not applied here.",
   "Interosseous membrane ligament (F13) and annular ligament (F18) facts were excluded as not relevant."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 7
+  }
  ]
 }

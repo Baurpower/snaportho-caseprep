@@ -761,6 +761,13 @@
    "source": [
     "Board fact: Ulnar dorsal sensory branch spared at 4-5 portal"
    ]
+  },
+  "R1": {
+   "text": "Wafer resection suits positive ulnar variance up to about 4 mm with a stable, non-arthritic DRUJ; larger variance or DRUJ instability needs ulnar shortening osteotomy.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
@@ -1205,8 +1212,7 @@
     "repair",
     "foveal",
     "avulsion",
-    "radial",
-    "ulnar",
+    "radial avulsion",
     "detached",
     "suture"
    ],
@@ -1485,9 +1491,10 @@
    "decisions": [
     {
      "title": "Wafer or ulnar shortening?",
-     "text": "Wafer avoids osteotomy nonunion but alters the DRUJ. Shortening aims for slightly negative variance, nonunion about 5%.",
+     "text": "Wafer for up to about 4 mm positive variance with a stable DRUJ; ulnar shortening for larger variance or instability, aiming slightly negative. Shortening nonunion about 5%.",
      "cite": [
-      "D45"
+      "D45",
+      "R1"
      ]
     },
     {
@@ -1538,5 +1545,12 @@
   "Return-to-work timing is not in evidence beyond the 3-month sport/heavy-loading estimate (D61).",
   "Antibiotic choice and dose are not in evidence (D17 says per institutional protocol).",
   "Evidence does not specify numeric ulnar variance thresholds for indicating leveling."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 3
+  }
  ]
 }

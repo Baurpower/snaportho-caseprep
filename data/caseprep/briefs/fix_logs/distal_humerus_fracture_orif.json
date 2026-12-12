@@ -1,0 +1,109 @@
+{
+ "slug": "distal_humerus_fracture_orif",
+ "fixed": [
+  {
+   "location": "common.plan",
+   "severity": "minor",
+   "before": "Dual-plate ORIF of a bicolumnar intra-articular distal humerus fracture: reconstruct the articular block, reattach it to the shaft, and fix each column with its own plate, compressing through the supracondylar region.",
+   "after": "ORIF of a distal humerus fracture: reconstruct the articular surface, reattach it to the shaft, and plate each involved column with compression through the supracondylar region."
+  },
+  {
+   "location": "common.setup[1]",
+   "severity": "major",
+   "before": "Position lateral or prone with the arm supported, elbow free to flex, and posterior humerus accessible to fluoroscopy.",
+   "after": "Posterior approaches: lateral or prone with the arm supported and elbow free to flex. Lateral approach for coronal shear: supine with the arm on a hand table."
+  },
+  {
+   "location": "common.steps[0].text",
+   "severity": "minor",
+   "before": "Find the ulnar nerve proximally, release it through the cubital tunnel to the first FCU motor branch, and keep perineural vessels intact.",
+   "after": "Posterior approaches: find the ulnar nerve proximally, release it through the cubital tunnel to the first FCU motor branch, and keep perineural vessels intact."
+  },
+  {
+   "location": "common.steps[4]",
+   "severity": "minor",
+   "before": "Place a separate plate on each column, parallel or orthogonal. Pass every distal screw through a plate and use the longest screws that fit.",
+   "after": "Plate each involved column, both for bicolumnar and low supracondylar fractures, parallel or orthogonal. Pass every distal screw through a plate and use the longest screws that fit."
+  },
+  {
+   "location": "common.decisions[2]",
+   "severity": "major",
+   "before": "Use paratricipital for simple bicolumnar fractures; switch to olecranon osteotomy if anterior comminution or poor articular view.",
+   "after": "Paratricipital for extra-articular and simple articular (C1, selected C2) fractures. Olecranon osteotomy for articular comminution (C3) or when the articular surface cannot be seen."
+  },
+  {
+   "location": "variants[0].label",
+   "severity": "major",
+   "before": "Bicolumnar intra-articular, no anterior comminution (paratricipital)",
+   "after": "Bicolumnar simple articular or low supracondylar (paratricipital dual plating)"
+  },
+  {
+   "location": "variants[0].your_case",
+   "severity": "major",
+   "before": "AO/OTA C fracture with both columns displaced, articular surface visible through paratricipital windows, no anterior comminution.",
+   "after": "Bicolumnar fracture, simple articular (C1, selected C2) or low extra-articular supracondylar, with the joint visible through paratricipital windows."
+  },
+  {
+   "location": "variants[0].match_terms",
+   "severity": "major",
+   "before": "[\"bicolumnar\", \"c1\", \"c2\", \"c3\", \"complete articular\", \"intra-articular\", \"paratricipital\", \"no anterior comminution\", \"dual plate\", \"t fracture\", \"y fracture\", \"schatzker\"]",
+   "after": "[\"bicolumnar\", \"c1\", \"c2\", \"simple articular\", \"complete articular\", \"supracondylar\", \"transcondylar\", \"extra-articular\", \"extraarticular\", \"ao a\", \"paratricipital\", \"dual plate\", \"t fracture\", \"y fracture\"]"
+  },
+  {
+   "location": "variants[1].label",
+   "severity": "major",
+   "before": "Bicolumnar with anterior comminution or poor visualization (olecranon osteotomy)",
+   "after": "Articular comminution (C3) or joint not visible (olecranon osteotomy)"
+  },
+  {
+   "location": "variants[1].your_case",
+   "severity": "major",
+   "before": "Bicolumnar fracture with anterior comminution, or articular surface not visible through paratricipital windows, requiring olecranon osteotomy.",
+   "after": "Bicolumnar fracture with articular comminution (C3), or an articular surface not visible through paratricipital windows, requiring olecranon osteotomy."
+  },
+  {
+   "location": "variants[1].match_terms",
+   "severity": "major",
+   "before": "[\"anterior comminution\", \"olecranon osteotomy\", \"poor visualization\", \"osteotomy\", \"chevron\", \"coronoid\", \"anterior comminution\", \"bryan morrey\"]",
+   "after": "[\"c3\", \"articular comminution\", \"comminuted articular\", \"multifragmentary\", \"olecranon osteotomy\", \"poor visualization\", \"osteotomy\", \"chevron\", \"coronoid\", \"bryan morrey\"]"
+  },
+  {
+   "location": "variants[1].decisions[1]",
+   "severity": "major",
+   "before": "Choose osteotomy when anterior comminution or poor articular view makes paratricipital inadequate.",
+   "after": "Choose osteotomy for articular comminution (C3) or when the articular surface cannot be seen through paratricipital windows."
+  },
+  {
+   "location": "variants[2].label",
+   "severity": "major",
+   "before": "Single-column or extra-articular (AO A or B, Milch) with simple articular extension",
+   "after": "Single-column or partial articular (AO B, Milch): one column plate"
+  },
+  {
+   "location": "variants[2].your_case",
+   "severity": "major",
+   "before": "Single-column or extra-articular fracture, or simple partial articular fracture, fixed with one plate through a paratricipital approach.",
+   "after": "Single-column (Milch) or partial articular fracture fixed with one column plate. Low extra-articular supracondylar fractures still get a plate on each column."
+  },
+  {
+   "location": "variants[2].match_terms",
+   "severity": "major",
+   "before": "[\"single column\", \"milch\", \"extra-articular\", \"extraarticular\", \"ao a\", \"ao b\", \"partial articular\", \"lateral column\", \"medial column\", \"simple\", \"capitellum\", \"trochlea\"]",
+   "after": "[\"single column\", \"milch\", \"ao b\", \"partial articular\", \"lateral column\", \"medial column\", \"condyle\"]"
+  },
+  {
+   "location": "variants[2].plan",
+   "severity": "major",
+   "before": "Single plate fixation of the involved column or extra-articular fracture through paratricipital exposure; nondisplaced Milch I can be managed in a cast.",
+   "after": "Single plate on the involved column through paratricipital exposure; nondisplaced Milch I can be managed in a cast."
+  }
+ ],
+ "declined": [],
+ "variants_added": [
+  "coronal_shear"
+ ],
+ "structural": [
+  "Made common setup and steps true for the new supine lateral-approach variant and the single-plate variant.",
+  "Moved c3 out of the paratricipital default to the osteotomy variant; removed 'schatzker'; moved extra-articular/ao a terms to the dual-plate default; removed capitellum/trochlea/simple from the single-column variant."
+ ]
+}

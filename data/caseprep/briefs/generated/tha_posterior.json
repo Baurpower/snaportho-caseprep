@@ -483,14 +483,93 @@
    "source": [
     "Board fact: Lumbosacral fusion raises dislocation risk more than lumbar"
    ]
+  },
+  "R1": {
+   "text": "The ascending branch of the medial femoral circumflex artery runs deep to quadratus femoris and bleeds when quadratus is released; the inferior gluteal nerve and artery exit below piriformis and are at risk when the maximus split is carried too far proximally.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "Posterior THA trial stability: stable at 90 degrees flexion with at least 45 degrees internal rotation and in extension with external rotation, with leg length and offset matched to template.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R3": {
+   "text": "A stable press-fit primary THA is usually weight bearing as tolerated with a walker unless an intraoperative fracture was fixed.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R4": {
+   "text": "Primary THA is indicated for end-stage hip arthritis or osteonecrosis with disabling pain despite nonoperative care and joint-space loss on radiographs.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R5": {
+   "text": "THA for femoral neck fracture has a higher dislocation risk than elective THA because the capsule and soft tissues are not contracted; larger heads or dual mobility and a meticulous posterior repair lower the risk.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R6": {
+   "text": "THA is favored over hemiarthroplasty for displaced femoral neck fractures in active, independent, cognitively intact patients.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R7": {
+   "text": "In osteoporotic fracture bone a cemented stem lowers periprosthetic fracture risk; warn anesthesia before cementing because of bone cement implantation syndrome.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R8": {
+   "text": "For fracture THA, template length and offset from the uninjured contralateral hip because the fractured side is shortened and externally rotated.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R9": {
+   "text": "Conversion THA after failed hip fixation needs infection workup (ESR, CRP, aspiration) and intraoperative cultures, plus planning for hardware removal, broken screws and trochanteric deficiency.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R10": {
+   "text": "In conversion THA, the stem should bypass the most distal screw hole or stress riser by about two cortical diameters to lower periprosthetic fracture risk.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R11": {
+   "text": "Conversion THA has higher dislocation, infection and periprosthetic fracture rates than primary THA, partly from abductor and trochanteric compromise.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
   "plan": "Posterior (Moore/Southern) primary THA: lateral decubitus, split gluteus maximus, protect the sciatic nerve, detach and tag the short external rotators, then repair them with the posterior capsule to restore posterior soft-tissue stability.",
   "indication": [
    {
-    "text": "Indication and diagnosis are not in the supplied evidence; confirm with the attending before the case.",
-    "cite": []
+    "text": "End-stage hip arthritis or osteonecrosis with disabling pain despite nonoperative care, and joint-space loss on radiographs.",
+    "cite": [
+     "R4"
+    ]
    },
    {
     "text": "The posterior approach has traditionally carried the highest dislocation risk among common THA approaches, so posterior repair matters.",
@@ -624,9 +703,17 @@
    },
    {
     "title": "Prepare and implant",
-    "text": "Ream, insert the acetabular and femoral components, and trial reduction using standard technique.",
+    "text": "Ream to the medial wall. Place the cup at about 40 degrees inclination and 15-25 degrees anteversion, then broach and seat the stem.",
     "cite": [
-     "K"
+     "K",
+     "F23"
+    ]
+   },
+   {
+    "title": "Trial stability",
+    "text": "With trials, check stability at 90 degrees flexion with at least 45 degrees IR, in extension with ER, and leg length.",
+    "cite": [
+     "R2"
     ]
    },
    {
@@ -705,13 +792,11 @@
     ]
    },
    {
-    "structure": "Inferior gluteal artery and nerve",
-    "when": "Aggressive deep dissection or retraction near quadratus femoris.",
-    "protect": "Use blunt dissection and bipolar cautery near quadratus femoris; avoid aggressive retraction.",
+    "structure": "Medial femoral circumflex artery",
+    "when": "Releasing or dissecting deep to quadratus femoris.",
+    "protect": "Coagulate the MFCA branches before or while releasing quadratus; avoid blind deep dissection.",
     "cite": [
-     "D6",
-     "D14",
-     "D31"
+     "R1"
     ]
    },
    {
@@ -733,17 +818,18 @@
     ]
    },
    {
-    "structure": "Posterior stability",
-    "when": "Hardware or retractors placed to compress the sciatic nerve or inferior gluteal bundle.",
-    "protect": "Keep retractors and implants clear of the posterior femur and inferior gluteal bundle.",
+    "structure": "Inferior gluteal nerve and artery",
+    "when": "Gluteus maximus split carried too far proximally.",
+    "protect": "Limit the proximal maximus split to avoid denervating the upper maximus and tearing the vessels.",
     "cite": [
-     "D25"
+     "R1",
+     "D6"
     ]
    }
   ],
   "postop": {
    "immobilization": "Not specified in the supplied evidence; confirm with the attending.",
-   "weight_bearing": "Not specified in the supplied evidence; confirm protocol with the attending.",
+   "weight_bearing": "Weight bearing as tolerated with a walker for a stable press-fit primary THA, unless a fracture was fixed. Confirm with the attending.",
    "motion": "Observe posterior precautions: avoid combined flexion, adduction and internal rotation.",
    "dvt": "Not covered in the supplied evidence; follow institutional prophylaxis protocol.",
    "follow_up": "Intra-op AP pelvis and cross-table lateral images are documented; post-op imaging interval is not in the evidence.",
@@ -759,7 +845,10 @@
     "Which DVT prophylaxis agent and duration?",
     "When do you want post-op imaging?"
    ],
-   "cite": []
+   "cite": [
+    "R3",
+    "F25"
+   ]
   },
   "must_know": [
    {
@@ -785,10 +874,9 @@
     ]
    },
    {
-    "text": "The inferior gluteal artery and nerve lie near quadratus femoris and are injured by aggressive deep dissection.",
+    "text": "Releasing quadratus femoris bleeds from the MFCA. A maximus split carried too far proximally risks the inferior gluteal nerve.",
     "cite": [
-     "D6",
-     "D31"
+     "R1"
     ]
    },
    {
@@ -928,6 +1016,217 @@
      ]
     }
    ]
+  },
+  {
+   "id": "femoral_neck_fracture",
+   "label": "THA for displaced femoral neck fracture",
+   "your_case": "Active, independent, cognitively intact older patient with a displaced femoral neck fracture treated with posterior THA.",
+   "match_terms": [
+    "femoral neck fracture",
+    "neck fracture",
+    "hip fracture",
+    "displaced femoral neck",
+    "garden"
+   ],
+   "is_default": false,
+   "plan": "Posterior THA for fracture: template from the other hip, consider a cemented stem, use a larger head or dual mobility, and repair the posterior envelope carefully.",
+   "approach_name": "",
+   "approach_notes": [
+    {
+     "text": "Same posterior approach. No contracture or osteophytes, so the hip dislocates easily and is less stable.",
+     "cite": [
+      "R5"
+     ]
+    },
+    {
+     "text": "Recut the neck at the templated level and extract the head with a corkscrew.",
+     "cite": [
+      "R8"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Template from the contralateral hip.",
+     "check": "Neck cut, offset and leg length planned from the uninjured side.",
+     "mistake": "Templating the shortened, externally rotated fracture side gives the wrong length and offset.",
+     "cite": [
+      "R8"
+     ]
+    },
+    {
+     "step": "Choose stem fixation and bearing for this patient.",
+     "check": "Cemented stem in osteoporotic bone; larger head or dual mobility for stability.",
+     "mistake": "Press-fit stem in poor bone fractures the calcar; a small head adds dislocation risk.",
+     "cite": [
+      "R7",
+      "R5",
+      "F21"
+     ]
+    },
+    {
+     "step": "Trial stability and repair the capsule and rotators.",
+     "check": "Stable at 90 flexion with over 45 degrees IR and in extension with ER; repair tight to the trochanter.",
+     "mistake": "A marginal trial in a lax fracture hip leads to early posterior dislocation.",
+     "cite": [
+      "R5",
+      "R2",
+      "F7"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "THA or hemiarthroplasty?",
+     "text": "THA for active, independent, cognitively intact patients. Hemiarthroplasty for lower-demand patients.",
+     "cite": [
+      "R6"
+     ]
+    },
+    {
+     "title": "Dual mobility?",
+     "text": "Consider dual mobility or a large head when dislocation risk is high (fracture, cognitive or neuromuscular disease).",
+     "cite": [
+      "R5",
+      "F17"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Proximal femur (calcar and shaft)",
+     "when": "Broaching or press-fit stem insertion in osteoporotic bone.",
+     "protect": "Broach gently in line with the canal; consider cement; cerclage a calcar crack.",
+     "cite": [
+      "R7"
+     ]
+    },
+    {
+     "structure": "Cardiopulmonary status (bone cement implantation syndrome)",
+     "when": "Cement pressurization and stem insertion.",
+     "protect": "Tell anesthesia before cementing. Lavage and dry the canal.",
+     "cite": [
+      "R7"
+     ]
+    }
+   ],
+   "weight_bearing": "Weight bearing as tolerated, per surgeon.",
+   "postop_notes": [
+    {
+     "text": "Fracture THA has a higher dislocation risk than elective THA. Ask attending about posterior precautions.",
+     "cite": [
+      "R5"
+     ]
+    },
+    {
+     "text": "Start osteoporosis workup and treatment with medical co-management.",
+     "cite": [
+      "R6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "conversion_failed_fixation",
+   "label": "Conversion THA after failed hip fixation",
+   "your_case": "Failed fixation of a femoral neck or intertrochanteric fracture (nonunion, cut-out, osteonecrosis) with retained hardware, converted to THA.",
+   "match_terms": [
+    "conversion",
+    "failed fixation",
+    "hardware removal",
+    "cut out",
+    "cutout",
+    "retained hardware",
+    "nonunion"
+   ],
+   "is_default": false,
+   "plan": "Rule out infection, remove hardware, then THA with a stem that bypasses screw holes. Expect more bleeding, trochanteric compromise and instability.",
+   "approach_name": "",
+   "approach_notes": [
+    {
+     "text": "Posterior approach, using or extending the prior lateral incision when practical. Have the nail or plate extraction set and broken-screw kit.",
+     "cite": [
+      "R9"
+     ]
+    },
+    {
+     "text": "Plan a longer stem when screw holes or a nail track sit near the stem tip.",
+     "cite": [
+      "R10"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Send deep cultures before antibiotics and remove all hardware.",
+     "check": "Cultures sent; hardware out intact, no retained fragments blocking reaming or broaching.",
+     "mistake": "Missing an indolent infection or leaving a broken screw blocks the stem and ruins the reconstruction.",
+     "cite": [
+      "R9"
+     ]
+    },
+    {
+     "step": "Prepare the femur past old screw holes and the nail track.",
+     "check": "Stem bypasses the lowest stress riser by about two cortical diameters on fluoro.",
+     "mistake": "A stem ending at a screw hole fractures the femur through it.",
+     "cite": [
+      "R10"
+     ]
+    },
+    {
+     "step": "Assess the trochanter and abductors, then trial stability.",
+     "check": "Trochanter intact or fixed; stable at 90 flexion with IR and in extension with ER.",
+     "mistake": "Ignoring trochanteric deficiency leads to abductor weakness and dislocation.",
+     "cite": [
+      "R11",
+      "R2"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Infection suspected?",
+     "text": "Raised markers or positive aspirate: stage it with hardware removal, debridement and spacer before THA.",
+     "cite": [
+      "R9"
+     ]
+    },
+    {
+     "title": "Stem choice?",
+     "text": "Use a stem long enough to bypass stress risers; cement or diaphyseal fixation per bone quality.",
+     "cite": [
+      "R10"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Femoral shaft",
+     "when": "Broaching past screw holes or the nail track.",
+     "protect": "Bypass stress risers; prophylactic cerclage if bone is thin.",
+     "cite": [
+      "R10"
+     ]
+    },
+    {
+     "structure": "Greater trochanter and abductors",
+     "when": "Nail removal and femoral preparation through a weakened trochanter.",
+     "protect": "Handle gently and fix a trochanteric fracture with a cable or claw.",
+     "cite": [
+      "R11"
+     ]
+    }
+   ],
+   "weight_bearing": "Per attending; often protected if the trochanter was fixed or the femur was cabled.",
+   "postop_notes": [
+    {
+     "text": "Higher dislocation, infection and fracture risk than primary THA. Follow final culture results.",
+     "cite": [
+      "R11",
+      "R9"
+     ]
+    }
+   ]
   }
  ],
  "gaps": [
@@ -936,5 +1235,12 @@
   "No evidence on DVT prophylaxis, antibiotic prophylaxis or post-op imaging timing.",
   "No evidence on implant choice, cup and stem sizing or cementation technique.",
   "No evidence on closure layers or wound care beyond the approach description."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 9
+  }
  ]
 }

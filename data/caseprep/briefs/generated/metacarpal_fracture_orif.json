@@ -1036,6 +1036,69 @@
    "source": [
     "Board fact: ECU pulls fifth metacarpal dorsally and proximally in ulnar CMC injury"
    ]
+  },
+  "R1": {
+   "text": "Shaft fractures reduce with traction, rotation correction and direct pressure; CMC fracture-dislocations reduce with longitudinal traction and pressure over the dorsal metacarpal base.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "Bennett fracture: the volar-ulnar fragment stays held by the anterior oblique ligament while APL and adductor pollicis pull the shaft proximal, radial and into adduction.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R3": {
+   "text": "Bennett reduction is longitudinal traction, palmar abduction and pronation of the thumb metacarpal with pressure over the base; pin the metacarpal to the trapezium or index metacarpal.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R4": {
+   "text": "Thumb base fractures are fixed open (lag screw for a large Bennett fragment, T or L plate for a Rolando) when closed reduction leaves over 1 mm of step-off; severe comminution may need traction or external fixation.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R5": {
+   "text": "The Wagner approach to the thumb CMC runs along the radial first metacarpal at the glabrous-dorsal skin junction, elevating the thenar muscles; superficial radial nerve branches and the radial artery are at risk.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R6": {
+   "text": "After thumb base fixation, a thumb spica splint is used and pins are usually removed at about 4-6 weeks.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R7": {
+   "text": "For a retrograde intramedullary headless screw, the guidewire enters the dorsal metacarpal head and the screw is countersunk below the articular cartilage.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R8": {
+   "text": "Dorsal metacarpal plating uses at least two bicortical screws on each side of the fracture.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R9": {
+   "text": "A retrograde intramedullary screw in a length-stable fracture usually allows early active motion in a hand-based splint.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
   }
  },
  "common": {
@@ -1134,10 +1197,11 @@
    },
    {
     "title": "Closed reduction first",
-    "text": "Use the Jahss maneuver: MCP and PIP flexed to 90 degrees, dorsal force on the metacarpal head through the proximal phalanx. Reassess rotation.",
+    "text": "Neck: Jahss maneuver. Shaft: traction, rotation correction and direct pressure. CMC: longitudinal traction with pressure over the dorsal base. Reassess rotation.",
     "cite": [
      "D24",
-     "D80"
+     "D80",
+     "R1"
     ]
    },
    {
@@ -1639,15 +1703,15 @@
    "your_case": "Ulnar-sided CMC fracture-dislocation or intra-articular fifth base needing reduction.",
    "match_terms": [
     "baby bennett",
-    "bennett",
+    "reverse bennett",
     "fifth base",
     "5th base",
-    "cmc",
-    "carpometacarpal",
-    "fracture-dislocation",
-    "base",
+    "fifth cmc",
+    "5th cmc",
+    "small finger cmc",
     "ulnar cmc",
-    "reverse bennett"
+    "carpometacarpal",
+    "hamatometacarpal"
    ],
    "is_default": false,
    "plan": "Closed reduction with percutaneous pinning acutely. Open reduction and pinning if irreducible or delayed. No intramedullary fixation.",
@@ -1765,6 +1829,206 @@
      ]
     }
    ]
+  },
+  {
+   "id": "transverse_shaft",
+   "label": "Transverse shaft fracture: intramedullary screw or dorsal plate",
+   "your_case": "Transverse, length-stable shaft fracture angulated or rotated beyond tolerance, often a central metacarpal.",
+   "match_terms": [
+    "transverse",
+    "transverse shaft",
+    "intramedullary screw",
+    "im screw",
+    "central metacarpal",
+    "apex dorsal"
+   ],
+   "is_default": false,
+   "plan": "Closed reduction and retrograde headless intramedullary screw if length-stable; dorsal plate if open reduction is needed or the screw cannot hold.",
+   "approach_name": "Retrograde entry through the metacarpal head, or dorsal longitudinal approach for a plate",
+   "approach_notes": [
+    {
+     "text": "Retrograde: small incision over the head with MCP flexed; split the extensor hood longitudinally to the entry point.",
+     "cite": [
+      "D23"
+     ]
+    },
+    {
+     "text": "Plate: incision beside the extensors, periosteum incised longitudinally, interossei elevated subperiosteally.",
+     "cite": [
+      "D22",
+      "A16"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Correct angulation and rotation closed before passing the guidewire.",
+     "check": "Fingertips point to the scaphoid tubercle; AP and lateral show angulation corrected.",
+     "mistake": "Fixing with missed rotation leaves scissoring.",
+     "cite": [
+      "D25",
+      "D27",
+      "D45"
+     ]
+    },
+    {
+     "step": "Guidewire from the dorsal head down the canal; place the headless screw countersunk below the cartilage.",
+     "check": "Screw head buried on lateral view; fracture compressed without shortening.",
+     "mistake": "A screw in a shortened or comminuted fracture worsens shortening.",
+     "cite": [
+      "R7",
+      "D36",
+      "D53"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Screw or plate?",
+     "text": "Length-stable transverse: intramedullary screw. Comminuted, irreducible or open: dorsal plate with at least two bicortical screws each side.",
+     "cite": [
+      "F7",
+      "D36",
+      "D28",
+      "R8"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Extensor hood and MCP cartilage",
+     "when": "Retrograde screw entry",
+     "protect": "Split the hood longitudinally and repair it; countersink the screw head.",
+     "cite": [
+      "D23",
+      "R7"
+     ]
+    },
+    {
+     "structure": "Extensor tendons",
+     "when": "Dorsal plate placement",
+     "protect": "Cover the plate with periosteum and check tendon glide.",
+     "cite": [
+      "D22"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "A length-stable intramedullary screw usually allows early active motion in a hand-based splint.",
+     "cite": [
+      "R9"
+     ]
+    },
+    {
+     "text": "Check rotation and length at the first visit.",
+     "cite": [
+      "D27"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "thumb_base",
+   "label": "Thumb metacarpal base: Bennett or Rolando",
+   "your_case": "Intra-articular first metacarpal base fracture: Bennett (single volar-ulnar fragment) or comminuted Rolando.",
+   "match_terms": [
+    "thumb",
+    "thumb base",
+    "thumb metacarpal",
+    "first metacarpal",
+    "1st metacarpal",
+    "bennett",
+    "rolando",
+    "thumb carpometacarpal"
+   ],
+   "is_default": false,
+   "plan": "Reduce by traction, palmar abduction and pronation, then pin the metacarpal to the trapezium or index; open for step-off over 1 mm.",
+   "approach_name": "Closed reduction and pinning, or Wagner approach for open reduction",
+   "approach_notes": [
+    {
+     "text": "Wagner incision along the radial first metacarpal at the glabrous-dorsal skin junction, curving toward the wrist crease.",
+     "cite": [
+      "R5"
+     ]
+    },
+    {
+     "text": "Elevate the thenar muscles off the base and open the CMC capsule to see the joint surface.",
+     "cite": [
+      "R5"
+     ]
+    },
+    {
+     "text": "The volar-ulnar fragment stays with the anterior oblique ligament; APL and adductor pull the shaft away.",
+     "cite": [
+      "R2"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Reduce with traction, palmar abduction and pronation, pressing on the metacarpal base.",
+     "check": "Fluoroscopy shows articular step-off of 1 mm or less and the shaft reduced to the volar-ulnar fragment.",
+     "mistake": "Accepting a step-off or residual subluxation leads to CMC arthritis.",
+     "cite": [
+      "R3",
+      "R4"
+     ]
+    },
+    {
+     "step": "Pin the metacarpal shaft to the trapezium or index metacarpal; the small fragment need not be pinned.",
+     "check": "Reduction holds on AP, lateral and true thumb views.",
+     "mistake": "Fixing only the small fragment leaves the shaft subluxed by APL pull.",
+     "cite": [
+      "R3",
+      "R2"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Pins or open?",
+     "text": "Closed pinning if step-off is 1 mm or less; otherwise lag screw for a large Bennett fragment or T or L plate for a Rolando.",
+     "cite": [
+      "R4"
+     ]
+    },
+    {
+     "title": "Severe comminution?",
+     "text": "Rolando with small fragments: traction or external fixation rather than a plate.",
+     "cite": [
+      "R4"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Superficial radial nerve branches",
+     "when": "Wagner incision and percutaneous pin entry",
+     "protect": "Spread bluntly to bone and use a drill sleeve.",
+     "cite": [
+      "R5"
+     ]
+    },
+    {
+     "structure": "Radial artery",
+     "when": "Deep dissection at the dorsal thumb base",
+     "protect": "Stay on bone at the CMC joint.",
+     "cite": [
+      "R5"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Thumb spica splint; pins usually out at about 4-6 weeks.",
+     "cite": [
+      "R6"
+     ]
+    }
+   ]
   }
  ],
  "gaps": [
@@ -1775,5 +2039,12 @@
   "Screw diameter, pin diameter and plate type are not specified.",
   "Volar MCP approach lines (A1-A11) were excluded as not applicable to these fracture patterns.",
   "Red flag list is standard clinical knowledge, not drawn from the evidence lines."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 4
+  }
  ]
 }

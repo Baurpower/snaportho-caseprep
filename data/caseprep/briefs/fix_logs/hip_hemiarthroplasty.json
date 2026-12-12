@@ -1,0 +1,189 @@
+{
+ "slug": "hip_hemiarthroplasty",
+ "fixed": [
+  {
+   "location": "common.oral_questions[0]",
+   "severity": "minor",
+   "before": "q: Where is the superior gluteal nerve and how far can you split medius? | a: It runs within gluteus medius about 5 cm above the GT. Split no more than 3-5 cm proximal to the tip.",
+   "after": "q: Where is the superior gluteal nerve and how far can you split medius? | a: It runs between gluteus medius and minimus about 5 cm above the GT tip. Split no more than 3-5 cm proximal to the tip."
+  },
+  {
+   "location": "common.danger[0]",
+   "severity": "minor",
+   "before": "structure: Superior gluteal nerve | when: Proximal gluteus medius split; it runs about 5 cm above the GT. | protect: Stop the split 3-5 cm above the GT. Consider a stay suture at the apex to prevent the split propagating.",
+   "after": "structure: Superior gluteal nerve (Hardinge) | when: Proximal gluteus medius split; it runs between medius and minimus about 5 cm above the GT. | protect: Stop the split 3-5 cm above the GT. Consider a stay suture at the apex to prevent the split propagating."
+  },
+  {
+   "location": "common.danger[2]",
+   "severity": "minor",
+   "before": "structure: Sciatic nerve | when: Femoral broaching and posterior retraction | protect: Keep posterior dissection limited and retraction gentle. Injury causes foot drop.",
+   "after": "structure: Sciatic nerve | when: Posterior approach rotator release, or posterior retraction during broaching in any approach. | protect: Keep posterior dissection limited and retraction gentle. Injury causes foot drop."
+  },
+  {
+   "location": "common.danger",
+   "severity": "minor",
+   "before": "",
+   "after": "structure: Femoral nerve | when: Hardinge: retractor levered over the anterior acetabular rim. | protect: Keep the anterior retractor on bone inside the capsule at the rim, not deep into psoas."
+  },
+  {
+   "location": "common.approach.name",
+   "severity": "major",
+   "before": "Direct lateral (Hardinge/transgluteal)",
+   "after": "Direct lateral (Hardinge/transgluteal) by default; posterior approach in its own variant"
+  },
+  {
+   "location": "common.plan",
+   "severity": "major",
+   "before": "Direct lateral (Hardinge) hip hemiarthroplasty for a displaced femoral neck fracture in an older, lower-demand patient: remove the head, prepare the femur, implant the stem and a head sized to the native acetabulum, then repair the abductors securely.",
+   "after": "Hemiarthroplasty for a displaced femoral neck fracture in an older patient, via Hardinge or posterior approach: remove the head, implant the stem, match head size, and repair the soft tissues."
+  },
+  {
+   "location": "common.approach.incision",
+   "severity": "major",
+   "before": "text: Longitudinal incision centered over the greater trochanter, extended distally along the lateral femoral shaft as needed.",
+   "after": "text: Longitudinal incision centered over the greater trochanter, extended distally along the femur as needed; curve it posteriorly above the trochanter for the posterior approach."
+  },
+  {
+   "location": "common.approach.intervals[1]",
+   "severity": "major",
+   "before": "text: Deep: split the anterior gluteus medius in line with its fibers through gluteus minimus, carried distally into vastus lateralis as one sleeve.",
+   "after": "text: Hardinge deep: split the anterior gluteus medius in line with its fibers through gluteus minimus, carried distally into vastus lateralis as one sleeve."
+  },
+  {
+   "location": "common.approach.intervals[2]",
+   "severity": "major",
+   "before": "text: Limit the proximal gluteus medius split to 3-5 cm above the GT.",
+   "after": "text: Hardinge: limit the proximal gluteus medius split to 3-5 cm above the GT."
+  },
+  {
+   "location": "common.approach.intervals[3]",
+   "severity": "major",
+   "before": "text: There is no internervous plane; this is a transgluteal split.",
+   "after": "text: Hardinge has no internervous plane; it is a transgluteal split."
+  },
+  {
+   "location": "common.approach.intervals",
+   "severity": "major",
+   "before": "",
+   "after": "text: Posterior: split gluteus maximus in line with its fibers; release the short rotators and capsule as a tagged flap."
+  },
+  {
+   "location": "common.approach.exposure[0]",
+   "severity": "major",
+   "before": "text: Elevate the anterior gluteus medius/minimus and anterior vastus lateralis off the GT as a continuous flap.",
+   "after": "text: Hardinge: elevate the anterior gluteus medius/minimus and anterior vastus lateralis off the GT as a continuous flap."
+  },
+  {
+   "location": "common.approach.exposure[2]",
+   "severity": "major",
+   "before": "text: Dislocate anteriorly with flexion, adduction and external rotation into the leg bag.",
+   "after": "text: Dislocate into the leg bag: anteriorly with flexion, adduction and external rotation for Hardinge; posteriorly with flexion, adduction and internal rotation for posterior."
+  },
+  {
+   "location": "common.approach.exposure[3]",
+   "severity": "major",
+   "before": "text: Keep posterior dissection limited. The short external rotators can usually be preserved.",
+   "after": "text: Hardinge: keep posterior dissection limited; the short external rotators can usually be preserved."
+  },
+  {
+   "location": "common.setup[1]",
+   "severity": "major",
+   "before": "text: A sterile leg bag anterior to the table receives the leg for externally rotated anterior dislocation and femoral prep.",
+   "after": "text: A sterile leg bag on the anterior side of the table receives the leg for dislocation and femoral prep."
+  },
+  {
+   "location": "common.steps[1]",
+   "severity": "major",
+   "before": "title: Abductor flap | text: Split the anterior medius and vastus, staying 3-5 cm or less above the GT. Elevate the anterior sleeve off the trochanter as one flap and tag it.",
+   "after": "title: Deep exposure | text: Hardinge: split anterior medius and vastus no more than 3-5 cm above the GT and elevate one tagged flap. Posterior: tag and release rotators and capsule."
+  },
+  {
+   "location": "common.steps[2]",
+   "severity": "major",
+   "before": "title: Capsulotomy and head removal | text: Open the anterior capsule, deliver the leg into the bag, and extract the head with a corkscrew. Remove ligamentum teres remnants and loose fragments from the acetabulum.",
+   "after": "title: Capsulotomy and head removal | text: Open the capsule, dislocate into the bag (anterior for Hardinge, posterior for posterior approach), and extract the head with a corkscrew. Clear ligamentum teres remnants and fragments."
+  },
+  {
+   "location": "common.steps[8]",
+   "severity": "major",
+   "before": "title: Abductor repair and closure | text: Repair the anterior sleeve to the GT with heavy suture through bone tunnels or anchors. Close the capsule as able, then IT band, subcutaneous layer and skin.",
+   "after": "title: Soft-tissue repair and closure | text: Hardinge: repair the anterior sleeve to the GT through bone tunnels or anchors. Posterior: repair capsule and rotators through trochanteric drill holes. Then close in layers."
+  },
+  {
+   "location": "common.decisions[2]",
+   "severity": "major",
+   "before": "title: Which approach? | text: Direct lateral is the plan. The posterior approach raises dislocation rates after hemi.",
+   "after": "title: Which approach? | text: Hardinge has fewer dislocations after hemi; the posterior approach spares the abductors but needs a capsule-rotator repair and posterior precautions."
+  },
+  {
+   "location": "common.decisions[4]",
+   "severity": "major",
+   "before": "title: Release rotators? | text: Preserve the short external rotators unless exposure for femoral prep demands partial release.",
+   "after": "title: Release rotators in Hardinge? | text: Preserve the short external rotators unless exposure for femoral prep demands partial release."
+  },
+  {
+   "location": "common.decisions[5]",
+   "severity": "major",
+   "before": "title: Repair fixation | text: Use bone tunnels or anchors for the abductor sleeve, especially in osteoporotic trochanteric bone.",
+   "after": "title: Repair fixation | text: Use bone tunnels or anchors for the Hardinge abductor sleeve, especially in osteoporotic trochanteric bone."
+  },
+  {
+   "location": "common.danger[1]",
+   "severity": "major",
+   "before": "structure: Abductor mechanism (medius/minimus) | when: Flap elevation and closure | protect: Elevate as a thick continuous sleeve and repair securely to bone. Failure causes Trendelenburg gait.",
+   "after": "structure: Abductor mechanism (Hardinge) | when: Flap elevation and closure | protect: Elevate as a thick continuous sleeve and repair securely to bone. Failure causes Trendelenburg gait."
+  },
+  {
+   "location": "common.postop.motion",
+   "severity": "major",
+   "before": "Protect the abductor repair for 6 weeks: no active abduction exercises, and avoid combined extension plus external rotation.",
+   "after": "Hardinge: no active abduction and no extension plus external rotation for 6 weeks. Posterior: avoid flexion past 90 degrees, adduction and internal rotation."
+  },
+  {
+   "location": "common.postop.cite",
+   "severity": "major",
+   "before": "[\"D21\", \"F21\", \"F8\", \"K\"]",
+   "after": "[\"D21\", \"F21\", \"F8\", \"K\", \"R4\"]"
+  },
+  {
+   "location": "common.postop.red_flags[0]",
+   "severity": "major",
+   "before": "Leg shortened and externally rotated, or new pain on movement: suspect dislocation, get X-ray",
+   "after": "Leg shortened and rotated (internally after posterior, externally after Hardinge), or new pain on movement: suspect dislocation, get X-ray"
+  },
+  {
+   "location": "common.must_know[1]",
+   "severity": "major",
+   "before": "text: Secure abductor repair to the GT prevents Trendelenburg gait.",
+   "after": "text: Hardinge: secure abductor repair to the GT prevents Trendelenburg gait. Posterior: capsule-rotator repair lowers dislocation."
+  },
+  {
+   "location": "variants[0].approach_name",
+   "severity": "major",
+   "before": "",
+   "after": "Direct lateral (Hardinge)"
+  },
+  {
+   "location": "variants[1].approach_name",
+   "severity": "major",
+   "before": "",
+   "after": "Direct lateral (Hardinge)"
+  },
+  {
+   "location": "variants[0].match_terms",
+   "severity": "major",
+   "before": "[\"cemented\", \"cement\", \"hemi\", \"hemiarthroplasty\", \"femoral neck\", \"bipolar\", \"unipolar\"]",
+   "after": "[\"cemented\", \"cement\", \"bipolar\", \"unipolar\", \"hardinge\", \"direct lateral\"]"
+  }
+ ],
+ "declined": [],
+ "variants_added": [
+  "posterior_approach: posterior approach hemiarthroplasty (rotator and capsule release and repair, sciatic protection, posterior precautions)"
+ ],
+ "structural": [
+  "Made common approach, steps, decisions, danger and postop approach-neutral by labelling Hardinge lines and adding posterior-approach lines.",
+  "Removed generic terms (hemi, hemiarthroplasty, femoral neck) from the cemented variant so posterior-approach prompts reach the new variant; cemented remains the default.",
+  "Updated gaps line that said the posterior approach was not built as a variant.",
+  "Match terms with hyphens can never match the normalized prompt; rewrote them with spaces: uncemented: dropped 'press-fit' (duplicate of 'press fit')"
+ ]
+}
