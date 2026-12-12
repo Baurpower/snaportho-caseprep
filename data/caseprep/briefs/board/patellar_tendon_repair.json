@@ -1,0 +1,150 @@
+{
+ "slug": "patellar_tendon_repair",
+ "topics": [
+  "patellar-tendon-rupture"
+ ],
+ "boards_build": "boards-2026-11-08",
+ "facts": [
+  {
+   "id": "a332b063-6534-449b-b266-f16f31bd2340",
+   "label": "Patella alta on lateral radiograph indicates patellar tendon rupture",
+   "statement": "Patella alta (Insall-Salvati ratio greater than 1.2) on lateral radiographs is indicative of patellar tendon rupture in the setting of an acute knee extensor injury.",
+   "tier": "core",
+   "tested": 3
+  },
+  {
+   "id": "9a4cdaec-5025-4ae9-9444-02acb38a1001",
+   "label": "Suture anchor repair produces less gap formation than transosseous",
+   "statement": "For complete or high-grade partial patellar tendon tears, suture anchor repair gaps less than transosseous tunnel repair.",
+   "tier": "core",
+   "tested": 3
+  },
+  {
+   "id": "f7404fa8-4c9f-43c4-8d06-2399aab43a6a",
+   "label": "Suture anchor repair has greater load to failure than transosseous",
+   "statement": "Suture anchor patellar tendon repairs have higher pull-out strength and ultimate load to failure than transosseous suture tunnel repairs.",
+   "tier": "core",
+   "tested": 2
+  },
+  {
+   "id": "2858116d-078b-45f2-99a8-f11aec513609",
+   "label": "Acute complete rupture needs primary repair within 2 weeks",
+   "statement": "Acute complete patellar tendon rupture is treated with primary surgical repair, ideally within about 2 weeks of injury, to prevent extensor mechanism contracture.",
+   "tier": "high",
+   "tested": 2
+  },
+  {
+   "id": "f954470f-0b8a-4c12-89da-a606c26be956",
+   "label": "Blackburne-Peel ratio above 1.0 suggests patella alta",
+   "statement": "Blackburne-Peel ratio is calculated as the distance from a line parallel to the tibial plateau to the inferior patellar articular surface divided by the length of the patellar articular surface; values above 1.0 suggest patella alta and possible patellar tendon rupture.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "54a6355e-9cf9-4685-8b5f-1e5072afd147",
+   "label": "Acute complete patellar tendon rupture requires open repair",
+   "statement": "Treat complete patellar tendon ruptures with open repair.",
+   "tier": "standard",
+   "tested": 1
+  }
+ ],
+ "practice": [
+  {
+   "fact_id": "a332b063-6534-449b-b266-f16f31bd2340",
+   "stem": "A 28-year-old basketball player feels a pop landing from a jump and cannot perform a straight-leg raise. Lateral radiograph shows an Insall-Salvati ratio of 1.5 with an intact patella. What is the most likely diagnosis?",
+   "choices": [
+    "Patellar tendon rupture",
+    "Quadriceps tendon rupture",
+    "Transverse patellar fracture",
+    "Lateral patellar dislocation"
+   ],
+   "answer": 0,
+   "why": "A ratio above 1.2 is patella alta: the ruptured patellar tendon lets the quadriceps pull the patella proximally. With a pop and no straight-leg raise, the extensor mechanism is disrupted.",
+   "trap": 1,
+   "trap_why": "Quadriceps tendon rupture also abolishes extension but drops the patella distally (baja, low ratio), usually in older or systemic-disease patients.",
+   "tier": "core",
+   "tested": 3
+  },
+  {
+   "fact_id": "9a4cdaec-5025-4ae9-9444-02acb38a1001",
+   "stem": "A 34-year-old man has a complete patellar tendon avulsion from the inferior patellar pole. In biomechanical studies of primary tendon-to-patella fixation, which technique shows the least gap formation at the repair site under cyclic loading?",
+   "choices": [
+    "Suture anchors in the inferior patellar pole",
+    "Locked sutures through transosseous patellar tunnels",
+    "End-to-end locked suture tenorrhaphy alone",
+    "Semitendinosus autograft augmentation alone"
+   ],
+   "answer": 0,
+   "why": "In cadaveric cyclic loading, suture anchors in the inferior pole gapped less than transosseous tunnel repairs and failed at similar or higher loads. Tenorrhaphy alone cannot hold an avulsion from bone.",
+   "trap": 1,
+   "trap_why": "Transosseous tunnels are the traditional, proven repair and suit poor anchor purchase, but they gapped more than anchors under cyclic loading.",
+   "tier": "core",
+   "tested": 3
+  },
+  {
+   "fact_id": "f7404fa8-4c9f-43c4-8d06-2399aab43a6a",
+   "stem": "A 35-year-old man has an acute inferior-pole patellar tendon avulsion. In cadaveric testing of repair to the patella, which fixation construct shows the highest ultimate load to failure?",
+   "choices": [
+    "Suture anchors placed in the inferior patellar pole",
+    "Krackow sutures through longitudinal transosseous patellar tunnels",
+    "Simple sutures through a single transverse patellar bone tunnel",
+    "Krackow sutures tied over a transverse patellar bone bridge"
+   ],
+   "answer": 0,
+   "why": "In cadaveric testing, suture anchors in the inferior pole reached a higher ultimate load to failure, with less gapping, than transosseous tunnel repairs. Clinically, both techniques heal reliably.",
+   "trap": 1,
+   "trap_why": "Longitudinal transosseous tunnels with Krackow sutures are the traditional repair and remain acceptable, but they failed at lower loads than anchors in testing.",
+   "tier": "core",
+   "tested": 2
+  },
+  {
+   "fact_id": "2858116d-078b-45f2-99a8-f11aec513609",
+   "stem": "A 34-year-old man felt a pop landing from a jump, cannot perform a straight-leg raise, and has a palpable defect below a high-riding patella. Within what time frame should primary repair ideally be performed?",
+   "choices": [
+    "Within about 2 weeks of injury",
+    "After 6 weeks of immobilization in extension",
+    "After 3 months once swelling resolves",
+    "After a failed trial of extension bracing"
+   ],
+   "answer": 0,
+   "why": "No straight-leg raise plus a defect below a high-riding patella means complete patellar tendon rupture. Repair within about 2 weeks precedes quadriceps retraction and scarring, allowing direct repair.",
+   "trap": 3,
+   "trap_why": "Bracing fits partial tears with an intact straight-leg raise; a complete disruption does not heal in a brace, and a failed trial only adds delay.",
+   "tier": "high",
+   "tested": 2
+  },
+  {
+   "fact_id": "f954470f-0b8a-4c12-89da-a606c26be956",
+   "stem": "A 30-year-old cannot extend his knee after landing from a jump. On a lateral radiograph at 30° flexion, the inferior patellar articular surface is 48 mm above the tibial plateau line and the patellar articular surface measures 32 mm. What is the ratio and its interpretation?",
+   "choices": [
+    "Blackburne-Peel 1.5; patella alta",
+    "Blackburne-Peel 0.67; normal height",
+    "Blackburne-Peel 0.67; patella baja",
+    "Blackburne-Peel 1.5; normal height"
+   ],
+   "answer": 0,
+   "why": "Blackburne-Peel = plateau-line-to-inferior-articular-surface height ÷ articular length = 48/32 = 1.5. A value above 1.0 indicates patella alta, consistent with patellar tendon rupture.",
+   "trap": 2,
+   "trap_why": "Inverting the ratio (32/48) gives 0.67 and suggests baja. Baja would be right if the height were under about 0.5 times the articular length, as after quadriceps rupture.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "fact_id": "54a6355e-9cf9-4685-8b5f-1e5072afd147",
+   "stem": "A 34-year-old man felt a pop landing from a jump. He cannot perform a straight-leg raise, there is a palpable gap below the patella, and the lateral radiograph shows patella alta. What is the most appropriate treatment?",
+   "choices": [
+    "Open primary repair of the tendon",
+    "Hinged knee brace locked in extension for 6 weeks",
+    "Obtain an MRI to confirm complete tendon rupture",
+    "Reconstruction with Achilles tendon allograft"
+   ],
+   "answer": 0,
+   "why": "A complete rupture disrupts the extensor mechanism, so active extension is lost. Restoring continuity requires open surgical repair; immobilization alone cannot reappose the retracted tendon.",
+   "trap": 3,
+   "trap_why": "Acute ruptures with good tendon quality are treated with primary repair; allograft reconstruction is reserved for chronic, retracted ruptures with poor tissue.",
+   "tier": "standard",
+   "tested": 1
+  }
+ ],
+ "guidance": []
+}

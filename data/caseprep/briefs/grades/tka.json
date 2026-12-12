@@ -1,0 +1,62 @@
+{
+ "slug": "tka",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-opus-5-5",
+ "evidence_base": "certified",
+ "brief_generated_at": "2026-12-09T05:02:17Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship_after_fixes",
+ "scores": {
+  "accuracy": 4,
+  "safety": 4,
+  "completeness": 4,
+  "variants": 4,
+  "oral_board": 4
+ },
+ "issues": [
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "common.oral_questions[5]",
+   "quote": "The joint line averages about 9 degrees valgus (LDFA 81). Set the cut to that angle if you want it parallel to the native joint line.",
+   "problem": "LDFA 81 is the anatomic LDFA (mechanical LDFA is about 87). The brief never gives the standard mechanical-alignment answer, so a resident may set 9 degrees on the IM guide.",
+   "fix": "For mechanical alignment, set the IM guide to 5-7 degrees valgus (the anatomic-mechanical angle) so the cut is perpendicular to the mechanical axis. Native aLDFA is about 81, mLDFA about 87."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.steps[2]",
+   "quote": "Use an IM rod in the femoral canal. Set the valgus angle on the guide and cut the distal femur.",
+   "problem": "Gives no entry point or typical valgus angle, both of which a PGY-2 is routinely asked.",
+   "fix": "Enter the canal just anterior to the PCL origin, slightly medial to the notch center. Set 5-7 degrees valgus (typical; confirm with templated long-leg films)."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "variants[0].critical_moments[2]",
+   "quote": "Set femoral rotation, adding external rotation if the varus joint line exceeds 4 degrees",
+   "problem": "This is not a standard rule. Posterior-referencing guides normally add about 3 degrees of external rotation, checked against the TEA and Whiteside's line, whatever the deformity.",
+   "fix": "Set femoral rotation about 3 degrees external to the posterior condylar axis, confirmed parallel to the TEA and perpendicular to Whiteside's line."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "variants[1].critical_moments[1]",
+   "quote": "Selective lateral release. If tight in flexion, release the popliteus tendon in isolation.",
+   "problem": "Gives only the flexion-tight release. The extension-tight answer (IT band, posterolateral capsule) and the LCL for tightness in both are missing, and these are standard pimp questions.",
+   "fix": "Tight in extension: IT band or posterolateral capsule. Tight in flexion: popliteus. Tight in both: LCL. Release in small steps and recheck gaps."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "variants[2].match_terms",
+   "quote": "stiff knee, difficult exposure, rectus snip, quad snip, obese, patella won't evert, tibial tubercle osteotomy, revision",
+   "problem": "\"revision\" routes revision knee cases into a primary TKA variant when a separate revision TKA brief exists.",
+   "fix": "stiff knee, difficult exposure, rectus snip, quad snip, obese, patella won't evert, prior knee surgery, ankylosed"
+  }
+ ],
+ "missing_variants": [],
+ "summary": "Solid, safe primary TKA brief with sensible varus, valgus and stiff-knee variants. The main fix is the distal femoral cut angle: give the standard 5-7 degree mechanical answer and label LDFA 81 as anatomic."
+}

@@ -1,0 +1,32 @@
+{
+ "slug": "boxers_fracture_orif",
+ "fixed": [
+  {
+   "location": "variants[1].critical_moments[0]",
+   "severity": "major",
+   "before": "Dorsal sensory branch identified and mobilized. Extensor mechanism lies ulnar to dissection.",
+   "after": "Dorsal sensory branch identified and mobilized. Dissection stays ulnar to EDM; the extensor mechanism lies radial to it."
+  },
+  {
+   "location": "common.decisions[3].text",
+   "severity": "minor",
+   "before": "About 2-5 mm is tolerable without scissoring. Restore length: shortening causes MCP extensor lag.",
+   "after": "About 2-5 mm of shortening is tolerable; more causes MCP extensor lag, about 7 degrees per 2 mm. Rotation, not shortening, causes scissoring."
+  },
+  {
+   "location": "common.steps[1].text",
+   "severity": "minor",
+   "before": "Flex MCP and PIP to 90 degrees, then push dorsally on the metacarpal head through the proximal phalanx.",
+   "after": "Flex MCP and PIP to 90 degrees and push dorsally through the proximal phalanx. Never immobilize in this position; splint intrinsic plus."
+  },
+  {
+   "location": "variants[2].critical_moments[2]",
+   "severity": "minor",
+   "before": "Antibiotics per protocol started. Closure choice documented.",
+   "after": "IV ampicillin-sulbactam (covers Eikenella, strep, staph and anaerobes) started. Closure choice documented."
+  }
+ ],
+ "declined": [],
+ "variants_added": [],
+ "structural": []
+}

@@ -1,0 +1,46 @@
+{
+ "slug": "dupuytren_fasciectomy",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "ai_draft",
+ "brief_generated_at": "2026-12-09T04:51:35Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship_after_fixes",
+ "scores": {
+  "accuracy": 3,
+  "safety": 2,
+  "completeness": 4,
+  "variants": 4,
+  "oral_board": 4
+ },
+ "issues": [
+  {
+   "severity": "critical",
+   "confidence": "high",
+   "location": "common.danger[1]",
+   "quote": "Expect the bundle lateral and deep to the spiral cord distal to the MCP; verify its position before cutting.",
+   "problem": "Backwards, and it contradicts danger[0]. The spiral cord pulls the neurovascular bundle toward the midline, superficial (palmar) and proximal. Expecting it lateral and deep invites cutting the nerve.",
+   "fix": "Expect the spiral cord to pull the bundle midline, superficial and proximal near the palmodigital junction; verify its position before cutting."
+  },
+  {
+   "severity": "critical",
+   "confidence": "high",
+   "location": "variants[0].critical_moments[1]",
+   "quote": "Bundle lies lateral and deep to the cord distal to the MCP; confirm before cutting.",
+   "problem": "Same reversed anatomy in the key safety CHECK. The bundle is displaced midline and superficial to the spiral cord.",
+   "fix": "CHECK: Bundle is displaced midline and superficial by the spiral cord near the palmodigital junction; trace it before cutting."
+  },
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "common.approach.intervals[0]",
+   "quote": "Develop the plane with blunt subcutaneous dissection centrally over the phalanx to avoid the neurovascular bundles.",
+   "problem": "When there is a spiral cord, the bundle has been pulled to the midline just under the skin, so central dissection is not safe from it.",
+   "fix": "Raise full-thickness flaps carefully; a spiral cord can pull the bundle midline and superficial, so trace it from proximal normal tissue first."
+  }
+ ],
+ "missing_variants": [],
+ "summary": "Good thresholds, cord anatomy and closure options, but the spiral-cord nerve position is reversed in two key safety lines. These must be corrected before a resident uses it."
+}

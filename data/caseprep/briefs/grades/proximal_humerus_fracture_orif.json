@@ -1,0 +1,30 @@
+{
+ "slug": "proximal_humerus_fracture_orif",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-opus-5-5",
+ "evidence_base": "ai_draft",
+ "brief_generated_at": "2026-12-09T05:02:17Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship",
+ "scores": {
+  "accuracy": 5,
+  "safety": 5,
+  "completeness": 4,
+  "variants": 5,
+  "oral_board": 4
+ },
+ "issues": [
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.oral_questions[2]",
+   "quote": "Classic teaching is the ascending branch of the anterior humeral circumflex. Board fact: posterior humeral circumflex injury is most likely to cause AVN.",
+   "problem": "The hedged answer is confusing. Current evidence (Hettrich) gives the posterior humeral circumflex about 64% of head perfusion, and the ACHA arcuate artery is the historical answer.",
+   "fix": "The posterior humeral circumflex supplies most of the head (about 64%). The ACHA ascending (arcuate) branch was the classic answer and is at risk with anterior plating."
+  }
+ ],
+ "missing_variants": [],
+ "summary": "High-quality brief: approach, calcar and varus principles, screw-penetration checks, axillary nerve protection and variants are all correct. Only the blood-supply oral answer needs clearer wording."
+}

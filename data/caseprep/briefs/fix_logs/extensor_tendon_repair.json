@@ -1,0 +1,37 @@
+{
+ "slug": "extensor_tendon_repair",
+ "fixed": [
+  {
+   "location": "variants[2].critical_moments[0]",
+   "severity": "major",
+   "before": "Iatrogenic PIN injury with loss of finger and thumb extension.",
+   "after": "Traction or transection of the terminal PIN causes a painful neuroma; motor function is unaffected at this level."
+  },
+  {
+   "location": "common.oral_questions[5]",
+   "severity": "minor",
+   "before": "Surgical MCP joint debridement, loose or delayed closure and IV antibiotics; Eikenella corrodens is the usual organism.",
+   "after": "Surgical MCP joint debridement, loose or delayed closure and IV antibiotics. Strep and Staph are most common; Eikenella is characteristic, so cover with ampicillin-sulbactam."
+  },
+  {
+   "location": "variants[0].plan",
+   "severity": "minor",
+   "before": "Retrieve ends through the juncturae, directly repair the tendon, then use a relative motion splint with early protected active motion.",
+   "after": "Retrieve ends, repair the tendon and any cut sagittal band to keep the tendon centralized, then relative motion splint with early protected active motion."
+  },
+  {
+   "location": "variants[0].postop_notes[2]",
+   "severity": "minor",
+   "before": "",
+   "after": "{\"text\": \"Sagittal band repaired: watch for tendon subluxation off the MCP as motion starts.\", \"cite\": [\"R3\", \"D10\"]}"
+  }
+ ],
+ "declined": [],
+ "variants_added": [
+  "zone4",
+  "thumb"
+ ],
+ "structural": [
+  "override written: D4 and D90 call Eikenella the most common fight-bite organism; strep and Staph aureus are most common, Eikenella is characteristic."
+ ]
+}

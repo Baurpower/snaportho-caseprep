@@ -1,0 +1,38 @@
+{
+ "slug": "radial_shaft_fracture_orif",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "ai_draft",
+ "brief_generated_at": "2026-12-09T04:57:38Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship",
+ "scores": {
+  "accuracy": 5,
+  "safety": 5,
+  "completeness": 5,
+  "variants": 4,
+  "oral_board": 5
+ },
+ "issues": [
+  {
+   "severity": "minor",
+   "confidence": "high",
+   "location": "variants[2].match_terms",
+   "quote": "drug",
+   "problem": "This is a typo for DRUJ. It would route any case text containing 'drug' (for example IV drug use) to the Galeazzi variant.",
+   "fix": "galeazzi, druj, distal radioulnar, ulnar head, sigmoid notch, distal third with dislocation, distal ulna unstable"
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "variants[3].your_case",
+   "quote": "where PRUJ dislocation and PIN injury are the main risks",
+   "problem": "PRUJ or radial head dislocation is characteristic of ulnar fractures (Monteggia), not isolated proximal radial shaft fractures. The main risks here are PIN injury and loss of bow or supination. critical_moments[0] is internally contradictory.",
+   "fix": "Proximal-third radial shaft fracture within or near the supinator, where PIN injury is the main risk; confirm the radial head is reduced."
+  }
+ ],
+ "missing_variants": [],
+ "summary": "An accurate, safe brief with correct Henry approach levels, PIN protection, bow and rotation checks, and Galeazzi handling. Only minor match-term typos and a misplaced PRUJ emphasis in the proximal-third variant."
+}

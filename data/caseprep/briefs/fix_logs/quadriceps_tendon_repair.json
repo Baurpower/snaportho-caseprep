@@ -1,0 +1,88 @@
+{
+ "slug": "quadriceps_tendon_repair",
+ "fixed": [
+  {
+   "location": "common.steps[6]",
+   "severity": "major",
+   "before": "{\"title\": \"Check tracking through ROM\", \"text\": \"Take knee through full range; assess patellar tracking on trochlea, tension, and stability.\", \"cite\": [\"D10\", \"D5\"]}",
+   "after": "{\"title\": \"Find the safe flexion arc\", \"text\": \"Flex gently only until the repair begins to tension or gap, often about 90 degrees. Check tracking in that arc and record it for rehab.\", \"cite\": [\"R1\", \"D5\"]}"
+  },
+  {
+   "location": "common.must_know[6] (same full-ROM error)",
+   "severity": "major",
+   "before": "{\"text\": \"Check patellar tracking through full ROM before closing.\", \"cite\": [\"D10\", \"D5\"]}",
+   "after": "{\"text\": \"Flex only to the safe arc before closing, check tracking within it, and record the arc for rehab.\", \"cite\": [\"R1\", \"D5\"]}"
+  },
+  {
+   "location": "common.danger[2].protect (same full-ROM error)",
+   "severity": "major",
+   "before": "Assess tracking through full ROM before closure; imbalance causes pain, instability, arthritis.",
+   "after": "Check tracking within the safe flexion arc before closure; imbalance causes pain, instability, arthritis."
+  },
+  {
+   "location": "common.decisions[3] (same full-ROM error)",
+   "severity": "major",
+   "before": "If patella maltracks through ROM, revisit tension and retinacular repair before closing.",
+   "after": "If the patella maltracks within the safe flexion arc, revisit tension and retinacular repair before closing."
+  },
+  {
+   "location": "variants[0].plan (same full-ROM error)",
+   "severity": "major",
+   "before": "Primary multi-layer repair to superior patella with retinacular repair and full ROM tracking check.",
+   "after": "Primary multi-layer repair to superior patella with retinacular repair and a tracking check within the safe flexion arc."
+  },
+  {
+   "location": "variants[0].critical_moments[2] (same full-ROM error)",
+   "severity": "major",
+   "before": "{\"step\": \"Repair retinacula, then take the knee through full ROM.\", \"check\": \"Patella tracks centrally on trochlea without subluxation.\", \"mistake\": \"Missed maltracking causes patellofemoral pain or instability.\", \"cite\": [\"D10\", \"D29\"]}",
+   "after": "{\"step\": \"Repair retinacula, then flex gently to find the safe arc.\", \"check\": \"Patella tracks centrally; repair does not gap; safe flexion angle recorded.\", \"mistake\": \"Forcing full flexion gaps the fresh repair; missed maltracking causes patellofemoral pain.\", \"cite\": [\"R1\", \"D10\", \"D29\"]}"
+  },
+  {
+   "location": "variants[1].plan (same full-ROM error)",
+   "severity": "major",
+   "before": "Mobilise and advance tendon by V-Y or augment with graft, then repair to superior patella with tracking check.",
+   "after": "Mobilise the tendon, lengthen by V-Y or augment with graft, then repair to superior patella and check tracking within the safe flexion arc."
+  },
+  {
+   "location": "variants[1].critical_moments[2] (same full-ROM error)",
+   "severity": "major",
+   "before": "{\"step\": \"Secure to patella, repair retinacula, then check full ROM tracking.\", \"check\": \"Stable repair, patella tracks centrally, no extensor lag.\", \"mistake\": \"Missed maltracking causes patellofemoral pain and instability.\", \"cite\": [\"D10\", \"D29\"]}",
+   "after": "{\"step\": \"Secure to patella, repair retinacula, then flex gently to find the safe arc.\", \"check\": \"Stable repair without gapping, patella tracks centrally, safe flexion angle recorded.\", \"mistake\": \"Forcing flexion gaps the repair; missed maltracking causes patellofemoral pain and instability.\", \"cite\": [\"R1\", \"D10\", \"D29\"]}"
+  },
+  {
+   "location": "variants[1].decisions[0].text",
+   "severity": "minor",
+   "before": "Use V-Y advancement if tendon reaches the patella; graft augmentation when tissue is inadequate.",
+   "after": "Use V-Y advancement when the retracted tendon cannot reach the patella; add graft augmentation when tissue is inadequate."
+  },
+  {
+   "location": "variants[1].decisions[0].cite",
+   "severity": "minor",
+   "before": "[\"D7\"]",
+   "after": "[\"D7\", \"R2\"]"
+  },
+  {
+   "location": "common.oral_questions[1]",
+   "severity": "minor",
+   "before": "{\"q\": \"Which nerve is at risk in this approach?\", \"a\": \"Infrapatellar branch of the saphenous nerve; identify and protect during the anterior incision.\", \"cite\": [\"D11\"]}",
+   "after": "{\"q\": \"Which nerve is at risk in this approach?\", \"a\": \"Anterior femoral cutaneous branches, plus the infrapatellar saphenous branch if the incision extends below the patella.\", \"cite\": [\"R3\", \"D11\"]}"
+  },
+  {
+   "location": "common.must_know[2] (same nerve point)",
+   "severity": "minor",
+   "before": "{\"text\": \"Infrapatellar saphenous branch is at risk in the anterior incision.\", \"cite\": [\"D11\", \"D6\"]}",
+   "after": "{\"text\": \"Anterior cutaneous nerve branches cross the incision; the infrapatellar saphenous branch is at risk if it extends below the patella.\", \"cite\": [\"R3\", \"D6\"]}"
+  },
+  {
+   "location": "common.must_know[1] (inserted after must_know[0])",
+   "severity": "minor",
+   "before": "",
+   "after": "Typical patient is over 40; risk factors are CKD, diabetes, steroids and fluoroquinolones. Bilateral ruptures suggest systemic disease."
+  }
+ ],
+ "declined": [],
+ "variants_added": [
+  "Midsubstance rupture: end-to-end repair"
+ ],
+ "structural": []
+}

@@ -1,0 +1,66 @@
+{
+ "slug": "shoulder_arthroscopy",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "ai_draft",
+ "brief_generated_at": "2026-12-09T04:58:54Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "rework",
+ "scores": {
+  "accuracy": 4,
+  "safety": 4,
+  "completeness": 3,
+  "variants": 2,
+  "oral_board": 4
+ },
+ "issues": [
+  {
+   "severity": "major",
+   "confidence": "high",
+   "location": "common.indication[0]",
+   "quote": "Shoulder arthroscopy covers cuff disease, instability, labral and biceps pathology, loose bodies and septic-joint washout.",
+   "problem": "Instability is listed, but there is no Bankart/capsulolabral repair variant. It is among the most common shoulder arthroscopies and changes positioning, portals, anchor sites and axillary nerve risk.",
+   "fix": "Add an anterior instability (Bankart) variant: anteroinferior anchors at 3-6 o'clock, 5 o'clock portal caution, axillary nerve risk with inferior capsular plication."
+  },
+  {
+   "severity": "major",
+   "confidence": "high",
+   "location": "variants[1].match_terms",
+   "quote": "slap, type ii slap, slap repair, biceps anchor, superior labrum, labral tear, biceps anchor detached",
+   "problem": "'labral tear' routes Bankart and posterior labral cases to the SLAP variant, which gives wrong anchor positions and the age-based debride-or-tenodese logic.",
+   "fix": "Remove 'labral tear'; route anterior or posterior labral tears to an instability variant."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "variants[2].approach_notes[1]",
+   "quote": "Release the coracoacromial ligament cautiously when instability is present.",
+   "problem": "Unclear: the CA ligament should be preserved when the cuff is massive or irreparable, to prevent anterosuperior escape; 'instability' is not the indication.",
+   "fix": "Preserve the coracoacromial ligament when the cuff is massive or irreparable; release risks anterosuperior escape."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "variants[2].plan",
+   "quote": "Subacromial decompression only when indicated. Acromioplasty helps type 2 or 3 acromia, not as a routine add-on.",
+   "problem": "Leaves out the pimpable fact that placebo-controlled trials (CSAW, FIMPACT) showed isolated decompression for impingement was no better than diagnostic arthroscopy.",
+   "fix": "Subacromial decompression only when indicated; placebo-controlled trials showed isolated decompression for impingement no better than diagnostic arthroscopy."
+  },
+  {
+   "severity": "minor",
+   "confidence": "low",
+   "location": "common.decisions[1]",
+   "quote": "Double row for chronic tears, poor tissue or AP over 12-15 mm.",
+   "problem": "The usual double-row size threshold is about 3 cm and up; 12-15 mm looks like the footprint width confused with tear size.",
+   "fix": "Double row for large (about 3 cm and up), chronic or poor-tissue tears; lower retear, same function."
+  }
+ ],
+ "missing_variants": [
+  "Anterior instability: arthroscopic Bankart repair",
+  "Adhesive capsulitis: arthroscopic capsular release",
+  "Distal clavicle excision / isolated biceps tenodesis"
+ ],
+ "summary": "Content within the cuff, SLAP and decompression variants is accurate. Instability is a core shoulder arthroscopy case with no variant, and 'labral tear' misroutes to SLAP repair."
+}

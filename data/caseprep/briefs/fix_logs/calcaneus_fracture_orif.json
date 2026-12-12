@@ -1,0 +1,36 @@
+{
+ "slug": "calcaneus_fracture_orif",
+ "fixed": [
+  {
+   "location": "common.decisions[0]",
+   "severity": "major",
+   "before": "Tongue-type displacement needs urgent fixation. Otherwise wait for soft tissue. Reduction delayed beyond 14 days is associated with poorer outcomes.",
+   "after": "Displaced tongue-type: urgent Essex-Lopresti percutaneous reduction and lag screws, ideally within 24 hours, to save posterior skin. Otherwise wait for soft tissue; beyond 14 days does worse."
+  },
+  {
+   "location": "variants[0].critical_moments[2]",
+   "severity": "minor",
+   "before": "Missed tuberosity varus gives a wide, shoe-wear-prone heel.",
+   "after": "Missed tuberosity varus overloads the lateral foot; an unreduced lateral wall leaves a wide heel with peroneal and subfibular impingement."
+  },
+  {
+   "location": "variants[2].critical_moments[1]",
+   "severity": "minor",
+   "before": "Position the subtalar fusion in neutral hindfoot alignment.",
+   "after": "Position the subtalar fusion in about 5 degrees of hindfoot valgus with talar declination restored."
+  },
+  {
+   "location": "variants[2].critical_moments[1]",
+   "severity": "minor",
+   "before": "Hindfoot neutral on Harris view. Fusion surfaces congruent.",
+   "after": "Slight hindfoot valgus on Harris view. Fusion surfaces congruent."
+  }
+ ],
+ "declined": [],
+ "variants_added": [
+  "tongue_type_percutaneous: Displaced tongue-type: urgent Essex-Lopresti percutaneous fixation"
+ ],
+ "structural": [
+  "Added tongue_type_percutaneous variant (urgent Essex-Lopresti reduction and posterior-to-anterior lag screws)."
+ ]
+}

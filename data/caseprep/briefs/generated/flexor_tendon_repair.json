@@ -1,0 +1,1737 @@
+{
+ "format_version": 1,
+ "slug": "flexor_tendon_repair",
+ "status": "ai_brief",
+ "prompt_version": "brief-v1",
+ "model": "claude-haiku-5-5",
+ "generated_at": "2026-12-09T04:52:37Z",
+ "evidence_base": "ai_draft",
+ "approach_ids": [],
+ "evidence": {
+  "D1": {
+   "text": "Complete flexor tendon lacerations should be managed with a core suture plus a circumferential epitendinous repair.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: flexor-tendon-injuries — Complete flexor tendon laceration: core plus epitendinous repair"
+   ]
+  },
+  "D2": {
+   "text": "Partial lacerations >60% of tendon width should be repaired, and most surgeons repair ≥50% lacerations that trigger. Lacerations ≤60% that do not trigger on full passive motion under digital block can generally be treated with early protected motion.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: flexor-tendon-injuries — Partial flexor tendon laceration: width thresholds for repair versus nonoperative management"
+   ]
+  },
+  "D3": {
+   "text": "Unrepaired partial lacerations can be complicated by triggering or tendon entrapment and show rapid gap formation. Peripheral repair reduces gapping.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: flexor-tendon-injuries — Partial flexor tendon laceration left unrepaired: complications"
+   ]
+  },
+  "D4": {
+   "text": "Zones: 1, distal to the FDS insertion (FDP only); 2, FDS insertion to the distal palmar crease; 3, palm; 4, carpal tunnel; 5, proximal to the wrist crease.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: flexor-tendon-injuries — Flexor tendon zone classification and landmarks"
+   ]
+  },
+  "D5": {
+   "text": "Zone 2 injuries often involve both FDS and FDP. Treatment is direct repair of both tendons with core and epitendinous sutures, followed by early mobilization.",
+   "kind": "draft:indications",
+   "source": [
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.558)",
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.612)"
+   ]
+  },
+  "D6": {
+   "text": "Exam (tenodesis test): a finger that stays extended with passive wrist extension suggests a flexor tendon injury. Passive wrist flexion does not test continuity.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: flexor-tendon-injuries — Passive wrist extension (tenodesis) test for flexor tendon rupture"
+   ]
+  },
+  "D7": {
+   "text": "To test FDP in isolation, hold the PIP joint in extension and ask the patient to flex the DIP. FDS predominantly flexes the PIP and FDP the DIP.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: flexor-tendon-injuries — Isolated FDP clinical testing",
+    "Orthobullets: jersey-finger — FDP versus FDS joint-flexion roles"
+   ]
+  },
+  "D8": {
+   "text": "Core plus epitendinous repair is framed as standard when done within about 7–10 days of injury.",
+   "kind": "draft:indications",
+   "source": [
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.619)"
+   ]
+  },
+  "D9": {
+   "text": "Acute FDP avulsion (jersey finger: inability to flex the DIP, often resting in slight hyperextension) is treated by reattachment. Extension block splinting is not an appropriate substitute.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: jersey-finger — Acute jersey finger repair options within one week",
+    "Orthobullets: jersey-finger — Acute jersey finger clinical diagnosis"
+   ]
+  },
+  "D10": {
+   "text": "Leddy-Packer types: I retracts to the palm (urgent, ideally within 7–10 days); II retracts to the PIP (repair possible up to 6 weeks); III has a fragment held at A4; IV is palm plus fracture; V is avulsion plus distal phalanx fracture.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: jersey-finger — Leddy and Packer classification of jersey finger types",
+    "Orthobullets: jersey-finger — Leddy and Packer type I jersey finger management"
+   ]
+  },
+  "D11": {
+   "text": "Repair urgency is set by the degree of proximal retraction, not by fragment size.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: jersey-finger — Urgency of repair in acute jersey finger determined by retraction"
+   ]
+  },
+  "D12": {
+   "text": "Failed primary repair, chronic injury (generally >3 months), or a gap >1 cm favors tendon grafting/reconstruction over direct repair or advancement.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: flexor-tendon-injuries — Flexor tendon reconstruction after failed repair: indications and staging",
+    "Orthobullets: jersey-finger — Chronic FDP avulsion: grafting versus direct repair"
+   ]
+  },
+  "D13": {
+   "text": "Two-stage reconstruction requires supple skin, a sensate digit and adequate vascularity. If the sheath is intact and a catheter passes easily, a single-stage graft is an option.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: flexor-tendon-injuries — Indications and contraindications for two-stage flexor tendon reconstruction",
+    "Orthobullets: flexor-tendon-injuries — Flexor tendon reconstruction after failed repair: indications and staging"
+   ]
+  },
+  "D14": {
+   "text": "Wide-awake (WALANT) option: lidocaine with epinephrine and no tourniquet, so the patient can actively move the digit to test the repair.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "Orthobullets: flexor-tendon-injuries — Wide-awake flexor tendon repair: intraoperative active motion testing and setup",
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.557)"
+   ]
+  },
+  "D15": {
+   "text": "Position supine with the arm on a hand table.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Palmar approach to the proximal interphalangeal joint"
+   ]
+  },
+  "D16": {
+   "text": "Alternative anesthesia: regional block or general anesthesia with an upper-arm tourniquet, per surgeon preference. Use loupe magnification and a lead hand.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D17": {
+   "text": "Confirm tetanus status and give prophylactic antibiotics per institutional practice for open wounds.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D18": {
+   "text": "Use a Bruner zig-zag incision based on the flexor creases, incorporating the laceration. Straight midline incisions crossing creases perpendicularly promote contracting scar.",
+   "kind": "draft:approach",
+   "source": [
+    "Orthobullets: pyogenic-flexor-tenosynovitis — Flexor tenosynovitis incision design and scar contracture",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Palmar approach to the proximal interphalangeal joint"
+   ]
+  },
+  "D19": {
+   "text": "Elevate thin skin flaps, then identify and gently mobilize the digital neurovascular bundles on each side.",
+   "kind": "draft:approach",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Palmar approach to the proximal interphalangeal joint",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Palmar approach to the proximal interphalangeal joint"
+   ]
+  },
+  "D20": {
+   "text": "Open the sheath through the thin cruciate windows (C1–C3) or as small flaps, preserving the A2 and A4 pulleys.",
+   "kind": "draft:approach",
+   "source": [
+    "Orthobullets: flexor-pulley-system — Cruciate sections of the finger flexor sheath",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Palmar approach to the proximal interphalangeal joint"
+   ]
+  },
+  "D21": {
+   "text": "The tendon cut may lie at a different level from the skin wound, depending on finger position at injury. Expect the distal stump distal to the skin cut if the finger was flexed.",
+   "kind": "draft:approach",
+   "source": [
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.558)"
+   ]
+  },
+  "D22": {
+   "text": "Inspect and document every injured structure (FDP, FDS, digital nerves and arteries). Trim only frayed tendon ends, conservatively.",
+   "kind": "draft:key_steps",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D23": {
+   "text": "Retrieve the proximal stump by milking with wrist and MCP flexion or by passing a catheter through the sheath; avoid blind grasping inside the sheath. Hold the stump with a transverse hypodermic needle.",
+   "kind": "draft:key_steps",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D24": {
+   "text": "Deliver the distal stump by flexing the DIP and PIP joints. When FDS is repairable, repair its slips before FDP, restoring FDP through the FDS decussation.",
+   "kind": "draft:key_steps",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D25": {
+   "text": "Place a multistrand, locking, dorsally weighted core suture with atraumatic, minimal-touch tendon handling (see implants).",
+   "kind": "draft:key_steps",
+   "source": [
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.557)",
+    "Orthobullets: flexor-tendon-injuries — Core suture strand number and flexor tendon repair strength"
+   ]
+  },
+  "D26": {
+   "text": "Add a circumferential simple running epitendinous suture.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: flexor-tendon-injuries — Epitendinous suture technique selection in flexor tendon repair",
+    "Orthobullets: flexor-tendon-injuries — Complete flexor tendon laceration: core plus epitendinous repair"
+   ]
+  },
+  "D27": {
+   "text": "Repair divided digital nerves and arteries under magnification as indicated.",
+   "kind": "draft:key_steps",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D28": {
+   "text": "Close the skin with interrupted nonabsorbable sutures and apply a dorsal blocking splint.",
+   "kind": "draft:key_steps",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D29": {
+   "text": "Digital neurovascular bundles lie at the lateral borders of the sheath and are at risk during flap elevation and sheath opening. Associated digital nerve and vessel injuries are common in zone 2.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Palmar approach to the proximal interphalangeal joint",
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.558)"
+   ]
+  },
+  "D30": {
+   "text": "The A2 pulley arises from the proximal half of the proximal phalanx and A4 from the mid-middle phalanx. They are the most important pulleys for moment arm and excursion; unnecessary division risks bowstringing.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "Orthobullets: flexor-pulley-system — A2 and A4 pulley location and biomechanical importance",
+    "Orthobullets: flexor-pulley-system — Origins of finger annular pulleys"
+   ]
+  },
+  "D31": {
+   "text": "Finger pulley order, proximal to distal: A1, A2, C1, A3, C2, A4, C3, A5. A1, A3 and A5 are joint pulleys arising from the MP, PIP and DIP palmar plates.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "Orthobullets: flexor-pulley-system — Finger flexor pulley sequence and count",
+    "Orthobullets: flexor-pulley-system — Origins of finger annular pulleys"
+   ]
+  },
+  "D32": {
+   "text": "Thumb: the oblique pulley is the most important. Losing the oblique pulley plus A1 and Av causes FPL bowstringing.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "Orthobullets: flexor-pulley-system — Thumb pulley loss and flexor pollicis longus bowstringing",
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.557)"
+   ]
+  },
+  "D33": {
+   "text": "Vincula may prevent retraction and carry vascular supply to the tendon. Preserve them during stump retrieval and retraction.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "Orthobullets: flexor-tendon-injuries — Vinculum and flexor tendon retraction after laceration",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Palmar approach to the proximal interphalangeal joint"
+   ]
+  },
+  "D34": {
+   "text": "Camper's chiasm, where FDP passes through FDS, lies at the level of the proximal phalanx.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "Orthobullets: flexor-pulley-system — Camper's chiasm location",
+    "Orthobullets: tendons — FDS and FDP relationship in the forearm and carpal tunnel"
+   ]
+  },
+  "D35": {
+   "text": "The number of core strands crossing the repair is the most important strength factor, more than suture size or epitendinous suture. 4–6 strands are recommended to allow early active motion.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: flexor-tendon-injuries — Core suture strand number and flexor tendon repair strength",
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.557)"
+   ]
+  },
+  "D36": {
+   "text": "Locking core loops are stronger than grasping loops and reduce gapping. Higher-caliber suture and dorsal core placement also increase strength.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: flexor-tendon-injuries — Core suture configuration and purchase depth in flexor tendon repair",
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.557)"
+   ]
+  },
+  "D37": {
+   "text": "Core purchase of about 10 mm from the cut edge gave the highest gap force and failure load versus 3–7 mm. Miller cites 0.7–1.2 cm.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: flexor-tendon-injuries — Core suture configuration and purchase depth in flexor tendon repair",
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.557)"
+   ]
+  },
+  "D38": {
+   "text": "Core suture alone does not prevent gapping. Adding epitendinous suture improves gliding and raises strength by 10–50%, depending on depth.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: flexor-tendon-injuries — Complete flexor tendon laceration: core plus epitendinous repair"
+   ]
+  },
+  "D39": {
+   "text": "Simple running epitendinous suture has lower gliding resistance than Silfverskiold or Halsted repairs and is the recommended technique.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: flexor-tendon-injuries — Epitendinous suture technique selection in flexor tendon repair"
+   ]
+  },
+  "D40": {
+   "text": "Partial lacerations of 60–75% width can be repaired with epitendinous suture alone. Adding core sutures adds bulk without demonstrated less gapping.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: flexor-tendon-injuries — Partial flexor tendon laceration: epitendinous-only versus core plus epitendinous repair"
+   ]
+  },
+  "D41": {
+   "text": "Acute jersey finger: end-to-end repair or reinsertion to the distal phalanx (e.g., button). A type III fragment can be fixed with a screw or K-wire.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: jersey-finger — Acute jersey finger repair options within one week",
+    "Orthobullets: jersey-finger — Leddy and Packer type III zone 1 jersey finger treatment"
+   ]
+  },
+  "D42": {
+   "text": "Sheath repair has no evidence of increased repair strength or improved outcome.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: flexor-tendon-injuries — Sheath repair in flexor tendon repair",
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.557)"
+   ]
+  },
+  "D43": {
+   "text": "Palmaris longus is the most commonly used autograft for flexor reconstruction because it is accessible in the field.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: flexor-tendon-injuries — Palmaris longus autograft for flexor pollicis longus reconstruction"
+   ]
+  },
+  "D44": {
+   "text": "Wide-awake: have the patient actively flex and extend through full range to identify gapping before closure, and tighten the repair if needed.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "Orthobullets: flexor-tendon-injuries — Wide-awake flexor tendon repair: intraoperative active motion testing and setup"
+   ]
+  },
+  "D45": {
+   "text": "Confirm the repair glides through A2 and the sheath. Debulk bulky repairs, or release A4 and vent up to half of A2 if indicated; this can reduce later tenolysis.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "Orthobullets: flexor-tendon-injuries — Wide-awake flexor tendon repair: pulley adjustment and debulking"
+   ]
+  },
+  "D46": {
+   "text": "Under general or regional anesthesia, check the digital cascade with wrist tenodesis against adjacent digits, and confirm no visible gap with passive motion.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D47": {
+   "text": "Do not advance FDP more than about 1 cm: it risks quadriga and DIP flexion contracture. A 1.5 cm advancement caused about 40° flexion loss in adjacent ulnar digits in cadavers.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: jersey-finger — Advancement limit during FDP repair",
+    "Orthobullets: flexor-tendon-injuries — Consequences of FDP advancement during repair"
+   ]
+  },
+  "D48": {
+   "text": "Loss of A2/A4 can cause bowstringing, loss of extensor mechanical advantage, progressive pain and flexion contracture.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: flexor-pulley-system — Bowstringing mechanism and consequences of unreconstructed grade IV pulley loss",
+    "Orthobullets: flexor-pulley-system — A2 and A4 pulley location and biomechanical importance"
+   ]
+  },
+  "D49": {
+   "text": "Adhesions limit motion. Tenolysis, if needed, is done at least 3 months after repair.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.558)"
+   ]
+  },
+  "D50": {
+   "text": "Rupture risk is greatest around 3 weeks after repair, and failure typically occurs at the suture knots.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.557)"
+   ]
+  },
+  "D51": {
+   "text": "Direct repair of a chronic, retracted FDP is generally unreliable because of excessive tension.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: jersey-finger — Chronic FDP avulsion: grafting versus direct repair"
+   ]
+  },
+  "D52": {
+   "text": "Intact FDS function should never be sacrificed to reconstruct an injured FDP.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.558)"
+   ]
+  },
+  "D53": {
+   "text": "Active silicone rod implantation has not proven effective for flexor tendon injury.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: flexor-tendon-injuries — Active silicone rod implantation as flexor tendon injury treatment"
+   ]
+  },
+  "D54": {
+   "text": "Dorsal blocking splint: wrist neutral to slight flexion, MCPs flexed, IPs extended. Typically worn for several weeks; exact angles and duration per surgeon and therapist protocol.",
+   "kind": "draft:postop",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D55": {
+   "text": "Early protected motion is thought to increase tendon excursion and repair strength and to decrease adhesions.",
+   "kind": "draft:postop",
+   "source": [
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.557)",
+    "AAOS ROCK: Tendons and Ligaments (p.10)"
+   ]
+  },
+  "D56": {
+   "text": "Passive protocols are Kleinert (dynamic-splint-assisted flexion) and Duran (patient-assisted flexion). A 2-strand core with epitendinous suture is strong enough for these low-force protocols.",
+   "kind": "draft:postop",
+   "source": [
+    "Orthobullets: flexor-tendon-injuries — Named postoperative flexor tendon rehabilitation protocols",
+    "Orthobullets: flexor-tendon-injuries — Core strand number required for early active versus passive flexor tendon rehabilitation"
+   ]
+  },
+  "D57": {
+   "text": "Active protocols (place-and-hold, light active flexion) need at least a 4-strand core with epitendinous suture and a cooperative, motivated patient. They may reduce adhesions but carry rerupture or gap risk.",
+   "kind": "draft:postop",
+   "source": [
+    "Orthobullets: flexor-tendon-injuries — Core strand number required for early active versus passive flexor tendon rehabilitation",
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.557)"
+   ]
+  },
+  "D58": {
+   "text": "Synergistic motion protocols combine passive digit flexion with active wrist extension, then active digit extension with wrist flexion, giving low force and high excursion.",
+   "kind": "draft:postop",
+   "source": [
+    "Orthobullets: flexor-tendon-injuries — Named postoperative flexor tendon rehabilitation protocols"
+   ]
+  },
+  "D59": {
+   "text": "The inflammatory phase lasts about 1 week, when the tendon is weakest, followed by overlapping proliferative and remodeling phases.",
+   "kind": "draft:postop",
+   "source": [
+    "Orthobullets: tendons — Sequence and timing of tendon healing phases",
+    "AAOS ROCK: Tendon and Ligament Biology and Biomechanics (p.9)"
+   ]
+  },
+  "D60": {
+   "text": "Therapy usually starts within the first week. Resisted grip is generally avoided until about 8–12 weeks, per protocol.",
+   "kind": "draft:postop",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D61": {
+   "text": "After surgical jersey finger repair, return to sport may be delayed up to 4–6 months for full DIP motion.",
+   "kind": "draft:postop",
+   "source": [
+    "Orthobullets: jersey-finger — Return to sport after surgical jersey finger repair"
+   ]
+  },
+  "D62": {
+   "text": "Complete lacerations get core plus epitendinous repair, and partial lacerations >60% (or triggering) are repaired.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D63": {
+   "text": "Repair strength depends mainly on the number of core strands, and 4–6 strands with epitendinous suture are needed for early active motion.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D64": {
+   "text": "Locking core loops with about 10 mm purchase plus a simple running epitendinous suture give the strongest, best-gliding repair.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D65": {
+   "text": "Preserve A2 and A4 (oblique pulley in the thumb) to prevent bowstringing, though A4 release or partial A2 venting can be done if a repair catches.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D66": {
+   "text": "Do not advance FDP more than about 1 cm, or you risk quadriga and DIP flexion contracture.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D67": {
+   "text": "Wide-awake repair allows intraoperative active testing for gapping and gliding before closure.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D68": {
+   "text": "In jersey finger, the degree of FDP retraction (Leddy-Packer) determines urgency, with type I needing repair ideally within 7–10 days.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D69": {
+   "text": "Failed or chronic injuries are reconstructed, typically two-stage with a silicone rod, which requires supple skin, a sensate digit and adequate vascularity.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D70": {
+   "text": "Q: Define the flexor tendon zones. A: Zone 1 is distal to the FDS insertion (FDP only). Zone 2 runs from the FDS insertion to the distal palmar crease. Zone 3 is the palm, zone 4 the carpal tunnel and zone 5 proximal to the wrist crease.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D71": {
+   "text": "Q: When do you repair a partial laceration? A: Repair if >60% of width, and most surgeons repair ≥50% if it triggers. ≤60% without triggering under digital block can be treated with early protected motion. 60–75% lacerations can be repaired with epitendinous suture alone.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D72": {
+   "text": "Q: What is the single most important factor for repair strength? A: The number of core strands crossing the repair site.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D73": {
+   "text": "Q: How many strands do you need for early active motion? A: At least 4 (4–6) core strands plus epitendinous suture. 2-strand plus epitendinous is enough only for passive Kleinert or Duran protocols.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D74": {
+   "text": "Q: What core purchase and configuration? A: Locking loops, with about 10 mm purchase. In testing, 10 mm beat 3, 5 and 7 mm for gap force and failure load.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D75": {
+   "text": "Q: Why add an epitendinous suture and which type? A: Core alone gaps. Epitendinous suture adds 10–50% strength and improves gliding. Simple running has the lowest gliding resistance; Silfverskiold increases it.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D76": {
+   "text": "Q: Which pulleys must be preserved? A: A2 and A4 in the fingers, and the oblique pulley in the thumb, to prevent bowstringing.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D77": {
+   "text": "Q: Why not advance FDP more than 1 cm? A: The ulnar FDPs share a common muscle belly. Over-advancement causes quadriga, with flexion loss in adjacent digits, and DIP flexion contracture.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D78": {
+   "text": "Q: What do you gain with a wide-awake repair? A: With no tourniquet, the patient actively moves the digit to show gaps and gliding. You can tighten, debulk, release A4 or vent half of A2, which may allow early active motion and reduce tenolysis.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D79": {
+   "text": "Q: How do zone 2 tendons get nutrition? A: They have a dual supply. In zone 2, synovial diffusion through the sheath is the primary nutritional source; vincula contribute vascular supply, and losing them (e.g., palm retraction) compromises the tendon.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D80": {
+   "text": "Q: Describe Leddy-Packer and how it drives timing. A: I retracts to the palm, shearing the vincula: urgent, ideally within 7–10 days. II retracts to the PIP: repair possible up to 6 weeks. III has a fragment held at A4: fix with screw or K-wire. Retraction, not fragment size, sets urgency.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D81": {
+   "text": "Q: Name the two classic passive rehab protocols. A: Kleinert (dynamic splint-assisted flexion) and Duran (patient-assisted flexion).",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D82": {
+   "text": "Q: When is rerupture most likely and where does the repair fail? A: Around 3 weeks after repair, typically at the suture knots.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D83": {
+   "text": "Q: What are the requirements and timing for two-stage reconstruction? A: It needs supple skin, a sensate digit and adequate vascularity. Stage 1 places a silicone rod to form a pseudosheath; stage 2, typically at least 3 months later, passes a free graft (often palmaris longus).",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D84": {
+   "text": "Q: How does the tenodesis exam show a flexor injury? A: With passive wrist extension the injured finger stays extended instead of flexing into the cascade.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "F1": {
+   "text": "With a flexor digitorum profundus rupture, the affected finger's DIP joint cannot flex actively or passively, and it remains extended when the wrist is passively extended (tenodesis test). (board fact, tested 2x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Tenodesis test: FDP rupture keeps DIP extended"
+   ]
+  },
+  "F2": {
+   "text": "In wide-awake repair, the awake patient actively flexes and extends the digit through full range of motion intraoperatively, allowing on-the-spot identification of gaps and tightening of the repair. (board fact, tested 2x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Wide-awake repair: active motion reveals gaps intraoperatively"
+   ]
+  },
+  "F3": {
+   "text": "Partial flexor tendon lacerations of 60% to 75% of tendon width can be repaired with an epitendinous-only repair without gap formation. (board fact, tested 2x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Partial lacerations 60-75%: epitendinous-only repair suffices"
+   ]
+  },
+  "F4": {
+   "text": "Two-stage flexor tendon reconstruction is indicated when primary repair has failed or the injury is chronic, with the first stage placing a temporary silicone rod. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Two-stage reconstruction after failed or chronic repair"
+   ]
+  },
+  "F5": {
+   "text": "In end-to-end tendon repair, strength rises most with more suture strands crossing the repair site. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: More core strands crossing repair increase strength"
+   ]
+  },
+  "F6": {
+   "text": "Among epitendinous suture techniques, a simple running suture produces lower gliding resistance than the Silfverskiold or Halsted repairs and is the recommended epitendinous technique when one is needed. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Simple running epitendinous suture: least gliding resistance"
+   ]
+  },
+  "F7": {
+   "text": "Partial flexor tendon lacerations involving one-half or less of the tendon width can be managed nonoperatively with early protected range of motion when there is no triggering on full passive finger extension and flexion under digital block. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Partial laceration at most half width: nonoperative early motion"
+   ]
+  },
+  "F8": {
+   "text": "Wide-awake flexor tendon repair uses local lidocaine with epinephrine injection rather than regional block or general anesthesia. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Wide-awake anesthesia: lidocaine with epinephrine is safe"
+   ]
+  },
+  "F9": {
+   "text": "The second stage of two-stage flexor reconstruction, typically at least 3 months after the first, involves silicone rod removal and autograft insertion. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Second stage at 3 months: rod removal and graft"
+   ]
+  },
+  "F10": {
+   "text": "When the flexor tendon sheath is intact and allows easy catheter passage, tendon reconstruction can be performed as a single-stage primary tendon graft rather than two-stage reconstruction. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Intact sheath allows single-stage primary tendon graft"
+   ]
+  },
+  "F11": {
+   "text": "Palmaris longus is a commonly used autograft for flexor tendon reconstruction because it is the most accessible tendon in the operative field. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Palmaris longus is common autograft for reconstruction"
+   ]
+  },
+  "F12": {
+   "text": "Core suture purchase of 10 mm from the cut edge gives the highest 2-mm gap force and ultimate failure load compared with purchase at 3, 5, 7 mm in flexor tendon repair. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: 10 mm core suture purchase gives highest strength"
+   ]
+  },
+  "F13": {
+   "text": "For attritional flexor pollicis longus rupture after distal radius fixation with a healed fracture, options include free tendon graft reconstruction and flexor digitorum superficialis transfer to the thumb. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: FPL rupture after distal radius fixation: graft or FDS transfer"
+   ]
+  },
+  "F14": {
+   "text": "Early active range of motion protocols for flexor tendon repair carry a risk of rerupture or gap formation, even though they may decrease adhesions. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Early active motion risks rerupture despite fewer adhesions"
+   ]
+  },
+  "F15": {
+   "text": "In zone II, partial flexor tendon lacerations involving 60% or less of the tendon cross-sectional area can be treated without tenorrhaphy, with early mobilization. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Partial lacerations 60% width or less: no repair needed"
+   ]
+  },
+  "F16": {
+   "text": "Flexor tendons within zone 2 of the finger receive their primary nutritional supply from diffusion through the synovial sheath, not from direct arterial perfusion. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Zone 2 flexor tendons nourished by synovial diffusion"
+   ]
+  },
+  "F17": {
+   "text": "Partial flexor tendon lacerations greater than 60% of tendon width should be surgically repaired. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Partial flexor tendon lacerations >60% need surgical repair"
+   ]
+  },
+  "F18": {
+   "text": "Flexor tendon lacerations greater than 60% of tendon width are indicated for repair rather than non-repair with early motion. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Flexor tendon lacerations >60% width should be repaired"
+   ]
+  },
+  "F19": {
+   "text": "Vincula are the main blood supply to sheathed flexor tendons, which is why their disruption compromises tendon vascularity. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Vincula are main blood supply to sheathed flexor tendons"
+   ]
+  },
+  "F20": {
+   "text": "Attritional flexor pollicis longus rupture after distal radius fixation is commonly caused by volar plate placement distal to the watershed line or prominent volar plate position, leading to chronic tendinopathy. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Volar plate placement causes attritional FPL rupture"
+   ]
+  },
+  "F21": {
+   "text": "Flexor tendon gap of more than 1 cm after failed repair is treated with tendon grafting rather than primary repair or tendon advancement. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Gap over 1 cm after failed repair needs grafting"
+   ]
+  },
+  "F22": {
+   "text": "Adding a circumferential epitendinous suture improves repair strength and tendon gliding compared with core suture alone without epitendinous suture. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Epitendinous suture adds repair strength and gliding"
+   ]
+  },
+  "F23": {
+   "text": "Two-stage flexor tendon reconstruction requires supple skin, a sensate digit, and adequate vascularity. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Two-stage reconstruction requires supple skin, sensate digit, vascularity"
+   ]
+  },
+  "F24": {
+   "text": "Active muscle-force exercises such as place-and-hold after flexor tendon repair require at least a 4-strand core suture with epitendinous repair. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Core strands needed match rehab: 4 for active, 2 for passive"
+   ]
+  },
+  "F25": {
+   "text": "Wide-awake flexor tendon repair allows inspection of tendon gliding through the A2 pulley and tendon sheath, enabling pulley adjustment to facilitate gliding. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Wide-awake repair: pulley adjustment checks tendon gliding"
+   ]
+  },
+  "F26": {
+   "text": "Epinephrine-induced vasoconstriction can be reversed by phentolamine, an alpha antagonist injected at the same site. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Phentolamine reverses epinephrine-induced digital vasoconstriction"
+   ]
+  },
+  "F27": {
+   "text": "The A1, A3, and A5 flexor tendon pulleys are joint pulleys that arise from the palmar plates of the MP, PIP, and DIP joints, respectively. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: A1, A3, A5 pulleys arise from palmar plates of MCP, PIP, DIP"
+   ]
+  },
+  "F28": {
+   "text": "Loss of both the oblique pulley and the proximal annular pulleys (A1 and Av) causes flexor pollicis longus bowstringing. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Oblique pulley plus annular pulleys loss causes FPL bowstringing"
+   ]
+  },
+  "F29": {
+   "text": "Schoffl classification Grade II flexor pulley injury is defined as complete rupture of the A4 pulley or partial rupture of the A2 or A3 pulley. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Schoffl grade II: complete A4 or partial A2/A3 rupture"
+   ]
+  },
+  "F30": {
+   "text": "Severe (grade IV) flexor pulley injuries require surgical reconstruction, whereas most pulley injuries can be treated nonoperatively. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Grade IV pulley injury needs surgical reconstruction"
+   ]
+  },
+  "R1": {
+   "text": "A Leddy-Packer type III fragment is caught at A4; it is retrieved and reduced anatomically to its bed at the volar base of the distal phalanx before screw or K-wire fixation.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "A cut FPL often retracts into the thenar area or proximal to the carpal tunnel; it is retrieved through a separate distal forearm incision and passed back with a catheter.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R3": {
+   "text": "FPL repairs have a higher rerupture rate than finger flexor repairs, so a strong multistrand core and protected motion are used.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R4": {
+   "text": "If the FPL ends cannot be approximated without tension, lengthen at the musculotendinous junction in the forearm or graft rather than force the repair.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R5": {
+   "text": "The recurrent motor branch of the median nerve is at risk when retrieving the FPL through the thenar region.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R6": {
+   "text": "In zone 5 wrist lacerations, every cut structure is identified and tagged, and the median nerve is distinguished from tendon before any repair.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R7": {
+   "text": "In zone 5 the FDS tendons to middle and ring lie superficial to those of index and small, with FDP deepest; tendons are repaired deep to superficial, then nerves and arteries.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R8": {
+   "text": "Median and ulnar nerves cut at the wrist are repaired epineurially under magnification without tension; a gap that will not close with the wrist neutral needs a graft or conduit.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R9": {
+   "text": "A cut radial or ulnar artery is repaired if the hand is poorly perfused or both are cut; a single artery with a well-perfused hand may be ligated.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R10": {
+   "text": "Wound extension at the wrist uses zigzag or Bruner limbs and does not cross the wrist crease perpendicularly; the carpal tunnel is released when needed for exposure.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R11": {
+   "text": "After zone 5 repair, outcome is driven mainly by nerve recovery, which takes months; ulnar nerve recovery is usually worse than median.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R12": {
+   "text": "The thumb radial digital nerve is superficial and crosses the flexor sheath obliquely near the MCP joint.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  }
+ },
+ "common": {
+  "plan": "Primary core-plus-epitendinous repair of the flexor tendon(s), preserving A2 and A4 pulleys, restoring smooth gliding, and starting protected early motion.",
+  "indication": [
+   {
+    "text": "Complete flexor tendon laceration gets core suture plus circumferential epitendinous repair.",
+    "cite": [
+     "D1",
+     "D62"
+    ]
+   },
+   {
+    "text": "Partial laceration >60% of tendon width should be surgically repaired.",
+    "cite": [
+     "F17",
+     "F18"
+    ]
+   },
+   {
+    "text": "Partial laceration of half width or less, without triggering on full passive motion under digital block, can use early protected motion.",
+    "cite": [
+     "F7",
+     "D2"
+    ]
+   },
+   {
+    "text": "Zone 2 injuries often cut both FDS and FDP; repair both.",
+    "cite": [
+     "D5"
+    ]
+   }
+  ],
+  "setup": [
+   {
+    "text": "Supine, arm on hand table, loupe magnification and lead hand.",
+    "cite": [
+     "D15",
+     "D16"
+    ]
+   },
+   {
+    "text": "Wide-awake (lidocaine with epinephrine, no tourniquet) lets the patient move the digit to test the repair.",
+    "cite": [
+     "D14",
+     "F8",
+     "F2"
+    ]
+   },
+   {
+    "text": "Alternative: regional block or general anesthesia with upper-arm tourniquet, per surgeon preference.",
+    "cite": [
+     "D16"
+    ]
+   },
+   {
+    "text": "Confirm tetanus status and give antibiotics for open wounds per institutional practice.",
+    "cite": [
+     "D17"
+    ]
+   },
+   {
+    "text": "If digital vasospasm follows epinephrine, phentolamine injected at the same site reverses it.",
+    "cite": [
+     "F26"
+    ]
+   }
+  ],
+  "approach": {
+   "name": "Bruner zig-zag incision over the flexor creases, incorporating the laceration",
+   "incision": {
+    "text": "Bruner zig-zag incision based on the flexor creases, incorporating the laceration. Avoid straight incisions crossing creases.",
+    "cite": [
+     "D18"
+    ]
+   },
+   "intervals": [
+    {
+     "text": "Elevate thin skin flaps; identify and gently mobilize the digital neurovascular bundles on each side.",
+     "cite": [
+      "D19",
+      "D29"
+     ]
+    },
+    {
+     "text": "Open the sheath through thin cruciate windows (C1 to C3) or small flaps, preserving A2 and A4.",
+     "cite": [
+      "D20",
+      "D30"
+     ]
+    }
+   ],
+   "exposure": [
+    {
+     "text": "Tendon cut may lie at a different level from the skin wound; distal stump may sit distal to the skin cut if the finger was flexed.",
+     "cite": [
+      "D21"
+     ]
+    }
+   ]
+  },
+  "steps": [
+   {
+    "title": "Inventory injuries",
+    "text": "Inspect and document every injured structure: FDP, FDS, digital nerves and arteries. Trim only frayed tendon ends, conservatively.",
+    "cite": [
+     "D22"
+    ]
+   },
+   {
+    "title": "Retrieve proximal stump",
+    "text": "Milk the stump with wrist and MCP flexion or pass a catheter through the sheath. Do not grasp blindly. Hold with a transverse hypodermic needle.",
+    "cite": [
+     "D23",
+     "K"
+    ]
+   },
+   {
+    "title": "Deliver distal stump",
+    "text": "Flex the DIP and PIP to deliver the distal stump to the wound.",
+    "cite": [
+     "D24"
+    ]
+   },
+   {
+    "title": "Repair FDS first if present",
+    "text": "If FDS is repairable, repair its slips before FDP so FDP passes back through the FDS decussation.",
+    "cite": [
+     "D24"
+    ]
+   },
+   {
+    "title": "Place core suture",
+    "text": "Place a multistrand locking core, dorsally weighted, with about 10 mm purchase, using minimal-touch handling.",
+    "cite": [
+     "D25",
+     "D36",
+     "D74",
+     "F12",
+     "K"
+    ]
+   },
+   {
+    "title": "Place epitendinous suture",
+    "text": "Add a circumferential simple running epitendinous suture.",
+    "cite": [
+     "D26",
+     "D39",
+     "F6",
+     "F22"
+    ]
+   },
+   {
+    "title": "Repair neurovascular injuries",
+    "text": "Repair divided digital nerves and arteries under magnification as indicated.",
+    "cite": [
+     "D27"
+    ]
+   },
+   {
+    "title": "Test the repair",
+    "text": "Check active and passive gliding through the full range before closure. Tighten, debulk or release if needed.",
+    "cite": [
+     "D44",
+     "D45",
+     "D46"
+    ]
+   },
+   {
+    "title": "Close and splint",
+    "text": "Close skin with interrupted nonabsorbable sutures and apply a dorsal blocking splint.",
+    "cite": [
+     "D28"
+    ]
+   }
+  ],
+  "decisions": [
+   {
+    "title": "Repair FDS too?",
+    "text": "If FDS is cut and repairable in zone 2, repair it with FDP; do not sacrifice intact FDS to reconstruct FDP.",
+    "cite": [
+     "D5",
+     "D52"
+    ]
+   },
+   {
+    "title": "How far to advance FDP?",
+    "text": "Advance no more than about 1 cm; more causes quadriga and DIP flexion contracture.",
+    "cite": [
+     "D47",
+     "D66"
+    ]
+   },
+   {
+    "title": "Pulley release?",
+    "text": "Preserve A2 and A4. Release A4 or vent up to half of A2 only if the repair catches.",
+    "cite": [
+     "D45",
+     "D65"
+    ]
+   },
+   {
+    "title": "Repair or graft?",
+    "text": "Failed primary repair, chronic injury, or gap >1 cm favors tendon grafting over direct repair.",
+    "cite": [
+     "F21",
+     "D12",
+     "D51"
+    ]
+   },
+   {
+    "title": "Anesthesia choice",
+    "text": "Wide-awake allows active testing without a tourniquet; block or general allows tourniquet and loupes.",
+    "cite": [
+     "D14",
+     "D16",
+     "F2"
+    ]
+   }
+  ],
+  "danger": [
+   {
+    "structure": "Digital neurovascular bundles",
+    "when": "Flap elevation and sheath opening along lateral borders.",
+    "protect": "Elevate flaps carefully; mobilize bundles gently under magnification.",
+    "cite": [
+     "D29"
+    ]
+   },
+   {
+    "structure": "A2 and A4 pulleys",
+    "when": "Sheath opening and debulking.",
+    "protect": "Use cruciate windows; do not divide unnecessarily. Division risks bowstringing.",
+    "cite": [
+     "D20",
+     "D30",
+     "D48"
+    ]
+   },
+   {
+    "structure": "Vincula and tendon blood supply",
+    "when": "Stump retrieval and retraction.",
+    "protect": "Preserve vincula; they supply the tendon.",
+    "cite": [
+     "D33",
+     "F19"
+    ]
+   },
+   {
+    "structure": "Camper's chiasm at the proximal phalanx",
+    "when": "FDS slip repair with FDP passing through.",
+    "protect": "Restore FDP passage through the FDS decussation.",
+    "cite": [
+     "D34",
+     "D24"
+    ]
+   },
+   {
+    "structure": "Thumb oblique pulley",
+    "when": "Thumb repair with A1 and Av also lost.",
+    "protect": "Preserve oblique pulley to prevent FPL bowstringing.",
+    "cite": [
+     "D32",
+     "F28"
+    ]
+   }
+  ],
+  "postop": {
+   "immobilization": "Dorsal blocking splint: wrist neutral to slight flexion, MCPs flexed, IPs extended. Duration per protocol.",
+   "weight_bearing": "No resisted grip until about 8–12 weeks per protocol.",
+   "motion": "Therapy starts in the first week. Passive protocols (Kleinert, Duran) suit a 2-strand core; active protocols need at least 4 strands.",
+   "dvt": "Not addressed in the evidence; follow institutional prophylaxis policy.",
+   "follow_up": "Therapy starts within the first week; clinic schedule not in evidence.",
+   "red_flags": [
+    "Rerupture or gap, highest risk around 3 weeks, usually at knots.",
+    "Loss of DIP or PIP flexion, or bowstringing.",
+    "Persistent triggering or adhesions; tenolysis only at least 3 months after repair.",
+    "Digital ischemia or new nerve deficit."
+   ],
+   "ask_attending": [
+    "Passive (Kleinert or Duran) or active (place-and-hold) protocol, given strand count?",
+    "Splint angles and duration?",
+    "When to start therapy and when to see the patient?"
+   ],
+   "cite": [
+    "D54",
+    "D60",
+    "D50",
+    "D49",
+    "D56",
+    "D57"
+   ]
+  },
+  "must_know": [
+   {
+    "text": "Complete laceration gets core plus epitendinous repair; partial >60% is repaired.",
+    "cite": [
+     "D1",
+     "F17"
+    ]
+   },
+   {
+    "text": "Number of core strands is the main strength factor; 4–6 strands allow early active motion.",
+    "cite": [
+     "D35",
+     "F5",
+     "D73"
+    ]
+   },
+   {
+    "text": "Locking core with about 10 mm purchase, plus simple running epitendinous suture, gives strongest and best-gliding repair.",
+    "cite": [
+     "F12",
+     "F6",
+     "D64"
+    ]
+   },
+   {
+    "text": "Preserve A2 and A4 (and the thumb oblique pulley) to prevent bowstringing.",
+    "cite": [
+     "D65",
+     "F28"
+    ]
+   },
+   {
+    "text": "Do not advance FDP more than about 1 cm.",
+    "cite": [
+     "D66"
+    ]
+   },
+   {
+    "text": "Wide-awake lets you test gliding and gaps actively before closure.",
+    "cite": [
+     "F2",
+     "D67"
+    ]
+   },
+   {
+    "text": "Jersey finger urgency is set by retraction type; type I needs repair ideally within 7–10 days.",
+    "cite": [
+     "D68",
+     "D80"
+    ]
+   }
+  ],
+  "oral_questions": [
+   {
+    "q": "Name the flexor tendon zones.",
+    "a": "Zone 1 is distal to FDS insertion (FDP only). Zone 2 runs from FDS insertion to distal palmar crease. Zone 3 is palm, zone 4 carpal tunnel, zone 5 proximal to the wrist crease.",
+    "cite": [
+     "D4",
+     "D70"
+    ]
+   },
+   {
+    "q": "When do you repair a partial laceration?",
+    "a": "Repair if over 60% of width. Half width or less without triggering can get early protected motion.",
+    "cite": [
+     "F17",
+     "F7"
+    ]
+   },
+   {
+    "q": "What is the single most important factor for repair strength?",
+    "a": "The number of core strands crossing the repair.",
+    "cite": [
+     "F5",
+     "D72"
+    ]
+   },
+   {
+    "q": "Why not advance FDP more than 1 cm?",
+    "a": "Ulnar FDPs share a muscle belly; over-advancement causes quadriga, adjacent-digit flexion loss and DIP flexion contracture.",
+    "cite": [
+     "D77",
+     "D47"
+    ]
+   },
+   {
+    "q": "Which pulleys must be preserved?",
+    "a": "A2 and A4 in the fingers, and the oblique pulley in the thumb, to prevent bowstringing.",
+    "cite": [
+     "D76"
+    ]
+   },
+   {
+    "q": "When is rerupture most likely and where does it fail?",
+    "a": "Around 3 weeks after repair, typically at the suture knots.",
+    "cite": [
+     "D82",
+     "D50"
+    ]
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "complete_zone2",
+   "label": "Complete laceration, zone 2 (FDS and FDP)",
+   "your_case": "Complete laceration, often zone 2 with both FDS and FDP cut, repaired within about 7–10 days.",
+   "match_terms": [
+    "complete",
+    "zone 2",
+    "zone ii",
+    "zone 2 laceration",
+    "both tendons",
+    "fds and fdp",
+    "complete laceration",
+    "core and epitendinous"
+   ],
+   "is_default": true,
+   "plan": "Core-plus-epitendinous repair of FDP, and FDS first if repairable, then FDP through the decussation.",
+   "approach_name": "",
+   "approach_notes": [
+    {
+     "text": "Keep the Bruner incision over the creases; extend it proximally or distally to reach both stumps.",
+     "cite": [
+      "D18",
+      "K"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Place multistrand locking core through FDP with about 10 mm purchase from the cut edge.",
+     "check": "Strand count (4 to 6), purchase near 10 mm, and no gap on passive motion.",
+     "mistake": "Shallow purchase or grasping loops leave a gap at the knot; rerupture around 3 weeks.",
+     "cite": [
+      "D36",
+      "D74",
+      "F12",
+      "D50"
+     ]
+    },
+    {
+     "step": "Place circumferential simple running epitendinous suture, then test gliding through A2 and the sheath.",
+     "check": "Smooth glide through A2 and the sheath under wide-awake or general testing.",
+     "mistake": "Bulky repair catches at A2; debulk, or release A4 or vent half of A2 only if needed.",
+     "cite": [
+      "D39",
+      "D45",
+      "D78"
+     ]
+    }
+   ],
+   "decisions": [],
+   "danger": [],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Strand count sets protocol: 2 strands suit passive protocols; active motion needs at least 4 strands with epitendinous suture.",
+     "cite": [
+      "D56",
+      "D57",
+      "F24"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "partial_laceration",
+   "label": "Partial laceration, repair",
+   "your_case": "Partial laceration of the flexor tendon, repaired when over 60% of width or triggering, with epitendinous-only repair possible for 60–75% width.",
+   "match_terms": [
+    "partial",
+    "partial laceration",
+    "60%",
+    "percent",
+    "triggering",
+    "split",
+    "partial tear",
+    "epitendinous only",
+    "nicked"
+   ],
+   "is_default": false,
+   "plan": "Surgical repair of the partial laceration: epitendinous-only for 60–75% width; core if the defect or triggering requires it, per attending.",
+   "approach_name": "",
+   "approach_notes": [
+    {
+     "text": "Incision may be smaller; open the sheath only as far as needed to see and repair the defect.",
+     "cite": [
+      "K"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Debride minimally and place running epitendinous suture across the laceration.",
+     "check": "Edges approximate and no gap on full passive motion.",
+     "mistake": "Under-repair: rapid gap formation, triggering or entrapment.",
+     "cite": [
+      "D3",
+      "F3"
+     ]
+    },
+    {
+     "step": "Test under digital block or wide-awake for triggering through full passive flexion and extension.",
+     "check": "No triggering on full passive flexion and extension.",
+     "mistake": "Missed triggering: tendon entrapment and locking; release or repair needed.",
+     "cite": [
+      "D3",
+      "F7"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Core or epitendinous only?",
+     "text": "For 60–75% width, epitendinous alone is enough. Adding core adds bulk without less gapping.",
+     "cite": [
+      "F3",
+      "D40"
+     ]
+    },
+    {
+     "title": "Nonoperative?",
+     "text": "Half width or less, without triggering under digital block, can get early protected motion.",
+     "cite": [
+      "F7",
+      "D2"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Sheath and A2 pulley",
+     "when": "Triggering or entrapment left unrepaired.",
+     "protect": "Repair the defect or release the trigger.",
+     "cite": [
+      "D3"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Epitendinous-only repair has no core strands; confirm protocol with attending before any motion. Active motion needs at least 4 core strands.",
+     "cite": [
+      "F24",
+      "D57"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jersey_finger",
+   "label": "Acute FDP avulsion (jersey finger)",
+   "your_case": "Acute FDP avulsion: DIP cannot flex, finger often rests in slight hyperextension; reattach to distal phalanx.",
+   "match_terms": [
+    "jersey finger",
+    "avulsion",
+    "dip",
+    "fdp avulsion",
+    "leddy",
+    "packer",
+    "reinsertion",
+    "type i",
+    "type ii",
+    "type iii",
+    "retraction",
+    "fdp avulsion"
+   ],
+   "is_default": false,
+   "plan": "Reattach FDP to the distal phalanx (end-to-end or button); fix a type III fragment with screw or K-wire.",
+   "approach_name": "Palmar Bruner incision, extended distally as needed",
+   "approach_notes": [
+    {
+     "text": "Retrieve the retracted FDP through the sheath; avoid blind grasping and preserve vincula.",
+     "cite": [
+      "D23",
+      "D33",
+      "K"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Retrieve FDP and reinsert to distal phalanx (button or bone fixation).",
+     "check": "Tendon reaches distal phalanx with proper tension; check fixation under fluoro.",
+     "mistake": "Over-tension causes quadriga and DIP flexion contracture; do not advance more than about 1 cm.",
+     "cite": [
+      "D41",
+      "D47"
+     ]
+    },
+    {
+     "step": "Type III fragment (caught at A4): retrieve, reduce anatomically to the volar base of the distal phalanx, and fix with screw or K-wire.",
+     "check": "Fluoro shows the fragment anatomically reduced at the distal phalanx base, with no displacement on motion.",
+     "mistake": "Malreduced fragment hampers gliding and fixation; re-reduce before closing.",
+     "cite": [
+      "D41",
+      "D80",
+      "R1"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Repair timing",
+     "text": "Type I is ideally within 7–10 days; type II up to 6 weeks. Retraction, not fragment size, sets urgency.",
+     "cite": [
+      "D10",
+      "D11",
+      "D80"
+     ]
+    },
+    {
+     "title": "Extension block?",
+     "text": "Extension block splinting is not an appropriate substitute for acute FDP avulsion.",
+     "cite": [
+      "D9"
+     ]
+    },
+    {
+     "title": "Direct repair or graft?",
+     "text": "Chronic, retracted FDP: direct repair is generally unreliable; consider graft.",
+     "cite": [
+      "D51",
+      "D12"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Vincula and FDP blood supply",
+     "when": "Palmar retraction shears the vincula.",
+     "protect": "Retrieve the tendon gently and keep the vincular attachments where possible.",
+     "cite": [
+      "D79",
+      "D10"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Full DIP motion may take 4 to 6 months; return to sport is delayed accordingly.",
+     "cite": [
+      "D61"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fpl_thumb",
+   "label": "Thumb FPL laceration",
+   "your_case": "Complete FPL laceration in the thumb; the proximal stump often retracts into the thenar area or forearm.",
+   "match_terms": [
+    "fpl",
+    "flexor pollicis longus",
+    "thumb",
+    "thumb flexor",
+    "thumb ip flexion"
+   ],
+   "is_default": false,
+   "plan": "Retrieve the FPL, through a forearm incision if retracted, then multistrand core plus epitendinous repair with the oblique pulley preserved.",
+   "approach_name": "Thumb Bruner incision, with a separate distal forearm incision for a retracted stump",
+   "approach_notes": [
+    {
+     "text": "The thumb radial digital nerve is superficial and crosses the sheath obliquely near the MCP; find it before opening the sheath.",
+     "cite": [
+      "R12"
+     ]
+    },
+    {
+     "text": "If the stump has retracted, retrieve it through a distal forearm incision and pass it back with a catheter.",
+     "cite": [
+      "R2"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Expose and repair while keeping the oblique pulley.",
+     "check": "Oblique pulley intact and the FPL glides under it.",
+     "mistake": "Losing the oblique pulley with A1 and Av causes FPL bowstringing.",
+     "cite": [
+      "D32",
+      "F28"
+     ]
+    },
+    {
+     "step": "Retrieve the proximal stump without blind grasping and repair without tension.",
+     "check": "Thumb IP rests slightly flexed with the wrist neutral; no gap on passive motion.",
+     "mistake": "Forcing a short tendon together; lengthen in the forearm or graft instead.",
+     "cite": [
+      "R2",
+      "R4",
+      "D46"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Ends will not meet?",
+     "text": "Lengthen at the musculotendinous junction or graft; do not force the repair.",
+     "cite": [
+      "R4"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Thumb oblique pulley",
+     "when": "Sheath opening",
+     "protect": "Open through windows and keep the oblique pulley.",
+     "cite": [
+      "D32",
+      "F28"
+     ]
+    },
+    {
+     "structure": "Recurrent motor branch of the median nerve",
+     "when": "Retrieving the FPL through the thenar region",
+     "protect": "Pass the tendon with a catheter rather than dissecting blindly.",
+     "cite": [
+      "R5"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "FPL repairs rerupture more often than finger repairs; protect the thumb in the dorsal blocking splint.",
+     "cite": [
+      "R3",
+      "D54"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zone5_wrist",
+   "label": "Zone 5 wrist laceration: multiple tendons with nerve injury (spaghetti wrist)",
+   "your_case": "Volar wrist laceration cutting several flexors, often with the median or ulnar nerve and artery.",
+   "match_terms": [
+    "zone 5",
+    "zone v",
+    "spaghetti wrist",
+    "wrist laceration",
+    "volar wrist",
+    "median nerve",
+    "ulnar nerve",
+    "multiple tendons"
+   ],
+   "is_default": false,
+   "plan": "Extend the wound, tag every structure, repair tendons deep to superficial, then repair nerves and arteries under magnification.",
+   "approach_name": "Zigzag extension of the wrist laceration, with carpal tunnel release if needed",
+   "approach_notes": [
+    {
+     "text": "Extend the wound with zigzag limbs; do not cross the wrist crease perpendicularly.",
+     "cite": [
+      "R10"
+     ]
+    },
+    {
+     "text": "Release the carpal tunnel if needed to retrieve distal stumps or see the median nerve.",
+     "cite": [
+      "R10"
+     ]
+    },
+    {
+     "text": "Middle and ring FDS lie superficial to index and small FDS; FDP is deepest.",
+     "cite": [
+      "R7"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Identify and tag every stump before repairing anything.",
+     "check": "Median nerve clearly separated from the tendons; each tendon matched to its digit.",
+     "mistake": "Suturing the median nerve to a tendon, or crossing tendons between digits.",
+     "cite": [
+      "R6",
+      "R7"
+     ]
+    },
+    {
+     "step": "Repair tendons deep to superficial: FDP, then FDS, then wrist flexors.",
+     "check": "Digital cascade restored on wrist tenodesis.",
+     "mistake": "Repairing superficial structures first blocks access to the deep ones.",
+     "cite": [
+      "R7",
+      "D46"
+     ]
+    },
+    {
+     "step": "Repair the median or ulnar nerve epineurially under magnification.",
+     "check": "Fascicles aligned and no tension with the wrist neutral.",
+     "mistake": "Flexing the wrist to close a nerve gap; graft or conduit instead.",
+     "cite": [
+      "R8"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Repair the artery?",
+     "text": "Repair if the hand is poorly perfused or both arteries are cut; a single artery with good perfusion may be ligated.",
+     "cite": [
+      "R9"
+     ]
+    },
+    {
+     "title": "Nerve gap?",
+     "text": "If it will not close with the wrist neutral, use a graft or conduit.",
+     "cite": [
+      "R8"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Median nerve",
+     "when": "Tagging and matching stumps",
+     "protect": "Confirm nerve versus tendon before any suture.",
+     "cite": [
+      "R6"
+     ]
+    },
+    {
+     "structure": "Ulnar nerve and artery",
+     "when": "Ulnar-side wound extension near FCU",
+     "protect": "Identify them before extending the wound ulnarly.",
+     "cite": [
+      "R6"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Dorsal blocking splint and protected motion as for digital repairs.",
+     "cite": [
+      "D54"
+     ]
+    },
+    {
+     "text": "Outcome depends mainly on nerve recovery over months; ulnar recovery is usually worse than median.",
+     "cite": [
+      "R11"
+     ]
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  "Conflict: F16 says zone 2 nutrition is mainly synovial diffusion; F19 says vincula are the main blood supply. Teach both and ask attending.",
+  "Conflict on partial-laceration thresholds: D2 uses 60% or less, F7 half or less, F15 60% or less of cross-sectional area. Confirm the cutoff with attending.",
+  "No evidence for antibiotic choice, tourniquet pressure, suture size, DVT prophylaxis, splint duration or follow-up schedule.",
+  "No evidence for core repair of partial lacerations over 75% width.",
+  "Postop protocol for epitendinous-only repair is not specified in the evidence.",
+  "Chronic or failed reconstruction (two-stage, silicone rod) is a separate procedure and is not covered by these steps."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 4
+  }
+ ]
+}

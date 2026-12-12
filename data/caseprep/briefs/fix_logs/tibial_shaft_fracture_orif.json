@@ -1,0 +1,109 @@
+{
+ "slug": "tibial_shaft_fracture_orif",
+ "fixed": [
+  {
+   "location": "variants[0].critical_moments[0].check",
+   "severity": "major",
+   "before": "AP: 3 mm medial to crest in line with canal; lateral: just distal to plateau-metaphyseal angle.",
+   "after": "AP: just medial to the lateral tibial spine, in line with the canal; lateral: anterior edge of the articular margin."
+  },
+  {
+   "location": "variants[0].plan",
+   "severity": "major",
+   "before": "Reamed intramedullary nail through a semi-extended suprapatellar entry, with reduction and rotation checked before reaming.",
+   "after": "Reamed nail via semi-extended suprapatellar entry: check rotation, centre a ball-tip wire distally, ream to chatter, then interlock distal and proximal."
+  },
+  {
+   "location": "variants[0].decisions / variants[0].danger",
+   "severity": "major",
+   "before": "(no guidewire, reaming, sizing or interlocking content; no screw-related nerve or vessel risks)",
+   "after": "Added decision 'Reaming, sizing and locking' and danger entry for interlocking-screw neurovascular risks."
+  },
+  {
+   "location": "variants[0].critical_moments[2].check",
+   "severity": "minor",
+   "before": "Proximal fragment aligned on lateral image; no apex anterior.",
+   "after": "Proximal fragment aligned on AP and lateral; add blocking screws or a unicortical plate if valgus or procurvatum persists."
+  },
+  {
+   "location": "variants[1].critical_moments[1].step",
+   "severity": "minor",
+   "before": "Fix fibula first if fractured, then tibia.",
+   "after": "If the fibula fracture is simple, consider fixing it first, then tibia; confirm with attending."
+  },
+  {
+   "location": "variants[1].plan (consistency with critical_moments[1])",
+   "severity": "minor",
+   "before": "Anteromedial plate on the flat face, with the fibula fixed first if fractured and rotation checked on fluoroscopy.",
+   "after": "Anteromedial plate on the flat face, a simple fibula fracture fixed first if the attending wishes, and rotation checked on fluoroscopy."
+  },
+  {
+   "location": "common.must_know[1].text",
+   "severity": "minor",
+   "before": "Missed compartment syndrome causes Volkmann contracture and severe disability.",
+   "after": "Missed compartment syndrome causes muscle necrosis, equinus and claw-toe contractures, sensory loss and severe disability."
+  },
+  {
+   "location": "common.oral_questions[5]",
+   "severity": "minor",
+   "before": "Volkmann contracture and severe disability.",
+   "after": "Muscle necrosis, equinus and claw-toe contractures, sensory loss and severe disability."
+  },
+  {
+   "location": "variants[2].match_terms",
+   "severity": "major",
+   "before": "[\"open\", \"open fracture\", \"medial wound\", \"compromised skin\", \"anterolateral\", \"lateral plate\", \"grade iii\", \"contused\"]",
+   "after": "[\"compromised skin\", \"contused\", \"contused skin\", \"anterolateral\", \"lateral plate\", \"lateral plating\", \"skin compromise\"]"
+  },
+  {
+   "location": "variants[2].label",
+   "severity": "major",
+   "before": "Open fracture or compromised medial skin, anterolateral window",
+   "after": "Compromised medial skin, anterolateral plate"
+  },
+  {
+   "location": "variants[2].your_case",
+   "severity": "major",
+   "before": "Open fracture with medial wound or contused medial skin where a medial plate is not possible.",
+   "after": "Distal-third fracture needing a plate where contused or compromised medial skin rules out a medial plate."
+  },
+  {
+   "location": "variants[2].plan",
+   "severity": "major",
+   "before": "Anterolateral window with plate or fixation; antibiotics first; close skin and subcutaneous tissue only, leaving fascia open.",
+   "after": "Anterolateral plate through healthy lateral skin; any open wound is debrided first; close skin and subcutaneous tissue, leaving fascia open."
+  },
+  {
+   "location": "variants[2].decisions[0]",
+   "severity": "major",
+   "before": "{\"title\": \"Antibiotics before incision\", \"text\": \"Time to IV antibiotics is the most important factor in preventing open fracture infection.\", \"cite\": [\"F13\"]}",
+   "after": "{\"title\": \"Open wound present?\", \"text\": \"Antibiotics and tetanus first; formal irrigation and debridement before any plate; most open shaft fractures are nailed instead.\", \"cite\": [\"F13\", \"R6\"]}"
+  },
+  {
+   "location": "variants[2].decisions[1]",
+   "severity": "minor",
+   "before": "Use anterolateral window when medial soft tissues cannot host a plate, including open medial wounds.",
+   "after": "Use the anterolateral window when contused medial skin or a medial wound cannot host a plate."
+  },
+  {
+   "location": "variants[2].weight_bearing",
+   "severity": "minor",
+   "before": "Set by open fracture grade and construct; timeline is attending choice (see ask_attending).",
+   "after": "Set by construct and fracture pattern; timeline is attending choice (see ask_attending)."
+  },
+  {
+   "location": "variants[2].postop_notes[2]",
+   "severity": "minor",
+   "before": "Antibiotic course and wound check per attending; regimen not in packet.",
+   "after": "Wound check per attending; antibiotic course per attending if the fracture was open."
+  }
+ ],
+ "declined": [],
+ "variants_added": [
+  "open_im_nail: Open fracture: irrigation and debridement plus IM nail"
+ ],
+ "structural": [
+  "Added open_im_nail variant; moved 'open', 'open fracture', 'grade iii' routing from the anterolateral plate variant to it.",
+  "Re-scoped variants[2] from 'open fracture or compromised medial skin' to compromised-medial-skin anterolateral plating; id anterolateral_open -> anterolateral_plate."
+ ]
+}

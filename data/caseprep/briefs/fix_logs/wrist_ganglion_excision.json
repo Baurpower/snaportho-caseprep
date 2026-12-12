@@ -1,0 +1,32 @@
+{
+ "slug": "wrist_ganglion_excision",
+ "fixed": [
+  {
+   "location": "variants[2].approach_notes[1]",
+   "severity": "minor",
+   "before": "{\"text\": \"Identify ulnar nerve and artery within the canal before opening the roof.\", \"cite\": [\"K\"]}",
+   "after": "{\"text\": \"Identify the ulnar nerve and artery proximal to the canal, radial to FCU, and trace them distally as you release the roof.\", \"cite\": [\"R1\"]}"
+  },
+  {
+   "location": "variants[2].danger[0]",
+   "severity": "minor",
+   "before": "{\"structure\": \"Ulnar nerve and ulnar artery\", \"when\": \"Dissection within Guyon's canal.\", \"protect\": \"Identify both before opening the roof and dissect the cyst away from them.\", \"cite\": [\"D26\", \"K\"]}",
+   "after": "{\"structure\": \"Ulnar nerve, deep motor branch and ulnar artery\", \"when\": \"Dissection in Guyon's canal and around the hook of hamate.\", \"protect\": \"Trace the nerve from proximal; follow the deep motor branch around the hamate hook before excising the cyst.\", \"cite\": [\"D26\", \"R1\"]}"
+  },
+  {
+   "location": "variants[2].critical_moments[0].check (deep motor branch, same issue)",
+   "severity": "minor",
+   "before": "Nerve and artery identified and separated from the cyst.",
+   "after": "Nerve, deep motor branch and artery identified and separated from the cyst."
+  },
+  {
+   "location": "variants[2].critical_moments[0].cite",
+   "severity": "minor",
+   "before": "[\"D26\", \"K\"]",
+   "after": "[\"D26\", \"R1\"]"
+  }
+ ],
+ "declined": [],
+ "variants_added": [],
+ "structural": []
+}

@@ -1,0 +1,2012 @@
+{
+ "format_version": 1,
+ "slug": "distal_humerus_fracture_orif",
+ "status": "ai_brief",
+ "prompt_version": "brief-v1",
+ "model": "claude-haiku-5-5",
+ "generated_at": "2026-12-09T04:51:08Z",
+ "evidence_base": "ai_draft",
+ "approach_ids": [
+  "distal_humerus_lateral_paraolecranon",
+  "distal_humerus_medial",
+  "distal_humerus_posterior_paratricipital",
+  "distal_humerus_posterior_triceps_elevating"
+ ],
+ "evidence": {
+  "D1": {
+   "text": "Displaced bicolumnar intra-articular fractures (AO/OTA type C, complete articular) in adults are generally treated with ORIF using a separate plate on each column.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: distal-humerus-fractures — Bicolumnar plating construct choice for intra-articular distal humerus fractures",
+    "Orthobullets: distal-humerus-fractures — OA/OTA type A, B and C distal humerus fracture classification"
+   ]
+  },
+  "D2": {
+   "text": "ORIF is generally preferred in younger patients with better bone quality.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: distal-humerus-fractures — Comminuted distal humerus fracture with poor bone quality: fixability and TEA choice"
+   ]
+  },
+  "D3": {
+   "text": "Nondisplaced fractures, or fractures in medically frail low-demand patients, may be managed nonoperatively, with serial radiographs to detect interval displacement.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: distal-humerus-fractures — Treatment options for a comminuted distal humerus fracture in an elderly , low demand patient, (list of 3)",
+    "AAOS ROCK: Distal Humerus Fractures (p.31)"
+   ]
+  },
+  "D4": {
+   "text": "Single-column fractures are classified by Milch; nondisplaced Milch type I fractures can be treated with cast immobilization.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: distal-humerus-fractures — Milch classification and nonoperative management of nondisplaced single-column fractures",
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.742)"
+   ]
+  },
+  "D5": {
+   "text": "Displaced coronal shear fractures of the articular surface require fixation, most typically through a lateral approach rather than a posterior one.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: distal-humerus-fractures — Displaced coronal shear fracture of the distal humeral articular surface"
+   ]
+  },
+  "D6": {
+   "text": "TEA is the preferred alternative for elderly, low-demand, osteoporotic patients with comminuted intra-articular fractures not amenable to stable fixation.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: distal-humerus-fractures — Elderly comminuted intra-articular distal humerus fracture: TEA indication when ORIF is not feasible",
+    "Orthobullets: distal-humerus-fractures — Comminuted distal humerus fracture with poor bone quality: fixability and TEA choice"
+   ]
+  },
+  "D7": {
+   "text": "Semiconstrained TEA is particularly favored in elderly patients with inflammatory arthritis or long-term oral corticosteroid use, in whom ORIF carries high nonunion and fixation-failure risk.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: distal-humerus-fractures — Elderly distal humerus fracture: TEA preference in arthritis, osteoporosis or steroid use and semiconstrained implant benefits",
+    "Orthobullets: distal-humerus-fractures — Distal humerus ORIF: nonunion and fixation failure risk compared with TEA"
+   ]
+  },
+  "D8": {
+   "text": "TEA trade-off: patients are typically restricted to lifting 5-10 lb in the affected arm for life to prevent implant loosening, a complication not seen with ORIF.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: distal-humerus-fractures — Distal humerus TEA: TEA-specific complications and postoperative lifting restriction"
+   ]
+  },
+  "D9": {
+   "text": "Position the patient lateral or prone with the arm supported, the elbow free to flex, and the posterior humerus accessible to fluoroscopy.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Posterior triceps-splitting approach",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Posterior paratricipital approach to the distal humerus"
+   ]
+  },
+  "D10": {
+   "text": "Use preoperative CT with 3D reconstruction or traction radiographs for planning; traction views disimpact telescoped or flexed distal fragments.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "Orthobullets: distal-humerus-fractures — Traction radiographs in distal humerus fracture imaging",
+    "AAOS ROCK: Distal Humerus Fractures (p.31)"
+   ]
+  },
+  "D11": {
+   "text": "Plan before incision: articular comminution, dual-column plating, ulnar nerve handling, and conversion to olecranon osteotomy if visualization is inadequate.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Posterior paratricipital approach to the distal humerus"
+   ]
+  },
+  "D12": {
+   "text": "General anesthesia, with or without a regional block per surgeon and anesthesia preference; consider the need for an early postoperative neurologic exam.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D13": {
+   "text": "Sterile tourniquet high on the arm, or none if proximal exposure is needed, per surgeon preference.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D14": {
+   "text": "Confirm before draping that adequate AP and lateral fluoroscopic images of the distal humerus can be obtained with the arm positioned.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D15": {
+   "text": "Make a posterior incision from the middle-distal humeral junction to the ulnar diaphysis, curving to avoid placing it directly over the olecranon tip.",
+   "kind": "draft:approach",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Posterior paratricipital approach to the distal humerus",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Posterior triceps-splitting approach"
+   ]
+  },
+  "D16": {
+   "text": "Raise full-thickness fasciocutaneous flaps without undermining thin skin.",
+   "kind": "draft:approach",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Posterior triceps-splitting approach",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Posterior paratricipital approach to the distal humerus"
+   ]
+  },
+  "D17": {
+   "text": "Identify, release and protect the ulnar nerve to its first FCU motor branch before deep dissection.",
+   "kind": "draft:approach",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Posterior paratricipital approach to the distal humerus"
+   ]
+  },
+  "D18": {
+   "text": "Approach choice: a simple bicolumnar fracture uses medial and lateral paratricipital windows; intra-articular fracture without anterior comminution uses triceps split or reflection; anterior comminution uses olecranon osteotomy.",
+   "kind": "draft:approach",
+   "source": [
+    "AAOS ROCK: Fractures of the Humeral Shaft (p.29)"
+   ]
+  },
+  "D19": {
+   "text": "Paratricipital: mobilize the triceps off the lateral intermuscular septum and posterior humerus and elevate the anconeus. The intact olecranon remains as a reduction template.",
+   "kind": "draft:approach",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Posterior paratricipital approach to the distal humerus",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Posterior paratricipital approach to the distal humerus"
+   ]
+  },
+  "D20": {
+   "text": "Olecranon osteotomy gives the greatest articular exposure (57%), more than Alonso-Llames triceps-sparing or Campbell triceps-splitting approaches.",
+   "kind": "draft:approach",
+   "source": [
+    "Orthobullets: distal-humerus-fractures — Olecranon osteotomy approach: exposure and osteotomy placement",
+    "Pocket Pimped"
+   ]
+  },
+  "D21": {
+   "text": "Make the osteotomy a chevron with its apex distal, about 2 cm from the olecranon tip, in the bare area between the coronoid and olecranon articular facets.",
+   "kind": "draft:approach",
+   "source": [
+    "Orthobullets: distal-humerus-fractures — Olecranon osteotomy approach: exposure and osteotomy placement",
+    "Orthobullets: olecranon-fractures — Olecranon osteotomy fixation methods"
+   ]
+  },
+  "D22": {
+   "text": "Triceps split runs in the midline from the olecranon tip to the fossa; articular visualization stays limited, and the divided extensor mechanism needs secure repair.",
+   "kind": "draft:approach",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Posterior triceps-splitting approach",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Posterior triceps-splitting approach"
+   ]
+  },
+  "D23": {
+   "text": "The Bryan-Morrey approach gives excellent medial but inadequate lateral exposure.",
+   "kind": "draft:approach",
+   "source": [
+    "Orthobullets: distal-humerus-fractures — Bryan-Morrey approach exposure limitation"
+   ]
+  },
+  "D24": {
+   "text": "If performing an osteotomy, predrill or pretap for the planned fixation before cutting. Start the chevron with a thin saw and complete it with an osteotome, then reflect the fragment with the triceps proximally.",
+   "kind": "draft:key_steps",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D25": {
+   "text": "Reconstruct the articular block first: reduce the trochlea and capitellum, hold with provisional K-wires, and fix so the fracture becomes extra-articular.",
+   "kind": "draft:key_steps",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D26": {
+   "text": "Reattach the articular block to the shaft, restoring the medial and lateral columns.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: distal-humerus-fractures — O'Driscoll principles for bicolumnar distal humerus plating"
+   ]
+  },
+  "D27": {
+   "text": "Apply bicolumnar plates (parallel or orthogonal), achieving compression across both columns through the supracondylar region and shaft.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: distal-humerus-fractures — O'Driscoll principles for bicolumnar distal humerus plating",
+    "Orthobullets: distal-humerus-fractures — Bicolumnar plating construct choice for intra-articular distal humerus fractures"
+   ]
+  },
+  "D28": {
+   "text": "Ulnar nerve: decompress in situ when chronic cubital tunnel syndrome is present. Transpose only if the nerve is under excessive stretch or contacts implants; routine transposition offers no clear benefit.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: distal-humerus-fractures — Ulnar nerve decompression or transposition during distal humerus ORIF",
+    "AAOS ROCK: Distal Humerus Fractures (p.31)"
+   ]
+  },
+  "D29": {
+   "text": "Fix the osteotomy with K-wires plus tension band, or a single large cancellous intramedullary screw directed slightly medially to follow the proximal ulnar varus angle.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: olecranon-fractures — Olecranon osteotomy fixation methods",
+    "Orthobullets: distal-humerus-fractures — Intramedullary screw direction for olecranon osteotomy fixation"
+   ]
+  },
+  "D30": {
+   "text": "Repair the triceps if split or reflected, then perform layered closure over a drain per surgeon preference.",
+   "kind": "draft:key_steps",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D31": {
+   "text": "Ulnar nerve (medial): at risk during exposure, medial plating and retraction. Avoid sustained traction and devascularization during release.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "Orthobullets: distal-humerus-fractures — Distal humerus fracture: ulnar nerve dysfunction after TEA or ORIF",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Posterior paratricipital approach to the distal humerus"
+   ]
+  },
+  "D32": {
+   "text": "Radial nerve: crosses the posterior humerus medial to lateral in the spiral groove with the profunda brachii, then pierces the lateral intermuscular septum. It is at risk with proximal extension.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "Orthobullets: radial-nerve — Radial nerve origin and course through the arm (spiral groove)",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Posterior triceps-splitting approach"
+   ]
+  },
+  "D33": {
+   "text": "The radial nerve can reliably be found about two fingerbreadths (~3.9 cm) proximal to the triceps aponeurosis.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "Orthobullets: distal-humerus-fractures — Radial nerve localization during posterior and posterolateral distal humerus approaches"
+   ]
+  },
+  "D34": {
+   "text": "The radial nerve can also be found by tracing the PABCN proximally from superficial to the lateral intermuscular septum; the PABCN branches ~14.2 cm proximal to the lateral epicondyle.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "Orthobullets: distal-humerus-fractures — Radial nerve localization during posterior and posterolateral distal humerus approaches",
+    "Orthobullets: radial-nerve — Posterior antebrachial cutaneous nerve (PABCN) territory and origin"
+   ]
+  },
+  "D35": {
+   "text": "The radial nerve has not been found in the posterior compartment within 7.5 cm proximal to the radiocapitellar joint (safe zone).",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "Orthobullets: radial-nerve — Radial nerve safe zone proximal to the radiocapitellar joint"
+   ]
+  },
+  "D36": {
+   "text": "AIN: at risk when K-wires or drills overpenetrate the anterior ulnar cortex during osteotomy fixation. Presents as inability to flex the thumb IP or index DIP joint.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "Orthobullets: olecranon-fractures — Anterior interosseous nerve palsy after olecranon fixation",
+    "Orthobullets: distal-humerus-fractures — Anterior interosseous nerve injury after distal humerus surgery"
+   ]
+  },
+  "D37": {
+   "text": "Medial antebrachial cutaneous nerve branches cross distal to the medial epicondyle and are at risk during ulnar nerve release.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "Orthobullets: elbow-anatomy-and-biomechanics — Medial antebrachial cutaneous nerve during ulnar nerve release"
+   ]
+  },
+  "D38": {
+   "text": "Collateral ligaments: release only the posterior MCL band and posterolateral capsule for exposure; preserve the anterior MCL band and the LUCL.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Posterior paratricipital approach to the distal humerus"
+   ]
+  },
+  "D39": {
+   "text": "Dual plating, with a separate plate on each column, is generally accepted as the gold standard for most intra-articular distal humerus fractures.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: distal-humerus-fractures — Bicolumnar plating construct choice for intra-articular distal humerus fractures"
+   ]
+  },
+  "D40": {
+   "text": "Parallel plating is biomechanically more rigid than orthogonal (90-90) plating, but both give adequate stability with no difference in clinical outcomes.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: distal-humerus-fractures — Bicolumnar plating construct choice for intra-articular distal humerus fractures",
+    "AAOS ROCK: Distal Humerus Fractures (p.31)"
+   ]
+  },
+  "D41": {
+   "text": "O'Driscoll principles: pass every distal screw through a plate, use as many and as long screws as possible, and engage as many articular fragments as possible with each screw.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: distal-humerus-fractures — O'Driscoll principles for bicolumnar distal humerus plating"
+   ]
+  },
+  "D42": {
+   "text": "Locking plates are commonly used for comminuted metaphyseal or intra-articular distal humerus fractures.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: distal-humerus-fractures — Locking plate indication in comminuted articular fractures"
+   ]
+  },
+  "D43": {
+   "text": "Tension band constructs convert triceps distraction into articular compression. They require active extension and non-comminuted bone surfaces.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: olecranon-fractures — Olecranon fracture tension band construct indications"
+   ]
+  },
+  "D44": {
+   "text": "Wire tension bands are biomechanically stronger than suture constructs.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: olecranon-fractures — Tension band wire versus suture construct selection"
+   ]
+  },
+  "D45": {
+   "text": "If a temporizing external fixator is used, place distal pins through a mini-open approach; there is no established percutaneous safe zone.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: distal-humerus-fractures — Distal pin placement in external fixation for distal humerus"
+   ]
+  },
+  "D46": {
+   "text": "On AP and lateral fluoroscopy, confirm articular congruity, restored column alignment, and that no screws are intra-articular or in the olecranon or coronoid fossae.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D47": {
+   "text": "Clinically restore the carrying angle (normally about 10-15° valgus).",
+   "kind": "draft:checkpoints",
+   "source": [
+    "Orthobullets: elbow-anatomy-and-biomechanics — Normal elbow carrying angle by sex"
+   ]
+  },
+  "D48": {
+   "text": "Confirm tension band K-wires do not protrude through the volar ulnar cortex, which can impair pronation and supination.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "Orthobullets: olecranon-fractures — Tension band wire hardware complications"
+   ]
+  },
+  "D49": {
+   "text": "Take the elbow through flexion, extension and rotation under direct vision to confirm stable fixation and no hardware impingement before closure.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D50": {
+   "text": "If paratricipital visualization of the articular surface is inadequate, convert to olecranon osteotomy.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Posterior paratricipital approach to the distal humerus",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Posterior paratricipital approach to the distal humerus"
+   ]
+  },
+  "D51": {
+   "text": "Stiffness is the most common complication after distal humerus ORIF; heterotopic ossification is also common (3-42%).",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: distal-humerus-fractures — Complication frequency after distal humerus ORIF",
+    "AAOS ROCK: Distal Humerus Fractures (p.28)"
+   ]
+  },
+  "D52": {
+   "text": "HO risk factors include head injury, delayed internal fixation, double-plate fixation, and bone graft or bone substitute.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "AAOS ROCK: Distal Humerus Fractures (p.28)"
+   ]
+  },
+  "D53": {
+   "text": "Nonunion occurs in roughly 2-10%. It is more common with open fractures, substantial comminution, and low transcondylar or intercondylar patterns.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: distal-humerus-fractures — Complication frequency after distal humerus ORIF",
+    "AAOS ROCK: Distal Humerus Fractures (p.28)"
+   ]
+  },
+  "D54": {
+   "text": "Major wound complications may occur in up to 16% because of the thin posterior soft-tissue envelope; hence the full-thickness flaps and an incision off the olecranon tip.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "AAOS ROCK: Distal Humerus Fractures (p.28)"
+   ]
+  },
+  "D55": {
+   "text": "Postoperative ulnar neuropathy is reported in up to 38%; in situ decompression versus transposition remains controversial.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: distal-humerus-fractures — Distal humerus fracture: ulnar nerve dysfunction after TEA or ORIF",
+    "AAOS ROCK: Distal Humerus Fractures (p.28)"
+   ]
+  },
+  "D56": {
+   "text": "Symptomatic hardware is the most common complication of tension band fixation.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: olecranon-fractures — Tension band wire hardware complications"
+   ]
+  },
+  "D57": {
+   "text": "In elderly comminuted fractures, ORIF carries substantial reoperation (about 25% in the McKee trial) and fixation-failure risk, especially with inflammatory conditions.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: distal-humerus-fractures — Elderly distal humerus fracture: reoperation and major complication rates of TEA versus ORIF",
+    "Orthobullets: distal-humerus-fractures — Distal humerus ORIF: nonunion and fixation failure risk compared with TEA"
+   ]
+  },
+  "D58": {
+   "text": "Salvage TEA after failed ORIF reportedly gives function and motion similar to primary TEA.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: distal-humerus-fractures — Distal humerus fracture: salvage and delayed TEA after ORIF"
+   ]
+  },
+  "D59": {
+   "text": "Goal is early range of motion, with immobilization under 3 weeks.",
+   "kind": "draft:postop",
+   "source": [
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.742)",
+    "AAOS ROCK: Distal Humerus Fractures (p.31)"
+   ]
+  },
+  "D60": {
+   "text": "Olecranon osteotomy and paratricipital approaches allow early motion; Bryan-Morrey and TRAP approaches require protected motion for tendon-to-bone healing.",
+   "kind": "draft:postop",
+   "source": [
+    "Orthobullets: distal-humerus-fractures — Early motion protocols by distal humerus approach"
+   ]
+  },
+  "D61": {
+   "text": "Use a well-padded posterior splint briefly for wound rest, with elevation; splint angle per surgeon preference.",
+   "kind": "draft:postop",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D62": {
+   "text": "Document a postoperative exam of the ulnar, radial and median/AIN nerves.",
+   "kind": "draft:postop",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D63": {
+   "text": "Stiffness is treated first with static-progressive splinting. Refractory cases may need open capsular release including the posterior bundle of the MUCL.",
+   "kind": "draft:postop",
+   "source": [
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.784)",
+    "Orthobullets: distal-humerus-fractures — Open capsular release for elbow stiffness after distal humerus ORIF"
+   ]
+  },
+  "D64": {
+   "text": "Counsel patients: mean arc of motion is about 90-106°, and some lose about 25% of flexion strength.",
+   "kind": "draft:postop",
+   "source": [
+    "AAOS ROCK: Distal Humerus Fractures (p.28)",
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.784)"
+   ]
+  },
+  "D65": {
+   "text": "Wound check at about 10-14 days, then serial radiographs to union; defer strengthening until union, per surgeon preference.",
+   "kind": "draft:postop",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D66": {
+   "text": "Bicolumnar intra-articular fractures are fixed with dual plating, one plate per column; parallel plating is stiffer but clinical outcomes equal orthogonal plating.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D67": {
+   "text": "O'Driscoll principles: every distal screw through a plate, as many and as long screws as possible, each engaging maximal articular fragments, with compression of both columns.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D68": {
+   "text": "Olecranon osteotomy, a distally pointing chevron in the bare area, gives the greatest articular exposure (57%).",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D69": {
+   "text": "The radial nerve crosses the posterior humerus in the spiral groove and can be found about 3.9 cm proximal to the triceps aponeurosis.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D70": {
+   "text": "Ulnar nerve dysfunction is a known complication; routine transposition has no clear benefit and is reserved for nerves under stretch or contacting hardware.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D71": {
+   "text": "Stiffness is the most common complication, followed in frequency by HO, and nonunion occurs in about 2-10%.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D72": {
+   "text": "Early motion is the goal; osteotomy and paratricipital approaches permit it, while Bryan-Morrey and TRAP need protected motion.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D73": {
+   "text": "TEA is reserved for elderly low-demand osteoporotic patients with unfixable comminution and carries a lifelong 5-10 lb lifting restriction.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D74": {
+   "text": "Q: How do you classify this fracture? A: AO/OTA: A extra-articular, B partial articular (single column), C complete articular (both columns). Bicolumnar fractures are described by Jupiter (high-T, low-T, Y, H, medial and lateral lambda, multiplane T); single-column fractures by Milch.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D75": {
+   "text": "Q: Which approach gives the best articular visualization? A: Posterior approach with olecranon osteotomy, about 57% articular exposure, more than triceps-sparing or triceps-splitting approaches.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D76": {
+   "text": "Q: Where and how do you make the osteotomy? A: A chevron with the apex distal, about 2 cm from the tip, in the bare area between the coronoid and olecranon facets.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D77": {
+   "text": "Q: What are O'Driscoll's fixation principles? A: Pass every distal screw through a plate, use as many and as long screws as possible, engage as many articular fragments per screw as possible, and compress both columns at the supracondylar level.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D78": {
+   "text": "Q: Parallel or orthogonal plates? A: Parallel plating is biomechanically more rigid, but both are adequate with no difference in clinical outcomes.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D79": {
+   "text": "Q: Where do you find the radial nerve from posterior? A: About two fingerbreadths (~3.9 cm) proximal to the triceps aponeurosis, or by tracing the PABCN proximally from the lateral intermuscular septum.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D80": {
+   "text": "Q: Do you transpose the ulnar nerve? A: Not routinely; there is no clear benefit. Transpose if it is under excessive stretch or contacts implants; decompress in situ if chronic cubital tunnel syndrome is present.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D81": {
+   "text": "Q: Post-op the patient cannot flex the thumb IP joint. Why, and what do you do? A: AIN injury, likely from K-wire or drill overpenetration of the anterior ulnar cortex. Initial treatment is observation.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D82": {
+   "text": "Q: What is the most common complication of distal humerus ORIF and how is it treated? A: Stiffness. Treat with static-progressive splinting, then open capsular release including the posterior MUCL bundle if needed.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D83": {
+   "text": "Q: When would you do a TEA instead? A: Elderly, low-demand, osteoporotic patients with comminuted fractures not amenable to stable fixation, especially with inflammatory arthritis or steroid use.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D84": {
+   "text": "Q: How does TEA compare with ORIF in the elderly? A: TEA generally gives better early patient-reported outcomes and better 2-year MEPS in an RCT, with similar motion and shorter operative time. Patients have a lifelong 5-10 lb lifting limit.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D85": {
+   "text": "Q: Which approaches allow early motion? A: Olecranon osteotomy and paratricipital. Bryan-Morrey and TRAP need protected motion for tendon-to-bone healing.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D86": {
+   "text": "Q: If you cause a radial nerve palsy, in what order does it recover? A: Proximal to distal: brachioradialis first, then ECRL; EIP last.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D87": {
+   "text": "Q: What are the risk factors for HO after this surgery? A: Head injury, delayed fixation, double-plate fixation, and bone graft or substitute.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "A1": {
+   "text": "[Lateral para-olecranon triceps-on approach] corridor: Anconeus fascial split lateral to ulna with subperiosteal anconeus reflection and limited medial triceps split",
+   "kind": "approach:corridor",
+   "source": [
+    "Lateral para-olecranon triceps-on approach"
+   ]
+  },
+  "A2": {
+   "text": "[Lateral para-olecranon triceps-on approach] positioning: Position lateral or prone with arm supported, elbow freely flexed, and posterior humerus accessible for imaging.",
+   "kind": "approach:positioning",
+   "source": [
+    "Lateral para-olecranon triceps-on approach"
+   ]
+  },
+  "A3": {
+   "text": "[Lateral para-olecranon triceps-on approach] incision: Use a posterior incision from the middle-distal humeral junction to ulnar diaphysis, curving around rather than directly over olecranon tip.",
+   "kind": "approach:incision",
+   "source": [
+    "Lateral para-olecranon triceps-on approach"
+   ]
+  },
+  "A4": {
+   "text": "[Lateral para-olecranon triceps-on approach] superficial interval: Raise full-thickness fasciocutaneous flaps, identify ulnar nerve proximally, release through cubital tunnel to first motor branch, and preserve perineural vessels.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Lateral para-olecranon triceps-on approach"
+   ]
+  },
+  "A5": {
+   "text": "[Lateral para-olecranon triceps-on approach] deep interval: Split anconeus fascia 1 cm lateral to ulna, continue lateral to triceps insertion then into medial triceps, and reflect anconeus/capsule subperiosteally from proximal ulna and lateral column.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Lateral para-olecranon triceps-on approach"
+   ]
+  },
+  "A6": {
+   "text": "[Lateral para-olecranon triceps-on approach] layers: Skin, full-thickness flap, anconeus fascia, subperiosteal anconeus-capsule layer, limited triceps split, then posterior distal humerus.",
+   "kind": "approach:layers",
+   "source": [
+    "Lateral para-olecranon triceps-on approach"
+   ]
+  },
+  "A7": {
+   "text": "[Lateral para-olecranon triceps-on approach] structures at risk: Ulnar nerve and FCU motor branch, radial nerve proximally, collateral ligaments, triceps/anconeus blood supply, and articular cartilage are at risk.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Lateral para-olecranon triceps-on approach"
+   ]
+  },
+  "A8": {
+   "text": "[Lateral para-olecranon triceps-on approach] danger zones: Never tension the mobilized ulnar nerve with a clipped sling; at closure leave it tension free and away from metalwork and sutures.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Lateral para-olecranon triceps-on approach"
+   ]
+  },
+  "A9": {
+   "text": "[Lateral para-olecranon triceps-on approach] exposure: Preserves triceps insertion while exposing posterior articular surface; medial window supports dual plating and conversion to osteotomy is straightforward.",
+   "kind": "approach:exposure",
+   "source": [
+    "Lateral para-olecranon triceps-on approach"
+   ]
+  },
+  "A10": {
+   "text": "[Lateral para-olecranon triceps-on approach] indications: Use primarily for total elbow arthroplasty and selectively for extra-articular or simple intra-articular distal-humerus fractures.",
+   "kind": "approach:indications",
+   "source": [
+    "Lateral para-olecranon triceps-on approach"
+   ]
+  },
+  "A11": {
+   "text": "[Lateral para-olecranon triceps-on approach] closure: Repair reflected collateral ligaments when used, restore anconeus fascia and triceps split, and place ulnar nerve tension free away from sutures and implants.",
+   "kind": "approach:closure",
+   "source": [
+    "Lateral para-olecranon triceps-on approach"
+   ]
+  },
+  "A12": {
+   "text": "[Medial approach to the distal humerus] corridor: Medial epicondylar exposure with ulnar-nerve mobilization and flexor-pronator split anterior to MCL",
+   "kind": "approach:corridor",
+   "source": [
+    "Medial approach to the distal humerus"
+   ]
+  },
+  "A13": {
+   "text": "[Medial approach to the distal humerus] positioning: Position supine or lateral with elbow flexed and medial elbow accessible for nerve release and fluoroscopy.",
+   "kind": "approach:positioning",
+   "source": [
+    "Medial approach to the distal humerus"
+   ]
+  },
+  "A14": {
+   "text": "[Medial approach to the distal humerus] incision: Center incision on medial epicondyle, extending proximally along supracondylar ridge and distally with flexor-pronator mass.",
+   "kind": "approach:incision",
+   "source": [
+    "Medial approach to the distal humerus"
+   ]
+  },
+  "A15": {
+   "text": "[Medial approach to the distal humerus] superficial interval: Protect the posterior medial antebrachial cutaneous branch, then identify ulnar nerve from medial septum through groove to FCU heads.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Medial approach to the distal humerus"
+   ]
+  },
+  "A16": {
+   "text": "[Medial approach to the distal humerus] deep interval: Mobilize ulnar nerve gently; for trochlea split flexor-pronator mass anterior to MCL, elevate muscle/capsule from ridge, and reflect capsule anterior to MCL.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Medial approach to the distal humerus"
+   ]
+  },
+  "A17": {
+   "text": "[Medial approach to the distal humerus] layers: Skin, sensory-nerve plane, ulnar-nerve plane, flexor-pronator fascia, capsule, then medial distal humerus.",
+   "kind": "approach:layers",
+   "source": [
+    "Medial approach to the distal humerus"
+   ]
+  },
+  "A18": {
+   "text": "[Medial approach to the distal humerus] structures at risk: Ulnar nerve and FCU motor branch, medial antebrachial cutaneous nerve, MCL, brachial artery/median nerve anteriorly, and trochlear cartilage are at risk.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Medial approach to the distal humerus"
+   ]
+  },
+  "A19": {
+   "text": "[Medial approach to the distal humerus] danger zones: Keep flexor-pronator split anterior to MCL and preserve the first FCU motor branch during any ulnar-nerve transposition.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Medial approach to the distal humerus"
+   ]
+  },
+  "A20": {
+   "text": "[Medial approach to the distal humerus] exposure: Exposes medial epicondyle and, with protected flexor-pronator/capsular extension, medial trochlea.",
+   "kind": "approach:exposure",
+   "source": [
+    "Medial approach to the distal humerus"
+   ]
+  },
+  "A21": {
+   "text": "[Medial approach to the distal humerus] indications: Use for isolated medial epicondyle avulsion and selected isolated medial trochlear fractures.",
+   "kind": "approach:indications",
+   "source": [
+    "Medial approach to the distal humerus"
+   ]
+  },
+  "A22": {
+   "text": "[Medial approach to the distal humerus] closure: Repair capsule and flexor-pronator origin, ensure MCL stability, and leave ulnar nerve tension free with final position documented.",
+   "kind": "approach:closure",
+   "source": [
+    "Medial approach to the distal humerus"
+   ]
+  },
+  "A23": {
+   "text": "[Posterior paratricipital approach to the distal humerus] corridor: Medial and lateral windows around intact triceps insertion with posterior humeral elevation",
+   "kind": "approach:corridor",
+   "source": [
+    "Posterior paratricipital approach to the distal humerus"
+   ]
+  },
+  "A24": {
+   "text": "[Posterior paratricipital approach to the distal humerus] positioning: Position lateral or prone with arm supported, elbow freely flexed, and posterior humerus accessible to fluoroscopy.",
+   "kind": "approach:positioning",
+   "source": [
+    "Posterior paratricipital approach to the distal humerus"
+   ]
+  },
+  "A25": {
+   "text": "[Posterior paratricipital approach to the distal humerus] incision: Use posterior incision from middle-distal humeral junction to ulnar diaphysis, avoiding direct placement over olecranon tip.",
+   "kind": "approach:incision",
+   "source": [
+    "Posterior paratricipital approach to the distal humerus"
+   ]
+  },
+  "A26": {
+   "text": "[Posterior paratricipital approach to the distal humerus] superficial interval: Raise full-thickness flaps and create an ulnar window after releasing and protecting ulnar nerve to first FCU motor branch.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Posterior paratricipital approach to the distal humerus"
+   ]
+  },
+  "A27": {
+   "text": "[Posterior paratricipital approach to the distal humerus] deep interval: Mobilize triceps from lateral septum and posterior humerus, elevate anconeus posterolaterally, and move intact triceps sleeve medially or laterally for two-window access.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Posterior paratricipital approach to the distal humerus"
+   ]
+  },
+  "A28": {
+   "text": "[Posterior paratricipital approach to the distal humerus] layers: Skin, full-thickness flaps, medial ulnar-nerve window and lateral triceps-anconeus window, then posterior distal humerus.",
+   "kind": "approach:layers",
+   "source": [
+    "Posterior paratricipital approach to the distal humerus"
+   ]
+  },
+  "A29": {
+   "text": "[Posterior paratricipital approach to the distal humerus] structures at risk: Ulnar nerve, radial nerve proximally, anterior MCL band, LUCL, triceps insertion, and articular cartilage are at risk.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Posterior paratricipital approach to the distal humerus"
+   ]
+  },
+  "A30": {
+   "text": "[Posterior paratricipital approach to the distal humerus] danger zones: Only posterior MCL band and posterolateral capsule may be released for exposure; preserve anterior MCL and LUCL.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Posterior paratricipital approach to the distal humerus"
+   ]
+  },
+  "A31": {
+   "text": "[Posterior paratricipital approach to the distal humerus] exposure: Provides medial and lateral column access without triceps detachment or olecranon osteotomy and retains olecranon as reduction template.",
+   "kind": "approach:exposure",
+   "source": [
+    "Posterior paratricipital approach to the distal humerus"
+   ]
+  },
+  "A32": {
+   "text": "[Posterior paratricipital approach to the distal humerus] indications: Use for extra-articular and simple intra-articular distal-humerus fractures, including selected C1-C2 patterns.",
+   "kind": "approach:indications",
+   "source": [
+    "Posterior paratricipital approach to the distal humerus"
+   ]
+  },
+  "A33": {
+   "text": "[Posterior paratricipital approach to the distal humerus] closure: Repair released capsule, restore anconeus/triceps fascial intervals, and leave ulnar nerve tension free away from sutures and metalwork.",
+   "kind": "approach:closure",
+   "source": [
+    "Posterior paratricipital approach to the distal humerus"
+   ]
+  },
+  "A34": {
+   "text": "[Posterior triceps-elevating approach] corridor: Posterior exposure with subperiosteal reflection of the triceps-extensor sleeve from the olecranon toward the radial side",
+   "kind": "approach:corridor",
+   "source": [
+    "Posterior triceps-elevating approach"
+   ]
+  },
+  "A35": {
+   "text": "[Posterior triceps-elevating approach] positioning: Position lateral or prone with the arm supported, the elbow freely flexed beyond 100 degrees, and the posterior humerus accessible for imaging.",
+   "kind": "approach:positioning",
+   "source": [
+    "Posterior triceps-elevating approach"
+   ]
+  },
+  "A36": {
+   "text": "[Posterior triceps-elevating approach] incision: Use a posterior incision from the middle-distal humeral junction toward the ulnar diaphysis, curving around rather than directly over the olecranon tip.",
+   "kind": "approach:incision",
+   "source": [
+    "Posterior triceps-elevating approach"
+   ]
+  },
+  "A37": {
+   "text": "[Posterior triceps-elevating approach] superficial interval: Raise full-thickness fasciocutaneous flaps and identify the ulnar nerve proximally, releasing it through the cubital tunnel to the first FCU motor branch while preserving perineural vessels.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Posterior triceps-elevating approach"
+   ]
+  },
+  "A38": {
+   "text": "[Posterior triceps-elevating approach] deep interval: Detach the triceps insertion and extensor apparatus subperiosteally, or with a thin olecranon bone wafer, then release anconeus and lateral extensor attachments so the sleeve reflects radially.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Posterior triceps-elevating approach"
+   ]
+  },
+  "A39": {
+   "text": "[Posterior triceps-elevating approach] layers: Skin, full-thickness posterior flaps, ulnar-nerve plane, triceps-extensor insertion, posterior capsule, then distal-humeral joint.",
+   "kind": "approach:layers",
+   "source": [
+    "Posterior triceps-elevating approach"
+   ]
+  },
+  "A40": {
+   "text": "[Posterior triceps-elevating approach] structures at risk: Ulnar nerve and FCU motor branch, radial nerve proximally, triceps insertion, collateral ligaments, and articular cartilage are at risk.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Posterior triceps-elevating approach"
+   ]
+  },
+  "A41": {
+   "text": "[Posterior triceps-elevating approach] danger zones: Do not place traction through a clipped ulnar-nerve sling; at closure the nerve must be tension free and separated from sutures and implants.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Posterior triceps-elevating approach"
+   ]
+  },
+  "A42": {
+   "text": "[Posterior triceps-elevating approach] exposure: Provides extensile posterior joint access useful for elbow arthroplasty while avoiding creation of an olecranon osteotomy.",
+   "kind": "approach:exposure",
+   "source": [
+    "Posterior triceps-elevating approach"
+   ]
+  },
+  "A43": {
+   "text": "[Posterior triceps-elevating approach] indications: Use primarily for total elbow arthroplasty and selectively for distal-humerus reconstruction where triceps reflection is acceptable.",
+   "kind": "approach:indications",
+   "source": [
+    "Posterior triceps-elevating approach"
+   ]
+  },
+  "A44": {
+   "text": "[Posterior triceps-elevating approach] closure: Reattach the triceps securely to olecranon with heavy nonabsorbable transosseous locking sutures and document the tension-free final ulnar-nerve position.",
+   "kind": "approach:closure",
+   "source": [
+    "Posterior triceps-elevating approach"
+   ]
+  },
+  "F1": {
+   "text": "In elderly patients with complex, comminuted, intra-articular distal humerus fractures not amenable to stable fixation, total elbow arthroplasty is a preferred alternative to ORIF. (board fact, tested 7x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: TEA indicated for elderly comminuted fractures not amenable to fixation"
+   ]
+  },
+  "F2": {
+   "text": "In elderly patients with complex intra-articular distal humerus fractures, total elbow arthroplasty is associated with better short-term functional outcomes than open reduction internal fixation. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: TEA improves early function and motion versus ORIF in elderly"
+   ]
+  },
+  "F3": {
+   "text": "Postoperative elbow stiffness is the most common complication following ORIF of distal humerus fractures. (board fact, tested 2x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Postoperative elbow stiffness is most common ORIF complication"
+   ]
+  },
+  "F4": {
+   "text": "Elbow stiffness or flexion contracture is the most common complication after open reduction internal fixation of capitellar and trochlear fractures. (board fact, tested 2x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Elbow stiffness is most common complication after capitellar fixation"
+   ]
+  },
+  "F5": {
+   "text": "Compared with ORIF in elderly patients with displaced intra-articular distal humerus fractures, primary semiconstrained total elbow arthroplasty may be associated with decreased revision rates. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: TEA has lower reoperation and revision rates than ORIF"
+   ]
+  },
+  "F6": {
+   "text": "For post-traumatic elbow stiffness with restricted flexion, release of the posterior bundle of the MCL and posterior capsule with osteophyte excision is often used. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Posterior MCL bundle and capsule release for post-traumatic stiffness"
+   ]
+  },
+  "F7": {
+   "text": "Operative treatment of extrinsic elbow contracture of less than 100 degrees with posteromedial heterotopic ossification excision, capsular release, and release of the posterior band of the ulnar collateral ligament can improve range of motion. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Extrinsic contracture under 100 degrees: release and HO excision"
+   ]
+  },
+  "F8": {
+   "text": "A chevron olecranon osteotomy is performed with the apex directed distally, about 2 cm from the palpable olecranon tip. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Chevron olecranon osteotomy apex distal, 2 cm from tip"
+   ]
+  },
+  "F9": {
+   "text": "Salvage total elbow arthroplasty after failed open reduction and internal fixation of a distal humerus fracture provides functional outcomes and range of motion similar to primary total elbow arthroplasty. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Salvage TEA after failed ORIF matches primary TEA outcomes"
+   ]
+  },
+  "F10": {
+   "text": "During a posterior approach to the distal humerus, the radial nerve can reliably be located about two finger-breadths (approximately 3.9 cm) proximal to the triceps aponeurosis. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Radial nerve lies about 3.9 cm proximal to triceps aponeurosis"
+   ]
+  },
+  "F11": {
+   "text": "Bicolumnar parallel plating provides greater biomechanical construct rigidity and strength than orthogonal plating for distal humerus fractures. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Bicolumnar parallel plating stronger than orthogonal"
+   ]
+  },
+  "F12": {
+   "text": "In comminuted distal humerus fractures, distal fragments may be telescoped or flexed on proximal fragments, making CT visualization difficult and traction radiographs useful. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Traction radiographs aid alignment when CT is limited"
+   ]
+  },
+  "F13": {
+   "text": "The olecranon osteotomy and paratricipital (triceps-sparing) approaches allow early range of motion after distal humerus fixation, whereas the Bryan-Morrey and TRAP approaches require protected motion for tendon-to-bone healing. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Approaches allowing early motion versus protected motion"
+   ]
+  },
+  "F14": {
+   "text": "Olecranon osteotomy with tension band fixation for distal humerus fracture is associated with a higher incidence of anterior interosseous nerve injury postoperatively. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Olecranon osteotomy with tension band raises AIN injury risk"
+   ]
+  },
+  "F15": {
+   "text": "The posterior antebrachial cutaneous nerve (PABCN) is a sensory branch of the radial nerve that supplies the posterior distal arm and posterior forearm. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: PABCN is sensory radial nerve branch to posterior arm"
+   ]
+  },
+  "F16": {
+   "text": "Ulnar nerve transposition is reserved for ulnar nerves under excessive stretch or in contact with implants after internal fixation of distal humerus fractures. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Ulnar nerve transposition reserved for stretch or implant contact"
+   ]
+  },
+  "F17": {
+   "text": "Semiconstrained total elbow arthroplasty is the preferred surgical option for elderly patients with comminuted distal humerus fractures, particularly those with inflammatory arthritis or long-term oral corticosteroid use. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Semiconstrained TEA preferred with inflammatory arthritis or steroids"
+   ]
+  },
+  "F18": {
+   "text": "Extensor indicis proprius (EIP), the most distal radial-innervated muscle, is the last to recover after radial nerve injury. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Distal muscles recover last after radial neuropraxia; EIP last"
+   ]
+  },
+  "F19": {
+   "text": "Elbow stiffness with flexion restricted outside a functional arc (about 30-130 degrees) can be debilitating and may be treated with open surgical release. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Stiffness outside 30-130 degree arc treated by open release"
+   ]
+  },
+  "F20": {
+   "text": "To minimize articular surface disruption, the olecranon osteotomy should be placed in the bare area of the olecranon, which lies between the coronoid and olecranon portions of the sigmoid notch. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Olecranon osteotomy placed in bare area of notch"
+   ]
+  },
+  "F21": {
+   "text": "Non-union is a risk of open reduction internal fixation of distal humerus fractures, but it is not a complication of total elbow arthroplasty. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Non-union is an ORIF risk, not a TEA complication"
+   ]
+  },
+  "F22": {
+   "text": "Implant loosening is a complication specific to total elbow arthroplasty rather than open reduction internal fixation. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Implant loosening is a TEA-specific complication"
+   ]
+  },
+  "F23": {
+   "text": "Radial nerve injury at the level of the distal humerus causes loss of extension of the hand and digits, including inability to extend the index finger. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Radial nerve injury causes loss of finger extension"
+   ]
+  },
+  "F24": {
+   "text": "After total elbow arthroplasty, patients are typically restricted to lifting no more than 5-10 pounds in the affected extremity for life to prevent implant loosening. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: No TEA lifting above 5-10 pounds lifelong"
+   ]
+  },
+  "F25": {
+   "text": "O'Driscoll fixation objectives for distal humerus ORIF include passing every screw through a plate, using screws as long as possible, and achieving compression in both columns through the supracondylar region and shaft. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: O'Driscoll fixation goals: screws through plate, compression both columns"
+   ]
+  },
+  "F26": {
+   "text": "In elderly patients with complex distal humerus fractures not amenable to stable fixation, total elbow arthroplasty through a direct posterior triceps-sparing approach is an appropriate definitive surgical option. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Posterior triceps-sparing TEA for elderly distal humerus fracture"
+   ]
+  },
+  "F27": {
+   "text": "Bicolumnar distal humerus fixation with a parallel plate construct is an accepted option, and orthogonal plating is an alternative; both are fixation options after an olecranon osteotomy. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Bicolumnar parallel or orthogonal plating both accepted"
+   ]
+  },
+  "F28": {
+   "text": "With pre-existing chronic cubital tunnel syndrome, decompress the ulnar nerve in situ during distal humerus ORIF. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Chronic cubital tunnel: in situ decompression during ORIF"
+   ]
+  },
+  "F29": {
+   "text": "In posterolateral approaches to the humerus, the PABCN can be identified superficial to the lateral intermuscular septum and traced proximally to locate the radial nerve. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: PABCN locates radial nerve proximally in posterolateral approach"
+   ]
+  },
+  "R1": {
+   "text": "Olecranon osteotomy is indicated for articular comminution (AO C3) or when the articular surface cannot be seen; paratricipital exposure suits extra-articular and simple articular (C1, selected C2) fractures.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "Low extra-articular supracondylar (transcondylar) distal humerus fractures still need a plate on each column; a single plate suits single-column (Milch) or partial articular fractures.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R3": {
+   "text": "Coronal shear capitellum/trochlea fractures (double-arc sign) are fixed supine through a lateral (Kocher or extensile lateral column) approach with anterior-to-posterior headless compression screws, adding a posterolateral buttress plate for posterior comminution.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R4": {
+   "text": "In the lateral elbow approach, keep the forearm pronated and avoid dissection distal to the annular ligament anteriorly to protect the PIN; preserve the LUCL origin to avoid posterolateral instability.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R5": {
+   "text": "Large trochlear extension of a coronal shear fracture may not be reachable laterally and may need olecranon osteotomy or an added medial exposure.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  }
+ },
+ "common": {
+  "plan": "ORIF of a distal humerus fracture: reconstruct the articular surface, reattach it to the shaft, and plate each involved column with compression through the supracondylar region.",
+  "indication": [
+   {
+    "text": "Displaced bicolumnar intra-articular fractures (AO/OTA C, complete articular) in adults are generally treated with ORIF using a separate plate on each column.",
+    "cite": [
+     "D1"
+    ]
+   },
+   {
+    "text": "ORIF is generally preferred in younger patients with better bone quality; elderly low-demand osteoporotic patients may need TEA instead.",
+    "cite": [
+     "D2",
+     "D6",
+     "F1"
+    ]
+   },
+   {
+    "text": "Confirm the decision on CT with 3D reconstruction, using traction views when distal fragments are telescoped or flexed.",
+    "cite": [
+     "D10",
+     "F12"
+    ]
+   }
+  ],
+  "setup": [
+   {
+    "text": "General anesthesia, with or without regional block per anesthesia preference; document a baseline neurologic exam, especially the ulnar nerve.",
+    "cite": [
+     "D12",
+     "D62"
+    ]
+   },
+   {
+    "text": "Posterior approaches: lateral or prone with the arm supported and elbow free to flex. Lateral approach for coronal shear: supine with the arm on a hand table.",
+    "cite": [
+     "D9",
+     "R3"
+    ]
+   },
+   {
+    "text": "Confirm before draping that good AP and lateral fluoroscopic images of the distal humerus can be obtained in the planned position.",
+    "cite": [
+     "D14"
+    ]
+   },
+   {
+    "text": "High sterile tourniquet on the arm, or none if proximal exposure is needed.",
+    "cite": [
+     "D13"
+    ]
+   },
+   {
+    "text": "Have K-wires, a thin saw, osteotome, drill guides, and both plate systems ready; predrill or pretap before any osteotomy.",
+    "cite": [
+     "D24",
+     "K"
+    ]
+   }
+  ],
+  "approach": {
+   "name": "Posterior paratricipital approach (default), converting to olecranon osteotomy if articular visualization is inadequate",
+   "incision": {
+    "text": "Posterior incision from the middle-distal humeral junction to the ulnar diaphysis, curved so it does not sit directly over the olecranon tip.",
+    "cite": [
+     "D15",
+     "A25"
+    ]
+   },
+   "intervals": [
+    {
+     "text": "Full-thickness fasciocutaneous flaps, no undermining of thin skin; identify and release the ulnar nerve to its first FCU motor branch before deep dissection.",
+     "cite": [
+      "D16",
+      "D17",
+      "A26"
+     ]
+    },
+    {
+     "text": "Mobilize the triceps off the lateral intermuscular septum and posterior humerus; elevate the anconeus; the intact olecranon stays as a reduction template.",
+     "cite": [
+      "D19",
+      "A27"
+     ]
+    },
+    {
+     "text": "Medial and lateral windows around the intact triceps insertion, with posterior humeral elevation.",
+     "cite": [
+      "A23",
+      "A28"
+     ]
+    }
+   ],
+   "exposure": [
+    {
+     "text": "Paratricipital exposure gives medial and lateral column access without triceps detachment or olecranon osteotomy.",
+     "cite": [
+      "A31",
+      "D18"
+     ]
+    },
+    {
+     "text": "Paratricipital and olecranon osteotomy approaches both allow early motion afterward.",
+     "cite": [
+      "D60",
+      "F13"
+     ]
+    }
+   ]
+  },
+  "steps": [
+   {
+    "title": "Protect and release the ulnar nerve",
+    "text": "Posterior approaches: find the ulnar nerve proximally, release it through the cubital tunnel to the first FCU motor branch, and keep perineural vessels intact.",
+    "cite": [
+     "D17",
+     "A4"
+    ]
+   },
+   {
+    "title": "Expose both columns",
+    "text": "Make the paratricipital medial and lateral windows, keeping the triceps insertion intact. Confirm the articular surface is visible enough to reduce it.",
+    "cite": [
+     "D18",
+     "D19"
+    ]
+   },
+   {
+    "title": "Reconstruct the articular block",
+    "text": "Reduce the trochlea and capitellum to each other first, hold with provisional K-wires, and fix so the fracture becomes extra-articular.",
+    "cite": [
+     "D25"
+    ]
+   },
+   {
+    "title": "Reattach the block to the shaft",
+    "text": "Restore the medial and lateral columns and reduce the articular block to the shaft under AP and lateral fluoroscopy.",
+    "cite": [
+     "D26"
+    ]
+   },
+   {
+    "title": "Apply the column plates",
+    "text": "Plate each involved column, both for bicolumnar and low supracondylar fractures, parallel or orthogonal. Pass every distal screw through a plate and use the longest screws that fit.",
+    "cite": [
+     "D27",
+     "D39",
+     "D41",
+     "R2"
+    ]
+   },
+   {
+    "title": "Compress both columns",
+    "text": "Achieve compression across both columns through the supracondylar region and shaft, engaging as many articular fragments as possible with each screw.",
+    "cite": [
+     "D25",
+     "D27",
+     "F25"
+    ]
+   },
+   {
+    "title": "Handle the ulnar nerve",
+    "text": "Decompress in situ if chronic cubital tunnel is present; transpose only if the nerve is under excessive stretch or contacts implants.",
+    "cite": [
+     "D28",
+     "F16",
+     "D70"
+    ]
+   },
+   {
+    "title": "Check and close",
+    "text": "Take the elbow through flexion, extension and rotation under direct vision, then repair the triceps if split or reflected and close in layers over a drain per surgeon preference.",
+    "cite": [
+     "D49",
+     "D30"
+    ]
+   }
+  ],
+  "decisions": [
+   {
+    "title": "Dual plate or single plate?",
+    "text": "Dual plating is the standard for bicolumnar fractures; a single plate is not enough to fix both columns.",
+    "cite": [
+     "D39",
+     "D1"
+    ]
+   },
+   {
+    "title": "Parallel or orthogonal plates?",
+    "text": "Parallel is more rigid biomechanically; both are adequate with no difference in clinical outcomes. Choose by fracture pattern and surgeon preference.",
+    "cite": [
+     "D40",
+     "F11",
+     "F27"
+    ]
+   },
+   {
+    "title": "Osteotomy or paratricipital?",
+    "text": "Paratricipital for extra-articular and simple articular (C1, selected C2) fractures. Olecranon osteotomy for articular comminution (C3) or when the articular surface cannot be seen.",
+    "cite": [
+     "A32",
+     "D50",
+     "R1"
+    ]
+   },
+   {
+    "title": "Nonoperative or TEA instead?",
+    "text": "Nondisplaced or frail low-demand patients may be managed without ORIF; elderly comminuted unfixable fractures may need TEA, which carries a lifelong lifting restriction.",
+    "cite": [
+     "D3",
+     "D6",
+     "D8",
+     "F1"
+    ]
+   },
+   {
+    "title": "Transpose the ulnar nerve?",
+    "text": "Not routinely. Transpose only if the nerve is stretched or contacts hardware.",
+    "cite": [
+     "D80",
+     "F16"
+    ]
+   }
+  ],
+  "danger": [
+   {
+    "structure": "Ulnar nerve",
+    "when": "Exposure, medial plating, retraction, sustained traction, devascularization.",
+    "protect": "Identify and release proximally to the FCU branch; no traction; leave tension free and away from metalwork.",
+    "cite": [
+     "D31",
+     "A8",
+     "D17"
+    ]
+   },
+   {
+    "structure": "Radial nerve",
+    "when": "Proximal extension of the approach; spiral groove.",
+    "protect": "Find it about 3.9 cm (two fingerbreadths) proximal to the triceps aponeurosis, or trace the PABCN proximally.",
+    "cite": [
+     "D32",
+     "D33",
+     "D34",
+     "F10"
+    ]
+   },
+   {
+    "structure": "Anterior interosseous nerve",
+    "when": "K-wire or drill overpenetrates the anterior ulnar cortex during osteotomy or fixation.",
+    "protect": "Measure drill and wire depth; check that wires do not protrude through the volar ulnar cortex.",
+    "cite": [
+     "D36",
+     "D48",
+     "F14"
+    ]
+   },
+   {
+    "structure": "Posterior MCL band and LUCL",
+    "when": "Medial or lateral exposure.",
+    "protect": "Release only the posterior MCL band and posterolateral capsule; preserve the anterior MCL band and LUCL.",
+    "cite": [
+     "D38",
+     "A30"
+    ]
+   },
+   {
+    "structure": "Medial antebrachial cutaneous nerve",
+    "when": "Medial dissection near the medial epicondyle.",
+    "protect": "Protect branches crossing distal to the medial epicondyle.",
+    "cite": [
+     "D37"
+    ]
+   },
+   {
+    "structure": "Thin posterior skin",
+    "when": "Wide flaps or undermining.",
+    "protect": "Full-thickness flaps without undermining; incision away from the olecranon tip.",
+    "cite": [
+     "D16",
+     "D54"
+    ]
+   }
+  ],
+  "postop": {
+   "immobilization": "Well-padded posterior splint briefly for wound rest and elevation; keep immobilization under 3 weeks.",
+   "weight_bearing": "Non-weight-bearing through the operative arm.",
+   "motion": "Early active and passive range of motion, protected per approach; defer strengthening until union.",
+   "dvt": "Not in provided evidence; use institutional prophylaxis protocol.",
+   "follow_up": "Wound check at about 10-14 days, then serial radiographs to union.",
+   "red_flags": [
+    "Inability to flex thumb IP or index DIP (AIN).",
+    "New wrist or finger drop (radial nerve).",
+    "New ulnar numbness or weakness (ulnar nerve).",
+    "Wound drainage, erythema or dehiscence (thin posterior envelope).",
+    "Progressive loss of elbow motion despite splinting (stiffness)."
+   ],
+   "ask_attending": [
+    "Splint angle and duration within the 3-week limit?",
+    "Start active motion immediately or after the splint is removed?",
+    "Drain removal timing?",
+    "Sling or no sling after splint?"
+   ],
+   "cite": [
+    "D59",
+    "D61",
+    "D62",
+    "D65",
+    "D82",
+    "D54",
+    "K"
+   ]
+  },
+  "must_know": [
+   {
+    "text": "Bicolumnar intra-articular fractures are fixed with dual plating, one plate per column.",
+    "cite": [
+     "D1",
+     "D66"
+    ]
+   },
+   {
+    "text": "O'Driscoll: every distal screw through a plate, as many and as long screws as possible, each engaging maximal articular fragments, compress both columns.",
+    "cite": [
+     "D41",
+     "D67",
+     "F25"
+    ]
+   },
+   {
+    "text": "Olecranon osteotomy with a distal chevron in the bare area gives the greatest articular exposure (57%).",
+    "cite": [
+     "D20",
+     "D68",
+     "F8",
+     "F20"
+    ]
+   },
+   {
+    "text": "Radial nerve is about 3.9 cm proximal to the triceps aponeurosis, in the spiral groove.",
+    "cite": [
+     "D33",
+     "D69",
+     "F10"
+    ]
+   },
+   {
+    "text": "Routine ulnar nerve transposition has no clear benefit; transpose only for stretch or hardware contact.",
+    "cite": [
+     "D70",
+     "F16"
+    ]
+   },
+   {
+    "text": "Stiffness is the most common complication; heterotopic ossification is next; nonunion occurs in about 2-10%.",
+    "cite": [
+     "F3",
+     "D51",
+     "D71",
+     "D53"
+    ]
+   },
+   {
+    "text": "Early motion is the goal; paratricipital and osteotomy approaches permit it.",
+    "cite": [
+     "D59",
+     "D72",
+     "F13"
+    ]
+   }
+  ],
+  "oral_questions": [
+   {
+    "q": "How do you classify this fracture?",
+    "a": "AO/OTA C (complete articular, both columns). Bicolumnar patterns are described by Jupiter; single column by Milch.",
+    "cite": [
+     "D74"
+    ]
+   },
+   {
+    "q": "Which approach gives the best articular visualization?",
+    "a": "Posterior approach with olecranon osteotomy, about 57% articular exposure, more than triceps-sparing or triceps-splitting approaches.",
+    "cite": [
+     "D75",
+     "D20"
+    ]
+   },
+   {
+    "q": "Where and how do you make the osteotomy?",
+    "a": "Chevron with the apex distal, about 2 cm from the tip, in the bare area between the coronoid and olecranon facets.",
+    "cite": [
+     "D76",
+     "D21",
+     "F8"
+    ]
+   },
+   {
+    "q": "Parallel or orthogonal plates?",
+    "a": "Parallel is more rigid biomechanically; both are adequate with no clinical outcome difference.",
+    "cite": [
+     "D78",
+     "F11"
+    ]
+   },
+   {
+    "q": "Where do you find the radial nerve from posterior?",
+    "a": "About two fingerbreadths (~3.9 cm) proximal to the triceps aponeurosis, or trace the PABCN proximally from the lateral intermuscular septum.",
+    "cite": [
+     "D79",
+     "F10",
+     "F29"
+    ]
+   },
+   {
+    "q": "Do you transpose the ulnar nerve?",
+    "a": "Not routinely. Transpose if under stretch or contacting implants; decompress in situ for chronic cubital tunnel.",
+    "cite": [
+     "D80",
+     "F16",
+     "F28"
+    ]
+   }
+  ],
+  "_placeholder": null
+ },
+ "variants": [
+  {
+   "id": "bicolumnar_no_anterior_comminution",
+   "label": "Bicolumnar simple articular or low supracondylar (paratricipital dual plating)",
+   "your_case": "Bicolumnar fracture, simple articular (C1, selected C2) or low extra-articular supracondylar, with the joint visible through paratricipital windows.",
+   "match_terms": [
+    "bicolumnar",
+    "c1",
+    "c2",
+    "simple articular",
+    "complete articular",
+    "supracondylar",
+    "transcondylar",
+    "extra-articular",
+    "extraarticular",
+    "ao a",
+    "paratricipital",
+    "dual plate",
+    "t fracture",
+    "y fracture"
+   ],
+   "is_default": true,
+   "plan": "Paratricipital dual-plate fixation of both columns after articular block reconstruction, keeping the olecranon intact as a template.",
+   "approach_name": "",
+   "approach_notes": [
+    {
+     "text": "Keep the olecranon intact as the reduction template; medial and lateral windows give access to both columns.",
+     "cite": [
+      "D19",
+      "A31"
+     ]
+    },
+    {
+     "text": "Adequate triceps mobilization needs posterior humeral elevation; convert if the articular surface cannot be seen.",
+     "cite": [
+      "A27",
+      "D50"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Reduce the trochlea and capitellum to each other and hold with provisional K-wires before attaching to the shaft.",
+     "check": "Articular congruity on AP and lateral fluoroscopy; no step-off through the trochlear groove.",
+     "mistake": "Reducing to the shaft first leaves a malrotated or stepped articular block that cannot be corrected after plating.",
+     "cite": [
+      "D25",
+      "D46"
+     ]
+    },
+    {
+     "step": "Place the two column plates and compress both columns through the supracondylar region.",
+     "check": "Screws through plates, engaging articular fragments, none intra-articular or in the olecranon or coronoid fossae on AP and lateral views.",
+     "mistake": "Short or non-plate-fixed distal screws lose fixation; intra-articular screws block motion and cause stiffness.",
+     "cite": [
+      "D41",
+      "D46",
+      "D27"
+     ]
+    },
+    {
+     "step": "Confirm the carrying angle and finish with active elbow motion under direct vision.",
+     "check": "Carrying angle about 10-15 degrees valgus; stable motion without hardware impingement.",
+     "mistake": "Varus malalignment or impingement is found too late to fix once closed.",
+     "cite": [
+      "D47",
+      "D49"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Plate orientation",
+     "text": "Parallel or orthogonal; pick by fracture pattern. Both are accepted.",
+     "cite": [
+      "D40",
+      "F27"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Ulnar nerve",
+     "when": "Medial plate placement and retraction.",
+     "protect": "Release proximally; no traction; transpose only if stretched or contacting hardware.",
+     "cite": [
+      "D31",
+      "D28"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Early motion is permitted with paratricipital approach; protect only as needed for wound rest.",
+     "cite": [
+      "D60",
+      "F13"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "anterior_comminution_osteotomy",
+   "label": "Articular comminution (C3) or joint not visible (olecranon osteotomy)",
+   "your_case": "Bicolumnar fracture with articular comminution (C3), or an articular surface not visible through paratricipital windows, requiring olecranon osteotomy.",
+   "match_terms": [
+    "c3",
+    "articular comminution",
+    "comminuted articular",
+    "multifragmentary",
+    "olecranon osteotomy",
+    "poor visualization",
+    "osteotomy",
+    "chevron",
+    "coronoid",
+    "bryan morrey"
+   ],
+   "is_default": false,
+   "plan": "Olecranon osteotomy for articular access, then dual-column plating of the articular block, then tension band or intramedullary fixation of the osteotomy.",
+   "approach_name": "Posterior approach with chevron olecranon osteotomy",
+   "approach_notes": [
+    {
+     "text": "Predrill or pretap for the planned fixation before cutting; start the chevron with a thin saw and finish with an osteotome.",
+     "cite": [
+      "D24"
+     ]
+    },
+    {
+     "text": "Chevron apex distal about 2 cm from the olecranon tip, in the bare area between coronoid and olecranon facets.",
+     "cite": [
+      "D21",
+      "F8",
+      "F20"
+     ]
+    },
+    {
+     "text": "Reflect the osteotomy fragment with the triceps proximally.",
+     "cite": [
+      "D24"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Make the chevron osteotomy in the bare area with the apex distal, and reflect the fragment with the triceps.",
+     "check": "Osteotomy sits about 2 cm from the tip, between coronoid and olecranon facets, not through either articular facet.",
+     "mistake": "Osteotomy through an articular facet creates a new step-off; placed too proximally weakens the fragment.",
+     "cite": [
+      "D21",
+      "F20",
+      "D76"
+     ]
+    },
+    {
+     "step": "Fix the osteotomy with K-wires plus tension band or one large cancellous intramedullary screw directed slightly medially.",
+     "check": "Wire tips stop short of the anterior ulnar cortex on lateral fluoroscopy; no volar protrusion.",
+     "mistake": "Overpenetrating anterior cortex injures the AIN; tension band needs non-comminuted surfaces or it fails.",
+     "cite": [
+      "D29",
+      "D36",
+      "D43",
+      "D48"
+     ]
+    },
+    {
+     "step": "Repair the osteotomy and triceps before closing.",
+     "check": "Osteotomy compressed without gap; triceps secure to the olecranon.",
+     "mistake": "Loose osteotomy nonunions; symptomatic hardware from tension band.",
+     "cite": [
+      "D30",
+      "D56"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Tension band or intramedullary screw?",
+     "text": "Tension band needs active extension and non-comminuted surfaces; intramedullary screw is an alternative for the osteotomy.",
+     "cite": [
+      "D43",
+      "D29"
+     ]
+    },
+    {
+     "title": "Osteotomy or triceps-sparing?",
+     "text": "Choose osteotomy for articular comminution (C3) or when the articular surface cannot be seen through paratricipital windows.",
+     "cite": [
+      "D50",
+      "R1"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Anterior interosseous nerve",
+     "when": "Osteotomy fixation with K-wires or drills.",
+     "protect": "Limit penetration of the anterior ulnar cortex; check for protrusion; osteotomy with tension band carries higher AIN injury rate.",
+     "cite": [
+      "D36",
+      "F14"
+     ]
+    },
+    {
+     "structure": "Triceps insertion",
+     "when": "Osteotomy reflection and repair.",
+     "protect": "Repair the osteotomy and triceps securely.",
+     "cite": [
+      "D30",
+      "A44"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Osteotomy and paratricipital approaches allow early motion; osteotomy fixation must hold for early motion.",
+     "cite": [
+      "D60",
+      "F13"
+     ]
+    },
+    {
+     "text": "Watch for symptomatic hardware and, after tension band, anterior interosseous nerve function.",
+     "cite": [
+      "D56",
+      "F14"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "single_column_extra_articular",
+   "label": "Single-column or partial articular (AO B, Milch): one column plate",
+   "your_case": "Single-column (Milch) or partial articular fracture fixed with one column plate. Low extra-articular supracondylar fractures still get a plate on each column.",
+   "match_terms": [
+    "single column",
+    "milch",
+    "ao b",
+    "partial articular",
+    "lateral column",
+    "medial column",
+    "condyle"
+   ],
+   "is_default": false,
+   "plan": "Single plate on the involved column through paratricipital exposure; nondisplaced Milch I can be managed in a cast.",
+   "approach_name": "",
+   "approach_notes": [
+    {
+     "text": "Paratricipital approach is appropriate for extra-articular and simple intra-articular fractures, including selected C1-C2 patterns.",
+     "cite": [
+      "A32",
+      "R2"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Reduce the articular fragment and confirm the single column or extra-articular pattern before plating.",
+     "check": "Reduction on AP and lateral fluoroscopy; no articular step-off.",
+     "mistake": "Unrecognized articular extension leaves an incongruent surface and early failure.",
+     "cite": [
+      "D4",
+      "D46"
+     ]
+    },
+    {
+     "step": "Place a single plate on the involved column with screws through the plate and as long as possible.",
+     "check": "Screws engage bone without intra-articular or fossa penetration on fluoroscopy.",
+     "mistake": "Screws entering the joint or fossa limit motion and cause stiffness.",
+     "cite": [
+      "D41",
+      "D46"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Operate or cast?",
+     "text": "Nondisplaced Milch type I may be treated with cast immobilization; displaced or unstable fractures need fixation.",
+     "cite": [
+      "D4",
+      "D3"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Ulnar nerve",
+     "when": "Exposure to the medial column.",
+     "protect": "Release and protect ulnar nerve before deep dissection.",
+     "cite": [
+      "D17"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Early motion is the goal; defer strengthening until union.",
+     "cite": [
+      "D59",
+      "D65"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "coronal_shear",
+   "label": "Coronal shear capitellum or trochlea fracture (lateral approach, headless screws)",
+   "your_case": "Coronal-plane shear fracture of the capitellum, with or without trochlear extension (double-arc sign), fixed through a lateral approach.",
+   "match_terms": [
+    "capitellum",
+    "capitellar",
+    "trochlea",
+    "coronal shear",
+    "double arc",
+    "dubberley",
+    "hahn-steinthal",
+    "kocher"
+   ],
+   "is_default": false,
+   "plan": "Supine on a hand table. Lateral approach, reduce the anterior articular fragment, fix with headless compression screws, and buttress the lateral column if the posterior condyle is comminuted.",
+   "approach_name": "Lateral (Kocher or extensile lateral column) approach",
+   "approach_notes": [
+    {
+     "text": "Supine with the arm on a hand table. This variant does not use lateral or prone positioning.",
+     "cite": [
+      "R3"
+     ]
+    },
+    {
+     "text": "Use the Kocher interval, or elevate brachioradialis and ECRL off the lateral supracondylar ridge to open the anterior capsule.",
+     "cite": [
+      "R3",
+      "D5"
+     ]
+    },
+    {
+     "text": "Stay anterior to the LUCL and keep the forearm pronated to move the PIN away.",
+     "cite": [
+      "R4"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Open the anterior capsule above the lateral collateral complex.",
+     "check": "LUCL origin intact on the lateral epicondyle, forearm pronated, no anterior dissection distal to the annular ligament.",
+     "mistake": "Releasing the LUCL causes posterolateral instability. Distal anterior dissection injures the PIN.",
+     "cite": [
+      "R4"
+     ]
+    },
+    {
+     "step": "Reduce the anterior articular fragment and fix with two or more anterior-to-posterior headless compression screws.",
+     "check": "Lateral fluoro shows the double arc gone and screw heads buried below cartilage.",
+     "mistake": "Proud screw heads damage the radial head. An unrecognized trochlear piece loses reduction.",
+     "cite": [
+      "R3",
+      "D5"
+     ]
+    },
+    {
+     "step": "Look for posterior condylar comminution before closing.",
+     "check": "Fragment stable through full flexion and extension under fluoro; lateral column buttressed if the posterior condyle is comminuted.",
+     "mistake": "Screws alone across posterior comminution lose fixation.",
+     "cite": [
+      "R3"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Screws alone or plate?",
+     "text": "Screws alone with an intact posterior condyle. Add a posterolateral buttress plate for posterior comminution.",
+     "cite": [
+      "R3"
+     ]
+    },
+    {
+     "title": "Large trochlear extension?",
+     "text": "If the trochlear fragment cannot be reached laterally, add a medial exposure or convert to olecranon osteotomy.",
+     "cite": [
+      "R5"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Posterior interosseous nerve",
+     "when": "Anterior capsular dissection distal to the radiocapitellar joint",
+     "protect": "Keep the forearm pronated and stay above the annular ligament anteriorly.",
+     "cite": [
+      "R4"
+     ]
+    },
+    {
+     "structure": "LUCL",
+     "when": "Lateral exposure and capsular release",
+     "protect": "Stay anterior to it and preserve its epicondylar origin; repair it if released.",
+     "cite": [
+      "R4"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Early protected motion once the wound allows. Stiffness is the most common complication.",
+     "cite": [
+      "F4"
+     ]
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  "No evidence on DVT prophylaxis, antibiotic duration, or drain timing.",
+  "No numeric range-of-motion protocol or splint angle; attending preference.",
+  "No evidence on exact plate system, screw lengths, or K-wire diameters.",
+  "No evidence on postoperative sling duration or return-to-activity timing.",
+  "Ulnar nerve transposition outcome data not in evidence; only indications given."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 17
+  }
+ ]
+}

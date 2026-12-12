@@ -1,0 +1,32 @@
+{
+ "slug": "distal_femur_periprosthetic_orif",
+ "fixed": [
+  {
+   "location": "variants[1].critical_moments[0]",
+   "severity": "minor",
+   "before": "step: Start point in notch or open box | check: Lateral fluoro: start point posterior in the CR notch, nail centered in the canal. | mistake: Anterior start point or burring an undersized box puts metal debris in the joint; extension deformity follows.",
+   "after": "step: Start point in notch or open box | check: Lateral fluoro: start point posterior in the CR notch, nail centered in the canal. | mistake: An anterior start strikes the femoral component and burring sheds metal debris; the obligatory posterior start tends to leave the distal fragment in extension, so check the lateral."
+  },
+  {
+   "location": "common.plan",
+   "severity": "minor",
+   "before": "Fix a displaced periprosthetic distal femur fracture around a well-fixed TKA component with an indirectly reduced, submuscular locked lateral plate spanning the full femoral stem.",
+   "after": "Fix a displaced periprosthetic distal femur fracture around a well-fixed TKA component with an indirectly reduced, submuscular locked lateral plate spanning most of the femur, overlapping any ipsilateral hip stem."
+  },
+  {
+   "location": "common.decisions[4]",
+   "severity": "minor",
+   "before": "title: Infection screen first? | text: If hardware is failing with pain, effusion or limited motion, rule out periprosthetic joint infection before revision.",
+   "after": "title: Infection screen first? | text: Check ESR and CRP preop for every periprosthetic fracture; aspirate if elevated or if there was pre-injury pain, before committing to fixation."
+  },
+  {
+   "location": "common.must_know[0]",
+   "severity": "minor",
+   "before": "text: Well-fixed component with adequate stock is fixed; loose component or poor stock is revised or replaced (DFR).",
+   "after": "text: Lewis-Rorabeck: I nondisplaced, II displaced with a well-fixed component (fix), III loose component (revise or distal femoral replacement)."
+  }
+ ],
+ "declined": [],
+ "variants_added": [],
+ "structural": []
+}

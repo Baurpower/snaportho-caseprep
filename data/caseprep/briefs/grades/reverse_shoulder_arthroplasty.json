@@ -1,0 +1,58 @@
+{
+ "slug": "reverse_shoulder_arthroplasty",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "certified",
+ "brief_generated_at": "2026-12-09T04:57:10Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship_after_fixes",
+ "scores": {
+  "accuracy": 4,
+  "safety": 3,
+  "completeness": 3,
+  "variants": 3,
+  "oral_board": 3
+ },
+ "issues": [
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "common.decisions[2]",
+   "quote": "Set stem height and version so the deltoid is tensioned and the implant is stable at trial.",
+   "problem": "Warns only about under-tensioning. Over-lengthening the arm causes acromial or scapular spine stress fracture and brachial plexus traction injury, both classic RSA complications that appear nowhere in the brief.",
+   "fix": "Tension the deltoid enough for stability without over-lengthening. Excess lengthening risks acromial or scapular spine stress fracture and brachial plexus traction palsy."
+  },
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "common.postop.red_flags[0]",
+   "quote": "New axillary nerve deficit or deltoid weakness",
+   "problem": "Red flags leave out acromial or scapular spine stress fracture: new focal acromial pain with loss of elevation weeks after surgery, which is RSA-specific and commonly tested.",
+   "fix": "New axillary nerve deficit or deltoid weakness. New focal acromial or scapular spine pain with loss of elevation weeks postop: acromial stress fracture."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.danger[0]",
+   "quote": "Retract with care inferiorly; keep retractors superficial to the nerve on the deep deltoid surface.",
+   "problem": "Unclear guidance. In the deltopectoral approach the nerve is protected by palpating it at the inferior subscapularis border (tug test) and releasing the inferior capsule close to bone with the arm in external rotation.",
+   "fix": "Palpate the nerve at the inferior subscapularis border (tug test). Release the inferior capsule off the humerus or glenoid rim with the arm externally rotated and a retractor protecting it."
+  },
+  {
+   "severity": "minor",
+   "confidence": "low",
+   "location": "variants[1].critical_moments[1]",
+   "quote": "STEP: Subscapularis and humeral exposure through split",
+   "problem": "In the superolateral approach the humeral head is delivered through the superior cuff defect, and the subscapularis is usually left intact, which is one of the approach's advantages.",
+   "fix": "STEP: Deliver the humeral head through the superior cuff defect, preserving the subscapularis where possible."
+  }
+ ],
+ "missing_variants": [
+  "RSA for proximal humerus fracture in the elderly (tuberosity repair, stem height from pectoralis major insertion or gothic arch, often cemented)",
+  "RSA with glenoid bone loss or severe retroversion needing bone graft or augmented baseplate",
+  "Revision of failed hemiarthroplasty or anatomic TSA to RSA"
+ ],
+ "summary": "Approach, nerve and notching content is correct and safe. The brief leaves out the risks of over-tensioning (acromial stress fracture, plexus traction) and has no fracture variant, which is a common RSA indication."
+}

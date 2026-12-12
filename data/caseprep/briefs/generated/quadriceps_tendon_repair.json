@@ -1,0 +1,980 @@
+{
+ "format_version": 1,
+ "slug": "quadriceps_tendon_repair",
+ "status": "ai_brief",
+ "prompt_version": "brief-v1",
+ "model": "claude-haiku-5-5",
+ "generated_at": "2026-12-09T04:56:59Z",
+ "evidence_base": "certified",
+ "approach_ids": [],
+ "evidence": {
+  "D1": {
+   "text": "Complete quadriceps-tendon rupture with loss of extensor-mechanism continuity. Primary structure at risk during exposure: Infrapatellar branch of saphenous nerve.",
+   "kind": "certified:overview",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D2": {
+   "text": "Quadriceps tendon: 2-4 distinct layers (anterior rectus femoris, middle vastus medialis + vastus lateralis, deep vastus intermedius). Inserts on superior patella pole with retinacular expansions.",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D3": {
+   "text": "Complete rupture: palpable gap, inability to actively extend knee against gravity or straight leg raise. Partial may have intact extension but weakness/pain. MRI/US for confirmation.",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D4": {
+   "text": "Superior pole of patella is the insertion; retinacula (medial/lateral) provide important extensions for repair and stability. Suprapatellar pouch communicates with joint.",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D5": {
+   "text": "Patellofemoral tracking: quad tendon repair affects extensor mechanism and patellar position/tracking on trochlea. Assess after repair.",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D6": {
+   "text": "Sensory: infrapatellar branch of saphenous may be at risk in anterior incisions; protect if encountered.",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D7": {
+   "text": "Repair: transpatellar tunnels or anchors/sutures through tendon layers + retinacula. Chronic may need V-Y or graft augmentation.",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D8": {
+   "text": "Anterior midline or slightly medial incision over the tendon gap and superior patella. Develop subcutaneous plane, protect any saphenous branches. Expose the ruptured tendon ends and superior patella pole.",
+   "kind": "certified:surgical_approach_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D9": {
+   "text": "Repair: freshen tendon ends. Use heavy non-absorbable suture in Krackow or similar through the 2-4 layers. Pass through transpatellar bone tunnels or use anchors/screws in superior patella. Repair retinacula for stability and tracking.",
+   "kind": "certified:surgical_approach_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D10": {
+   "text": "Post-repair: assess tracking on trochlea, tension, and stability. Close in layers. Protect repair post-op (brace, limited flexion initially).",
+   "kind": "certified:surgical_approach_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D11": {
+   "text": "Infrapatellar branch of saphenous nerve",
+   "kind": "certified:structures_at_risk",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D12": {
+   "text": "Superior patella pole and retinacula",
+   "kind": "certified:structures_at_risk",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D13": {
+   "text": "Patellofemoral joint / trochlea (tracking)",
+   "kind": "certified:structures_at_risk",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D14": {
+   "text": "Suprapatellar pouch / joint communication",
+   "kind": "certified:structures_at_risk",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D15": {
+   "text": "Patella superior pole",
+   "kind": "certified:key_landmarks",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D16": {
+   "text": "Essential palpable landmark from approach or reduction content.",
+   "kind": "certified:key_landmarks",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D17": {
+   "text": "Essential palpable landmark from approach or reduction content.",
+   "kind": "certified:key_landmarks",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D18": {
+   "text": "Essential palpable landmark from approach or reduction content.",
+   "kind": "certified:key_landmarks",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D19": {
+   "text": "Failure to identify/protect infrapatellar saphenous branch in anterior incision, causing annoying numbness or neuroma.",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D20": {
+   "text": "Inadequate multi-layer repair or retinacular repair leading to extensor lag, patellar maltracking, or re-rupture.",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D21": {
+   "text": "Overtensioning or poor tracking assessment after repair, causing patellofemoral pain or instability.",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D22": {
+   "text": "Missing chronic nature or retraction (needs V-Y/graft); early repair has better outcomes.",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D23": {
+   "text": "Ignoring suprapatellar pouch communication (hematoma or infection risk).",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D24": {
+   "text": "{\"layer_name\": \"Superficial (skin to quad tendon fascia / retinacula)\", \"what_user_should_know\": \"Midline or slightly medial anterior incision over the palpable gap and superior patella. Develop subcutaneous flaps, identify/protect infrapatellar saphenous branches if crossing. Expose the ruptured quad tendon and superior patella pole with retinacular extensions.\", \"key_structures\": [\"Quadriceps tendon (ruptured ends)",
+   "kind": "certified:surgical_layers",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D25": {
+   "text": "{\"layer_name\": \"Deep (tendon layers to patella insertion)\", \"what_user_should_know\": \"Identify the 2-4 tendon layers (ant RF, mid VM+VL, deep VI). Freshen ends. Repair with heavy suture (Krackow or similar) through layers. Secure to superior patella via transpatellar tunnels or anchors. Repair retinacula for lateral/medial stability and patellar tracking on trochlea.\", \"key_structures\": [\"Quadriceps tendon layers (RF",
+   "kind": "certified:surgical_layers",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D26": {
+   "text": "{\"layer_name\": \"Closure and tracking assessment\", \"what_user_should_know\": \"After repair, assess patellar tracking through full ROM on trochlea. Close in layers (fascia if possible, subcutaneous, skin). Protect repair post-op (brace in extension or limited flexion, gradual ROM). Monitor for stiffness or tracking issues.\", \"key_structures\": [\"Repaired quad tendon + retinacula\", \"Patella / trochlea (tracking)\", \"Skin/s",
+   "kind": "certified:surgical_layers",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D27": {
+   "text": "Infrapatellar saphenous branch: identify/protect in anterior subcutaneous; injury causes knee numbness/neuroma.",
+   "kind": "certified:danger_zones",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D28": {
+   "text": "Superior patella pole + retinacula: secure multi-layer repair; poor repair causes lag, maltracking, or re-rupture.",
+   "kind": "certified:danger_zones",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D29": {
+   "text": "Patellofemoral tracking on trochlea: assess after repair; imbalance causes pain/instability/arthritis.",
+   "kind": "certified:danger_zones",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D30": {
+   "text": "Suprapatellar pouch: control bleeding/contamination; infection or stiffness risk if issues.",
+   "kind": "certified:danger_zones",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D31": {
+   "text": "Review linked modules and source URLs",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D32": {
+   "text": "Memorize key SAR and landmarks",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D33": {
+   "text": "Practice the 10+ pimp questions",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D34": {
+   "text": "Walk through the night-before checklist",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D35": {
+   "text": "Confirm any case-specific fluoroscopy or approach details",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "F1": {
+   "text": "The radiographic finding associated with quadriceps tendon rupture is Patella Baja. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Patella baja on radiographs signals quadriceps tendon rupture"
+   ]
+  },
+  "F2": {
+   "text": "Suture anchor repair of quadriceps tendon ruptures has a higher ultimate load to failure than transosseous suture repair. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Suture anchor beats transosseous in load and gap"
+   ]
+  },
+  "F3": {
+   "text": "An Insall-Salvati ratio below 0.8 indicates patella baja. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Insall-Salvati <0.8: patella baja"
+   ]
+  },
+  "F4": {
+   "text": "Normal Insall-Salvati index on lateral radiographs ranges from 0.8 to 1.2, with values above this range indicating patella alta. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Normal Insall-Salvati range 0.8 to 1.2"
+   ]
+  },
+  "F5": {
+   "text": "For quadriceps tendon repair, transosseous tunnel techniques have clinical outcomes comparable to suture anchor repair, with no difference in Lysholm scores reported in a systematic review. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Transosseous and anchor repair give comparable clinical outcomes"
+   ]
+  },
+  "R1": {
+   "text": "After quadriceps tendon repair, flex the knee gently only until the repair begins to tension or gap (often about 90 degrees) and record that safe arc to guide rehab; taking a fresh repair through full flexion can gap or pull out the sutures.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "V-Y (Codivilla) lengthening is used when the retracted quadriceps tendon cannot reach the patella; graft augmentation is added when tissue is inadequate.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R3": {
+   "text": "A suprapatellar midline incision mainly crosses anterior femoral cutaneous nerve branches; the infrapatellar branch of the saphenous nerve runs below the patella and is at risk if the incision extends distally.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R4": {
+   "text": "Quadriceps tendon rupture typically occurs over age 40; risk factors are chronic kidney disease, diabetes, steroids and fluoroquinolones, and bilateral ruptures suggest systemic disease.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R5": {
+   "text": "Midsubstance quadriceps tendon ruptures are uncommon and are repaired end to end with heavy nonabsorbable locking sutures in each stump, layer by layer, with augmentation considered when tissue is poor.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  }
+ },
+ "common": {
+  "plan": "Repair the ruptured quadriceps tendon to the superior patella with multi-layer heavy suture through bone tunnels or anchors, repair the retinacula, confirm patellar tracking, and protect the repair post-op.",
+  "indication": [
+   {
+    "text": "Complete quadriceps tendon rupture with palpable gap and loss of active knee extension or straight-leg raise.",
+    "cite": [
+     "D1",
+     "D3"
+    ]
+   },
+   {
+    "text": "Confirm with MRI or ultrasound if uncertain; a partial rupture may retain extension with weakness and pain.",
+    "cite": [
+     "D3"
+    ]
+   },
+   {
+    "text": "Lateral radiograph typically shows patella baja; Insall-Salvati ratio below 0.8 confirms it.",
+    "cite": [
+     "F1",
+     "F3"
+    ]
+   }
+  ],
+  "setup": [
+   {
+    "text": "Supine on radiolucent table, tourniquet on thigh, leg prepped and draped free to allow full knee flexion and extension testing.",
+    "cite": [
+     "K"
+    ]
+   },
+   {
+    "text": "C-arm or fluoroscopy available for lateral view of patellar height and tunnel or anchor position.",
+    "cite": [
+     "D35",
+     "K"
+    ]
+   },
+   {
+    "text": "Confirm laterality, consent, and that MRI or ultrasound and lateral knee radiograph are available on the screen.",
+    "cite": [
+     "D35",
+     "D3"
+    ]
+   },
+   {
+    "text": "Heavy non-absorbable suture, bone tunnel drill, and suture anchors set up; use per attending choice.",
+    "cite": [
+     "D9",
+     "F2"
+    ]
+   },
+   {
+    "text": "Suction and drain available; control suprapatellar pouch bleeding before closure.",
+    "cite": [
+     "D30"
+    ]
+   }
+  ],
+  "approach": {
+   "name": "Anterior midline or slightly medial longitudinal approach over the tendon gap and superior patella.",
+   "incision": {
+    "text": "Anterior midline or slightly medial incision over the palpable gap and superior patella.",
+    "cite": [
+     "D8",
+     "D24"
+    ]
+   },
+   "intervals": [
+    {
+     "text": "Develop subcutaneous flaps; identify and protect infrapatellar saphenous branches crossing the field.",
+     "cite": [
+      "D8",
+      "D11"
+     ]
+    },
+    {
+     "text": "Expose ruptured tendon ends and superior patella pole with retinacular extensions preserved.",
+     "cite": [
+      "D8",
+      "D24"
+     ]
+    },
+    {
+     "text": "Identify tendon layers in order: anterior rectus femoris, middle vastus medialis and lateralis, deep vastus intermedius.",
+     "cite": [
+      "D2",
+      "D25"
+     ]
+    }
+   ],
+   "exposure": [
+    {
+     "text": "Expose superior pole of patella and the suprapatellar pouch communication with the joint.",
+     "cite": [
+      "D4",
+      "D14"
+     ]
+    }
+   ]
+  },
+  "steps": [
+   {
+    "title": "Expose and freshen ends",
+    "text": "Expose ruptured tendon ends and superior patella pole; freshen both surfaces to bleeding bone and tendon.",
+    "cite": [
+     "D8",
+     "D9"
+    ]
+   },
+   {
+    "title": "Protect saphenous branch",
+    "text": "During subcutaneous dissection, identify and protect infrapatellar saphenous branches before deepening.",
+    "cite": [
+     "D6",
+     "D27",
+     "K"
+    ]
+   },
+   {
+    "title": "Identify tendon layers",
+    "text": "Identify the 2-4 layers: anterior rectus femoris, middle vastus medialis and lateralis, deep vastus intermedius.",
+    "cite": [
+     "D2",
+     "D25"
+    ]
+   },
+   {
+    "title": "Place tendon sutures",
+    "text": "Place heavy non-absorbable suture in Krackow or similar technique through all layers.",
+    "cite": [
+     "D9",
+     "D25"
+    ]
+   },
+   {
+    "title": "Fix to superior patella",
+    "text": "Pass sutures through transpatellar tunnels or secure to superior pole with anchors or screws.",
+    "cite": [
+     "D9",
+     "F5"
+    ]
+   },
+   {
+    "title": "Repair retinacula",
+    "text": "Repair medial and lateral retinacula to restore stability and patellar tracking.",
+    "cite": [
+     "D4",
+     "D9",
+     "D25"
+    ]
+   },
+   {
+    "title": "Find the safe flexion arc",
+    "text": "Flex gently only until the repair begins to tension or gap, often about 90 degrees. Check tracking in that arc and record it for rehab.",
+    "cite": [
+     "R1",
+     "D5"
+    ]
+   },
+   {
+    "title": "Close in layers",
+    "text": "Control pouch bleeding; close fascia if possible, then subcutaneous tissue, then skin.",
+    "cite": [
+     "D26",
+     "D30"
+    ]
+   },
+   {
+    "title": "Confirm patellar height",
+    "text": "Check lateral radiograph; Insall-Salvati ratio should fall within normal range, not below 0.8.",
+    "cite": [
+     "F3",
+     "F4"
+    ]
+   }
+  ],
+  "decisions": [
+   {
+    "title": "Primary repair or augmentation",
+    "text": "Tendon that reaches the patella with acceptable tension gets primary repair; retracted or chronic tendon needs V-Y or graft.",
+    "cite": [
+     "D7",
+     "D22"
+    ]
+   },
+   {
+    "title": "Anchors or transosseous",
+    "text": "Anchors have higher ultimate load than transosseous repair; transosseous clinical outcomes are comparable.",
+    "cite": [
+     "F2",
+     "F5"
+    ]
+   },
+   {
+    "title": "Retinacula repaired?",
+    "text": "Always repair the retinacula; they provide stability and tracking of the repaired mechanism.",
+    "cite": [
+     "D4",
+     "D9"
+    ]
+   },
+   {
+    "title": "Tracking acceptable?",
+    "text": "If the patella maltracks within the safe flexion arc, revisit tension and retinacular repair before closing.",
+    "cite": [
+     "D10",
+     "D21"
+    ]
+   }
+  ],
+  "danger": [
+   {
+    "structure": "Infrapatellar branch of saphenous nerve",
+    "when": "Anterior incision and subcutaneous dissection",
+    "protect": "Identify and protect branches; avoid blind dissection through the field.",
+    "cite": [
+     "D11",
+     "D27",
+     "D19"
+    ]
+   },
+   {
+    "structure": "Superior patella pole and retinacula",
+    "when": "Suture passes through layers poorly or under-biting",
+    "protect": "Use multi-layer heavy repair and repair retinacula; poor repair causes lag or re-rupture.",
+    "cite": [
+     "D28",
+     "D20"
+    ]
+   },
+   {
+    "structure": "Patellofemoral joint and trochlea",
+    "when": "Repair overtensioned",
+    "protect": "Check tracking within the safe flexion arc before closure; imbalance causes pain, instability, arthritis.",
+    "cite": [
+     "D13",
+     "D21",
+     "D29"
+    ]
+   },
+   {
+    "structure": "Suprapatellar pouch",
+    "when": "Pouch entered without bleeding or contamination control",
+    "protect": "Control bleeding and contamination; watch for hematoma, infection, and stiffness.",
+    "cite": [
+     "D14",
+     "D23",
+     "D30"
+    ]
+   }
+  ],
+  "postop": {
+   "immobilization": "Brace protecting the repair in extension or limited flexion early, per attending protocol.",
+   "weight_bearing": "Protected weight bearing in brace; exact duration per attending.",
+   "motion": "Gradual range of motion, limited flexion initially to protect the repair.",
+   "dvt": "DVT prophylaxis per protocol; immobilization raises risk.",
+   "follow_up": "Clinic visit with lateral radiograph to check patellar height and tracking; timing per attending.",
+   "red_flags": [
+    "Sudden loss of active extension or palpable gap",
+    "Wound drainage, fever, or spreading erythema",
+    "Stiffness or loss of planned flexion",
+    "Anterior knee pain, patellar instability, or clicking",
+    "Numbness over anterior or medial knee"
+   ],
+   "ask_attending": [
+    "Brace locked in extension or flexion-limited, and for how many weeks?",
+    "Toe-touch or weight bearing as tolerated, and for how many weeks?",
+    "When to start active range of motion?",
+    "When to obtain follow-up lateral radiograph, and what Insall-Salvati value do you accept?",
+    "Antibiotic duration and drain use?"
+   ],
+   "cite": [
+    "D10",
+    "D26"
+   ]
+  },
+  "must_know": [
+   {
+    "text": "Complete rupture: palpable gap, no active extension or straight-leg raise.",
+    "cite": [
+     "D3"
+    ]
+   },
+   {
+    "text": "Typical patient is over 40; risk factors are CKD, diabetes, steroids and fluoroquinolones. Bilateral ruptures suggest systemic disease.",
+    "cite": [
+     "R4"
+    ]
+   },
+   {
+    "text": "Patella baja on lateral film; Insall-Salvati below 0.8. Normal range 0.8-1.2; above is patella alta.",
+    "cite": [
+     "F1",
+     "F3",
+     "F4"
+    ]
+   },
+   {
+    "text": "Anterior cutaneous nerve branches cross the incision; the infrapatellar saphenous branch is at risk if it extends below the patella.",
+    "cite": [
+     "R3",
+     "D6"
+    ]
+   },
+   {
+    "text": "Repair through all layers (RF, VM+VL, VI) plus retinacula; under-repair causes lag or re-rupture.",
+    "cite": [
+     "D2",
+     "D9",
+     "D20"
+    ]
+   },
+   {
+    "text": "Anchors have higher ultimate load than transosseous; clinical Lysholm outcomes comparable.",
+    "cite": [
+     "F2",
+     "F5"
+    ]
+   },
+   {
+    "text": "Chronic or retracted tendon needs V-Y or graft; early repair has better outcomes.",
+    "cite": [
+     "D7",
+     "D22"
+    ]
+   },
+   {
+    "text": "Flex only to the safe arc before closing, check tracking within it, and record the arc for rehab.",
+    "cite": [
+     "R1",
+     "D5"
+    ]
+   }
+  ],
+  "oral_questions": [
+   {
+    "q": "What does the lateral radiograph show, and what is the cutoff?",
+    "a": "Patella baja. Insall-Salvati below 0.8 indicates baja; normal 0.8-1.2; above is alta.",
+    "cite": [
+     "F1",
+     "F3",
+     "F4"
+    ]
+   },
+   {
+    "q": "Which nerve is at risk in this approach?",
+    "a": "Anterior femoral cutaneous branches, plus the infrapatellar saphenous branch if the incision extends below the patella.",
+    "cite": [
+     "R3",
+     "D11"
+    ]
+   },
+   {
+    "q": "Anchor or transosseous fixation?",
+    "a": "Anchors have higher ultimate load; transosseous clinical outcomes are comparable.",
+    "cite": [
+     "F2",
+     "F5"
+    ]
+   },
+   {
+    "q": "How do you know the repair is right?",
+    "a": "Patella tracks centrally on the trochlea through full ROM, no overtension, retinacula repaired.",
+    "cite": [
+     "D10",
+     "D21"
+    ]
+   },
+   {
+    "q": "What makes this a chronic case?",
+    "a": "Retracted or old rupture where the ends do not reach the patella; needs V-Y or graft augmentation.",
+    "cite": [
+     "D7",
+     "D22"
+    ]
+   },
+   {
+    "q": "Why care about the suprapatellar pouch?",
+    "a": "It communicates with the joint; uncontrolled bleeding or contamination risks hematoma, infection, stiffness.",
+    "cite": [
+     "D14",
+     "D23"
+    ]
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "acute_primary",
+   "label": "Acute complete rupture, primary repair",
+   "your_case": "Fresh complete rupture; tendon ends reach the superior patella without graft.",
+   "match_terms": [
+    "acute",
+    "fresh",
+    "primary",
+    "complete",
+    "standard"
+   ],
+   "is_default": true,
+   "plan": "Primary multi-layer repair to superior patella with retinacular repair and a tracking check within the safe flexion arc.",
+   "approach_name": "",
+   "approach_notes": [
+    {
+     "text": "Tendon ends usually reach the patella; minimal mobilisation needed.",
+     "cite": [
+      "D22",
+      "K"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Freshen tendon ends and superior pole, then reduce tendon to patella with mild flexion.",
+     "check": "Tendon reaches superior pole without a gap or excessive tension.",
+     "mistake": "Overtensioned repair causes maltracking and patellofemoral pain.",
+     "cite": [
+      "D9",
+      "D21"
+     ]
+    },
+    {
+     "step": "Place Krackow sutures through RF, VM+VL, and VI layers, then fix to patella.",
+     "check": "Every layer bites; tunnels or anchors secure; no loose layer.",
+     "mistake": "Single-layer bite leads to extensor lag or re-rupture.",
+     "cite": [
+      "D9",
+      "D20",
+      "D25"
+     ]
+    },
+    {
+     "step": "Repair retinacula, then flex gently to find the safe arc.",
+     "check": "Patella tracks centrally; repair does not gap; safe flexion angle recorded.",
+     "mistake": "Forcing full flexion gaps the fresh repair; missed maltracking causes patellofemoral pain.",
+     "cite": [
+      "R1",
+      "D10",
+      "D29"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Anchors or tunnels",
+     "text": "Either is acceptable; anchors have higher ultimate load, transosseous outcomes comparable.",
+     "cite": [
+      "F2",
+      "F5"
+     ]
+    }
+   ],
+   "danger": [],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Standard brace and gradual ROM per attending protocol.",
+     "cite": [
+      "D10"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chronic_retracted",
+   "label": "Chronic or retracted rupture",
+   "your_case": "Old or retracted rupture; tendon ends do not reach the patella without tension.",
+   "match_terms": [
+    "chronic",
+    "retracted",
+    "old",
+    "scarred",
+    "v-y",
+    "graft",
+    "augment"
+   ],
+   "is_default": false,
+   "plan": "Mobilise the tendon, lengthen by V-Y or augment with graft, then repair to superior patella and check tracking within the safe flexion arc.",
+   "approach_name": "Same anterior approach with extended proximal exposure for tendon mobilisation.",
+   "approach_notes": [
+    {
+     "text": "Extend exposure proximally to free the retracted tendon; expect more scar dissection.",
+     "cite": [
+      "D7",
+      "K"
+     ]
+    },
+    {
+     "text": "Preserve saphenous branches during the wider subcutaneous dissection.",
+     "cite": [
+      "D11",
+      "D27"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Mobilise retracted tendon and test reach to the patella with knee extended.",
+     "check": "Tendon reaches superior pole without excessive tension.",
+     "mistake": "Forcing repair under tension causes re-rupture or maltracking.",
+     "cite": [
+      "D22",
+      "D21"
+     ]
+    },
+    {
+     "step": "Perform V-Y advancement or graft augmentation.",
+     "check": "Advanced tendon reaches patella with tension similar to native.",
+     "mistake": "Under-advanced or over-tight repair causes lag or stiffness.",
+     "cite": [
+      "D7",
+      "D22"
+     ]
+    },
+    {
+     "step": "Secure to patella, repair retinacula, then flex gently to find the safe arc.",
+     "check": "Stable repair without gapping, patella tracks centrally, safe flexion angle recorded.",
+     "mistake": "Forcing flexion gaps the repair; missed maltracking causes patellofemoral pain and instability.",
+     "cite": [
+      "R1",
+      "D10",
+      "D29"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "V-Y or graft?",
+     "text": "Use V-Y advancement when the retracted tendon cannot reach the patella; add graft augmentation when tissue is inadequate.",
+     "cite": [
+      "D7",
+      "R2"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Infrapatellar branch of saphenous nerve",
+     "when": "Wider scar dissection during extended exposure",
+     "protect": "Identify and protect branches throughout the extended field.",
+     "cite": [
+      "D11",
+      "D27"
+     ]
+    }
+   ],
+   "weight_bearing": "Longer protected weight bearing than acute repair; attending to specify duration.",
+   "postop_notes": [
+    {
+     "text": "Expect slower ROM progression; ask attending about graft-specific precautions.",
+     "cite": [
+      "D10",
+      "D22"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "midsubstance_rupture",
+   "label": "Midsubstance rupture: end-to-end repair",
+   "your_case": "Uncommon tear through the tendon substance, with tendon left on the superior pole; repaired end to end.",
+   "match_terms": [
+    "midsubstance",
+    "mid substance",
+    "intrasubstance",
+    "end to end"
+   ],
+   "is_default": false,
+   "plan": "End-to-end layered repair with heavy nonabsorbable locking sutures in each stump, augmenting if tissue is poor.",
+   "approach_name": "",
+   "approach_notes": [
+    {
+     "text": "Confirm on exposure that a usable tendon stump remains on the patella; if not, convert to repair to bone.",
+     "cite": [
+      "R5",
+      "D9"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Identify matching layers on both stumps.",
+     "check": "Rectus, vasti and intermedius layers lined up end to end.",
+     "mistake": "Mismatched layers leave a weak, lagging repair.",
+     "cite": [
+      "R5",
+      "D2"
+     ]
+    },
+    {
+     "step": "Place locking sutures in each stump and tie with the knee in extension.",
+     "check": "Ends apposed without gap or bunching.",
+     "mistake": "Tying in flexion, or poor bites in frayed ends, lets the repair gap.",
+     "cite": [
+      "R5",
+      "D9"
+     ]
+    },
+    {
+     "step": "Repair retinacula and flex gently to find the safe arc.",
+     "check": "Repair does not gap; safe flexion angle recorded.",
+     "mistake": "Forcing flexion pulls the sutures through the tendon.",
+     "cite": [
+      "R1",
+      "R5"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Augment the repair?",
+     "text": "Augment when the tendon ends are frayed or degenerative.",
+     "cite": [
+      "R5"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Tendon ends",
+     "when": "Suturing frayed, degenerative stumps",
+     "protect": "Locking sutures with good bites into healthy tendon; augment if tissue is poor.",
+     "cite": [
+      "R5"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Same brace and staged flexion as primary repair, per attending.",
+     "cite": [
+      "R5"
+     ]
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  "No evidence gives postop weeks for brace, weight bearing, or ROM; values left to attending questions.",
+  "No evidence on suture size, tunnel diameter, or anchor type specifics.",
+  "No evidence on graft type or harvest for augmentation.",
+  "Landmark lines D16-D18 are non-informative placeholders; not used.",
+  "Surgical layer lines D24-D26 are truncated; used only for the layer names they support.",
+  "Partial rupture pathway is not covered by the evidence and is not a variant here."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 14
+  }
+ ]
+}

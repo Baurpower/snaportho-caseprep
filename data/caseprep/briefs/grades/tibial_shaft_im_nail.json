@@ -1,0 +1,70 @@
+{
+ "slug": "tibial_shaft_im_nail",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "ai_draft",
+ "brief_generated_at": "2026-12-09T05:00:01Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship_after_fixes",
+ "scores": {
+  "accuracy": 4,
+  "safety": 3,
+  "completeness": 4,
+  "variants": 4,
+  "oral_board": 4
+ },
+ "issues": [
+  {
+   "severity": "critical",
+   "confidence": "high",
+   "location": "common.postop.red_flags[1]",
+   "quote": "New EHL weakness or first webspace numbness: deep peroneal neurapraxia.",
+   "problem": "First web-space numbness and EHL weakness after tibial nailing are early signs of anterior compartment syndrome; labelling them neurapraxia invites a missed compartment syndrome.",
+   "fix": "New EHL weakness or first web-space numbness: assume anterior compartment syndrome until proven otherwise; examine, measure pressures, and call the attending now."
+  },
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "common.oral_questions[5]",
+   "quote": "Peroneal neurapraxia of the deep peroneal branch, which interlocking screw placement can cause.",
+   "problem": "The board answer must lead with anterior compartment syndrome; screw injury or traction neurapraxia is a diagnosis of exclusion. The same framing appears in common.danger[0].",
+   "fix": "Anterior compartment syndrome until proven otherwise; once excluded, deep peroneal injury from an interlocking screw or traction neurapraxia."
+  },
+  {
+   "severity": "major",
+   "confidence": "high",
+   "location": "common.steps[7]",
+   "quote": "Lock distal then proximal: Lock distally freehand with perfect circles.",
+   "problem": "There is no rotation check anywhere in the steps or critical moments; malrotation (usually external) is one of the most common nailing errors.",
+   "fix": "Before locking, confirm rotation against the contralateral leg (foot position, cortical widths); then lock distally freehand with perfect circles."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.danger[0]",
+   "quote": "Interlocking screw placement",
+   "problem": "Proximal lateral-side screws that are overlong or aimed into the proximal tibiofibular joint risk the common peroneal nerve, which is not listed.",
+   "fix": "Add common peroneal nerve: overlong proximal mediolateral or oblique screws near the fibular head; measure length and avoid the tibiofibular joint."
+  },
+  {
+   "severity": "minor",
+   "confidence": "low",
+   "location": "variants[2].critical_moments[1]",
+   "quote": "Plate the fibula before nailing, then reduce the tibia.",
+   "problem": "Presented as mandatory; fibular fixation before distal tibial nailing improves alignment but adds wound complications and is surgeon-dependent.",
+   "fix": "If the fibula fracture is simple and near the tibial fracture, plating it first can set length and alignment; confirm with the attending."
+  },
+  {
+   "severity": "minor",
+   "confidence": "low",
+   "location": "variants[2].match_terms",
+   "quote": "plafond, pilon",
+   "problem": "Pilon or plafond fractures are not nailed; these terms could route an intra-articular distal tibia fracture to this nailing variant.",
+   "fix": "Remove 'plafond' and 'pilon'; keep 'distal third', 'distal shaft', 'spiral distal'."
+  }
+ ],
+ "missing_variants": [],
+ "summary": "Strong technical brief (start point, reaming, locking sequence, blocking screws, posterior malleolus check), but it labels first web-space numbness and EHL weakness as neurapraxia instead of compartment syndrome. It also never tells the resident to check rotation before locking."
+}

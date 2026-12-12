@@ -1,0 +1,26 @@
+{
+ "slug": "bimalleolar_ankle_orif",
+ "fixed": [
+  {
+   "location": "variants[2].match_terms",
+   "severity": "major",
+   "before": "[\"bimalleolar equivalent\", \"deltoid\", \"deltoid injury\", \"medial clear space\", \"widened medial clear space\", \"stress positive\", \"maisonneuve\"]",
+   "after": "[\"bimalleolar equivalent\", \"deltoid\", \"deltoid injury\", \"medial clear space\", \"widened medial clear space\", \"stress positive\"]"
+  },
+  {
+   "location": "variants[2].decisions[0] (Maisonneuve handling)",
+   "severity": "major",
+   "before": "High external rotation energy can fracture the proximal fibula. Confirm full-length tibia-fibula films before surgery.",
+   "after": "Proximal fibula fracture on full-length films? Do not plate it; restore fibular length and rotation, reduce the syndesmosis openly and fix it."
+  },
+  {
+   "location": "common.oral_questions[1]",
+   "severity": "minor",
+   "before": "Unbroken dime-sign arc from the lateral talar process to the peroneal groove, and talocrural angle 83° ± 4°.",
+   "after": "Unbroken dime-sign arc from the lateral talar process to the recess at the distal fibular tip, and talocrural angle 83° ± 4°."
+  }
+ ],
+ "declined": [],
+ "variants_added": [],
+ "structural": []
+}

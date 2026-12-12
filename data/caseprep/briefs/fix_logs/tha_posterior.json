@@ -1,0 +1,55 @@
+{
+ "slug": "tha_posterior",
+ "fixed": [
+  {
+   "location": "common.danger[1]",
+   "severity": "major",
+   "before": "{\"structure\": \"Inferior gluteal artery and nerve\", \"when\": \"Aggressive deep dissection or retraction near quadratus femoris.\", \"protect\": \"Use blunt dissection and bipolar cautery near quadratus femoris; avoid aggressive retraction.\", \"cite\": [\"D6\", \"D14\", \"D31\"]}",
+   "after": "{\"structure\": \"Medial femoral circumflex artery\", \"when\": \"Releasing or dissecting deep to quadratus femoris.\", \"protect\": \"Coagulate the MFCA branches before or while releasing quadratus; avoid blind deep dissection.\", \"cite\": [\"R1\"]}"
+  },
+  {
+   "location": "common.danger[4]",
+   "severity": "minor",
+   "before": "{\"structure\": \"Posterior stability\", \"when\": \"Hardware or retractors placed to compress the sciatic nerve or inferior gluteal bundle.\", \"protect\": \"Keep retractors and implants clear of the posterior femur and inferior gluteal bundle.\", \"cite\": [\"D25\"]}",
+   "after": "{\"structure\": \"Inferior gluteal nerve and artery\", \"when\": \"Gluteus maximus split carried too far proximally.\", \"protect\": \"Limit the proximal maximus split to avoid denervating the upper maximus and tearing the vessels.\", \"cite\": [\"R1\", \"D6\"]}"
+  },
+  {
+   "location": "common.must_know[3]",
+   "severity": "major",
+   "before": "{\"text\": \"The inferior gluteal artery and nerve lie near quadratus femoris and are injured by aggressive deep dissection.\", \"cite\": [\"D6\", \"D31\"]}",
+   "after": "{\"text\": \"Releasing quadratus femoris bleeds from the MFCA. A maximus split carried too far proximally risks the inferior gluteal nerve.\", \"cite\": [\"R1\"]}"
+  },
+  {
+   "location": "common.steps[5]",
+   "severity": "major",
+   "before": "{\"text\": \"Ream, insert the acetabular and femoral components, and trial reduction using standard technique.\", \"cite\": [\"K\"]}",
+   "after": "{\"text\": \"Ream to the medial wall. Place the cup at about 40 degrees inclination and 15-25 degrees anteversion, then broach and seat the stem.\", \"cite\": [\"K\", \"F23\"]}"
+  },
+  {
+   "location": "common.steps[6] (inserted)",
+   "severity": "major",
+   "before": "",
+   "after": "Trial stability: With trials, check stability at 90 degrees flexion with at least 45 degrees IR, in extension with ER, and leg length."
+  },
+  {
+   "location": "common.postop.weight_bearing",
+   "severity": "minor",
+   "before": "Not specified in the supplied evidence; confirm protocol with the attending.",
+   "after": "Weight bearing as tolerated with a walker for a stable press-fit primary THA, unless a fracture was fixed. Confirm with the attending."
+  },
+  {
+   "location": "common.indication[0]",
+   "severity": "minor",
+   "before": "{\"text\": \"Indication and diagnosis are not in the supplied evidence; confirm with the attending before the case.\", \"cite\": []}",
+   "after": "{\"text\": \"End-stage hip arthritis or osteonecrosis with disabling pain despite nonoperative care, and joint-space loss on radiographs.\", \"cite\": [\"R4\"]}"
+  }
+ ],
+ "declined": [],
+ "variants_added": [
+  "femoral_neck_fracture",
+  "conversion_failed_fixation"
+ ],
+ "structural": [
+  "Added femoral neck fracture THA variant and conversion THA after failed fixation variant."
+ ]
+}

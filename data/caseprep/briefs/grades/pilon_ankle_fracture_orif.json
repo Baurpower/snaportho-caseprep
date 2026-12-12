@@ -1,0 +1,38 @@
+{
+ "slug": "pilon_ankle_fracture_orif",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-opus-5-5",
+ "evidence_base": "ai_draft",
+ "brief_generated_at": "2026-12-09T05:02:17Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship",
+ "scores": {
+  "accuracy": 4,
+  "safety": 5,
+  "completeness": 4,
+  "variants": 4,
+  "oral_board": 4
+ },
+ "issues": [
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "variants[0].approach_notes[2]",
+   "quote": "Board answer: it allows visualization and reduction of the entire articular surface.",
+   "problem": "Overstated board answer: the anterolateral approach gives good access to Chaput and the central plafond but limited access to the medial malleolus and medial column.",
+   "fix": "It exposes Chaput and the central and lateral plafond well; medial column access is limited and may need a medial window."
+  },
+  {
+   "severity": "minor",
+   "confidence": "low",
+   "location": "common.approach.intervals[1]",
+   "quote": "Anteromedial: between the deep peroneal and tibial nerves, along the medial border of tibialis anterior.",
+   "problem": "The anteromedial approach has no true internervous plane; it runs medial to tibialis anterior onto the subcutaneous medial tibia.",
+   "fix": "Anteromedial: no true internervous plane; stay medial to tibialis anterior without entering its sheath."
+  }
+ ],
+ "missing_variants": [],
+ "summary": "Accurate, well-staged pilon brief with correct fragment anatomy, reduction order and CT-driven approach variants. Only minor overstatements about the anterolateral exposure and the anteromedial interval."
+}

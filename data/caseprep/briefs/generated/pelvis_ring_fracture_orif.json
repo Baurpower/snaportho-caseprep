@@ -1,0 +1,1691 @@
+{
+ "format_version": 1,
+ "slug": "pelvis_ring_fracture_orif",
+ "status": "ai_brief",
+ "prompt_version": "brief-v1",
+ "model": "claude-haiku-5-5",
+ "generated_at": "2026-12-09T04:55:48Z",
+ "evidence_base": "certified",
+ "approach_ids": [],
+ "evidence": {
+  "D1": {
+   "text": "Open reduction and internal fixation of pelvis ring and acetabular fractures using approach-specific exposures based on fracture pattern (anterior vs posterior column involvement). Key anatomic concept: acetabulum as inverted Y of anterior and posterior columns joined by sciatic buttress. Approaches must be chosen and executed with precise knowledge of the neurovascular structures at risk in each window (ilioinguinal",
+   "kind": "certified:overview",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D2": {
+   "text": "Acetabulum supported by anterior column (anterior ilium, anterior wall/dome, iliopectineal eminence, superior pubic ramus) and posterior column (quadrilateral surface, posterior wall/dome, ischial tuberosity, greater/lesser sciatic notches) forming an inverted Y connected to the sacrum via the sciatic buttress. Fracture classification and approach selection are driven by column and wall involvement.",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D3": {
+   "text": "Corona mortis: anomalous anastomosis between external iliac (epigastric) and obturator (internal iliac) vessels; present in 10-15% of patients, crosses the superior pubic ramus ~3-5 cm from the pubic symphysis. At high risk during lateral dissection over the ramus in any anterior approach (ilioinguinal or Stoppa). Must be identified and ligated.",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D4": {
+   "text": "Kocher-Langenbeck (posterior approach): for posterior wall/column, most transverse, and T-shaped fractures. Patient lateral or prone. Incision posterior to GT, split gluteus maximus, identify and release short external rotators (piriformis, obturator internus) while protecting sciatic nerve. Sciatic nerve protection: initial location along quadratus femoris, extend hip/flex knee, gentle retraction with obturator inte",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D5": {
+   "text": "Ilioinguinal (anterior approach): exposure of internal iliac fossa, pelvic brim, quadrilateral surface, and rami through three windows (lateral, middle, medial). Risks: femoral nerve (compression from medial retraction or retractor), femoral vessels (thrombosis or injury), LFCN (in lateral window), corona mortis (ligate in medial window), obturator nerve/vessels (medial window). Protect femoral sheath with a retracto",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D6": {
+   "text": "Stoppa / anterior intrapelvic (modified Stoppa): anterior access to quadrilateral surface and posterior column through a Pfannenstiel or transverse incision, developing the retropubic space and lateral pelvic brim. Excellent for anterior column + posterior hemitransverse or certain T-shaped. Still requires corona mortis ligation and femoral/obturator protection; less LFCN risk than classic ilioinguinal lateral window",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D7": {
+   "text": "Percutaneous screw fixation (anterior or posterior column, supra-acetabular, iliosacral): requires perfect understanding of column corridors and fluoroscopic landmarks (obturator-oblique, iliac-oblique, inlet/outlet, lateral sacral views). Risks: L5 nerve root (anterior to sacral ala), superior gluteal neurovascular bundle (supra-acetabular), femoral head penetration, intra-articular hardware.",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D8": {
+   "text": "Corona mortis (anastomosis of external iliac/epigastric and obturator vessels)",
+   "kind": "certified:structures_at_risk",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D9": {
+   "text": "Sciatic nerve (and inferior gluteal vessels)",
+   "kind": "certified:structures_at_risk",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D10": {
+   "text": "Femoral nerve, femoral vessels, and LFCN (anterior approaches)",
+   "kind": "certified:structures_at_risk",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D11": {
+   "text": "Obturator nerve and vessels (medial window / Stoppa)",
+   "kind": "certified:structures_at_risk",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D12": {
+   "text": "ASIS and iliac crest (lateral window of ilioinguinal)",
+   "kind": "certified:key_landmarks",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D13": {
+   "text": "Pubic symphysis and superior ramus (corona mortis location, medial window)",
+   "kind": "certified:key_landmarks",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D14": {
+   "text": "Iliopubic eminence / pelvic brim (key for anterior column reduction and plate)",
+   "kind": "certified:key_landmarks",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D15": {
+   "text": "Quadrilateral surface (posterior column landmark visible from anterior or posterior)",
+   "kind": "certified:key_landmarks",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D16": {
+   "text": "Greater/lesser sciatic notches (posterior column boundaries, Kocher-Langenbeck reference)",
+   "kind": "certified:key_landmarks",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D17": {
+   "text": "Iliac crest and PSIS (for posterior or percutaneous iliosacral starting points)",
+   "kind": "certified:key_landmarks",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D18": {
+   "text": "Missing and retracting corona mortis during anterior ramus dissection (uncontrollable bleeding)",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D19": {
+   "text": "Excessive or prolonged medial retraction in ilioinguinal/Stoppa causing femoral nerve palsy or vessel thrombosis",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D20": {
+   "text": "Inadequate sciatic nerve protection (hip extension/knee flexion, obturator internus cushion, short ER release) during Kocher-Langenbeck (permanent foot drop)",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D21": {
+   "text": "Intra-articular or neurovascular hardware from percutaneous screws (L5 root, femoral head, superior gluteal)",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D22": {
+   "text": "Wrong approach selection (e.g., trying to fix a posterior wall through an anterior approach) leading to inadequate reduction or iatrogenic injury",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D23": {
+   "text": "Obturator-oblique and iliac-oblique (Judet) views to confirm anterior/posterior column reduction and no intra-articular hardware.",
+   "kind": "certified:fluoroscopy_checkpoints",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D24": {
+   "text": "Inlet/outlet and lateral sacral for iliosacral or posterior column percutaneous screws (avoid L5 root anterior to ala, confirm safe corridor).",
+   "kind": "certified:fluoroscopy_checkpoints",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D25": {
+   "text": "AP pelvis and Judet views after reduction and fixation to verify column alignment, joint congruity, and no protrusio or step-off.",
+   "kind": "certified:fluoroscopy_checkpoints",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D26": {
+   "text": "{\"layer_name\": \"Ilioinguinal anterior (three windows)\", \"what_user_should_know\": \"Lateral window: iliac crest to ASIS, elevate iliopsoas, expose iliac fossa (LFCN at risk in fascia). Middle window: between iliopsoas/femoral nerve and external iliac vessels. Medial window: between vessels and symphysis (obturator n/v, protect femoral sheath).\", \"key_structures\": [\"Iliopsoas (lateral/middle windows)\", \"Femoral sheath/v",
+   "kind": "certified:surgical_layers",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D27": {
+   "text": "{\"layer_name\": \"Stoppa / anterior intrapelvic (modified)\", \"what_user_should_know\": \"Low Pfannenstiel or transverse incision, develop retropubic space extraperitoneally. Elevate iliopsoas from pelvic brim for quadrilateral surface and posterior column access from inside. Corona mortis still ligated on ramus; femoral and obturator protection required but LFCN risk lower than ilioinguinal lateral window.\", \"key_structu",
+   "kind": "certified:surgical_layers",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D28": {
+   "text": "{\"layer_name\": \"Kocher-Langenbeck posterior\", \"what_user_should_know\": \"Incision posterior to GT (lateral or prone position). Split gluteus maximus. Identify sciatic nerve on quadratus femoris. Release short ERs (piriformis, obturator internus) from femur and use obturator internus as retractor cushion. Expose posterior wall, column, and quadrilateral surface. Hip extended, knee flexed throughout.\", \"key_structures\":",
+   "kind": "certified:surgical_layers",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D29": {
+   "text": "Corona mortis on superior pubic ramus (anterior approaches) - identify and ligate before retraction into obturator foramen; 10-15% anomalous, major bleeding risk",
+   "kind": "certified:danger_zones",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D30": {
+   "text": "Sciatic nerve on quadratus femoris (Kocher-Langenbeck) - hip extended/knee flexed, release short ERs, use obturator internus as cushion; 2-10% injury risk even with care",
+   "kind": "certified:danger_zones",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D31": {
+   "text": "Femoral nerve/vessels (ilioinguinal/Stoppa medial retraction) - protect sheath with retractor/finger, limit retraction time; risk of permanent quad weakness or thrombosis",
+   "kind": "certified:danger_zones",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D32": {
+   "text": "L5 nerve root (anterior to sacral ala) and superior gluteal bundle (supra-acetabular) during percutaneous iliosacral or column screws - perfect fluoro (inlet/outlet/lateral, Judet) mandatory",
+   "kind": "certified:danger_zones",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D33": {
+   "text": "Review OB pelvis (1034) and acetabular fractures pages plus the anatomy_pelvis_ring_fracture_orif module for column anatomy, corona mortis, and approach-specific risks/protection",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D34": {
+   "text": "Memorize the three anterior windows (ilioinguinal) vs Stoppa vs Kocher-Langenbeck; know which fracture patterns each is for",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D35": {
+   "text": "Know corona mortis location (superior ramus) and mandatory ligation; sciatic protection maneuvers (hip ext/knee flex + obturator internus); femoral sheath protection",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D36": {
+   "text": "Review pimp questions on column boundaries, approach selection, and specific nerve/vessel avoidance per window",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D37": {
+   "text": "Confirm the exact fracture pattern (CT + Judet views) and planned approach(es) so you can focus on the relevant danger zones and landmarks the night before",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D38": {
+   "text": "Be ready to discuss percutaneous options and fluoro views for safe screw corridors (L5 root, superior gluteal, femoral head)",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "F1": {
+   "text": "In a multiply injured patient with an unstable pelvic ring fracture and hemodynamic instability, a pelvic binder or circumferential pelvic sheet should be placed as part of initial resuscitation. (board fact, tested 5x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Apply pelvic binder or sheet emergently in shock"
+   ]
+  },
+  "F2": {
+   "text": "Percutaneous iliosacral screws endanger the L5 root where it crosses the sacral ala. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Iliosacral screws put L5 root at risk"
+   ]
+  },
+  "F3": {
+   "text": "A lateral compression (LC-II) pelvic ring injury can present with ipsilateral superior and inferior pubic rami fractures together with a crescent fracture. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: LC-II shows rami fractures with crescent fracture"
+   ]
+  },
+  "F4": {
+   "text": "An anteriorly errant iliosacral screw can injure the L5 nerve root, which lies on the anterior-cranial sacral alar surface. (board fact, tested 2x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Errant iliosacral screw injures L5 root, causing great toe weakness"
+   ]
+  },
+  "F5": {
+   "text": "Single-leg-stance pelvic radiographs are more indicative of pelvic ring instability than standard AP and inlet/outlet pelvic radiographs. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Single-leg stance radiographs detect chronic instability"
+   ]
+  },
+  "F6": {
+   "text": "In APC-II pelvic injuries (Young and Burgess), the pubic symphysis is disrupted with diastasis and the anterior sacroiliac ligaments are torn. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: APC-II tears anterior SI ligament with symphysis diastasis"
+   ]
+  },
+  "F7": {
+   "text": "A pelvic binder applied in the field can reduce a pelvic ring injury so that CT performed with the binder in place misses the injury. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Binder can mask pelvic injury on imaging"
+   ]
+  },
+  "F8": {
+   "text": "The most common neurologic complication of anterior subcutaneous internal fixator placement is irritation of the lateral femoral cutaneous nerve, causing lateral thigh numbness and/or pain. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: AIIS pin or fixator risks lateral femoral cutaneous nerve"
+   ]
+  },
+  "F9": {
+   "text": "A vertical sacral fracture creates a vertically unstable pelvic ring and is associated with increased risk of iliosacral screw fixation failure and loss of reduction. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Vertical sacral fracture predicts iliosacral screw failure"
+   ]
+  },
+  "F10": {
+   "text": "Single-leg stance radiographs assess vertical translation and motion rather than diastasis of the pubic symphysis. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Vertical translation seen on single-leg and outlet views"
+   ]
+  },
+  "F11": {
+   "text": "The lateral sacral fluoroscopic view is needed to visualize the iliac cortical density adjacent to the sacroiliac joint, which marks the anterior edge of the safe screw insertion zone. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Lateral sacral view shows iliac safe-zone edge"
+   ]
+  },
+  "F12": {
+   "text": "Anterior pelvic ring (anterior-posterior compression) injuries carry a notable risk of sexual dysfunction, including dyspareunia in women and erectile dysfunction in men, due to traction injury to the pudendal nerve from anterior pelvic diastasis. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: APC injuries carry greatest sexual dysfunction risk"
+   ]
+  },
+  "F13": {
+   "text": "A stable, impacted lateral compression type I (LC-I) pelvic ring injury can be treated with immediate mobilization, including weight bearing as tolerated, without restrictions. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Stable LC-I injuries need no fixation and immediate weight bearing"
+   ]
+  },
+  "F14": {
+   "text": "The S2 osseous corridor is larger than the S1 corridor in dysmorphic sacra, allowing transiliac-transsacral screw placement at S2. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Dysmorphic sacra: S2 corridor larger than S1"
+   ]
+  },
+  "F15": {
+   "text": "In hemodynamically unstable pelvic ring injury, a pelvic binder should be centered at the level of the greater trochanters. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Pelvic binder centered at greater trochanters"
+   ]
+  },
+  "F16": {
+   "text": "Definitive pelvic ring fixation should be delayed in patients with persistent hemodynamic instability and inadequate resuscitation until acidosis improves. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Delay definitive fixation in unstable or laparotomy patients"
+   ]
+  },
+  "F17": {
+   "text": "Injury to the L5 nerve root typically causes weakness in great toe extension and sensory changes on the dorsum of the foot. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: L5 root injury causes great toe extension weakness"
+   ]
+  },
+  "F18": {
+   "text": "In Young and Burgess classification, APC type II pelvic ring injury leaves the posterior sacroiliac ligaments intact; posterior SI ligament disruption defines APC type III. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: APC-II spares posterior SI ligaments; APC-III tears them"
+   ]
+  },
+  "F19": {
+   "text": "Persistent hemodynamic instability from pelvic ring injury bleeding may warrant angioembolization by interventional radiology before definitive fixation. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Angioembolization or laparotomy when resuscitation fails"
+   ]
+  },
+  "F20": {
+   "text": "A pelvic binder reduces pelvic volume and stabilizes the injured hemipelvis, allowing clot formation and limiting hemorrhage from pelvic fractures. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Binder reduces pelvic volume and tamponades hemorrhage"
+   ]
+  },
+  "F21": {
+   "text": "After lateral compression (LC) pelvic ring fractures, traumatic brain injury is the most common cause of death. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: LC pelvic injury most often causes death by TBI"
+   ]
+  },
+  "F22": {
+   "text": "Of all pelvic ring injury patterns, APC-III has the highest transfusion requirement and the highest mortality. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: APC-III: most transfusion, highest mortality"
+   ]
+  },
+  "F23": {
+   "text": "Sexual dysfunction is a common long-term complication after pelvic ring fractures, reported in roughly 35-56% of patients. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Sexual dysfunction is common long-term complication"
+   ]
+  },
+  "F24": {
+   "text": "Surgical fixation of LC1 pelvic ring fractures has been shown to decrease pain in the short term. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Surgical fixation of LC-I decreases short-term pain"
+   ]
+  },
+  "F25": {
+   "text": "Nonselective bilateral internal iliac artery embolization before definitive fixation is associated with an increased risk of postoperative deep infection after pelvic or acetabular fracture fixation. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Nonselective embolization raises deep infection risk"
+   ]
+  },
+  "F26": {
+   "text": "In Young and Burgess classification, an APC type II pelvic ring injury disrupts the sacrotuberous ligament. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: APC-II disrupts sacrospinous and sacrotuberous ligaments"
+   ]
+  },
+  "F27": {
+   "text": "In an unstable pelvic ring injury combined with an acetabular fracture, the pelvic ring injury should be stabilized first so the acetabular fracture can be reduced to a stable base. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Stabilize pelvic ring before reducing acetabular fracture"
+   ]
+  },
+  "F28": {
+   "text": "Anteroposterior compression (APC) type 1 pelvic ring injury with pubic symphysis diastasis under 2.5 cm is treated nonoperatively with protected weight-bearing and symptomatic pain control. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: APC 1 with diastasis under 2.5 cm is treated nonoperatively"
+   ]
+  },
+  "F29": {
+   "text": "When a pelvic binder is already in place, fluoroscopic stress examination under anesthesia can be used to evaluate pelvic ring injury stability. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Fluoroscopic stress exam works with binder in place"
+   ]
+  },
+  "F30": {
+   "text": "In a hemodynamically unstable patient with a pelvic binder and negative CT, an occult pelvic ring injury should be suspected when retroperitoneal hematoma is present. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Retroperitoneal hematoma with negative CT suggests occult ring injury"
+   ]
+  },
+  "R1": {
+   "text": "Pelvic ring injuries are planned from AP, inlet and outlet radiographs plus CT and classified by Young-Burgess; Judet views are for acetabular fractures.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "Symphyseal plating uses a Pfannenstiel incision about 2 cm above the symphysis, splitting the linea alba and entering the extraperitoneal space of Retzius, where the bladder lies directly behind the symphysis.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R3": {
+   "text": "Open anterior SI reduction uses the lateral ilioinguinal window, elevating iliacus off the inner table to the joint; the L5 root lies on the sacral ala about 1.5-2 cm medial to the joint.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R4": {
+   "text": "Open posterior SI or sacral reduction is done prone through a vertical incision just lateral to the PSIS, elevating gluteus maximus, with reduction judged by palpating the SI joint through the greater sciatic notch; wound complications are frequent.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R5": {
+   "text": "A final iliosacral screw must stay within bone on the inlet view (not out the anterior ala or sacral body), above the S1 foramen and out of the canal on the outlet view, and below the iliac cortical density on the lateral view.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R6": {
+   "text": "Vertically unstable injuries (vertical shear, APC-III) have complete posterior ring disruption with cranial and posterior hemipelvis translation and need posterior fixation plus anterior fixation after the vertical displacement is reduced.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R7": {
+   "text": "APC-II is symphyseal diastasis over 2.5 cm with anterior SI, sacrospinous and sacrotuberous disruption but intact posterior SI ligaments; anterior fixation alone restores stability.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R8": {
+   "text": "LC-II crescent fracture-dislocation is a posterior iliac fracture exiting through the SI joint; large crescents need open reduction and iliac fixation (lag screws, plates or an AIIS-to-PSIS LC-II screw), small crescents are fixed like SI dislocations with iliosacral screws.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R9": {
+   "text": "Superior ramus screws follow the medullary ramus corridor and are checked on inlet and obturator-oblique views to stay within the ramus and out of the hip joint.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R10": {
+   "text": "Spinopelvic dissociation (U- or H-type sacral fracture) is treated with lumbopelvic fixation from L5 or L4 pedicle screws to iliac screws, often with iliosacral screws; sacral root deficits and wound complications are common.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R11": {
+   "text": "After fixation of an unstable pelvic ring injury, touch-down weight bearing on the injured side for about 6-12 weeks is typical; bilateral unstable injuries are limited to wheelchair transfers.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R12": {
+   "text": "The bladder is the key structure at risk in the space of Retzius during symphyseal plating; a Foley is placed, the bladder is retracted with a malleable and inspected, and bladder injuries are repaired at the same sitting.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R13": {
+   "text": "The superior gluteal artery and nerve exit the greater sciatic notch and are at risk from posterior SI exposure, clamps through the notch and screws or pins that exit the notch.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R14": {
+   "text": "Anterior pelvic alternatives to plating include supra-acetabular (AIIS) external fixator pins and the subcutaneous internal fixator (INFIX), whose rod can compress the femoral nerve or vessels if seated too deep.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R15": {
+   "text": "on average about 6 cm (range about 3-9 cm) lateral to the symphysis.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R16": {
+   "text": "Foley before prep (retrograde urethrogram first if blood at the meatus or suspected urethral injury);",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R17": {
+   "text": "",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  }
+ },
+ "common": {
+  "plan": "Stabilize hemodynamics first, then reduce and fix the pelvic ring through the approach matched to the disrupted component (anterior symphysis/rami or posterior SI/sacrum), confirming with fluoroscopy.",
+  "indication": [
+   {
+    "text": "Unstable pelvic ring injury after resuscitation; binder or circumferential sheet is part of initial care.",
+    "cite": [
+     "F1",
+     "F20"
+    ]
+   },
+   {
+    "text": "Definitive fixation is delayed while hemodynamic instability persists; angioembolization may come first.",
+    "cite": [
+     "F16",
+     "F19"
+    ]
+   },
+   {
+    "text": "If an acetabular fracture coexists, stabilize the pelvic ring first so the acetabulum reduces onto a stable base.",
+    "cite": [
+     "F27"
+    ]
+   }
+  ],
+  "setup": [
+   {
+    "text": "Review AP, inlet and outlet films and CT; classify by Young-Burgess and confirm the planned approach before incision.",
+    "cite": [
+     "R1",
+     "F6",
+     "F18"
+    ]
+   },
+   {
+    "text": "Single-leg-stance films show vertical translation and motion, not symphyseal diastasis; do not use them to measure the symphysis.",
+    "cite": [
+     "F10",
+     "F5"
+    ]
+   },
+   {
+    "text": "Binder should be centered at the greater trochanters. Binder placement can reduce the injury so CT may miss it, so review the injury pattern carefully.",
+    "cite": [
+     "F15",
+     "F7"
+    ]
+   },
+   {
+    "text": "Supine on a radiolucent table for anterior approaches and most iliosacral screws; prone for open posterior SI or sacral fixation. Pad prominences.",
+    "cite": [
+     "K",
+     "R4"
+    ]
+   },
+   {
+    "text": "Mark ASIS, pubic symphysis, PSIS and iliac crest. Confirm fluoroscopy reaches AP, inlet, outlet and true lateral sacral views before prep.",
+    "cite": [
+     "D12",
+     "D13",
+     "D17",
+     "D24"
+    ]
+   }
+  ],
+  "approach": {
+   "name": "Anterior (Pfannenstiel/modified Stoppa, or ilioinguinal lateral window for the SI joint) or posterior over the SI joint and sacrum; percutaneous iliosacral screws; choose per variant",
+   "incision": {
+    "text": "Set by the variant: Pfannenstiel about 2 cm above the symphysis; iliac crest incision for the lateral window; vertical incision just lateral to the PSIS for the posterior ring.",
+    "cite": [
+     "R2",
+     "R3",
+     "R4"
+    ]
+   },
+   "intervals": [
+    {
+     "text": "Pfannenstiel: split the linea alba between the rectus heads and enter the space of Retzius extraperitoneally, keeping the bladder behind a malleable.",
+     "cite": [
+      "R2",
+      "R12"
+     ]
+    },
+    {
+     "text": "Modified Stoppa extension: continue along the pelvic brim, elevating iliopsoas and iliopectineal fascia to reach the superior ramus.",
+     "cite": [
+      "D27"
+     ]
+    },
+    {
+     "text": "Lateral window for the anterior SI joint: incise along the iliac crest and elevate iliacus subperiosteally off the inner table to the joint.",
+     "cite": [
+      "D26",
+      "R3"
+     ]
+    },
+    {
+     "text": "Posterior ring: prone, elevate gluteus maximus off the posterior ilium to reach the SI joint and the greater sciatic notch.",
+     "cite": [
+      "R4"
+     ]
+    }
+   ],
+   "exposure": [
+    {
+     "text": "Identify and ligate the corona mortis on the superior pubic ramus before any anterior retraction.",
+     "cite": [
+      "D29",
+      "D35",
+      "D3"
+     ]
+    },
+    {
+     "text": "Keep femoral nerve retraction brief and protected with a retractor or finger.",
+     "cite": [
+      "D31",
+      "D19"
+     ]
+    },
+    {
+     "text": "Lateral window: stay subperiosteal on the ala and keep medial retractors close to the SI joint; the L5 root lies on the ala.",
+     "cite": [
+      "R3",
+      "F4"
+     ]
+    },
+    {
+     "text": "Posterior approach: judge reduction by palpating the anterior SI joint through the notch; keep clamp tips on bone to protect the superior gluteal vessels.",
+     "cite": [
+      "R4",
+      "R13"
+     ]
+    }
+   ]
+  },
+  "steps": [
+   {
+    "title": "Confirm physiology and binder",
+    "text": "Confirm the patient is resuscitated and stable enough for definitive fixation, and confirm binder position at the trochanters.",
+    "cite": [
+     "F16",
+     "F15"
+    ]
+   },
+   {
+    "title": "Position and prep",
+    "text": "Position for the chosen approach, pad prominences, and set the fluoroscopy arc so all required views are reachable.",
+    "cite": [
+     "D23",
+     "D24"
+    ]
+   },
+   {
+    "title": "Open the chosen approach",
+    "text": "Make the incision for the planned approach and develop the interval, staying in the correct plane.",
+    "cite": [
+     "D26",
+     "D27",
+     "R4"
+    ]
+   },
+   {
+    "title": "Protect at-risk structures",
+    "text": "Identify and protect the structures at risk before deep retraction: bladder, corona mortis and femoral sheath anteriorly; L5 root on the ala; superior gluteal vessels at the notch.",
+    "cite": [
+     "D29",
+     "D31",
+     "R12",
+     "R3",
+     "R13"
+    ]
+   },
+   {
+    "title": "Reduce under direct vision",
+    "text": "Reduce the disrupted component: symphysis with a pelvic reduction clamp; SI joint under direct view anteriorly or by palpation through the notch posteriorly. Hold provisionally.",
+    "cite": [
+     "R2",
+     "R3",
+     "R4"
+    ]
+   },
+   {
+    "title": "Definitive fixation",
+    "text": "Apply plate or screw fixation to the disrupted ring component per variant, after confirming reduction.",
+    "cite": [
+     "D7",
+     "R2"
+    ]
+   },
+   {
+    "title": "Fluoroscopic confirmation",
+    "text": "Check AP, inlet and outlet views for symphysis and SI reduction, and a lateral sacral view for any iliosacral screw.",
+    "cite": [
+     "R1",
+     "R5",
+     "D24"
+    ]
+   },
+   {
+    "title": "Neurovascular check and closure",
+    "text": "Check distal pulses and motor and sensory function before closing in layers.",
+    "cite": [
+     "K"
+    ]
+   }
+  ],
+  "decisions": [
+   {
+    "title": "Which ring component is disrupted?",
+    "text": "Anterior symphysis or rami versus posterior SI or sacrum determines the approach. Wrong-approach choice leads to inadequate reduction.",
+    "cite": [
+     "R1",
+     "F6",
+     "F18"
+    ]
+   },
+   {
+    "title": "Anterior approach needed?",
+    "text": "Choose Pfannenstiel for the symphysis; extend to a modified Stoppa or add a lateral window for rami and brim fractures.",
+    "cite": [
+     "D27",
+     "D26",
+     "R2"
+    ]
+   },
+   {
+    "title": "Percutaneous or open posterior fixation?",
+    "text": "Percutaneous iliosacral screws need an anatomic closed reduction and a verified corridor; otherwise open through the lateral window or a posterior approach.",
+    "cite": [
+     "D7",
+     "R3",
+     "R4"
+    ]
+   },
+   {
+    "title": "Embolize before fixation?",
+    "text": "Angioembolization may be needed first for persistent instability; nonselective bilateral internal iliac embolization raises deep infection risk.",
+    "cite": [
+     "F19",
+     "F25"
+    ]
+   },
+   {
+    "title": "Acetabular fracture present?",
+    "text": "Stabilize the pelvic ring first so the acetabular fracture can be reduced to a stable base.",
+    "cite": [
+     "F27"
+    ]
+   }
+  ],
+  "danger": [
+   {
+    "structure": "Corona mortis",
+    "when": "Dissecting the superior pubic ramus in any anterior approach (10-15% anomalous).",
+    "protect": "Identify and ligate before retracting into the obturator foramen.",
+    "cite": [
+     "D3",
+     "D29",
+     "D18"
+    ]
+   },
+   {
+    "structure": "Femoral nerve and vessels",
+    "when": "Excessive or prolonged medial retraction.",
+    "protect": "Protect the femoral sheath, limit retraction time, and use a retractor or finger.",
+    "cite": [
+     "D31",
+     "D19",
+     "D10"
+    ]
+   },
+   {
+    "structure": "Lateral femoral cutaneous nerve",
+    "when": "Lateral window of ilioinguinal or subcutaneous internal fixator placement.",
+    "protect": "Protect the fascia; LFCN irritation is the most common neurologic complication of anterior subcutaneous fixators.",
+    "cite": [
+     "D26",
+     "F8"
+    ]
+   },
+   {
+    "structure": "Bladder and urethra",
+    "when": "Developing the space of Retzius and clamping the symphysis.",
+    "protect": "Foley before prep (retrograde urethrogram first if blood at the meatus or suspected urethral injury); retract the bladder with a malleable and inspect it for injury before plating.",
+    "cite": [
+     "R12",
+     "R16"
+    ]
+   },
+   {
+    "structure": "L5 nerve root",
+    "when": "Percutaneous iliosacral screw crossing the sacral ala.",
+    "protect": "Confirm inlet, outlet and lateral sacral views; the L5 root lies anterior to the ala.",
+    "cite": [
+     "F2",
+     "F4",
+     "D32",
+     "D24"
+    ]
+   },
+   {
+    "structure": "Hip joint and superior gluteal bundle",
+    "when": "Superior ramus screws, supra-acetabular pins or INFIX screws.",
+    "protect": "Confirm the path on inlet and obturator-oblique views; stay out of the hip joint and above the sciatic notch.",
+    "cite": [
+     "D21",
+     "D32",
+     "R9"
+    ]
+   },
+   {
+    "structure": "Superior gluteal artery and nerve; sciatic nerve",
+    "when": "Posterior SI exposure, clamps through the greater sciatic notch, or screws exiting the notch.",
+    "protect": "Stay subperiosteal at the notch and keep clamp tips on bone.",
+    "cite": [
+     "R13",
+     "D9"
+    ]
+   }
+  ],
+  "postop": {
+   "immobilization": "No standard external immobilization after pelvic ring ORIF; confirm with attending.",
+   "weight_bearing": "Typically touch-down weight bearing on the injured side for 6-12 weeks; bilateral unstable injuries are limited to wheelchair transfers. Confirm with attending.",
+   "motion": "Early mobilization with physical therapy; active hip and knee motion as pain allows.",
+   "dvt": "VTE prophylaxis per the pelvic and acetabular fracture protocol; confirm start timing with attending.",
+   "follow_up": "Post-op AP, inlet and outlet films, with CT if screw position is in doubt; clinic follow-up schedule per attending.",
+   "red_flags": [
+    "New foot drop or weak great-toe extension (L5 or sciatic)",
+    "Thigh numbness or quadriceps weakness (femoral nerve or LFCN)",
+    "Leg swelling, pain or pallor (DVT or vascular compromise)",
+    "Fever, wound drainage or deep infection signs",
+    "Urinary or sexual dysfunction complaints",
+    "Hematuria or inability to void (bladder or urethral injury)"
+   ],
+   "ask_attending": [
+    "What weight-bearing progression do you want for this construct?",
+    "When should VTE chemoprophylaxis start?",
+    "What post-op imaging protocol do you want at the first visit?"
+   ],
+   "cite": [
+    "F13",
+    "F28",
+    "F17",
+    "F8",
+    "F25",
+    "F12",
+    "F23",
+    "R11",
+    "R1"
+   ]
+  },
+  "must_know": [
+   {
+    "text": "Resuscitate and stabilize before definitive fixation; angioembolization may precede surgery.",
+    "cite": [
+     "F16",
+     "F19"
+    ]
+   },
+   {
+    "text": "Binder centered at the greater trochanters; binder can mask the injury on CT.",
+    "cite": [
+     "F15",
+     "F7"
+    ]
+   },
+   {
+    "text": "Corona mortis sits on the superior pubic ramus (10-15%); identify and ligate in anterior approaches.",
+    "cite": [
+     "D3",
+     "D29"
+    ]
+   },
+   {
+    "text": "Bladder lies directly behind the symphysis: Foley in, retract it with a malleable, and check for injury before plating.",
+    "cite": [
+     "R12"
+    ]
+   },
+   {
+    "text": "Femoral nerve and vessels: limit medial retraction and protect the femoral sheath.",
+    "cite": [
+     "D31"
+    ]
+   },
+   {
+    "text": "L5 root lies anterior to the sacral ala; percutaneous screws require inlet, outlet and lateral sacral views.",
+    "cite": [
+     "F2",
+     "F4",
+     "D24"
+    ]
+   },
+   {
+    "text": "APC-II: symphysis disrupted; anterior SI, sacrospinous and sacrotuberous ligaments torn; posterior SI ligaments intact.",
+    "cite": [
+     "F6",
+     "F18",
+     "F26",
+     "R7"
+    ]
+   }
+  ],
+  "oral_questions": [
+   {
+    "q": "Where is the corona mortis and what do you do with it?",
+    "a": "On the superior pubic ramus, on average about 6 cm (range about 3-9 cm) lateral to the symphysis. Identify and ligate before retracting into the obturator foramen.",
+    "cite": [
+     "D3",
+     "D29",
+     "R15"
+    ]
+   },
+   {
+    "q": "How can you open-reduce a displaced SI joint?",
+    "a": "Anteriorly through the lateral ilioinguinal window, plating across the joint, or prone through a posterior approach, judging reduction through the greater sciatic notch.",
+    "cite": [
+     "R3",
+     "R4"
+    ]
+   },
+   {
+    "q": "What is the most common neurologic complication of an anterior subcutaneous internal fixator?",
+    "a": "Lateral femoral cutaneous nerve irritation, causing lateral thigh numbness or pain.",
+    "cite": [
+     "F8"
+    ]
+   },
+   {
+    "q": "Which views confirm a safe iliosacral screw corridor?",
+    "a": "Inlet, outlet and lateral sacral views; the iliac cortical density near the SI joint marks the anterior edge of the safe zone.",
+    "cite": [
+     "D24",
+     "F11"
+    ]
+   },
+   {
+    "q": "Why stabilize the pelvic ring before an acetabular fracture?",
+    "a": "So the acetabulum can be reduced onto a stable pelvic base.",
+    "cite": [
+     "F27"
+    ]
+   },
+   {
+    "q": "Which Young-Burgess lesion disrupts the symphysis and anterior SI ligaments?",
+    "a": "APC-II: symphysis diastasis with anterior SI, sacrospinous and sacrotuberous ligament tears; posterior SI ligaments remain intact.",
+    "cite": [
+     "F6",
+     "F18",
+     "F26",
+     "R7"
+    ]
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "anterior_symphysis",
+   "label": "Anterior ring: APC-II symphyseal diastasis (plate)",
+   "your_case": "APC-II open-book injury: symphysis diastasis with anterior SI widening but intact posterior SI ligaments; an anterior plate alone restores stability.",
+   "match_terms": [
+    "symphysis",
+    "symphyseal",
+    "pubic",
+    "diastasis",
+    "apc ii",
+    "apc 2",
+    "open book",
+    "pfannenstiel",
+    "stoppa",
+    "symphyseal plate"
+   ],
+   "is_default": true,
+   "plan": "Through a Pfannenstiel approach, protect the bladder, clamp-reduce the symphysis and apply a superior symphyseal plate; intact posterior SI ligaments make posterior fixation unnecessary.",
+   "approach_name": "Pfannenstiel (modified Stoppa extension for rami)",
+   "approach_notes": [
+    {
+     "text": "Foley before prep. Transverse incision about 2 cm above the symphysis; split the linea alba between the rectus heads.",
+     "cite": [
+      "R2",
+      "R12"
+     ]
+    },
+    {
+     "text": "Enter the space of Retzius extraperitoneally, pack the bladder posteriorly, and expose the superior rami; the corona mortis lies in this field.",
+     "cite": [
+      "R2",
+      "D27",
+      "D29"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Foley in place. Develop the space of Retzius and pack the bladder away with a malleable retractor.",
+     "check": "Bladder protected and inspected for injury; superior ramus and corona mortis seen before dissecting lateral to the symphysis.",
+     "mistake": "Unrecognized bladder tear, or corona mortis torn during retraction with uncontrolled bleeding.",
+     "cite": [
+      "R12",
+      "D29",
+      "D18"
+     ]
+    },
+    {
+     "step": "Reduce the symphysis under direct vision and apply the anterior plate across the pubic bodies.",
+     "check": "AP, inlet and outlet views show the symphysis reduced without step-off or residual widening.",
+     "mistake": "Plate applied to a malreduced symphysis, producing loss of reduction.",
+     "cite": [
+      "R2",
+      "R1"
+     ]
+    },
+    {
+     "step": "After plating, review the posterior ring on inlet and outlet views.",
+     "check": "No residual SI widening or vertical displacement of the hemipelvis.",
+     "mistake": "An APC-III or vertically unstable injury treated with an anterior plate alone, which fails.",
+     "cite": [
+      "F18",
+      "F29",
+      "R6"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Posterior fixation needed?",
+     "text": "If SI widening persists after symphyseal reduction, or the posterior SI ligaments are torn (APC-III), add iliosacral screws.",
+     "cite": [
+      "F18",
+      "R6"
+     ]
+    },
+    {
+     "title": "Bladder injury?",
+     "text": "Repair an extraperitoneal bladder rupture at the same sitting; a suprapubic catheter near the incision raises infection risk.",
+     "cite": [
+      "R12"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Bladder",
+     "when": "Retracting in the space of Retzius and clamping the symphysis.",
+     "protect": "Foley in place; malleable retractor behind the symphysis; inspect before closing.",
+     "cite": [
+      "R12"
+     ]
+    }
+   ],
+   "weight_bearing": "Protected weight bearing on the injured side for about 6 weeks after isolated symphyseal plating, advancing as pain allows; confirm with attending.",
+   "postop_notes": [
+    {
+     "text": "Monitor for femoral nerve, LFCN symptoms and sexual dysfunction, which are common after anterior ring injury.",
+     "cite": [
+      "F12",
+      "F23",
+      "F8"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "posterior_sacroiliac",
+   "label": "Posterior ring: SI disruption or sacral fracture (iliosacral screws)",
+   "your_case": "Unstable posterior ring (SI dislocation or sacral fracture, including operative lateral compression injuries) fixed with iliosacral screws; anterior ring addressed separately.",
+   "match_terms": [
+    "sacroiliac",
+    "si",
+    "iliosacral",
+    "sacral",
+    "sacrum",
+    "transsacral",
+    "s1",
+    "s2",
+    "lateral compression",
+    "lc i",
+    "lc 1",
+    "lateral window"
+   ],
+   "is_default": false,
+   "plan": "Reduce the SI joint or sacrum closed, then place iliosacral or transsacral screws in a CT-verified S1 or S2 corridor; open the SI joint if closed reduction fails.",
+   "approach_name": "Percutaneous iliosacral screws (open: anterior lateral window or prone posterior approach if closed reduction fails)",
+   "approach_notes": [
+    {
+     "text": "Obtain inlet, outlet and lateral sacral views before drilling; confirm the sacral corridor on CT.",
+     "cite": [
+      "D7",
+      "D24"
+     ]
+    },
+    {
+     "text": "If closed reduction fails, open the SI joint anteriorly through the lateral ilioinguinal window, or prone through a vertical incision lateral to the PSIS.",
+     "cite": [
+      "R3",
+      "R4"
+     ]
+    },
+    {
+     "text": "Supine on a radiolucent table for percutaneous screws; prone for the posterior open approach.",
+     "cite": [
+      "R4",
+      "D24"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Reduce the SI joint closed under fluoroscopy.",
+     "check": "Inlet and outlet views show a symmetric sacral corridor and a congruent SI joint.",
+     "mistake": "Screw placed across a malreduced joint, causing loss of fixation.",
+     "cite": [
+      "D24",
+      "F11"
+     ]
+    },
+    {
+     "step": "Place the guide wire in the S1 or S2 corridor on lateral sacral view.",
+     "check": "Wire stays within the sacral ala and does not breach the anterior sacral cortex.",
+     "mistake": "Anterior breach of the ala injures the L5 root or iliac vessels; a caudal path enters the S1 foramen.",
+     "cite": [
+      "F2",
+      "F4",
+      "D32",
+      "R5"
+     ]
+    },
+    {
+     "step": "Confirm the final screw on inlet, outlet and lateral sacral views.",
+     "check": "Not in the S1 foramen or canal, not out the anterior ala or anterior sacral body.",
+     "mistake": "Unrecognized foraminal or anterior screw causes S1 or L5 radiculopathy or iliac vessel injury.",
+     "cite": [
+      "R5",
+      "F11",
+      "F4"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "S1 or S2 corridor?",
+     "text": "S2 corridor is larger in dysmorphic sacra; choose by CT corridor measurement.",
+     "cite": [
+      "F14"
+     ]
+    },
+    {
+     "title": "Percutaneous or open?",
+     "text": "Percutaneous when closed reduction is anatomic and the CT corridor is safe; open through the lateral window or posterior approach when it is not.",
+     "cite": [
+      "D7",
+      "R3",
+      "R4"
+     ]
+    },
+    {
+     "title": "Anterior or posterior open approach?",
+     "text": "Lateral window: supine, direct view of the joint, plate across it, L5 root at risk. Posterior: prone, reduce by palpation through the notch, more wound problems.",
+     "cite": [
+      "R3",
+      "R4"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "L5 nerve root",
+     "when": "Screw crosses anterior to the sacral ala.",
+     "protect": "Confirm inlet, outlet and lateral sacral views before each pass; the L5 root lies anterior to the ala.",
+     "cite": [
+      "F2",
+      "F4",
+      "D32"
+     ]
+    },
+    {
+     "structure": "S1 nerve root",
+     "when": "Guide wire too caudal or posterior, entering the S1 foramen.",
+     "protect": "Outlet view shows the wire above the S1 foramen before advancing.",
+     "cite": [
+      "R5"
+     ]
+    },
+    {
+     "structure": "Superior gluteal artery",
+     "when": "Posterior approach or clamps through the greater sciatic notch.",
+     "protect": "Stay subperiosteal at the notch; keep clamp tips on bone.",
+     "cite": [
+      "R13"
+     ]
+    }
+   ],
+   "weight_bearing": "Typically touch-down weight bearing on the injured side for 6-12 weeks; confirm with attending.",
+   "postop_notes": [
+    {
+     "text": "Check for great-toe extension weakness (L5) and plantarflexion weakness (S1), which suggest a misplaced screw.",
+     "cite": [
+      "F17",
+      "R5"
+     ]
+    },
+    {
+     "text": "Posterior incisions over the PSIS have frequent wound complications; watch for drainage.",
+     "cite": [
+      "R4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vertical_sacral",
+   "label": "Vertically unstable: vertical shear, APC-III or spinopelvic dissociation",
+   "your_case": "Vertically unstable injury (vertical shear or APC-III): hemipelvis translated cranially and posteriorly with complete posterior disruption. Spinopelvic dissociation (U-type sacral fracture) also routes here.",
+   "match_terms": [
+    "vertical shear",
+    "vertically unstable",
+    "apc iii",
+    "apc 3",
+    "cranial displacement",
+    "combined",
+    "anterior and posterior",
+    "spinopelvic",
+    "spinopelvic dissociation",
+    "u type",
+    "lumbopelvic",
+    "triangular"
+   ],
+   "is_default": false,
+   "plan": "Restore hemipelvis height, fix the posterior ring (iliosacral or transsacral screws, or lumbopelvic fixation), then fix the anterior ring.",
+   "approach_name": "Posterior fixation (iliosacral/transsacral screws or lumbopelvic) plus anterior ring fixation",
+   "approach_notes": [
+    {
+     "text": "Sequence is set by the attending; posterior first is common, but an anterior plate may go first if it helps reduce the posterior ring.",
+     "cite": [
+      "R6"
+     ]
+    },
+    {
+     "text": "Lumbopelvic fixation is prone: L5 (with or without L4) pedicle screws connected to iliac screws, often with iliosacral screws.",
+     "cite": [
+      "R10"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Confirm the vertical component on exam under anesthesia, CT, and inlet/outlet views.",
+     "check": "Cranial and posterior translation of the hemipelvis on outlet and inlet views, or on stress exam under anesthesia.",
+     "mistake": "Vertical instability treated as an isolated AP injury, leading to screw failure or loss of reduction.",
+     "cite": [
+      "F9",
+      "F10",
+      "F29",
+      "R6"
+     ]
+    },
+    {
+     "step": "Select the screw construct and confirm each corridor with inlet, outlet and lateral sacral views.",
+     "check": "Each screw sits within the corridor and clear of the L5 root.",
+     "mistake": "Screw failure or nerve injury from an errant pass.",
+     "cite": [
+      "F2",
+      "D24"
+     ]
+    },
+    {
+     "step": "Correct vertical displacement before fixation with traction or Schanz pins.",
+     "check": "Outlet view shows iliac crest and ischial tuberosity level with the uninjured side.",
+     "mistake": "Posterior ring fixed short, leaving leg-length discrepancy and sitting imbalance.",
+     "cite": [
+      "R6"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Additional fixation beyond screws?",
+     "text": "Iliosacral screws alone fail more often in vertical sacral injury; consider transsacral screws or lumbopelvic (triangular) fixation.",
+     "cite": [
+      "F9",
+      "R10"
+     ]
+    },
+    {
+     "title": "Stabilize before acetabulum?",
+     "text": "If an acetabular fracture coexists, stabilize the pelvic ring first.",
+     "cite": [
+      "F27"
+     ]
+    },
+    {
+     "title": "Spinopelvic dissociation?",
+     "text": "U- or H-type sacral fracture separates spine from pelvis; lumbopelvic fixation, with spine input on decompression for neurologic deficit.",
+     "cite": [
+      "R10"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Sacral nerve roots (L5)",
+     "when": "Screws across a vertical sacral fracture.",
+     "protect": "Use inlet, outlet and lateral sacral views to confirm the safe corridor before each screw.",
+     "cite": [
+      "F2",
+      "D24"
+     ]
+    },
+    {
+     "structure": "Sacral roots and cauda equina",
+     "when": "Displaced U-type sacral fracture or screws through comminuted sacrum.",
+     "protect": "Document bowel, bladder and perineal sensation preop; confirm each corridor on inlet, outlet and lateral views.",
+     "cite": [
+      "R10",
+      "R5"
+     ]
+    },
+    {
+     "structure": "Posterior wound",
+     "when": "Iliac screw heads over the PSIS in lumbopelvic fixation.",
+     "protect": "Countersink iliac screws and handle the posterior skin gently.",
+     "cite": [
+      "R10"
+     ]
+    }
+   ],
+   "weight_bearing": "Typically touch-down weight bearing for 8-12 weeks; bilateral injuries are limited to wheelchair transfers; confirm with attending.",
+   "postop_notes": [
+    {
+     "text": "Vertical injury carries higher risk of screw failure and loss of reduction; obtain serial films.",
+     "cite": [
+      "F9"
+     ]
+    },
+    {
+     "text": "Check bowel and bladder function and perineal sensation; sacral root injury is common with spinopelvic dissociation.",
+     "cite": [
+      "R10"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lc2_crescent",
+   "label": "LC-II crescent fracture-dislocation",
+   "your_case": "Lateral compression LC-II: posterior iliac fracture exiting through the SI joint (crescent fracture), with ipsilateral rami fractures.",
+   "match_terms": [
+    "crescent",
+    "crescent fracture",
+    "lc ii",
+    "lc 2",
+    "iliac wing"
+   ],
+   "is_default": false,
+   "plan": "Reduce the internally rotated hemipelvis and the crescent, then fix the ilium with lag screws, plates or an LC-II screw; small crescents get iliosacral screws.",
+   "approach_name": "Lateral window or prone posterior approach; percutaneous LC-II or iliosacral screws if closed reduction works",
+   "approach_notes": [
+    {
+     "text": "Crescent size on CT decides: a large crescent needs open reduction and iliac fixation; a small crescent behaves like an SI dislocation.",
+     "cite": [
+      "R8"
+     ]
+    },
+    {
+     "text": "The LC-II screw runs from the AIIS toward the PSIS between the iliac tables, above the greater sciatic notch.",
+     "cite": [
+      "R8"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Reduce the internally rotated hemipelvis and the crescent fracture.",
+     "check": "Iliac fracture reduced at the crest and SI joint congruent on inlet and outlet views.",
+     "mistake": "Fixing the crescent with the hemipelvis still internally rotated, locking in the deformity.",
+     "cite": [
+      "R8",
+      "F3"
+     ]
+    },
+    {
+     "step": "Pass the LC-II screw or lag screws between the inner and outer tables.",
+     "check": "Obturator-outlet and iliac-oblique views show the path between the tables and above the notch.",
+     "mistake": "Screw exits into the greater sciatic notch, injuring the superior gluteal artery or sciatic nerve.",
+     "cite": [
+      "R8",
+      "R13"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Open or percutaneous?",
+     "text": "Large crescent or failed closed reduction: open. Small crescent with good closed reduction: percutaneous LC-II or iliosacral screw.",
+     "cite": [
+      "R8"
+     ]
+    },
+    {
+     "title": "Anterior ring fixation?",
+     "text": "Rami fractures often need no fixation or a ramus screw for added stability; attending decision.",
+     "cite": [
+      "R9",
+      "F3"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Superior gluteal artery and sciatic nerve",
+     "when": "Screws or clamps near the greater sciatic notch.",
+     "protect": "Keep screws above the notch on the iliac-oblique view; clamp tips on bone.",
+     "cite": [
+      "R13",
+      "R8"
+     ]
+    },
+    {
+     "structure": "Lateral femoral cutaneous nerve",
+     "when": "Lateral window incision near the ASIS.",
+     "protect": "Keep the incision and dissection on the crest; avoid traction near the ASIS.",
+     "cite": [
+      "D26",
+      "D10"
+     ]
+    }
+   ],
+   "weight_bearing": "Typically touch-down weight bearing on the injured side for 6-12 weeks; confirm with attending.",
+   "postop_notes": [
+    {
+     "text": "Watch for iliac crest wound problems and lateral thigh numbness after a lateral-window exposure.",
+     "cite": [
+      "D26"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "anterior_percutaneous",
+   "label": "Anterior ring: ramus screw, external fixator or INFIX",
+   "your_case": "Anterior ring fixed without open plating: superior ramus screw, or anterior external fixator or subcutaneous INFIX, usually alongside posterior fixation.",
+   "match_terms": [
+    "ramus screw",
+    "superior ramus screw",
+    "retrograde ramus",
+    "infix",
+    "subcutaneous fixator",
+    "external fixator",
+    "ex fix",
+    "exfix",
+    "supra acetabular",
+    "anterior frame"
+   ],
+   "is_default": false,
+   "plan": "After the posterior ring is reduced and fixed, stabilize the anterior ring percutaneously with a medullary ramus screw, or supra-acetabular pins with an external frame or subcutaneous rod.",
+   "approach_name": "Percutaneous superior ramus screw, or supra-acetabular (AIIS) pins with external frame or subcutaneous rod (INFIX)",
+   "approach_notes": [
+    {
+     "text": "Ramus screw: retrograde from near the pubic tubercle or antegrade from above the acetabulum, along the ramus on inlet and obturator-oblique views.",
+     "cite": [
+      "R9",
+      "D7"
+     ]
+    },
+    {
+     "text": "Supra-acetabular pins start at the AIIS and aim toward the PSIS, above the greater sciatic notch.",
+     "cite": [
+      "R14",
+      "D32"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Pass the ramus screw guide wire along the superior ramus.",
+     "check": "Inlet view keeps it within the ramus; obturator-oblique view keeps it out of the hip joint.",
+     "mistake": "Wire enters the hip joint or exits the ramus toward the external iliac vessels or bladder.",
+     "cite": [
+      "R9",
+      "D21",
+      "D23"
+     ]
+    },
+    {
+     "step": "Place supra-acetabular pins or INFIX screws from the AIIS.",
+     "check": "Obturator-outlet view shows the pin within the teardrop corridor; iliac-oblique view shows it above the notch.",
+     "mistake": "Pin enters the hip joint or the notch, or the LFCN is caught at the incision.",
+     "cite": [
+      "R14",
+      "D32",
+      "F8"
+     ]
+    },
+    {
+     "step": "Set the INFIX rod height before tightening.",
+     "check": "Rod sits subcutaneous, superficial to the fascia, not pressing on the groin.",
+     "mistake": "Rod seated too deep compresses the femoral nerve or vessels.",
+     "cite": [
+      "R14"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Which anterior fixation?",
+     "text": "Ramus screw if the corridor allows and the fracture reduces; external fixator or INFIX for comminuted injuries or poor abdominal skin.",
+     "cite": [
+      "R9",
+      "R14"
+     ]
+    },
+    {
+     "title": "Frame temporary or definitive?",
+     "text": "Anterior frames are often temporary; pin-site infection limits them, and they do not control the posterior ring.",
+     "cite": [
+      "R14",
+      "R6"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Lateral femoral cutaneous nerve",
+     "when": "AIIS pins or INFIX screws.",
+     "protect": "Small incision with blunt spread to bone; protect the nerve medial to the pin.",
+     "cite": [
+      "F8"
+     ]
+    },
+    {
+     "structure": "Femoral nerve and vessels",
+     "when": "INFIX rod seated too deep over the groin.",
+     "protect": "Keep the rod subcutaneous with room above the inguinal ligament.",
+     "cite": [
+      "R14"
+     ]
+    },
+    {
+     "structure": "Hip joint",
+     "when": "Ramus screw or supra-acetabular pin.",
+     "protect": "Confirm extra-articular position on obturator-oblique and inlet views.",
+     "cite": [
+      "R9",
+      "D21"
+     ]
+    }
+   ],
+   "weight_bearing": "Set by the posterior fixation; typically touch-down weight bearing on the injured side for 6-12 weeks; confirm with attending.",
+   "postop_notes": [
+    {
+     "text": "Daily pin-site care for an external fixator; an INFIX is removed after healing.",
+     "cite": [
+      "R14"
+     ]
+    },
+    {
+     "text": "Lateral thigh numbness suggests LFCN irritation; quadriceps weakness suggests femoral nerve compression from the rod.",
+     "cite": [
+      "F8",
+      "R14"
+     ]
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  "No fracture classification or CT pattern given for this patient; variant choice depends on it.",
+  "F26 (sacrotuberous disruption in APC-II) is consistent with F6 and F18; APC-II tears anterior SI, sacrospinous and sacrotuberous ligaments.",
+  "No screw count, plate length, or construct details in the evidence; surgeon preference applies.",
+  "No evidence for weight-bearing duration, VTE protocol or follow-up intervals; these are in ask_attending.",
+  "F13 and F28 concern nonoperative management and are not applied to operative fixation.",
+  "Symphyseal plate technique (Pfannenstiel exposure, reduction maneuvers) is standard technique cited to K only where stated."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 80
+  },
+  {
+   "at": "2026-12-11",
+   "by": "claude regrade fixes, needs surgeon confirmation",
+   "changes": 3
+  }
+ ]
+}

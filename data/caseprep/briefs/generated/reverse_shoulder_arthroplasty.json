@@ -1,0 +1,1404 @@
+{
+ "format_version": 1,
+ "slug": "reverse_shoulder_arthroplasty",
+ "status": "ai_brief",
+ "prompt_version": "brief-v1",
+ "model": "claude-haiku-5-5",
+ "generated_at": "2026-12-09T04:57:10Z",
+ "evidence_base": "certified",
+ "approach_ids": [
+  "proximal_humerus_deltopectoral"
+ ],
+ "evidence": {
+  "D1": {
+   "text": "Painful cuff-tear arthropathy or irreparable massive rotator-cuff tear with loss of shoulder function after appropriate nonsurgical treatment. Primary structure at risk during exposure: Axillary nerve (on deep surface of deltoid and inferior to subscapularis).",
+   "kind": "certified:overview",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D2": {
+   "text": "RSA: deltopectoral or superolateral (lateral split) approaches. Relies on deltoid for elevation after reversing ball/socket.",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D3": {
+   "text": "Deltopectoral preferred for most RSA (exposure, extension). Lateral split for some. Subscapularis management varies by implant/design.",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D4": {
+   "text": "RSA: deltopectoral or superolateral (lateral split) approaches. Relies on deltoid for elevation after reversing ball/socket.",
+   "kind": "certified:surgical_approach_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D5": {
+   "text": "Axillary nerve (on deep surface of deltoid and inferior to subscapularis)",
+   "kind": "certified:structures_at_risk",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D6": {
+   "text": "Musculocutaneous nerve (lateral cord to coracobrachialis/biceps)",
+   "kind": "certified:structures_at_risk",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D7": {
+   "text": "Subscapularis (for RSA stability variants)",
+   "kind": "certified:structures_at_risk",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D8": {
+   "text": "Coracoid process: proximal landmark for deltopectoral incision to deltoid insertion.",
+   "kind": "certified:key_landmarks",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D9": {
+   "text": "Acromion: reference for superolateral deltoid split; limit split to 3-5 cm from acromion to protect axillary nerve.",
+   "kind": "certified:key_landmarks",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D10": {
+   "text": "Cephalic vein in deltopectoral groove (retract laterally with deltoid).",
+   "kind": "certified:key_landmarks",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D11": {
+   "text": "Conjoint tendon: musculocutaneous nerve enters deep/medial 5-8 cm below coracoid.",
+   "kind": "certified:key_landmarks",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D12": {
+   "text": "Inadequate identification of structures at risk leading to iatrogenic injury",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D13": {
+   "text": "Missing key landmarks resulting in malpositioned hardware",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D14": {
+   "text": "Ignoring deforming forces causing loss of reduction",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D15": {
+   "text": "Poor fluoroscopic confirmation of starting point or trajectory",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D16": {
+   "text": "Incomplete release or exposure leading to inadequate decompression or fixation",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D17": {
+   "text": "{\"layer_name\": \"Superficial deltopectoral or superolateral (skin to interval)\", \"what_user_should_know\": \"For deltopectoral (preferred for most RSA): incision from coracoid to deltoid insertion. Cephalic vein in groove (retract laterally with deltoid). For superolateral: split deltoid 3-5 cm from acromion (limit to protect axillary).\", \"key_structures\": [\"Cephalic vein (deltopectoral)\", \"Deltoid (axillary n deep)\", \"",
+   "kind": "certified:surgical_layers",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D18": {
+   "text": "{\"layer_name\": \"Deep (conjoint, subscap, capsule for RSA)\", \"what_user_should_know\": \"Identify conjoint tendon (musculocutaneous n 5-8 cm below coracoid - limit medial retraction). Subscapularis tenotomy or peel (management varies for RSA stability). Anterior capsule and glenoid exposure. Deltoid is the primary elevator post-RSA (no rotator cuff reliance).\", \"key_structures\": [\"Conjoint tendon\", \"Subscapularis (tenot",
+   "kind": "certified:surgical_layers",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D19": {
+   "text": "{\"layer_name\": \"Glenoid and humeral preparation (RSA specific exposure)\", \"what_user_should_know\": \"Glenoid exposure for baseplate (inferior tilt, version). Humeral preparation (stem version, height for deltoid tension). Trial reduction and stability testing with the reversed ball-and-socket. No subscap repair in some RSA designs.\", \"key_structures\": [\"Glenoid (baseplate position)\", \"Humerus (stem height/version for ",
+   "kind": "certified:surgical_layers",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D20": {
+   "text": "Review linked modules and source URLs",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D21": {
+   "text": "Memorize key SAR and landmarks",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D22": {
+   "text": "Practice the 10+ pimp questions",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D23": {
+   "text": "Walk through the night-before checklist",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D24": {
+   "text": "Confirm any case-specific fluoroscopy or approach details",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "A1": {
+   "text": "[Deltopectoral approach to the proximal humerus] corridor: Deltopectoral interval between deltoid (axillary nerve) and pectoralis major, through the clavipectoral fascia lateral to the conjoined tendon, to the anterior proximal humerus",
+   "kind": "approach:corridor",
+   "source": [
+    "Deltopectoral approach to the proximal humerus"
+   ]
+  },
+  "A2": {
+   "text": "[Deltopectoral approach to the proximal humerus] positioning: Position in a beach-chair position with the arm draped free and image intensifier access to the shoulder.",
+   "kind": "approach:positioning",
+   "source": [
+    "Deltopectoral approach to the proximal humerus"
+   ]
+  },
+  "A3": {
+   "text": "[Deltopectoral approach to the proximal humerus] incision: Make a 12 to 14 cm incision between the coracoid process and the proximal humeral shaft.",
+   "kind": "approach:incision",
+   "source": [
+    "Deltopectoral approach to the proximal humerus"
+   ]
+  },
+  "A4": {
+   "text": "[Deltopectoral approach to the proximal humerus] superficial interval: Dissect between deltoid and pectoralis major to the clavipectoral fascia, retracting and preserving the cephalic vein either laterally or medially.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Deltopectoral approach to the proximal humerus"
+   ]
+  },
+  "A5": {
+   "text": "[Deltopectoral approach to the proximal humerus] deep interval: Incise the clavipectoral fascia lateral to the conjoined tendon, avoiding vigorous retraction under the conjoined tendon because the musculocutaneous nerve enters coracobrachialis as close as 2.5 cm distal to the coracoid, and keep the axillary nerve protected inferiorly.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Deltopectoral approach to the proximal humerus"
+   ]
+  },
+  "A6": {
+   "text": "[Deltopectoral approach to the proximal humerus] layers: Skin, subcutaneous tissue, the deltopectoral interval with the cephalic vein, clavipectoral fascia, the conjoined tendon, and the anterior proximal humerus.",
+   "kind": "approach:layers",
+   "source": [
+    "Deltopectoral approach to the proximal humerus"
+   ]
+  },
+  "A7": {
+   "text": "[Deltopectoral approach to the proximal humerus] structures at risk: The axillary nerve inferiorly, the musculocutaneous nerve under the conjoined tendon, the cephalic vein, and the anterior humeral circumflex artery are at risk.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Deltopectoral approach to the proximal humerus"
+   ]
+  },
+  "A8": {
+   "text": "[Deltopectoral approach to the proximal humerus] danger zones: Retraction under the conjoined tendon endangers the musculocutaneous nerve, and deep inferior retractors endanger the axillary nerve.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Deltopectoral approach to the proximal humerus"
+   ]
+  },
+  "A9": {
+   "text": "[Deltopectoral approach to the proximal humerus] exposure: Exposes almost the entire anterior proximal humerus for fracture fixation or arthroplasty.",
+   "kind": "approach:exposure",
+   "source": [
+    "Deltopectoral approach to the proximal humerus"
+   ]
+  },
+  "A10": {
+   "text": "[Deltopectoral approach to the proximal humerus] indications: Indicated for almost any proximal humeral fracture and highly recommended for revision surgery and arthroplasty.",
+   "kind": "approach:indications",
+   "source": [
+    "Deltopectoral approach to the proximal humerus"
+   ]
+  },
+  "A11": {
+   "text": "[Deltopectoral approach to the proximal humerus] closure: Irrigate, consider a drain under the deltoid, and close the deltopectoral groove, subcutaneous tissue, and skin.",
+   "kind": "approach:closure",
+   "source": [
+    "Deltopectoral approach to the proximal humerus"
+   ]
+  },
+  "F1": {
+   "text": "Inferior scapular notching after reverse total shoulder arthroplasty is commonly associated with superior placement of the glenosphere and inadequate inferior tilt of the glenoid component. (board fact, tested 6x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Superior glenoid placement causes inferior scapular notching"
+   ]
+  },
+  "F2": {
+   "text": "Global deltoid deficiency or permanent axillary nerve pathology is a contraindication to reverse total shoulder arthroplasty because the deltoid is the primary mover in RTSA. (board fact, tested 6x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Deltoid and axillary nerve integrity required; deficiency contraindicates RTSA"
+   ]
+  },
+  "F3": {
+   "text": "Dislocation is the most common cause of early failure after reverse total shoulder arthroplasty, with the most common dislocation position being extension, internal rotation, and adduction. (board fact, tested 5x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Dislocation is the most common early failure mode"
+   ]
+  },
+  "F4": {
+   "text": "Inferior placement of the glenoid baseplate with inferior tilt can minimize scapular notching in reverse total shoulder arthroplasty. (board fact, tested 5x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Inferior glenoid placement with inferior tilt minimizes notching"
+   ]
+  },
+  "F5": {
+   "text": "Revision to reverse total shoulder arthroplasty is the preferred option for a failed hemiarthroplasty with rotator cuff deficiency, because anatomic total shoulder arthroplasty requires functional rotator cuff muscles. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Revision to RTSA for failed arthroplasty with nonfunctional cuff"
+   ]
+  },
+  "F6": {
+   "text": "Reverse total shoulder arthroplasty is the mainstay treatment for rotator cuff arthropathy. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: RTSA is the mainstay for cuff tear arthropathy"
+   ]
+  },
+  "F7": {
+   "text": "Any reverse shoulder arthroplasty technique or design that medializes or inferiorizes the center of rotation or lengthens the deltoid increases the deltoid moment and muscle efficiency. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Medializing and inferiorizing center of rotation increases deltoid lever arm"
+   ]
+  },
+  "F8": {
+   "text": "Revision reverse total shoulder arthroplasty is a commonly reported risk factor for postoperative instability and dislocation. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Revision or failed prior arthroplasty raises dislocation risk"
+   ]
+  },
+  "F9": {
+   "text": "Anterosuperior escape of a humeral prosthesis after shoulder arthroplasty is associated with rotator cuff insufficiency and loss of the rotator cuff force couples. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Superior humeral head escape signals rotator cuff insufficiency"
+   ]
+  },
+  "F10": {
+   "text": "A more valgus humeral neck-shaft angle (such as 155 degrees in the original Grammont prosthesis) medializes the humeral component and increases the risk of scapular notching; a more varus humeral component reduces this risk. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Varus humeral neck-shaft angle reduces scapular notching"
+   ]
+  },
+  "F11": {
+   "text": "After reverse total shoulder arthroplasty, extension, adduction, and internal rotation (as in pushing up from a chair) is the arm position associated with the greatest risk of prosthetic instability. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Chair push-up position most risks reverse shoulder instability"
+   ]
+  },
+  "F12": {
+   "text": "Scapular notching after reverse total shoulder arthroplasty occurs when the medial aspect of the humeral component impinges on the inferior glenoid. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Humeral component impinges on inferior glenoid causing notching"
+   ]
+  },
+  "F13": {
+   "text": "Most common complication during revision reverse shoulder arthroplasty is glenoid loosening/fracture. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Revision RTSA most often fails by glenoid loosening or fracture"
+   ]
+  },
+  "F14": {
+   "text": "Medialized preoperative center of rotation in reverse total shoulder arthroplasty is associated with increased risk of acromial stress fracture after surgery. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Medialized center of rotation raises acromial stress fracture risk"
+   ]
+  },
+  "F15": {
+   "text": "The axillary nerve is the nerve most frequently at risk of injury during glenoid preparation in reverse total shoulder arthroplasty. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Axillary nerve most at risk during glenoid preparation"
+   ]
+  },
+  "F16": {
+   "text": "Failure of a reverse total shoulder arthroplasty glenoid baseplate can result from a central peg that is not seated in native glenoid bone, such as when it is placed into a bone graft instead. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Glenoid peg not seated in native bone causes baseplate failure"
+   ]
+  },
+  "F17": {
+   "text": "Medializing the center of rotation in reverse shoulder arthroplasty minimizes torque on the glenoid component. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Medialized center of rotation minimizes glenoid torque"
+   ]
+  },
+  "F18": {
+   "text": "Conversion to reverse total shoulder arthroplasty is a viable option for failed shoulder arthroplasty with anterosuperior escape because it improves arm elevation and abduction without subluxation when the rotator cuff is nonfunctional. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Reverse conversion fixes anterosuperior escape with failed cuff"
+   ]
+  },
+  "F19": {
+   "text": "Advanced supraspinatus and infraspinatus muscle atrophy makes rotator cuff repair unlikely to succeed. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Advanced cuff atrophy makes repair unlikely to succeed"
+   ]
+  },
+  "F20": {
+   "text": "Proximal humeral bone loss is a risk factor for dislocation after reverse shoulder arthroplasty. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Proximal humeral bone loss raises dislocation risk"
+   ]
+  },
+  "F21": {
+   "text": "Rheumatoid arthritis is not a recognized risk factor for dislocation after reverse shoulder arthroplasty. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Rheumatoid arthritis is not a dislocation risk factor"
+   ]
+  },
+  "F22": {
+   "text": "For severe loss of active elevation and external rotation, reverse TSA restores elevation and a concurrent latissimus dorsi transfer restores external rotation. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Latissimus transfer with RTSA restores elevation and rotation"
+   ]
+  },
+  "F23": {
+   "text": "OKU 9 advised reserving the reverse prosthesis for low-demand patients older than 70. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: OKU 9 limits reverse prosthesis to older low-demand patients"
+   ]
+  },
+  "F24": {
+   "text": "Malunited proximal humerus fracture or chronic fracture sequelae with malunited or ununited tuberosities is a risk factor for dislocation after reverse shoulder arthroplasty. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Malunited fracture sequelae raise dislocation risk"
+   ]
+  },
+  "F25": {
+   "text": "Scapular notching after reverse total shoulder arthroplasty is associated with decreased abduction and flexion range of motion, reduced postoperative strength, and worse patient-reported outcomes. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Scapular notching worsens motion and patient outcomes"
+   ]
+  },
+  "F26": {
+   "text": "Chronic massive rotator cuff tears may result in rotator cuff arthropathy, with a migrated humeral head and cuff dysfunction. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Chronic massive cuff tears cause migrated head arthropathy"
+   ]
+  },
+  "F27": {
+   "text": "Reverse total shoulder arthroplasty is selected based on joint disease type: standard total prosthesis for centered humeral head with normal cuff function, reverse prosthesis for migrated humeral head with abnormal cuff function. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Prosthesis choice depends on humeral head centering and cuff"
+   ]
+  },
+  "F28": {
+   "text": "Surgeon-specific early complication rates after reverse total shoulder arthroplasty decrease with experience, with a learning curve commonly cited as roughly 18 to 45 cases. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Surgeon notching and complication learning curve of 18 to 45 cases"
+   ]
+  },
+  "F29": {
+   "text": "Grammont-style reverse shoulder arthroplasty is not expected to meaningfully improve active internal or external rotation; active rotation is usually unchanged. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Grammont RSA does not meaningfully improve active rotation"
+   ]
+  },
+  "F30": {
+   "text": "An irreparable subscapularis at the time of reverse total shoulder arthroplasty significantly increases the risk of postoperative dislocation. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Irreparable subscapularis increases dislocation risk"
+   ]
+  },
+  "R1": {
+   "text": "Over-lengthening the arm in RSA risks acromial or scapular spine stress fracture and brachial plexus traction palsy; tension the deltoid only enough for stability.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "Acromial or scapular spine stress fracture after RSA presents weeks postop with new focal acromial pain and loss of elevation.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R3": {
+   "text": "In the deltopectoral approach the axillary nerve is palpated at the inferior subscapularis border (tug test) and the inferior capsule is released close to bone with the arm externally rotated and a retractor protecting the nerve.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R4": {
+   "text": "In the superolateral approach the humeral head is delivered through the superior cuff defect and the subscapularis is usually preserved.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R5": {
+   "text": "Fracture RSA in the elderly: tag tuberosities at the tendon-bone junction, restore humeral height using the pectoralis major insertion or medial calcar (gothic arch), often cement the stem, and repair tuberosities around the stem with graft.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R6": {
+   "text": "RSA is favored over hemiarthroplasty for complex proximal humerus fractures in elderly patients because it relies less on tuberosity healing.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R7": {
+   "text": "Severe glenoid erosion or retroversion in RSA is planned on 3D CT and corrected with an augmented baseplate or humeral head autograft (BIO-RSA), keeping the central peg in native bone.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R8": {
+   "text": "Over-reaming to correct glenoid version removes subchondral bone and medializes the joint line; augment or graft instead.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R9": {
+   "text": "Revision of a failed hemiarthroplasty or anatomic TSA to RSA requires infection workup with multiple deep cultures held about 2 weeks for C. acnes, controlled stem removal (convertible stem, window or osteotomy), and glenoid reconstruction as needed.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  }
+ },
+ "common": {
+  "plan": "Reverse shoulder arthroplasty for cuff-deficient arthropathy: deltoid-based reconstruction with inferiorly tilted, inferiorly placed glenosphere and a stable, tensioned humerus. Protect the axillary and musculocutaneous nerves throughout.",
+  "indication": [
+   {
+    "text": "Indicated for painful cuff-tear arthropathy or irreparable massive cuff tear with loss of function after appropriate nonsurgical treatment.",
+    "cite": [
+     "D1"
+    ]
+   },
+   {
+    "text": "Reverse TSA is the mainstay for rotator cuff arthropathy, with a migrated humeral head and cuff dysfunction.",
+    "cite": [
+     "F6",
+     "F26",
+     "F27"
+    ]
+   },
+   {
+    "text": "Contraindicated with global deltoid deficiency or permanent axillary nerve pathology, because the deltoid is the primary mover.",
+    "cite": [
+     "F2"
+    ]
+   }
+  ],
+  "setup": [
+   {
+    "text": "Beach-chair position, arm draped free, image intensifier access to the shoulder.",
+    "cite": [
+     "A2"
+    ]
+   },
+   {
+    "text": "Confirm fluoroscopy views for glenoid tilt and humeral version before prep begins.",
+    "cite": [
+     "D24",
+     "D15"
+    ]
+   },
+   {
+    "text": "Have a drain available for placement under the deltoid at closure.",
+    "cite": [
+     "A11"
+    ]
+   },
+   {
+    "text": "Confirm the implant system and glenosphere and stem options are open before incision; know the scapular and humeral reference set-up.",
+    "cite": [
+     "D19"
+    ]
+   }
+  ],
+  "approach": {
+   "name": "Deltopectoral approach (default, see variant for superolateral)",
+   "incision": {
+    "text": "12 to 14 cm incision from the coracoid process toward the proximal humeral shaft.",
+    "cite": [
+     "A3",
+     "D8"
+    ]
+   },
+   "intervals": [
+    {
+     "text": "Deltopectoral interval: dissect between deltoid and pectoralis major to the clavipectoral fascia; retract cephalic vein laterally with deltoid or medially.",
+     "cite": [
+      "A4",
+      "D10"
+     ]
+    },
+    {
+     "text": "Deep interval: incise clavipectoral fascia lateral to the conjoined tendon.",
+     "cite": [
+      "A5"
+     ]
+    }
+   ],
+   "exposure": [
+    {
+     "text": "Exposes almost the entire anterior proximal humerus and glenoid for arthroplasty.",
+     "cite": [
+      "A9",
+      "A10"
+     ]
+    },
+    {
+     "text": "Identify the conjoint tendon and protect the musculocutaneous nerve below it; avoid deep retraction under the conjoint.",
+     "cite": [
+      "A8",
+      "D11"
+     ]
+    }
+   ]
+  },
+  "steps": [
+   {
+    "title": "Position and prep",
+    "text": "Beach-chair, arm free, image intensifier in place. Mark coracoid and deltoid insertion.",
+    "cite": [
+     "A2",
+     "A3"
+    ]
+   },
+   {
+    "title": "Skin and deltopectoral interval",
+    "text": "Incise 12 to 14 cm from coracoid. Develop deltopectoral interval, protect cephalic vein.",
+    "cite": [
+     "A3",
+     "A4"
+    ]
+   },
+   {
+    "title": "Clavipectoral fascia",
+    "text": "Open fascia lateral to the conjoint tendon. Keep retraction lateral to the conjoint.",
+    "cite": [
+     "A5",
+     "K"
+    ]
+   },
+   {
+    "title": "Subscapularis",
+    "text": "Tenotomy or peel per attending plan. Tag and protect for repair if the design requires it.",
+    "cite": [
+     "D18",
+     "F30"
+    ]
+   },
+   {
+    "title": "Capsule and humeral exposure",
+    "text": "Release anterior capsule to expose the humeral head. Protect the axillary nerve inferiorly.",
+    "cite": [
+     "D18",
+     "A8"
+    ]
+   },
+   {
+    "title": "Humeral head removal",
+    "text": "Resect humeral head at planned height. Mark version reference for stem.",
+    "cite": [
+     "D19"
+    ]
+   },
+   {
+    "title": "Glenoid exposure and baseplate",
+    "text": "Expose glenoid. Place baseplate inferiorly with inferior tilt. Confirm fluoroscopically before fixation.",
+    "cite": [
+     "D19",
+     "F4",
+     "F1",
+     "D15"
+    ]
+   },
+   {
+    "title": "Humeral stem and trial reduction",
+    "text": "Set stem version and height for deltoid tension. Trial reduction and stability testing with the reversed ball.",
+    "cite": [
+     "D19",
+     "F11"
+    ]
+   },
+   {
+    "title": "Closure",
+    "text": "Irrigate, consider drain under deltoid, close deltopectoral groove, subcutaneous tissue, and skin.",
+    "cite": [
+     "A11"
+    ]
+   }
+  ],
+  "decisions": [
+   {
+    "title": "Subscapularis management",
+    "text": "Tenotomy or peel versus preserve depends on design; an irreparable subscapularis markedly raises dislocation risk.",
+    "cite": [
+     "D18",
+     "F30"
+    ]
+   },
+   {
+    "title": "Baseplate position",
+    "text": "Inferior placement with inferior tilt to reduce notching; avoid a superiorly placed glenosphere.",
+    "cite": [
+     "F4",
+     "F1"
+    ]
+   },
+   {
+    "title": "Stem version and height",
+    "text": "Tension the deltoid enough for stability without over-lengthening. Excess lengthening risks acromial or scapular spine stress fracture and plexus traction palsy.",
+    "cite": [
+     "D19",
+     "R1",
+     "F14"
+    ]
+   },
+   {
+    "title": "Drain",
+    "text": "Place drain under deltoid at closure per attending preference.",
+    "cite": [
+     "A11"
+    ]
+   },
+   {
+    "title": "Trial stability",
+    "text": "If the arm dislocates in extension, adduction, internal rotation at trial, revisit component position and tension before closure.",
+    "cite": [
+     "F11",
+     "F3",
+     "D14"
+    ]
+   }
+  ],
+  "danger": [
+   {
+    "structure": "Axillary nerve",
+    "when": "Deep inferior retraction; inferior capsular release; glenoid prep",
+    "protect": "Palpate the nerve at the inferior subscapularis border (tug test). Release the inferior capsule close to bone, arm externally rotated, retractor protecting the nerve.",
+    "cite": [
+     "D5",
+     "A8",
+     "F15",
+     "R3"
+    ]
+   },
+   {
+    "structure": "Musculocutaneous nerve",
+    "when": "Retraction under the conjoined tendon",
+    "protect": "Keep retraction lateral to conjoint; limit medial retraction.",
+    "cite": [
+     "D6",
+     "A5",
+     "A8"
+    ]
+   },
+   {
+    "structure": "Cephalic vein",
+    "when": "Deltopectoral dissection",
+    "protect": "Retract laterally with deltoid or medially; avoid transecting.",
+    "cite": [
+     "D10",
+     "A4"
+    ]
+   },
+   {
+    "structure": "Anterior humeral circumflex artery",
+    "when": "Anterior dissection near the humeral neck",
+    "protect": "Identify and control before retraction.",
+    "cite": [
+     "A7"
+    ]
+   },
+   {
+    "structure": "Inferior glenoid and scapular notching",
+    "when": "Superior glenosphere or low inferior tilt",
+    "protect": "Confirm baseplate position and inferior tilt on fluoroscopy before fixation.",
+    "cite": [
+     "F1",
+     "F12",
+     "F4"
+    ]
+   }
+  ],
+  "postop": {
+   "immobilization": "Sling immobilization postoperatively per attending protocol.",
+   "weight_bearing": "Per attending protocol; see ask_attending.",
+   "motion": "Early passive motion per protocol; avoid extension, adduction, internal rotation in early recovery.",
+   "dvt": "DVT prophylaxis per institutional protocol; see ask_attending.",
+   "follow_up": "Clinic follow-up with imaging per attending protocol.",
+   "red_flags": [
+    "New axillary nerve deficit or deltoid weakness",
+    "New focal acromial or scapular spine pain with loss of elevation weeks postop: acromial stress fracture",
+    "Dislocation or subluxation, especially in extension, adduction, internal rotation",
+    "Wound drainage, erythema, or fever",
+    "Calf pain or dyspnoea"
+   ],
+   "ask_attending": [
+    "Sling duration and when to start passive motion?",
+    "Weight-bearing restriction for an arm that is not weight bearing?",
+    "DVT prophylaxis agent and duration?",
+    "Subscapularis repair or no repair for this design?"
+   ],
+   "cite": [
+    "D5",
+    "F3",
+    "F11",
+    "K",
+    "R2"
+   ]
+  },
+  "must_know": [
+   {
+    "text": "Deltoid is the primary elevator after RSA; deltoid function is required.",
+    "cite": [
+     "D2",
+     "F2"
+    ]
+   },
+   {
+    "text": "Dislocation is the most common early failure; most common position is extension, internal rotation, adduction.",
+    "cite": [
+     "F3",
+     "F11"
+    ]
+   },
+   {
+    "text": "Inferior baseplate placement with inferior tilt minimizes scapular notching.",
+    "cite": [
+     "F4",
+     "F1"
+    ]
+   },
+   {
+    "text": "Axillary nerve is the nerve most at risk during glenoid prep and in exposure.",
+    "cite": [
+     "F15",
+     "D5"
+    ]
+   },
+   {
+    "text": "Musculocutaneous nerve enters coracobrachialis as close as 2.5 cm below the coracoid in this approach.",
+    "cite": [
+     "A5",
+     "D11"
+    ]
+   },
+   {
+    "text": "Irreparable subscapularis significantly increases postoperative dislocation risk.",
+    "cite": [
+     "F30"
+    ]
+   }
+  ],
+  "oral_questions": [
+   {
+    "q": "Where is the musculocutaneous nerve at risk in the deltopectoral approach?",
+    "a": "Under the conjoined tendon; it can enter coracobrachialis as close as 2.5 cm below the coracoid, so limit retraction.",
+    "cite": [
+     "A5",
+     "A8"
+    ]
+   },
+   {
+    "q": "What causes scapular notching and how do you prevent it?",
+    "a": "Humeral component impinging on inferior glenoid; prevent with inferior baseplate placement, inferior tilt, and appropriate neck-shaft angle.",
+    "cite": [
+     "F12",
+     "F1",
+     "F4",
+     "F10"
+    ]
+   },
+   {
+    "q": "What is the most common early complication after RSA?",
+    "a": "Dislocation, most often in extension, internal rotation, adduction.",
+    "cite": [
+     "F3"
+    ]
+   },
+   {
+    "q": "What is the primary structure at risk during exposure?",
+    "a": "Axillary nerve, on the deep deltoid surface and inferior to subscapularis.",
+    "cite": [
+     "D1",
+     "D5"
+    ]
+   },
+   {
+    "q": "What does a global deltoid deficiency mean for candidacy?",
+    "a": "It is a contraindication to RSA.",
+    "cite": [
+     "F2"
+    ]
+   }
+  ],
+  "_": null
+ },
+ "variants": [
+  {
+   "id": "deltopectoral",
+   "label": "Deltopectoral approach",
+   "your_case": "Standard RSA via deltopectoral approach, preferred for most RSA for exposure and extension.",
+   "match_terms": [
+    "deltopectoral",
+    "delto",
+    "standard rsa",
+    "default",
+    "anterior approach"
+   ],
+   "is_default": true,
+   "plan": "Deltopectoral RSA with inferior baseplate, tensioned deltoid, and protected conjoint and axillary nerve.",
+   "approach_name": "",
+   "approach_notes": [
+    {
+     "text": "Deltopectoral is preferred for most RSA because of exposure and ability to extend.",
+     "cite": [
+      "D3"
+     ]
+    },
+    {
+     "text": "Musculocutaneous nerve can enter coracobrachialis as close as 2.5 cm below the coracoid.",
+     "cite": [
+      "A5"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Clavipectoral fascia and conjoint tendon",
+     "check": "Retraction stays lateral to the conjoint; nerve not visualized under retractor.",
+     "mistake": "Deep medial retraction under conjoint injures musculocutaneous nerve, causing biceps and lateral forearm sensory loss.",
+     "cite": [
+      "A5",
+      "A8"
+     ]
+    },
+    {
+     "step": "Glenoid baseplate with inferior tilt",
+     "check": "Fluoroscopy shows inferior placement and inferior tilt, central peg in native bone.",
+     "mistake": "Superior glenosphere or low tilt causes notching and loss of range.",
+     "cite": [
+      "F1",
+      "F4",
+      "F16"
+     ]
+    },
+    {
+     "step": "Humeral stem and trial",
+     "check": "Deltoid tension adequate and stable at trial with arm in extension, adduction, internal rotation.",
+     "mistake": "Under-tensioned or over-medialised stem causes instability.",
+     "cite": [
+      "F11",
+      "F10",
+      "D19"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Subscap approach",
+     "text": "Tenotomy or peel and repair decision depends on design and subscap quality.",
+     "cite": [
+      "D18",
+      "F30"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Axillary nerve",
+     "when": "Inferior capsular release and inferior retraction",
+     "protect": "Tug test at the inferior subscapularis border; release capsule close to bone with the arm externally rotated.",
+     "cite": [
+      "D5",
+      "A8",
+      "R3"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Deltopectoral wound closed with drain under deltoid per attending.",
+     "cite": [
+      "A11"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "superolateral",
+   "label": "Superolateral (lateral split) approach",
+   "your_case": "RSA via superolateral deltoid split, used for some cases; relies on deltoid integrity.",
+   "match_terms": [
+    "superolateral",
+    "lateral split",
+    "split deltoid",
+    "lateral approach",
+    "deltoid split"
+   ],
+   "is_default": false,
+   "plan": "Superolateral RSA with limited deltoid split, protecting the axillary nerve and deltoid function.",
+   "approach_name": "Superolateral (lateral split) deltoid split",
+   "approach_notes": [
+    {
+     "text": "Split deltoid 3 to 5 cm from acromion to protect the axillary nerve.",
+     "cite": [
+      "D9"
+     ]
+    },
+    {
+     "text": "Deltoid is the primary elevator after RSA, so split integrity matters for function.",
+     "cite": [
+      "D2"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Deltoid split extent",
+     "check": "Split stops 3 to 5 cm from the acromion; axillary nerve not at risk on deep surface.",
+     "mistake": "Overextended split injures axillary nerve, causing deltoid denervation and failure of elevation.",
+     "cite": [
+      "D9",
+      "D5"
+     ]
+    },
+    {
+     "step": "Deliver the humeral head through the superior cuff defect, preserving the subscapularis where possible",
+     "check": "Adequate humeral and glenoid exposure through split before head resection.",
+     "mistake": "Inadequate exposure leads to malpositioned glenosphere or poor decompression.",
+     "cite": [
+      "R4",
+      "D16",
+      "D13"
+     ]
+    },
+    {
+     "step": "Stem version and deltoid tension at trial",
+     "check": "Stable with stable deltoid tension at trial, avoiding instability in extension, adduction, internal rotation.",
+     "mistake": "Poor tension causes dislocation.",
+     "cite": [
+      "F11",
+      "F3"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Split versus deltopectoral",
+     "text": "Choose lateral split when the attending plan requires it; deltopectoral is preferred for most RSA.",
+     "cite": [
+      "D3"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Axillary nerve",
+     "when": "Splitting deltoid too far from acromion",
+     "protect": "Limit split to 3 to 5 cm from acromion.",
+     "cite": [
+      "D9",
+      "D5"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Deltoid split repair per attending; ask about split closure and sling protocol.",
+     "cite": [
+      "D9",
+      "K"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "proximal_humerus_fracture",
+   "label": "RSA for proximal humerus fracture",
+   "your_case": "Elderly patient with a displaced 3- or 4-part proximal humerus fracture, head-split or fracture-dislocation, treated with RSA.",
+   "match_terms": [
+    "proximal humerus fracture",
+    "humerus fracture",
+    "4 part",
+    "four part",
+    "3 part",
+    "three part",
+    "head split",
+    "fracture dislocation"
+   ],
+   "is_default": false,
+   "plan": "Deltopectoral fracture RSA: tag the tuberosities, restore height from the pectoralis major insertion or gothic arch, cement in poor bone, and repair tuberosities around the stem.",
+   "approach_name": "",
+   "approach_notes": [
+    {
+     "text": "Deltopectoral approach. Use the bicipital groove to find the tuberosity fracture lines.",
+     "cite": [
+      "A10",
+      "R5"
+     ]
+    },
+    {
+     "text": "Tag greater and lesser tuberosities with heavy sutures at the tendon-bone junction before removing the head.",
+     "cite": [
+      "R5"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Tag and mobilize the tuberosities.",
+     "check": "Both tuberosities tagged through tendon at the bone junction and mobile.",
+     "mistake": "Sutures through fragile bone cut out; lost tuberosities weaken rotation and stability.",
+     "cite": [
+      "R5",
+      "F24"
+     ]
+    },
+    {
+     "step": "Set stem height and version with no intact landmarks.",
+     "check": "Height restored from the pectoralis major insertion or gothic arch; trial stable without over-lengthening.",
+     "mistake": "Stem too low dislocates; too high over-lengthens and risks acromial fracture.",
+     "cite": [
+      "R5",
+      "R1"
+     ]
+    },
+    {
+     "step": "Repair tuberosities to the stem and shaft with graft from the head.",
+     "check": "Tuberosities reduced and secured with horizontal and vertical sutures.",
+     "mistake": "Malreduced tuberosities fail to heal, reducing rotation and raising dislocation risk.",
+     "cite": [
+      "R5",
+      "F24"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Cemented or press-fit?",
+     "text": "Cement in osteoporotic bone or with lost metaphyseal support. Press-fit fracture stem if bone allows.",
+     "cite": [
+      "R5"
+     ]
+    },
+    {
+     "title": "RSA or hemiarthroplasty?",
+     "text": "RSA in the elderly. Hemiarthroplasty depends on tuberosity healing and does worse in older patients.",
+     "cite": [
+      "R6"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Axillary nerve",
+     "when": "Dissection in displaced fracture hematoma and inferior capsule.",
+     "protect": "Tug test at the inferior subscapularis border before inferior work.",
+     "cite": [
+      "R3"
+     ]
+    },
+    {
+     "structure": "Humeral shaft",
+     "when": "Stem insertion in osteoporotic bone.",
+     "protect": "Gentle broaching; cement rather than impact a tight press-fit stem.",
+     "cite": [
+      "R5"
+     ]
+    }
+   ],
+   "weight_bearing": "Non-weight bearing in a sling while the tuberosities heal; confirm duration with the attending.",
+   "postop_notes": [
+    {
+     "text": "Delay active rotation until the tuberosities heal, per attending.",
+     "cite": [
+      "R5"
+     ]
+    },
+    {
+     "text": "Start osteoporosis workup and treatment.",
+     "cite": [
+      "R6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "glenoid_bone_loss",
+   "label": "Glenoid bone loss or severe retroversion",
+   "your_case": "Severe glenoid erosion or retroversion needing bone graft or an augmented baseplate.",
+   "match_terms": [
+    "glenoid bone loss",
+    "glenoid erosion",
+    "augmented baseplate",
+    "bio rsa",
+    "retroverted glenoid",
+    "glenoid deficiency"
+   ],
+   "is_default": false,
+   "plan": "Plan on 3D CT. Correct version and inclination with an augmented baseplate or humeral head graft, keeping the central peg in native bone.",
+   "approach_name": "",
+   "approach_notes": [
+    {
+     "text": "Deltopectoral approach. Bring the CT plan or patient-specific guide; it sets the central pin trajectory and augment size.",
+     "cite": [
+      "R7"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Place the central guide pin to the planned version and inclination.",
+     "check": "Pin follows the plan along the scapular axis with inferior tilt, aimed into native vault.",
+     "mistake": "Following the eroded face leaves the baseplate retroverted or superiorly tilted.",
+     "cite": [
+      "R7"
+     ]
+    },
+    {
+     "step": "Ream minimally, then fill the defect with augment or graft.",
+     "check": "Baseplate seated on native bone plus augment or compressed graft.",
+     "mistake": "Over-reaming removes subchondral bone and medializes the joint line.",
+     "cite": [
+      "R8"
+     ]
+    },
+    {
+     "step": "Fix the baseplate with the central peg in native bone and peripheral screws.",
+     "check": "Central peg in native vault; screws in good bone.",
+     "mistake": "A central peg in graft alone leads to baseplate failure.",
+     "cite": [
+      "F16",
+      "R7"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Augment or graft?",
+     "text": "Augmented baseplate or humeral head autograft per defect and system. Massive loss may need staged structural graft.",
+     "cite": [
+      "R7"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Suprascapular nerve",
+     "when": "Long superior or posterior screws, or drilling through the vault.",
+     "protect": "Keep screws within the vault; superior screw toward the coracoid base.",
+     "cite": [
+      "R7"
+     ]
+    },
+    {
+     "structure": "Axillary nerve",
+     "when": "Inferior glenoid exposure and inferior screw placement.",
+     "protect": "Tug test; retractor under the inferior glenoid.",
+     "cite": [
+      "R3"
+     ]
+    }
+   ],
+   "weight_bearing": "Per attending; progression may be slower when bone graft is used.",
+   "postop_notes": [
+    {
+     "text": "Follow graft incorporation and baseplate position on serial films.",
+     "cite": [
+      "R7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "revision_to_rsa",
+   "label": "Revision of failed hemiarthroplasty or TSA to RSA",
+   "your_case": "Failed hemiarthroplasty or anatomic TSA (cuff failure, instability, glenoid loosening) converted to RSA.",
+   "match_terms": [
+    "revision",
+    "failed hemiarthroplasty",
+    "failed tsa",
+    "failed arthroplasty",
+    "conversion to reverse"
+   ],
+   "is_default": false,
+   "plan": "Exclude infection, remove components while preserving bone, and convert to RSA with glenoid reconstruction as needed.",
+   "approach_name": "",
+   "approach_notes": [
+    {
+     "text": "Deltopectoral approach through the prior incision, extensile distally.",
+     "cite": [
+      "A10"
+     ]
+    },
+    {
+     "text": "Know the existing implant and whether the stem is convertible. Have extraction tools and humeral window or osteotomy plan.",
+     "cite": [
+      "R9"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Send multiple deep cultures before antibiotics; hold them about 2 weeks.",
+     "check": "Five or more specimens sent before antibiotics.",
+     "mistake": "Missing low-grade C. acnes infection leads to early failure.",
+     "cite": [
+      "R9"
+     ]
+    },
+    {
+     "step": "Remove or convert the humeral stem without fracturing the shaft.",
+     "check": "Convertible stem kept, or stem removed through a controlled window or osteotomy.",
+     "mistake": "Twisting out a well-fixed stem fractures the humerus.",
+     "cite": [
+      "R9"
+     ]
+    },
+    {
+     "step": "Assess glenoid bone and fix the baseplate in native bone.",
+     "check": "Central peg in native vault, graft or augment where needed.",
+     "mistake": "Unaddressed glenoid loss causes baseplate loosening, the most common revision complication.",
+     "cite": [
+      "F13",
+      "F16"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Why RSA?",
+     "text": "Failed hemiarthroplasty with cuff deficiency: RSA, because anatomic TSA needs a working cuff.",
+     "cite": [
+      "F5"
+     ]
+    },
+    {
+     "title": "Single or staged?",
+     "text": "Contained glenoid defect: single stage with graft. Massive loss or infection: stage it.",
+     "cite": [
+      "R9"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Humeral shaft and radial nerve",
+     "when": "Humeral window, osteotomy or cerclage.",
+     "protect": "Limit the window; pass cerclage on bone.",
+     "cite": [
+      "R9"
+     ]
+    },
+    {
+     "structure": "Axillary nerve",
+     "when": "Scarred inferior capsule release.",
+     "protect": "Tug test; release close to bone.",
+     "cite": [
+      "R3"
+     ]
+    }
+   ],
+   "weight_bearing": "Per attending; protected after humeral osteotomy or graft.",
+   "postop_notes": [
+    {
+     "text": "Follow final cultures at about 2 weeks.",
+     "cite": [
+      "R9"
+     ]
+    },
+    {
+     "text": "Revision RSA has higher instability and dislocation risk than primary RSA.",
+     "cite": [
+      "F8"
+     ]
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  "Postop protocol numbers (sling duration, weight bearing, motion timing, DVT prophylaxis duration, follow-up interval) are not in the evidence; confirm with attending.",
+  "Humeral stem version and height target values are not in the evidence.",
+  "Glenoid inferior tilt degree and baseplate target placement are not given numerically.",
+  "Subscapularis management specifics for this design are not in evidence.",
+  "Musculocutaneous nerve distance conflicts: one line says 5-8 cm below the coracoid, another as close as 2.5 cm. The closer figure is used for the deltopectoral approach."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 9
+  }
+ ]
+}

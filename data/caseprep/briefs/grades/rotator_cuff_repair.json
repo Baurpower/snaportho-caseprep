@@ -1,0 +1,54 @@
+{
+ "slug": "rotator_cuff_repair",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-opus-5-5",
+ "evidence_base": "ai_draft",
+ "brief_generated_at": "2026-12-09T05:02:17Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship_after_fixes",
+ "scores": {
+  "accuracy": 4,
+  "safety": 4,
+  "completeness": 4,
+  "variants": 4,
+  "oral_board": 4
+ },
+ "issues": [
+  {
+   "severity": "major",
+   "confidence": "high",
+   "location": "variants[3].plan",
+   "quote": "Identify the subscapularis tear intra-articularly, address the biceps, then mobilize and repair the subscapularis to the lesser tuberosity.",
+   "problem": "The subscapularis variant has no danger entry. The axillary nerve (inferior) and the musculocutaneous nerve and plexus (medial to the coracoid) are at risk during releases.",
+   "fix": "Danger: axillary nerve along the inferior subscapularis and musculocutaneous nerve/plexus medial to coracoid | protect: Release superior and anterior only, stay lateral to the coracoid."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "variants[1].decisions[1]",
+   "quote": "Requires a younger active patient, Hamada under 2 (3 or more is a contraindication), intact/reparable subscapularis and intact deltoid.",
+   "problem": "'Hamada under 2' excludes Hamada 2 and contradicts '3 or more is a contraindication'; SCR is for Hamada 1-2.",
+   "fix": "Requires a younger active patient, Hamada 1-2 (3 or more is a contraindication), intact or reparable subscapularis and intact deltoid."
+  },
+  {
+   "severity": "minor",
+   "confidence": "low",
+   "location": "common.decisions[0]",
+   "quote": "Use double-row or TOE for chronic tears, poor tissue, or AP dimension over 12-15 mm.",
+   "problem": "The usual size threshold where double-row helps is larger tears (about 3 cm and up); 12-15 mm looks like the footprint width confused with tear size.",
+   "fix": "Use double-row or TOE for large tears (about 3 cm and up), chronic tears or poor tissue; it lowers retear, with no functional-score gain."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.postop.red_flags[1]",
+   "quote": "Shortness of breath after block: rule out pneumothorax",
+   "problem": "Dyspnea after an interscalene block is most often ipsilateral phrenic nerve palsy (near-universal); pneumothorax is rare.",
+   "fix": "Shortness of breath after block: usually phrenic nerve palsy, but get a chest X-ray to rule out pneumothorax."
+  }
+ ],
+ "missing_variants": [],
+ "summary": "Detailed, accurate cuff brief with good evidence-based decisions and beach-chair safety. Add nerve danger for subscapularis releases and fix the SCR Hamada criterion."
+}

@@ -1,0 +1,38 @@
+{
+ "slug": "bimalleolar_ankle_orif",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-opus-5-5",
+ "evidence_base": "ai_draft",
+ "brief_generated_at": "2026-12-09T05:02:17Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship_after_fixes",
+ "scores": {
+  "accuracy": 5,
+  "safety": 4,
+  "completeness": 4,
+  "variants": 4,
+  "oral_board": 4
+ },
+ "issues": [
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "variants[2].match_terms",
+   "quote": "stress positive, maisonneuve",
+   "problem": "Routes Maisonneuve injuries to a variant whose plan is fibular ORIF; the proximal fibula fracture is not plated (common peroneal nerve risk). Treatment is closed restoration of fibular length and rotation plus syndesmotic fixation.",
+   "fix": "Remove 'maisonneuve' here, or add a note: Maisonneuve: do not plate the proximal fibula; restore length and rotation, reduce the syndesmosis openly and fix it."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.oral_questions[1]",
+   "quote": "Unbroken dime-sign arc from the lateral talar process to the peroneal groove",
+   "problem": "The dime sign is the continuous arc between the lateral talar process and the recess at the distal fibular tip, not the peroneal groove, which is on the posterior fibula.",
+   "fix": "Unbroken dime-sign arc from the lateral talar process to the recess at the tip of the distal fibula, and talocrural angle 83\u00b0 \u00b1 4\u00b0."
+  }
+ ],
+ "missing_variants": [],
+ "summary": "Accurate, well-organized bimalleolar brief with correct sequencing, syndesmosis testing and SAD handling. The Maisonneuve match term routes to a fibular-ORIF plan, and the dime-sign landmark is misnamed."
+}

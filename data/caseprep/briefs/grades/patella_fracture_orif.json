@@ -1,0 +1,54 @@
+{
+ "slug": "patella_fracture_orif",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "ai_draft",
+ "brief_generated_at": "2026-12-09T04:55:12Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship_after_fixes",
+ "scores": {
+  "accuracy": 4,
+  "safety": 4,
+  "completeness": 4,
+  "variants": 4,
+  "oral_board": 4
+ },
+ "issues": [
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "common.oral_questions[5]",
+   "quote": "Anteriorly on the remaining patella.",
+   "problem": "The classic teaching (Campbell's, Rockwood) is to reattach the tendon close to the articular surface to prevent patellar tilt and edge loading; the same claim appears in must_know[5] and variants[2].decisions[1].",
+   "fix": "Close to the articular (posterior) margin of the remaining patella, to avoid patellar tilt and abnormal patellofemoral contact."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.steps[3]",
+   "quote": "through quadriceps and tendon close to bone. Tension.",
+   "problem": "Omits that the wire or suture must pass deep to the protruding K-wire ends, directly on bone; passing it through soft tissue lets the band loosen.",
+   "fix": "Pass the figure-of-8 deep to the protruding K-wire ends, directly against bone at both poles, then tension both sides evenly."
+  },
+  {
+   "severity": "minor",
+   "confidence": "low",
+   "location": "common.postop.motion",
+   "quote": "Early motion before healing risks laxity and extensor lag.",
+   "problem": "Overstated; with stable fixation many protocols start protected early ROM within the first 2 weeks, and prolonged immobilization risks stiffness.",
+   "fix": "Motion timing depends on construct stability; stable fixation often allows early protected ROM. Confirm with the attending."
+  },
+  {
+   "severity": "minor",
+   "confidence": "low",
+   "location": "common.danger[2]",
+   "quote": "Infrapatellar branches of saphenous nerve | when: Lateral dissection of fascia.",
+   "problem": "The infrapatellar branch crosses the field from medial to lateral and is usually cut by the midline incision itself, giving lateral numbness; it is not specific to lateral dissection.",
+   "fix": "Infrapatellar branch of the saphenous nerve | when: Midline incision crosses it | protect: Counsel about lateral numbness; preserve it if seen."
+  }
+ ],
+ "missing_variants": [],
+ "summary": "Solid, correctly indicated tension-band brief with sensible variants. The partial patellectomy tendon-reattachment answer is likely wrong, and the tension-band step omits passing the band deep to the K-wires."
+}

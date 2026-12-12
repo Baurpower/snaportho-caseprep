@@ -1,0 +1,30 @@
+{
+ "slug": "ulnar_shaft_fracture_orif",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "ai_draft",
+ "brief_generated_at": "2026-12-09T05:01:37Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship",
+ "scores": {
+  "accuracy": 5,
+  "safety": 5,
+  "completeness": 4,
+  "variants": 5,
+  "oral_board": 5
+ },
+ "issues": [
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.must_know[4]",
+   "quote": "Restore radial bow and rotation",
+   "problem": "This is an isolated ulnar shaft brief. The goal is ulnar length, alignment and rotation, and radial bow is not the issue.",
+   "fix": "Restore ulnar length, alignment and rotation; check pronosupination and the radiocapitellar line before closure."
+  }
+ ],
+ "missing_variants": [],
+ "summary": "An accurate, safe brief with correct nonoperative thresholds, the FCU-ECU interval, dorsal sensory branch protection, and appropriate open and Monteggia variants. One minor copy-over error about radial bow."
+}

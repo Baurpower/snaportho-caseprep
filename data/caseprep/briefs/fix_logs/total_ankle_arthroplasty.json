@@ -1,0 +1,50 @@
+{
+ "slug": "total_ankle_arthroplasty",
+ "fixed": [
+  {
+   "location": "variants[1].critical_moments[1]",
+   "severity": "critical",
+   "before": "{\"step\": \"Medial soft-tissue release or deltoid assessment as needed.\", \"check\": \"Ankle stable to varus and valgus stress on trial and neutral alignment held.\", \"mistake\": \"Over-release destabilizes the ankle; under-release leaves valgus in place.\", \"cite\": [\"D17\", \"D19\", \"D28\"]}",
+   "after": "{\"step\": \"Release the tight lateral side and restore medial support (deltoid reconstruction, medializing calcaneal osteotomy) as needed.\", \"check\": \"Ankle stable to varus and valgus stress on trial and neutral alignment held.\", \"mistake\": \"Releasing the lax medial side worsens instability; skipping medial support leaves valgus tilt.\", \"cite\": [\"D17\", \"D28\", \"R1\"]}"
+  },
+  {
+   "location": "variants[1].approach_notes[0]",
+   "severity": "major",
+   "before": "{\"text\": \"Plan soft-tissue balancing and possible medial release before final implant. Document pre-op deformity.\", \"cite\": [\"D17\", \"D19\"]}",
+   "after": "{\"text\": \"Plan lateral release and medial stabilization (deltoid reconstruction, medializing calcaneal osteotomy) before final implant. Document preop deformity.\", \"cite\": [\"D17\", \"R1\"]}"
+  },
+  {
+   "location": "variants[1].danger[0]",
+   "severity": "major",
+   "before": "{\"structure\": \"Medial malleolus and deltoid\", \"when\": \"During medial release or forced correction\", \"protect\": \"Avoid overcorrection. Confirm position on fluoroscopy.\", \"cite\": [\"D23\"]}",
+   "after": "{\"structure\": \"Medial malleolus and residual deltoid\", \"when\": \"Tibial cut, gutter debridement or forced correction\", \"protect\": \"Pin the malleolus, preserve remaining deltoid, confirm on fluoroscopy.\", \"cite\": [\"D23\"]}"
+  },
+  {
+   "location": "variants[1].danger[1]",
+   "severity": "major",
+   "before": "{\"when\": \"Medial dissection during release\", \"protect\": \"Control medial dissection depth.\", \"cite\": [\"D24\"]}",
+   "after": "{\"when\": \"Posterior cuts or medial deltoid reconstruction\", \"protect\": \"Control saw depth and medial dissection depth.\", \"cite\": [\"D24\", \"R1\"]}"
+  },
+  {
+   "location": "common.decisions[1]",
+   "severity": "major",
+   "before": "{\"text\": \"Insufficient talar stock or pre-existing subtalar arthrosis: arthrodesis including the subtalar joint rather than TAA.\", \"cite\": [\"F4\", \"D8\"]}",
+   "after": "{\"text\": \"Insufficient talar stock or talar osteonecrosis: TTC arthrodesis. Subtalar arthritis alone favors TAA, with subtalar fusion combined or staged.\", \"cite\": [\"F4\", \"D8\", \"D7\", \"D11\"]}"
+  },
+  {
+   "location": "common.must_know[5] (inserted after must_know[4])",
+   "severity": "minor",
+   "before": "",
+   "after": "Anterior wound problems are among the most common TAA complications. Handle skin gently and avoid undermining."
+  }
+ ],
+ "declined": [],
+ "variants_added": [
+  "varus",
+  "fusion_conversion"
+ ],
+ "structural": [
+  "Added varus variant (medial release, lateral stabilization, hindfoot correction).",
+  "Added fusion-to-TAA conversion variant (intact fibula required, gutter recreation, malleolar protection)."
+ ]
+}

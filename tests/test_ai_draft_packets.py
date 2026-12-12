@@ -8,7 +8,7 @@ from unittest.mock import patch
 from caseprep.engines.v1_2_web_stream import stream_caseprep_packet_v1_2
 from caseprep.engines.v1_3_web_stream import stream_caseprep_packet_v1_3
 from caseprep.schemas_v1_1_packet import sse_event
-from caseprep.services import ai_draft_packets
+from caseprep.services import ai_draft_packets, case_briefs
 
 SLUG = "bimalleolar_ankle_orif"
 WEB_PROVENANCE = {"certified", "rag", "generated", "approach_library"}
@@ -54,6 +54,13 @@ def sections_of(events):
 
 
 class AiDraftStreamTests(unittest.IsolatedAsyncioTestCase):
+    """The legacy draft path, used when a procedure has no case brief (briefs off here)."""
+
+    def setUp(self):
+        env = patch("caseprep.services.case_briefs.load_brief", return_value=None)
+        env.start()
+        self.addCleanup(env.stop)
+
     async def test_uncertified_v13_packet_is_filled_and_labelled(self):
         events = await run(SLUG)
         header = next(data for name, data in events if name == "header")["header"]
@@ -71,7 +78,7 @@ class AiDraftStreamTests(unittest.IsolatedAsyncioTestCase):
         pimp = sections["pimp_questions"]["items"]
         self.assertTrue(pimp[0]["generated"])
         self.assertIn("Live question?", [e["question"] for e in pimp])
-        self.assertLessEqual(len(pimp), ai_draft_packets.PIMP_LIMIT)
+        self.assertLessEqual(len(pimp), case_briefs.PIMP_LIMIT)
         essentials = sections["essentials"]["payload"]
         self.assertTrue(ESSENTIALS_KEYS <= set(essentials))
         self.assertFalse(essentials["verification"]["passed"])

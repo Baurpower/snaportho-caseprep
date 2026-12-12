@@ -1,0 +1,38 @@
+{
+ "slug": "both_bone_forearm_fracture_orif",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-opus-5-5",
+ "evidence_base": "ai_draft",
+ "brief_generated_at": "2026-12-09T05:02:17Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship",
+ "scores": {
+  "accuracy": 5,
+  "safety": 5,
+  "completeness": 5,
+  "variants": 4,
+  "oral_board": 5
+ },
+ "issues": [
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "variants[2].match_terms",
+   "quote": "supinator, pin",
+   "problem": "'pin' is ambiguous. It would match cases that mention K-wire pinning (for example DRUJ pinning) and route them to the proximal-third variant.",
+   "fix": "proximal, proximal third, proximal radius, thompson, dorsal, supinator, posterior interosseous nerve"
+  },
+  {
+   "severity": "minor",
+   "confidence": "low",
+   "location": "variants[0].decisions[0]",
+   "quote": "K-wire in the most stable position for about 3 weeks",
+   "problem": "Radioulnar transfixion is more commonly held for about 4-6 weeks, and this conflicts with the companion Galeazzi teaching of about 6 weeks.",
+   "fix": "If it is unstable, K-wire the DRUJ in its most stable position (usually supination) for about 4-6 weeks; confirm duration with the attending."
+  }
+ ],
+ "missing_variants": [],
+ "summary": "An excellent, accurate brief covering approaches, PIN protection, rotation checks, bow, fixation by pattern and sensible variants. Only minor match-term and pin-duration points."
+}

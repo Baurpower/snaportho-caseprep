@@ -1,0 +1,2163 @@
+{
+ "format_version": 1,
+ "slug": "ankle_fracture_orif",
+ "status": "ai_brief",
+ "prompt_version": "brief-v1",
+ "model": "claude-opus-5-5",
+ "generated_at": "2026-12-09T04:45:48Z",
+ "evidence_base": "ai_draft",
+ "approach_ids": [
+  "distal_tibia_posterolateral",
+  "distal_tibia_posteromedial",
+  "malleolus_lateral_fibula",
+  "malleolus_medial_anterior"
+ ],
+ "evidence": {
+  "D1": {
+   "text": "Operative indications: bimalleolar or bimalleolar-equivalent fractures, trimalleolar fractures, talar displacement, displaced isolated medial or lateral malleolus fractures, posterior malleolus >25% articular involvement, Bosworth fracture-dislocation, and open fractures.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: ankle-fractures — Operative indications for ankle fractures (list of 7)",
+    "Pocket Pimped"
+   ]
+  },
+  "D2": {
+   "text": "Unstable rotational fractures should be treated surgically to restore fibular length, rotation and alignment, with anatomic reduction if the fracture is not overly comminuted.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: ankle-fractures — Surgical indication for unstable rotational ankle fractures in adults",
+    "Orthobullets: ankle-fractures — Anatomic reduction as the key determinant of outcome after ORIF of rotational ankle fracture"
+   ]
+  },
+  "D3": {
+   "text": "An isolated Weber B lateral malleolus fracture with an intact deltoid is stable. Deltoid disruption makes it unstable: a bimalleolar-equivalent fracture with medial clear space widening.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: ankle-fractures — Isolated lateral malleolus fracture stability depending on deltoid ligament status",
+    "Pocket Pimped"
+   ]
+  },
+  "D4": {
+   "text": "Physical exam and medial tenderness do not reliably detect deltoid injury. Gravity or manual external rotation stress radiographs are the most reliable test and are equivalent to each other.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: ankle-fractures — Deltoid ligament assessment in supination-external and pronation-external rotational ankle fractures",
+    "Orthobullets: ankle-fractures — Stress radiography for deltoid ligament competence"
+   ]
+  },
+  "D5": {
+   "text": "Weber A without a medial injury can be managed nonoperatively. Weber C is inherently unstable and usually involves the syndesmosis. Weber B stability depends on the medial side.",
+   "kind": "draft:indications",
+   "source": [
+    "AAOS ROCK: Rotational Fractures of the Ankle (p.18)",
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.522)"
+   ]
+  },
+  "D6": {
+   "text": "Maisonneuve injuries (proximal fibula fracture with syndesmotic disruption) are almost always treated operatively by reducing and stabilizing the syndesmosis.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: ankle-fractures — Ankle injury patterns involving the syndesmosis",
+    "Orthobullets: ankle-fractures — Fibular length restoration and tibiotalar instability after ankle fixation"
+   ]
+  },
+  "D7": {
+   "text": "Displaced isolated posterior malleolus fragments involving roughly 25-33% of the articular surface are generally considered for fixation. The <25% nonoperative rule rests on limited evidence and is no longer considered reliable.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: ankle-fractures — Posterior malleolus fracture fixation indication by articular involvement and displacement",
+    "Orthobullets: ankle-fractures — Nonoperative treatment of small posterior malleolus fractures"
+   ]
+  },
+  "D8": {
+   "text": "Supination-adduction fractures with a vertical medial malleolus fracture require ORIF, including correction of any impacted articular component.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: ankle-fractures — Supination-adduction fracture with tibial plafond impaction: evaluation and operative management",
+    "Orthobullets: ankle-fractures — Anteromedial plafond impaction in supination-adduction injuries"
+   ]
+  },
+  "D9": {
+   "text": "Age alone should not change surgical indications in unstable fractures in the absence of severe systemic comorbidity; elderly patients have complications and outcomes similar to younger patients.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: ankle-fractures — Age effect on surgical outcomes and indications for unstable ankle fractures"
+   ]
+  },
+  "D10": {
+   "text": "Fracture blisters or compromised skin over planned incisions contraindicate immediate ORIF until blisters resolve or re-epithelialize. Skin wrinkling suggests the soft tissue is ready.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: ankle-fractures — Timing of definitive fixation in fracture blisters and skin compromise",
+    "Orthobullets: ankle-fractures — Soft tissue readiness timing for definitive ankle ORIF"
+   ]
+  },
+  "D11": {
+   "text": "Unstable fracture-dislocations with soft-tissue compromise are best temporized with ankle-spanning external fixation. Splinting carries more loss of reduction and skin necrosis.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: ankle-fractures — Temporizing stabilization of unstable ankle fracture-dislocation with soft tissue compromise"
+   ]
+  },
+  "D12": {
+   "text": "Most diabetics without neuropathy or vasculopathy can undergo standard ORIF. Neuropathy is the largest single risk factor for complications. External or ring fixation is reserved for salvage or infection.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: ankle-fractures — Diabetic ankle fracture suitability for ORIF versus nonoperative care",
+    "Orthobullets: ankle-fractures — Peripheral neuropathy as a predictor of complications in diabetic ankle fractures"
+   ]
+  },
+  "D13": {
+   "text": "Preoperative CT is recommended for posterior malleolus fractures, supination-adduction injuries (anteromedial impaction) and a spur sign (hyperplantarflexion variant).",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: ankle-fractures — Preoperative imaging for posterior malleolus fractures",
+    "Orthobullets: ankle-fractures — Supination-adduction ankle fracture marginal impaction: imaging and operative management"
+   ]
+  },
+  "D14": {
+   "text": "A medial ankle injury on ankle films warrants full-length tibia-fibula radiographs. Proximal fibula fractures are missed in a reported 14-44% of cases.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: ankle-fractures — Maisonneuve fracture detection and proximal fibular imaging",
+    "Orthobullets: high-ankle-sprain-and-syndesmosis-injury — Maisonneuve fracture: mechanism, definition and workup"
+   ]
+  },
+  "D15": {
+   "text": "Anesthesia is general or spinal, with or without a regional block (e.g., popliteal sciatic) per surgeon and anesthesia preference.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D16": {
+   "text": "Supine with a bump under the ipsilateral hip to internally rotate the leg toward neutral, and the operative limb elevated on a ramp or foam so a true lateral can be taken.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D17": {
+   "text": "Use a well-padded thigh tourniquet. Give preincision antibiotics.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D18": {
+   "text": "Bring the C-arm in from the opposite side. Confirm adequate AP, mortise and lateral views of the fibular shaft, malleoli and syndesmosis before prepping.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Lateral approach to the fibula and lateral malleolus"
+   ]
+  },
+  "D19": {
+   "text": "Posterior malleolus fragments needing direct reduction are typically fixed prone, through a posterolateral or posteromedial approach chosen by fragment location on CT.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "Orthobullets: ankle-fractures — Posterior malleolus fragment fixation approach selection"
+   ]
+  },
+  "D20": {
+   "text": "Prone-first direct posterior malleolus fixation was associated with less syndesmotic instability than supine-first fixation in a retrospective study.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "Orthobullets: high-ankle-sprain-and-syndesmosis-injury — Prone versus supine posterior malleolus fixation in trimalleolar fractures"
+   ]
+  },
+  "D21": {
+   "text": "Obtain contralateral ankle images for comparison when judging syndesmotic reduction.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "Orthobullets: high-ankle-sprain-and-syndesmosis-injury — Contralateral ankle radiographs for anatomic syndesmotic reduction",
+    "AAOS ROCK: Rotational Fractures of the Ankle (p.24)"
+   ]
+  },
+  "D22": {
+   "text": "Lateral approach: a 10-15 cm incision in line with the fibula. Bias it slightly posterior for a posterior plate, or anterior for anterior syndesmosis or Chaput access.",
+   "kind": "draft:approach",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Lateral approach to the fibula and lateral malleolus",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Lateral approach to the fibula and lateral malleolus"
+   ]
+  },
+  "D23": {
+   "text": "Superficial plane: between peroneus tertius anteriorly and peroneus longus/brevis posteriorly. Protect the superficial peroneal nerve anteriorly and proximally, and the sural nerve and short saphenous vein posteriorly.",
+   "kind": "draft:approach",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Lateral approach to the fibula and lateral malleolus",
+    "Orthobullets: ankle-fractures — Superficial peroneal nerve in lateral approach to fibula"
+   ]
+  },
+  "D24": {
+   "text": "Deep exposure: elevate periosteum only at the fracture to spare terminal peroneal-artery branches, and avoid large retractors in damaged tissue.",
+   "kind": "draft:approach",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Lateral approach to the fibula and lateral malleolus",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Lateral approach to the fibula and lateral malleolus"
+   ]
+  },
+  "D25": {
+   "text": "Posterolateral approach: the internervous interval is between the peroneal tendons (superficial peroneal nerve) and FHL (tibial nerve).",
+   "kind": "draft:approach",
+   "source": [
+    "Orthobullets: ankle-fractures — Posterior malleolus fragment fixation approach selection"
+   ]
+  },
+  "D26": {
+   "text": "The posterolateral approach exposes the posterior malleolus, posterior joint, and the lateral or posterior fibula, allowing fixation of both through one incision.",
+   "kind": "draft:approach",
+   "source": [
+    "Orthobullets: ankle-anterolateral-approach — Posterolateral ankle approach: structures exposed",
+    "Orthobullets: ankle-fractures — Posterior malleolus fragment fixation approach selection"
+   ]
+  },
+  "D27": {
+   "text": "A posteromedial approach cannot reach the fibula and requires a separate fibular incision.",
+   "kind": "draft:approach",
+   "source": [
+    "Orthobullets: ankle-fractures — Posteromedial approach limitation for fibular fixation"
+   ]
+  },
+  "D28": {
+   "text": "Medial approach: a longitudinal or curved incision centered over the medial malleolus. Preserve the saphenous vein and nerve anteriorly and stay anterior to the posterior tibial tendon.",
+   "kind": "draft:approach",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D29": {
+   "text": "A high fibular fracture plus a large Volkmann fragment may be better treated through two separate incisions. Avoid placing a plate directly under the skin incision.",
+   "kind": "draft:approach",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Lateral approach to the fibula and lateral malleolus"
+   ]
+  },
+  "D30": {
+   "text": "Temporize first if needed (external fixator: restore length first, then sagittal and coronal alignment). Perform definitive ORIF once the skin wrinkles.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: ankle-fractures — Temporizing stabilization of unstable ankle fracture-dislocation with soft tissue compromise",
+    "Orthobullets: ankle-fractures — Soft tissue readiness timing for definitive ankle ORIF"
+   ]
+  },
+  "D31": {
+   "text": "If prone and the posterior malleolus is large or displaced: reduce it directly through the posterolateral interval and buttress it. Aim for ≤2 mm articular step-off.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: ankle-fractures — Posterior malleolus fragment fixation approach selection",
+    "Orthobullets: ankle-fractures — Articular step-off and fragment size as predictors of posttraumatic ankle arthritis"
+   ]
+  },
+  "D32": {
+   "text": "Fibula first: restore length, alignment and rotation. In comminuted fractures use a push-pull screw with a lamina spreader.",
+   "kind": "draft:key_steps",
+   "source": [
+    "AAOS ROCK: Rotational Fractures of the Ankle (p.31)",
+    "Orthobullets: ankle-fractures — Fibular length restoration and verification"
+   ]
+  },
+  "D33": {
+   "text": "Exceptions to fibula-first: severe fibular comminution (fix the medial side first to seat the talus), supination-adduction patterns, or when fibular reduction blocks posterior malleolus reduction.",
+   "kind": "draft:key_steps",
+   "source": [
+    "AAOS ROCK: Rotational Fractures of the Ankle (p.31)",
+    "AAOS ROCK: Rotational Fractures of the Ankle (p.15)"
+   ]
+  },
+  "D34": {
+   "text": "Simple oblique fibula fractures: interfragmentary lag screw plus a neutralization or posterior antiglide plate.",
+   "kind": "draft:key_steps",
+   "source": [
+    "AAOS ROCK: Rotational Fractures of the Ankle (p.31)",
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.524)"
+   ]
+  },
+  "D35": {
+   "text": "Posterior malleolus can also be reduced indirectly by PITFL ligamentotaxis after fibular reduction, but direct reduction gives better articular and incisural control.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: ankle-fractures — Posterior malleolus fragment fixation approach selection",
+    "Orthobullets: ankle-fractures — Goals of posterior malleolus fracture fixation and syndesmotic relevance"
+   ]
+  },
+  "D36": {
+   "text": "Medial malleolus: debride the fracture and joint and reduce under direct vision. In supination-adduction, perform an arthrotomy and elevate the anteromedial impaction, bone grafting as needed, before fixing.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: ankle-fractures — Anteromedial plafond impaction in supination-adduction injuries",
+    "Orthobullets: ankle-fractures — Supination-adduction ankle fracture marginal impaction: imaging and operative management"
+   ]
+  },
+  "D37": {
+   "text": "Assess the syndesmosis after fixing the fibula and medial malleolus, using a Cotton (hook) or external rotation stress test under fluoroscopy.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: ankle-fractures — Syndesmosis assessment and deltoid incompetence after ankle fixation",
+    "Orthobullets: high-ankle-sprain-and-syndesmosis-injury — Operative management of syndesmosis injury with ankle fracture-dislocation"
+   ]
+  },
+  "D38": {
+   "text": "If unstable: reduce the syndesmosis open with the ankle in neutral. Place the clamp parallel to the trans-syndesmotic axis about 1-2 cm above the mortise, then fix with a screw or suture button.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: ankle-fractures — Open syndesmotic reduction in ankle fracture fixation",
+    "Orthobullets: high-ankle-sprain-and-syndesmosis-injury — Ankle position during syndesmotic reduction"
+   ]
+  },
+  "D39": {
+   "text": "If talar tilt persists after syndesmotic fixation, suspect an incompetent deltoid and consider deltoid repair. Remove interposed deltoid from the medial gutter if the talus will not seat.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: high-ankle-sprain-and-syndesmosis-injury — Deltoid repair indication after anterior-inferior tibiofibular ligament reconstruction",
+    "Orthobullets: ankle-fractures — Syndesmosis assessment and deltoid incompetence after ankle fixation"
+   ]
+  },
+  "D40": {
+   "text": "Irrigate and close in layers, letting the peroneals cover the hardware and closing the skin off the plate line. Apply a well-padded posterior splint with the ankle in neutral.",
+   "kind": "draft:key_steps",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Lateral approach to the fibula and lateral malleolus"
+   ]
+  },
+  "D41": {
+   "text": "Superficial peroneal nerve: subcutaneous and crossing anteriorly at the proximal lateral incision. Identify and protect it whenever the incision is extended for a high fibular fracture.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "Orthobullets: ankle-fractures — Superficial peroneal nerve in lateral approach to fibula",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Lateral approach to the fibula and lateral malleolus"
+   ]
+  },
+  "D42": {
+   "text": "Sural nerve and short saphenous vein: posterior to the lateral incision and in the posterolateral approach. Retract with the posterior flap.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Lateral approach to the fibula and lateral malleolus",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Lateral approach to the fibula and lateral malleolus"
+   ]
+  },
+  "D43": {
+   "text": "Peroneal tendons: at risk from posterior plates placed too distally or prominent distal screws. Preserve the paratenon.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "Orthobullets: ankle-fractures — Peroneal tendon irritation after posterior antiglide plating",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Lateral approach to the fibula and lateral malleolus"
+   ]
+  },
+  "D44": {
+   "text": "Saphenous vein and nerve run anterior to the medial malleolus. The posterior tibial tendon lies directly behind it and is at risk from medial clamps, drills and posteromedial dissection.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D45": {
+   "text": "Terminal peroneal-artery branches: spare them by limiting periosteal stripping.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Lateral approach to the fibula and lateral malleolus",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Lateral approach to the fibula and lateral malleolus"
+   ]
+  },
+  "D46": {
+   "text": "Ankle joint: distal bicortical lateral-plate screws risk intra-articular penetration. Check on the mortise view.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "Orthobullets: ankle-fractures — Lateral versus posterior antiglide plating of distal fibula"
+   ]
+  },
+  "D47": {
+   "text": "Posterior antiglide fibular plating gives more stiffness and strength, less prominence and less joint penetration than lateral plating, but more peroneal irritation.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: ankle-fractures — Lateral versus posterior antiglide plating of distal fibula",
+    "Orthobullets: ankle-fractures — Peroneal tendon irritation after posterior antiglide plating"
+   ]
+  },
+  "D48": {
+   "text": "A posterior antiglide plate suits very distal fractures, posterior dislocation patterns or osteopenic bone, and works even without distal screws.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "AAOS ROCK: Rotational Fractures of the Ankle (p.31)"
+   ]
+  },
+  "D49": {
+   "text": "Lag screw plus a neutralizing locking plate is the most rigid fibular construct. Locking plates help in poor bone or with very small distal fragments but are not routinely required.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: ankle-fractures — Fibular fixation rigidity with locking plates",
+    "Orthobullets: ankle-fractures — Fibular plate selection for ankle fracture fixation"
+   ]
+  },
+  "D50": {
+   "text": "Plate function is determined largely by surgical technique rather than by plate design.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: ankle-fractures — Fibular plate selection for ankle fracture fixation"
+   ]
+  },
+  "D51": {
+   "text": "Medial malleolus in rotational patterns: two partially threaded 4.0 mm screws perpendicular to the fracture, or a tension band for small fragments.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "AAOS ROCK: Rotational Fractures of the Ankle (p.15)",
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.524)"
+   ]
+  },
+  "D52": {
+   "text": "Bicortical fully threaded screws engaging the lateral tibial cortex resist stripping better than unicortical partially threaded screws, without proven clinical superiority.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: ankle-fractures — Fully threaded lag screws in medial malleolar fixation",
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.524)"
+   ]
+  },
+  "D53": {
+   "text": "Vertical (supination-adduction) medial malleolus: medial buttress or antiglide plate with screws parallel to the joint and perpendicular to the fracture. It is more stable than lag screws alone.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: ankle-fractures — Medial malleolus buttress (antiglide) plate fixation indication",
+    "Orthobullets: ankle-fractures — Medial malleolus fracture lines suitable for screw fixation parallel to the ankle joint"
+   ]
+  },
+  "D54": {
+   "text": "Horizontal or oblique medial fracture lines (SER IV, PER IV) are not suited to screws parallel to the joint.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: ankle-fractures — Medial malleolus fracture lines suitable for screw fixation parallel to the ankle joint"
+   ]
+  },
+  "D55": {
+   "text": "Posterior malleolus: posterior buttress plate for displaced fragments; AP lag screws are best for nondisplaced fragments.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.524)",
+    "Orthobullets: ankle-fractures — Posterior malleolus fracture fixation indication by articular involvement and displacement"
+   ]
+  },
+  "D56": {
+   "text": "Posterior malleolus fixation restores the PITFL footprint and syndesmotic stiffness better than a single trans-syndesmotic screw, often obviating syndesmotic fixation.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: high-ankle-sprain-and-syndesmosis-injury — Posterior malleolus fixation and syndesmotic stability",
+    "Orthobullets: ankle-fractures — Posterior malleolus fixation versus syndesmotic fixation for ankle stability"
+   ]
+  },
+  "D57": {
+   "text": "Syndesmosis: screw number, size and cortices show no reproducible outcome differences. A common rule is a 3.5 mm screw, ≥3 cortices, about 3 cm above the plafond, aimed 30° anterior.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: high-ankle-sprain-and-syndesmosis-injury — Syndesmotic screw number, size, and cortex configuration"
+   ]
+  },
+  "D58": {
+   "text": "Suture buttons give outcomes similar to screws, possibly less malreduction, and fewer implant removals; high-quality long-term evidence is limited.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: high-ankle-sprain-and-syndesmosis-injury — Suture-button versus syndesmotic screw clinical outcomes",
+    "Orthobullets: high-ankle-sprain-and-syndesmosis-injury — Suture-button versus screw malreduction rates"
+   ]
+  },
+  "D59": {
+   "text": "In diabetics with neuropathy or vasculopathy, use enhanced fixation: stiffer or longer plates, multiple quadricortical syndesmotic screws even if the syndesmosis is intact, and bicortical medial screws.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: ankle-fractures — Enhanced fixation strategies in diabetic ankle fractures",
+    "Orthobullets: ankle-fractures — Diabetic ankle fracture fixation adjuncts and immobilization to limit complications"
+   ]
+  },
+  "D60": {
+   "text": "Mortise criteria for anatomic reduction: medial clear space ≤4 mm, talocrural angle 83° ± 4°, talar tilt ≤2 mm. Tibiofibular clear space should be <6 mm.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "Orthobullets: ankle-fractures — Radiographic criteria for anatomic ankle mortise reduction",
+    "Orthobullets: ankle-fractures — Postoperative radiographic alignment criteria after ankle ORIF"
+   ]
+  },
+  "D61": {
+   "text": "Fibular length: an unbroken dime sign (the arc from the lateral talar process to the peroneal groove) and no increase in talocrural angle.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "Orthobullets: ankle-fractures — Fibular length restoration and verification",
+    "Orthobullets: ankle-fractures — Radiographic criteria for anatomic ankle mortise reduction"
+   ]
+  },
+  "D62": {
+   "text": "Syndesmotic stress test after fixation: widening of the tibiofibular or medial clear space means instability requiring fixation. No widening means no syndesmotic fixation.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "Orthobullets: high-ankle-sprain-and-syndesmosis-injury — Syndesmotic instability on stress radiographs after fibular fixation",
+    "Orthobullets: high-ankle-sprain-and-syndesmosis-injury — Syndesmotic screw fixation indication after fibular fixation"
+   ]
+  },
+  "D63": {
+   "text": "The Cotton test pulls the fibula laterally with a bone hook under fluoroscopy. The external rotation stress test rotates the foot with the tibia stabilized; these are different maneuvers.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "Orthobullets: high-ankle-sprain-and-syndesmosis-injury — Cotton (hook) test for syndesmotic integrity: technique and purpose",
+    "Orthobullets: high-ankle-sprain-and-syndesmosis-injury — External rotation stress test versus Cotton test: distinct maneuvers"
+   ]
+  },
+  "D64": {
+   "text": "The syndesmosis is most unstable anterior-posterior, so check sagittal translation on the lateral, not just coronal widening.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "Orthobullets: high-ankle-sprain-and-syndesmosis-injury — Ankle syndesmosis injury: direction of fibular instability",
+    "AAOS ROCK: Rotational Fractures of the Ankle (p.24)"
+   ]
+  },
+  "D65": {
+   "text": "Directly visualize the anterolateral joint line where the plafond meets the lateral malleolus; this is the most reliable check of syndesmotic reduction.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "Orthobullets: high-ankle-sprain-and-syndesmosis-injury — Intraoperative confirmation of syndesmotic reduction by direct visualization"
+   ]
+  },
+  "D66": {
+   "text": "Compare with contralateral images. A side-to-side syndesmotic width difference ≥1.5 mm is associated with inferior outcomes.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "Orthobullets: high-ankle-sprain-and-syndesmosis-injury — Contralateral ankle radiographs for anatomic syndesmotic reduction",
+    "Orthobullets: high-ankle-sprain-and-syndesmosis-injury — Risk factors and width threshold for worse outcomes after syndesmotic fixation"
+   ]
+  },
+  "D67": {
+   "text": "Check posterior malleolus articular step-off; ≥2 mm independently predicts arthritis.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "Orthobullets: ankle-fractures — Articular step-off and fragment size as predictors of posttraumatic ankle arthritis"
+   ]
+  },
+  "D68": {
+   "text": "Fibular shortening and external rotation (the typical malunion) malreduce the syndesmosis and tilt or shift the talus. Restore length before the syndesmosis.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: ankle-fractures — Fibular malunion pattern and consequences after ankle ORIF",
+    "Orthobullets: ankle-fractures — Ankle fracture fixation: why fibular length must be restored"
+   ]
+  },
+  "D69": {
+   "text": "Syndesmotic malreduction occurs in 16-51% of cases and worsens outcomes. Closed reduction carries a higher risk than open reduction.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: high-ankle-sprain-and-syndesmosis-injury — Syndesmotic malreduction rates and CT detection",
+    "Orthobullets: high-ankle-sprain-and-syndesmosis-injury — Open versus closed syndesmotic reduction malreduction risk"
+   ]
+  },
+  "D70": {
+   "text": "Off-axis clamping, or a lateral tine placed anterior or posterior to the lateral malleolar ridge, malreduces the fibula. Avoid over-compression and fluoroscope as you clamp.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: high-ankle-sprain-and-syndesmosis-injury — Syndesmotic reduction clamp alignment and over-compression",
+    "Orthobullets: high-ankle-sprain-and-syndesmosis-injury — Syndesmotic reduction clamp placement landmarks"
+   ]
+  },
+  "D71": {
+   "text": "Reducing the syndesmosis in dorsiflexion leaves it widened, because dorsiflexion externally rotates the fibula. Maximal dorsiflexion before screw insertion is not required.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: high-ankle-sprain-and-syndesmosis-injury — Ankle position during syndesmotic reduction",
+    "Orthobullets: high-ankle-sprain-and-syndesmosis-injury — Dorsiflexion effect on distal fibula and syndesmosis during reduction check"
+   ]
+  },
+  "D72": {
+   "text": "A malreduced posterior malleolus translates the fibula and malreduces the syndesmosis.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: ankle-fractures — Posterior malleolus malreduction effects on tibiotalar contact and syndesmosis",
+    "Orthobullets: high-ankle-sprain-and-syndesmosis-injury — Posterior malleolus fixation and syndesmotic stability"
+   ]
+  },
+  "D73": {
+   "text": "Missing anteromedial impaction (present in nearly 50% of supination-adduction injuries) or relying on oblique tip-to-proximal medial screws leads to failure.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: ankle-fractures — Anteromedial plafond impaction in supination-adduction injuries",
+    "Orthobullets: ankle-fractures — Construct for vertical medial malleolus fracture fixation"
+   ]
+  },
+  "D74": {
+   "text": "Bosworth: the fibula is entrapped behind the posterolateral tibial ridge. Suspect it when closed reduction fails with posterior fibular displacement; it usually needs open reduction.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: ankle-fractures — Bosworth fracture-dislocation recognition",
+    "Orthobullets: ankle-fractures — Bosworth fracture-dislocation reduction approach"
+   ]
+  },
+  "D75": {
+   "text": "Standard radiographs are hard to read with severe external rotation of the foot, such as in a Bosworth injury.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: ankle-fractures — Imaging limitations in ankle fracture-dislocation with severe external rotation",
+    "Orthobullets: ankle-fractures — Radiographic interpretation in Bosworth fracture-dislocation"
+   ]
+  },
+  "D76": {
+   "text": "Isolated percutaneous fibular pinning does not stabilize bimalleolar instability.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: ankle-fractures — Isolated percutaneous fibular pinning in bimalleolar instability"
+   ]
+  },
+  "D77": {
+   "text": "Wound complications follow incision through swollen or blistered skin; risk rises with smoking, neuropathy and compromised skin.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: ankle-fractures — Soft tissue readiness timing for definitive ankle ORIF",
+    "Orthobullets: ankle-fractures — Risk factors for complications after operative treatment of unstable ankle fractures"
+   ]
+  },
+  "D78": {
+   "text": "Distal posterior plate ends below the proximal third of the lateral malleolus, or prominent distal screws, irritate the peroneals.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: ankle-fractures — Peroneal tendon irritation after posterior antiglide plating"
+   ]
+  },
+  "D79": {
+   "text": "Posterolateral fixation is associated with postoperative loss of dorsiflexion.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: ankle-fractures — Posterolateral posterior malleolus and fibula fixation complication"
+   ]
+  },
+  "D80": {
+   "text": "If the ankle is acutely malreduced on postop imaging, revise the fibula and syndesmosis with open syndesmotic reduction rather than observe. CT detects malreduction better than radiographs.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: high-ankle-sprain-and-syndesmosis-injury — Revision of postoperative syndesmotic and fibular malreduction",
+    "Orthobullets: ankle-fractures — Acute and revision management of postoperative ankle malalignment"
+   ]
+  },
+  "D81": {
+   "text": "Apply a padded splint with elevation. First visit at about 2 weeks for wound check and suture removal, then transition to a boot or cast with early ankle range of motion per surgeon preference.",
+   "kind": "draft:postop",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D82": {
+   "text": "Healthy patients usually have about 6 weeks of non-weight-bearing and immobilization, then protected weight-bearing at roughly 4-8 weeks.",
+   "kind": "draft:postop",
+   "source": [
+    "Orthobullets: ankle-fractures — Diabetic ankle fracture ORIF non-weight-bearing duration"
+   ]
+  },
+  "D83": {
+   "text": "Early weight-bearing may improve range of motion, but evidence is limited and protocols vary by surgeon and patient.",
+   "kind": "draft:postop",
+   "source": [
+    "Orthobullets: ankle-fractures — Early weight-bearing after ankle fracture ORIF"
+   ]
+  },
+  "D84": {
+   "text": "Diabetics: double the non-weight-bearing period (about 8-12 weeks), then about 6 more weeks of protected weight-bearing. Keep tight glucose control.",
+   "kind": "draft:postop",
+   "source": [
+    "Orthobullets: ankle-fractures — Diabetic ankle fracture ORIF non-weight-bearing duration",
+    "Orthobullets: ankle-fractures — Postoperative immobilization, weight-bearing and glucose control in neuropathic diabetic ankle fractures"
+   ]
+  },
+  "D85": {
+   "text": "Driving: braking returns to normal by about 9 weeks after fixation.",
+   "kind": "draft:postop",
+   "source": [
+    "Orthobullets: ankle-fractures — Braking return after ankle fracture fixation",
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.524)"
+   ]
+  },
+  "D86": {
+   "text": "Syndesmotic screws, if removed, are usually left ≥12 weeks. Removal is indicated for painful prominence or restricted dorsiflexion well outside the perioperative period.",
+   "kind": "draft:postop",
+   "source": [
+    "Orthobullets: high-ankle-sprain-and-syndesmosis-injury — Syndesmotic screw removal timing and indications",
+    "Orthobullets: high-ankle-sprain-and-syndesmosis-injury — Retained syndesmotic screws and ankle motion"
+   ]
+  },
+  "D87": {
+   "text": "Obtain serial radiographs to confirm the mortise is maintained. Obtain CT if syndesmotic malreduction is suspected.",
+   "kind": "draft:postop",
+   "source": [
+    "Orthobullets: high-ankle-sprain-and-syndesmosis-injury — Syndesmotic malreduction rates and CT detection",
+    "Orthobullets: high-ankle-sprain-and-syndesmosis-injury — Advanced imaging (MRI and CT) for syndesmotic injury and malreduction"
+   ]
+  },
+  "D88": {
+   "text": "Anatomic reduction of fibular length, rotation and alignment is the most important factor in outcome; shortening and external rotation malreduce the syndesmosis.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D89": {
+   "text": "Mortise targets are medial clear space ≤4 mm, talocrural angle 83° ± 4° and talar tilt ≤2 mm, and the dime sign should be intact.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D90": {
+   "text": "Assess the syndesmosis after fibular and medial fixation, and fix it only if stress testing shows widening.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D91": {
+   "text": "Syndesmotic malreduction (16-51%) worsens outcomes; open reduction with direct joint-line visualization and an on-axis clamp reduces it.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D92": {
+   "text": "Posterior malleolus fixation restores PITFL-mediated syndesmotic stability, and articular step-off ≥2 mm predicts arthritis regardless of fragment size.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D93": {
+   "text": "Supination-adduction vertical medial malleolus fractures need CT, elevation of any anteromedial impaction, and a buttress plate or screws parallel to the joint.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D94": {
+   "text": "Delay incision through blistered or swollen skin and temporize unstable fracture-dislocations with a spanning external fixator.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D95": {
+   "text": "The superficial peroneal nerve is at risk at the proximal-anterior lateral incision, and the posterolateral interval lies between the peroneals and FHL.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D96": {
+   "text": "Q: What is a bimalleolar-equivalent fracture and how do you diagnose it? A: A fibula fracture with deltoid incompetence, shown by medial clear space widening. Stress radiographs (gravity or manual external rotation, which are equivalent) are most reliable; medial tenderness is not.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D97": {
+   "text": "Q: What are the radiographic criteria for an anatomic mortise? A: Medial clear space ≤4 mm, talocrural angle 83° ± 4°, talar tilt ≤2 mm, and tibiofibular clear space <6 mm.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D98": {
+   "text": "Q: Why does fibular length matter, and how do you check it? A: Fibular length reduces the talus and sets syndesmotic tension; shortening malreduces the syndesmosis. Check it with an unbroken dime sign and a normal talocrural angle.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D99": {
+   "text": "Q: What happens with 1 mm of lateral talar shift? A: Tibiotalar contact area falls by about 42%.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D100": {
+   "text": "Q: In what order do you fix, and when do you check the syndesmosis? A: Usually fibula first, then the medial side, then assess the syndesmosis. Fix the medial side first if the fibula is severely comminuted or in supination-adduction patterns.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D101": {
+   "text": "Q: What is the Cotton test versus the external rotation stress test? A: Cotton: a bone hook pulls the fibula laterally under fluoroscopy. External rotation stress: rotate the foot with the tibia stabilized. Either is positive if the syndesmosis widens.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D102": {
+   "text": "Q: How do you avoid syndesmotic malreduction? A: Reduce open and visualize the anterolateral joint line. Keep the clamp on the trans-syndesmotic axis, about 1-2 cm above the mortise, on the lateral malleolar ridge. Hold the ankle in neutral.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D103": {
+   "text": "Q: Screw or suture button for the syndesmosis? A: Outcomes are similar. Suture buttons may malreduce less and need fewer removals (10% vs 52%), but long-term evidence is limited.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D104": {
+   "text": "Q: Why fix the posterior malleolus? A: It restores the PITFL attachment and the incisura and restores about 70% of syndesmotic stability, often avoiding syndesmotic fixation. Articular step-off ≥2 mm predicts arthritis regardless of fragment size.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D105": {
+   "text": "Q: What is the internervous plane of the posterolateral approach? A: Peroneal tendons (superficial peroneal nerve) and FHL (tibial nerve).",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D106": {
+   "text": "Q: How do you fix a supination-adduction medial malleolus fracture? A: Obtain a CT for anteromedial impaction (nearly 50%). Perform an arthrotomy and disimpact, grafting as needed. Then apply a buttress plate with screws parallel to the joint and perpendicular to the vertical fracture.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D107": {
+   "text": "Q: What is a Bosworth fracture-dislocation? A: The distal fibula is entrapped behind the posterolateral tibial ridge. It is generally irreducible closed, often has a posterolateral posterior malleolus fracture, and needs open reduction.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D108": {
+   "text": "Q: Pros and cons of a posterior antiglide fibular plate? A: It is stiffer and stronger with less prominence and joint penetration, but risks peroneal irritation if placed too distally.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D109": {
+   "text": "Q: How does diabetes change your plan? A: Neuropathy is the biggest risk factor. Use enhanced fixation (stiff plates, multiple syndesmotic screws) and double the non-weight-bearing period (about 8-12 weeks).",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D110": {
+   "text": "Q: Malunion presenting later: osteotomy or fusion? A: Decided by the degree of tibiotalar arthritis. Minimal arthritis: lengthening or rotational fibular osteotomy with bone graft. Advanced arthritis: arthrodesis.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "A1": {
+   "text": "[Posterolateral approach to the distal tibia] corridor: Between peroneal tendons/muscle laterally and flexor hallucis longus medially, with a separate superficial plane to fibula",
+   "kind": "approach:corridor",
+   "source": [
+    "Posterolateral approach to the distal tibia"
+   ]
+  },
+  "A2": {
+   "text": "[Posterolateral approach to the distal tibia] positioning: Position prone or lateral with posterior ankle accessible and fluoroscopy configured before prepping.",
+   "kind": "approach:positioning",
+   "source": [
+    "Posterolateral approach to the distal tibia"
+   ]
+  },
+  "A3": {
+   "text": "[Posterolateral approach to the distal tibia] incision: Incise along posteromedial fibular border from fibular tip proximally as required, never medial to the lateral Achilles border.",
+   "kind": "approach:incision",
+   "source": [
+    "Posterolateral approach to the distal tibia"
+   ]
+  },
+  "A4": {
+   "text": "[Posterolateral approach to the distal tibia] superficial interval: Raise full-thickness flaps, identify sural nerve under superficial fascia and retain it in lateral flap; for fibula, open peroneal fascia and retract peroneals medially.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Posterolateral approach to the distal tibia"
+   ]
+  },
+  "A5": {
+   "text": "[Posterolateral approach to the distal tibia] deep interval: For tibia retract peroneals laterally, develop interval between peroneals and FHL, incise FHL lateral border, and retract FHL medially to protect posteromedial bundle.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Posterolateral approach to the distal tibia"
+   ]
+  },
+  "A6": {
+   "text": "[Posterolateral approach to the distal tibia] layers: Skin, sural-nerve plane, peroneal fascia, peroneal-FHL interval, posterior tibial periosteum, then posterior plafond.",
+   "kind": "approach:layers",
+   "source": [
+    "Posterolateral approach to the distal tibia"
+   ]
+  },
+  "A7": {
+   "text": "[Posterolateral approach to the distal tibia] structures at risk: Sural nerve, peroneal artery/vein or branches, posteromedial neurovascular bundle, peroneal tendons, FHL, fragment blood supply, and cartilage are at risk.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Posterolateral approach to the distal tibia"
+   ]
+  },
+  "A8": {
+   "text": "[Posterolateral approach to the distal tibia] danger zones: Stay lateral to FHL when developing tibial exposure, anticipate peroneal vessels, and deflate tourniquet before deep closure to verify hemostasis.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Posterolateral approach to the distal tibia"
+   ]
+  },
+  "A9": {
+   "text": "[Posterolateral approach to the distal tibia] exposure: Provides direct posterior-plafond buttress access and permits fibular fixation through a separate plane in the same incision.",
+   "kind": "approach:exposure",
+   "source": [
+    "Posterolateral approach to the distal tibia"
+   ]
+  },
+  "A10": {
+   "text": "[Posterolateral approach to the distal tibia] indications: Use for posterior-predominant pilon patterns, posterior malleolar fragments, combined tibia-fibula fixation, or compromised anterior skin.",
+   "kind": "approach:indications",
+   "source": [
+    "Posterolateral approach to the distal tibia"
+   ]
+  },
+  "A11": {
+   "text": "[Posterolateral approach to the distal tibia] closure: Release tourniquet for deep hemostasis, restore FHL/peroneal intervals and fascia, leave sural nerve untethered, and close full-thickness flaps without tension.",
+   "kind": "approach:closure",
+   "source": [
+    "Posterolateral approach to the distal tibia"
+   ]
+  },
+  "A12": {
+   "text": "[Posteromedial approach to the distal tibia] corridor: Fragment-directed interval among tibia, posterior tibial tendon, FDL, and FHL with direct protection of posterior tibial neurovascular bundle",
+   "kind": "approach:corridor",
+   "source": [
+    "Posteromedial approach to the distal tibia"
+   ]
+  },
+  "A13": {
+   "text": "[Posteromedial approach to the distal tibia] positioning: Position prone or in a stable lateral/supine variant that permits direct posteromedial access and planned fluoroscopic views.",
+   "kind": "approach:positioning",
+   "source": [
+    "Posteromedial approach to the distal tibia"
+   ]
+  },
+  "A14": {
+   "text": "[Posteromedial approach to the distal tibia] incision: Center incision at ankle between Achilles and posteromedial tibial border, continue proximally parallel to tibia and distally along posterior-tibial-tendon course.",
+   "kind": "approach:incision",
+   "source": [
+    "Posteromedial approach to the distal tibia"
+   ]
+  },
+  "A15": {
+   "text": "[Posteromedial approach to the distal tibia] superficial interval: Open subcutaneous tissue and fascia to identify the deep fascial layer over posterior tibial tendon, FDL, neurovascular bundle, and FHL.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Posteromedial approach to the distal tibia"
+   ]
+  },
+  "A16": {
+   "text": "[Posteromedial approach to the distal tibia] deep interval: Select interval between tibia and posterior tibial tendon, between posterior tibial tendon and FDL, or between FDL and FHL; the last requires full direct bundle exposure and protection.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Posteromedial approach to the distal tibia"
+   ]
+  },
+  "A17": {
+   "text": "[Posteromedial approach to the distal tibia] layers: Skin, subcutaneous fascia, flexor retinacular/deep fascia, selected tendon interval, posterior tibial periosteum, then posteromedial plafond.",
+   "kind": "approach:layers",
+   "source": [
+    "Posteromedial approach to the distal tibia"
+   ]
+  },
+  "A18": {
+   "text": "[Posteromedial approach to the distal tibia] structures at risk: Posterior tibial neurovascular bundle, posterior tibial tendon blood supply, FDL/FHL, saphenous structures with medial extension, fragment blood supply, and cartilage are at risk.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Posteromedial approach to the distal tibia"
+   ]
+  },
+  "A19": {
+   "text": "[Posteromedial approach to the distal tibia] danger zones: Do not strip distal posterior tibial tendon from tibia; expose and control the neurovascular bundle directly before using the FDL-FHL interval.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Posteromedial approach to the distal tibia"
+   ]
+  },
+  "A20": {
+   "text": "[Posteromedial approach to the distal tibia] exposure: Provides direct reduction and posterior buttress access to posterior and medial fragments and can support medial-malleolar fixation through a full-thickness anteromedial flap.",
+   "kind": "approach:exposure",
+   "source": [
+    "Posteromedial approach to the distal tibia"
+   ]
+  },
+  "A21": {
+   "text": "[Posteromedial approach to the distal tibia] indications: Use for posteromedial pilon, posterior-malleolar, and medial-fragment patterns requiring direct posterior buttress fixation.",
+   "kind": "approach:indications",
+   "source": [
+    "Posteromedial approach to the distal tibia"
+   ]
+  },
+  "A22": {
+   "text": "[Posteromedial approach to the distal tibia] closure: Confirm bundle perfusion and hemostasis, restore each tendon to a free-gliding bed, repair fascia without constriction, and close full-thickness skin tension free.",
+   "kind": "approach:closure",
+   "source": [
+    "Posteromedial approach to the distal tibia"
+   ]
+  },
+  "A23": {
+   "text": "[Lateral approach to the fibula and lateral malleolus] corridor: Longitudinal interval between peroneus tertius anteriorly and peroneus longus/brevis posteriorly, with the incision biased slightly anterior or posterior so a plate does not sit under the wound, and optional limited or extended posterolateral windows to a Volkmann fragment",
+   "kind": "approach:corridor",
+   "source": [
+    "Lateral approach to the fibula and lateral malleolus"
+   ]
+  },
+  "A24": {
+   "text": "[Lateral approach to the fibula and lateral malleolus] positioning: Position so the fibular shaft, lateral malleolus, and syndesmosis can be imaged and the incision biased anterior or posterior to the planned plate.",
+   "kind": "approach:positioning",
+   "source": [
+    "Lateral approach to the fibula and lateral malleolus"
+   ]
+  },
+  "A25": {
+   "text": "[Lateral approach to the fibula and lateral malleolus] incision: Make a 10–15 cm cut in line with the fibula. Place it slightly posterior for a posterior plate, or slightly anterior if the anterior syndesmosis or an anterior-to-posterior Chaput screw is needed. Distally it may curve 2 cm anterior to the malleolar tip to add exposure and release tension.",
+   "kind": "approach:incision",
+   "source": [
+    "Lateral approach to the fibula and lateral malleolus"
+   ]
+  },
+  "A26": {
+   "text": "[Lateral approach to the fibula and lateral malleolus] superficial interval: Develop the plane between peroneus tertius anteriorly and peroneus longus/brevis posteriorly. Identify and protect the superficial peroneal nerve, which lies close anteriorly, especially proximally. Posteriorly protect the short saphenous vein and sural nerve. Use small retractors or protecting sutures only in good soft tissue.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Lateral approach to the fibula and lateral malleolus"
+   ]
+  },
+  "A27": {
+   "text": "[Lateral approach to the fibula and lateral malleolus] deep interval: Free periosteum only at the fracture. Keep any further dissection on periosteum to spare terminal peroneal-artery branches. A limited Volkmann window incises fascia along the posterior fibula, spares peroneal paratenon, and retracts peroneals dorsally. An extended window incises fascia dorsal to the peroneals at the FHL border, watches the sural ne",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Lateral approach to the fibula and lateral malleolus"
+   ]
+  },
+  "A28": {
+   "text": "[Lateral approach to the fibula and lateral malleolus] layers: Skin, sensory-neurovascular plane, peroneus tertius–peroneal interval, limited periosteum, then fibula, with optional posterolateral fascia to the posterior tibia.",
+   "kind": "approach:layers",
+   "source": [
+    "Lateral approach to the fibula and lateral malleolus"
+   ]
+  },
+  "A29": {
+   "text": "[Lateral approach to the fibula and lateral malleolus] structures at risk: The superficial peroneal nerve, sural nerve, short saphenous vein, peroneal tendons and paratenon, and terminal peroneal-artery branches are at risk.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Lateral approach to the fibula and lateral malleolus"
+   ]
+  },
+  "A30": {
+   "text": "[Lateral approach to the fibula and lateral malleolus] danger zones: The proximal and more-anterior incision is the danger zone for the superficial peroneal nerve; it should be identified and protected whenever the cut is carried proximally for a high fibular fracture.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Lateral approach to the fibula and lateral malleolus"
+   ]
+  },
+  "A31": {
+   "text": "[Lateral approach to the fibula and lateral malleolus] exposure: Shows the lateral malleolus or high fibular shaft for plating. Distal extension can reach the syndesmosis. Limited or extended posterolateral windows can reach a Volkmann fragment, though a dedicated posterolateral approach may be easier.",
+   "kind": "approach:exposure",
+   "source": [
+    "Lateral approach to the fibula and lateral malleolus"
+   ]
+  },
+  "A32": {
+   "text": "[Lateral approach to the fibula and lateral malleolus] indications: The standard corridor for most lateral-malleolar fractures and for high fibular fractures that need open reduction, syndesmotic access, or a Chaput lag screw.",
+   "kind": "approach:indications",
+   "source": [
+    "Lateral approach to the fibula and lateral malleolus"
+   ]
+  },
+  "A33": {
+   "text": "[Lateral approach to the fibula and lateral malleolus] closure: Allow peroneals to cover hardware, close fascia without nerve or tendon entrapment, and close skin off the plate line.",
+   "kind": "approach:closure",
+   "source": [
+    "Lateral approach to the fibula and lateral malleolus"
+   ]
+  },
+  "A34": {
+   "text": "[Anterior medial approach to the medial malleolus] corridor: Curved incision from 2 cm distal to the anterior medial-malleolar tip toward the anterior edge of the malleolus and the mid-distal tibia, retracting the saphenous vein and nerve, with a limited anteromedial capsulotomy to see the joint",
+   "kind": "approach:corridor",
+   "source": [
+    "Anterior medial approach to the medial malleolus"
+   ]
+  },
+  "A35": {
+   "text": "[Anterior medial approach to the medial malleolus] positioning: Position so the medial malleolus and anteromedial ankle joint can be seen and the saphenous structures identified.",
+   "kind": "approach:positioning",
+   "source": [
+    "Anterior medial approach to the medial malleolus"
+   ]
+  },
+  "A36": {
+   "text": "[Anterior medial approach to the medial malleolus] incision: Start 2 cm distal to the anterior tip of the medial malleolus, curve toward its anterior edge, and continue toward the middle of the distal tibia. An even more anterior dotted-line variant makes the saphenous vein and nerve more vulnerable.",
+   "kind": "approach:incision",
+   "source": [
+    "Anterior medial approach to the medial malleolus"
+   ]
+  },
+  "A37": {
+   "text": "[Anterior medial approach to the medial malleolus] superficial interval: Find the saphenous vein and nerve and retract them with a vessel loop.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Anterior medial approach to the medial malleolus"
+   ]
+  },
+  "A38": {
+   "text": "[Anterior medial approach to the medial malleolus] deep interval: Expose the anterior fracture, free periosteum from the medial-malleolar edges to the joint, and inspect the joint. A vertical incision at the anteromedial capsule may be added. Strip periosteum posteriorly only enough to control reduction.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Anterior medial approach to the medial malleolus"
+   ]
+  },
+  "A39": {
+   "text": "[Anterior medial approach to the medial malleolus] layers: Skin, saphenous vein and nerve, limited periosteum, optional anteromedial capsule, then the medial malleolus and joint.",
+   "kind": "approach:layers",
+   "source": [
+    "Anterior medial approach to the medial malleolus"
+   ]
+  },
+  "A40": {
+   "text": "[Anterior medial approach to the medial malleolus] structures at risk: The saphenous vein and nerve, especially with a more anterior skin cut, are the principal structures at risk.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Anterior medial approach to the medial malleolus"
+   ]
+  },
+  "A41": {
+   "text": "[Anterior medial approach to the medial malleolus] danger zones: The more anterior alternative incision is the danger zone for dividing the saphenous vein and nerve.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Anterior medial approach to the medial malleolus"
+   ]
+  },
+  "A42": {
+   "text": "[Anterior medial approach to the medial malleolus] exposure: Shows the anterior medial-malleolar fracture and allows inspection of the anteromedial joint surface.",
+   "kind": "approach:exposure",
+   "source": [
+    "Anterior medial approach to the medial malleolus"
+   ]
+  },
+  "A43": {
+   "text": "[Anterior medial approach to the medial malleolus] indications: Used when a medial-malleolar fracture needs anterior access and joint inspection.",
+   "kind": "approach:indications",
+   "source": [
+    "Anterior medial approach to the medial malleolus"
+   ]
+  },
+  "A44": {
+   "text": "[Anterior medial approach to the medial malleolus] closure: Confirm the saphenous vein and nerve are free and close the limited capsulotomy and skin.",
+   "kind": "approach:closure",
+   "source": [
+    "Anterior medial approach to the medial malleolus"
+   ]
+  },
+  "F1": {
+   "text": "Buttress (antiglide) plating of the medial malleolus with screws parallel to the joint surface and perpendicular to the fracture line is indicated for vertical medial malleolar fractures from a supination-adduction shearing force. (board fact, tested 5x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Vertical medial malleolus fracture needs buttress screw fixation"
+   ]
+  },
+  "F2": {
+   "text": "Anatomic reduction and fixation of the posterior malleolus indirectly reduces the syndesmosis and yields a stiffer, more stable construct than isolated syndesmotic fixation. (board fact, tested 5x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Posterior malleolus fixation restores syndesmotic stability"
+   ]
+  },
+  "F3": {
+   "text": "Fibular shortening after ankle fracture malunion can be corrected with a lengthening and rotational osteotomy, with good outcomes when osteoarthritic change is absent or minimal, irrespective of time from injury. (board fact, tested 5x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Fibular malunion treated with osteotomy and length restoration"
+   ]
+  },
+  "F4": {
+   "text": "Lauge-Hansen supination-adduction injuries characteristically produce a vertical medial malleolus fracture. (board fact, tested 4x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Supination-adduction pattern: vertical medial malleolus and lateral tension frac"
+   ]
+  },
+  "F5": {
+   "text": "Failure to restore fibular length after lateral malleolus ORIF may result in fibular malunion and a persistently painful ankle. (board fact, tested 4x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Fibular shortening causes malunion, pain and instability"
+   ]
+  },
+  "F6": {
+   "text": "Stress radiography is the most reliable method to evaluate deltoid ligament competence in a lateral malleolar fracture with suspected medial injury. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Stress radiography assesses deltoid ligament competency"
+   ]
+  },
+  "F7": {
+   "text": "The Lauge-Hansen classification system characterizes ankle fractures based on foot position and force direction at the time of injury. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Lauge-Hansen classification uses foot position and force direction"
+   ]
+  },
+  "F8": {
+   "text": "For unstable ankle fracture-dislocations, temporary external fixation had significantly less loss of reduction and skin necrosis than splinting. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Temporary external fixation preferred over splint when definitive fixation delay"
+   ]
+  },
+  "F9": {
+   "text": "Syndesmotic screw fixation is indicated for ankle fractures with syndesmotic disruption when residual or dynamic instability persists on stress testing after fibular fixation. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Stress testing widening after fibular fixation determines syndesmotic fixation"
+   ]
+  },
+  "F10": {
+   "text": "Anteromedial marginal impaction of the distal tibial plafond on CT is characteristic of a supination-adduction ankle fracture. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Anteromedial plafond impaction marks supination-adduction injury"
+   ]
+  },
+  "F11": {
+   "text": "The posterolateral approach to the ankle provides direct visualization for anatomic reduction and fixation of both the posterior malleolar fracture and the associated distal fibular fracture. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Posterolateral approach gives simultaneous fibula and posterior malleolus exposu"
+   ]
+  },
+  "F12": {
+   "text": "Peripheral neuropathy is an independent risk factor for postoperative complications in ankle fractures in diabetic patients. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Peripheral neuropathy is an independent risk factor for complications"
+   ]
+  },
+  "F13": {
+   "text": "Long-term outcome after syndesmotic injury correlates most with anatomic syndesmotic reduction. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Anatomic syndesmotic reduction predicts long-term outcome"
+   ]
+  },
+  "F14": {
+   "text": "ORIF for ankle fractures in diabetics should be augmented with increased density of fixation, including multiple quadricortical syndesmotic screws, bicortical medial malleolar screws, and stiffer plates, to account for pathologic bone. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Diabetic ankle fractures need augmented fixation density and rigidity"
+   ]
+  },
+  "F15": {
+   "text": "Significant external rotation forces causing a syndesmotic injury can transmit energy up the interosseous membrane and produce a fibular neck (proximal fibula) fracture, a Maisonneuve fracture. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Maisonneuve fracture mechanism is syndesmotic external rotation energy transmiss"
+   ]
+  },
+  "F16": {
+   "text": "The posterolateral fragment of a pilon fracture is called the Volkmann fragment. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: PITFL attaches to posterolateral fragment in pilon, Volkmann fragment"
+   ]
+  },
+  "F17": {
+   "text": "In elderly patients with unstable ankle fractures, age alone has not been shown to increase complication rate, so surgical indications should not differ from those in younger patients absent severe comorbidities. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Age alone does not change ankle fracture surgical outcomes"
+   ]
+  },
+  "F18": {
+   "text": "Maisonneuve fractures are diagnosed with ankle radiographs plus dedicated full-length tibia/fibula radiographs, because the proximal fibula fracture can be missed without these dedicated films. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Maisonneuve fractures require full-length tibia and fibula films"
+   ]
+  },
+  "F19": {
+   "text": "Displaced ankle fractures with syndesmosis injury should be managed operatively to restore fibular length, the ankle mortise, and syndesmotic reduction. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Displaced fractures with syndesmosis injury require operative management"
+   ]
+  },
+  "F20": {
+   "text": "Definitive surgery through skin overlying fracture blisters should be delayed until blisters resolve or re-epithelialize, because incisions through compromised skin substantially increase wound breakdown and infection risk. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Delay incisions through fracture blisters until skin recovers"
+   ]
+  },
+  "F21": {
+   "text": "In the Lauge-Hansen classification, a pronation-abduction ankle injury typically produces a comminuted fibula fracture above the level of the syndesmosis. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Pronation-abduction injuries produce comminuted fibula and syndesmosis injury"
+   ]
+  },
+  "F22": {
+   "text": "The posterior inferior tibiofibular ligament (PITFL) is the strongest component of the syndesmosis and originates on the posterior malleolus. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: PITFL originates on posterior malleolus and runs obliquely"
+   ]
+  },
+  "F23": {
+   "text": "In ankle fracture-dislocation with syndesmosis injury, the syndesmosis should be assessed after fibular and medial malleolar fixation. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Assess syndesmosis after fibular and medial malleolar fixation"
+   ]
+  },
+  "F24": {
+   "text": "Fixation of an isolated posterior malleolus fracture is generally considered for displaced fragments involving roughly 25-33% of the articular surface, with nonoperative management reserved for isolated nondisplaced fragments. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Posterior malleolus fragments over 25-33% of articular surface need fixation"
+   ]
+  },
+  "F25": {
+   "text": "A talocrural angle of approximately 83 degrees indicates an anatomic reduction of the ankle. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Talocrural angle value indicates anatomic reduction"
+   ]
+  },
+  "F26": {
+   "text": "Reduction clamps for the syndesmosis should be placed at the middle of the medial tibial ridge and lateral fibular ridge about 1-2 cm proximal to the mortise, not at the distal malleolar tips. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Syndesmotic reduction clamp placed 1-2 cm proximal to mortise"
+   ]
+  },
+  "F27": {
+   "text": "Complicated diabetes, defined by neuropathy, nephropathy, or peripheral vascular disease, is associated with substantially elevated risks of wound complications, infection, hardware failure, and Charcot arthropathy after open ankle fracture fixation. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Diabetic neuropathy or PVD raises ankle fracture complication risk"
+   ]
+  },
+  "F28": {
+   "text": "In patients with complicated diabetes, primary retrograde tibiotalocalcaneal nailing may be considered over ORIF because it is a minimally invasive, robust construct that limits soft tissue dissection and permits earlier weight bearing. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Retrograde tibiotalocalcaneal nailing for complicated diabetic ankle fractures"
+   ]
+  },
+  "F29": {
+   "text": "Bosworth fracture-dislocation: the fibula is dislocated and locked behind the posterolateral tibial ridge. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Bosworth fracture-dislocation: fibula fixed behind posterolateral tibial ridge"
+   ]
+  },
+  "F30": {
+   "text": "Casting, bridge plating, external fixation, and intramedullary nailing provide relative stability, resulting in secondary bone healing. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Relative stability methods produce secondary bone healing"
+   ]
+  }
+ },
+ "common": {
+  "plan": "Restore fibular length, rotation and alignment, then fix the medial side. Stress-test the syndesmosis and fix it only if unstable. Confirm an anatomic mortise on fluoroscopy.",
+  "indication": [
+   {
+    "text": "Unstable patterns: bimalleolar or bimalleolar-equivalent, trimalleolar, talar displacement, displaced isolated malleolus, Bosworth, open fractures.",
+    "cite": [
+     "D1",
+     "D2",
+     "F19"
+    ]
+   },
+   {
+    "text": "Weber B with deltoid incompetence is unstable. Diagnose with gravity or manual ER stress films, not medial tenderness.",
+    "cite": [
+     "D3",
+     "D4",
+     "F6"
+    ]
+   },
+   {
+    "text": "Age alone does not change indications. Delay incision through blistered or swollen skin until it re-epithelializes and wrinkles.",
+    "cite": [
+     "D9",
+     "F17",
+     "D10",
+     "F20"
+    ]
+   }
+  ],
+  "setup": [
+   {
+    "text": "General or spinal anesthesia, with or without a popliteal sciatic block. Give preincision antibiotics.",
+    "cite": [
+     "D15",
+     "D17"
+    ]
+   },
+   {
+    "text": "Supine with a bump under the ipsilateral hip so the leg rotates to neutral. Elevate the limb on a ramp for a true lateral.",
+    "cite": [
+     "D16"
+    ]
+   },
+   {
+    "text": "Use a well-padded thigh tourniquet.",
+    "cite": [
+     "D17"
+    ]
+   },
+   {
+    "text": "Bring the C-arm from the opposite side. Confirm AP, mortise and lateral views of the fibular shaft, malleoli and syndesmosis before prepping.",
+    "cite": [
+     "D18"
+    ]
+   },
+   {
+    "text": "Take contralateral ankle images for syndesmotic comparison.",
+    "cite": [
+     "D21",
+     "D66"
+    ]
+   }
+  ],
+  "approach": {
+   "name": "Lateral approach to the fibula (plus anteromedial approach to the medial malleolus)",
+   "incision": {
+    "text": "Make a 10-15 cm incision in line with the fibula. Bias it posterior for a posterior plate, or anterior for syndesmosis or Chaput access. Keep it off the plate.",
+    "cite": [
+     "D22",
+     "A25",
+     "D29"
+    ]
+   },
+   "intervals": [
+    {
+     "text": "Lateral: between peroneus tertius anteriorly and peroneus longus/brevis posteriorly.",
+     "cite": [
+      "D23",
+      "A26"
+     ]
+    },
+    {
+     "text": "Medial: curved incision from 2 cm distal to the anterior tip of the malleolus. Retract the saphenous vein and nerve with a vessel loop.",
+     "cite": [
+      "A36",
+      "A37",
+      "D28"
+     ]
+    }
+   ],
+   "exposure": [
+    {
+     "text": "Elevate periosteum only at the fracture to spare terminal peroneal-artery branches. Use small retractors in damaged tissue.",
+     "cite": [
+      "D24",
+      "A27"
+     ]
+    },
+    {
+     "text": "Medial: clear periosteum from the fracture edges and inspect the joint through a limited anteromedial capsulotomy.",
+     "cite": [
+      "A38",
+      "D36"
+     ]
+    }
+   ]
+  },
+  "steps": [
+   {
+    "title": "Confirm soft tissue",
+    "text": "Proceed only if the skin wrinkles and blisters have re-epithelialized. Otherwise use a spanning external fixator.",
+    "cite": [
+     "D10",
+     "D30",
+     "D11"
+    ]
+   },
+   {
+    "title": "Reduce the fibula",
+    "text": "Restore length, alignment and rotation. In comminution, use a push-pull screw with a lamina spreader.",
+    "cite": [
+     "D32",
+     "D68"
+    ]
+   },
+   {
+    "title": "Fix the fibula",
+    "text": "Simple oblique fracture: lag screw plus a neutralization or posterior antiglide plate.",
+    "cite": [
+     "D34",
+     "D49"
+    ]
+   },
+   {
+    "title": "Fix the medial malleolus",
+    "text": "Debride the fracture and joint and reduce under direct vision. Fix with two partially threaded 4.0 mm screws perpendicular to the fracture, or a tension band.",
+    "cite": [
+     "D36",
+     "D51"
+    ]
+   },
+   {
+    "title": "Stress the syndesmosis",
+    "text": "After fibular and medial fixation, do a Cotton or ER stress test. Check coronal widening on the mortise and sagittal translation on the lateral.",
+    "cite": [
+     "D37",
+     "F23",
+     "D63",
+     "D64"
+    ]
+   },
+   {
+    "title": "Fix the syndesmosis if unstable",
+    "text": "Reduce open with the ankle in neutral, clamp on the trans-syndesmotic axis, then place a screw or suture button.",
+    "cite": [
+     "D38",
+     "D62",
+     "F9"
+    ]
+   },
+   {
+    "title": "Address persistent tilt",
+    "text": "If talar tilt persists, suspect an incompetent deltoid. Remove deltoid interposed in the medial gutter and consider repair.",
+    "cite": [
+     "D39"
+    ]
+   },
+   {
+    "title": "Final fluoroscopy",
+    "text": "Check medial clear space ≤4 mm, talocrural angle 83±4°, talar tilt ≤2 mm, intact dime sign and no intra-articular screws.",
+    "cite": [
+     "D60",
+     "D61",
+     "D46"
+    ]
+   },
+   {
+    "title": "Close and splint",
+    "text": "Close in layers with the peroneals covering the hardware and the skin off the plate line. Apply a padded posterior splint in neutral.",
+    "cite": [
+     "D40",
+     "A33"
+    ]
+   }
+  ],
+  "decisions": [
+   {
+    "title": "Lateral vs posterior plate",
+    "text": "A posterior antiglide plate is stiffer, less prominent and less likely to enter the joint. It suits very distal fractures or osteopenic bone but irritates the peroneals.",
+    "cite": [
+     "D47",
+     "D48",
+     "D78"
+    ]
+   },
+   {
+    "title": "Locking plate needed?",
+    "text": "Lag screw plus a locking neutralization plate is the most rigid construct. Use locking in poor bone or small distal fragments; it is not routine.",
+    "cite": [
+     "D49",
+     "D50"
+    ]
+   },
+   {
+    "title": "Screw vs suture button",
+    "text": "Outcomes are similar. Buttons may malreduce less and need fewer removals (10% vs 52%). Long-term evidence is limited.",
+    "cite": [
+     "D57",
+     "D58",
+     "D103"
+    ]
+   },
+   {
+    "title": "Medial screw type",
+    "text": "Bicortical fully threaded screws resist stripping better than unicortical partially threaded screws, with no proven clinical benefit.",
+    "cite": [
+     "D52"
+    ]
+   },
+   {
+    "title": "Diabetic patient?",
+    "text": "With neuropathy or vasculopathy, use stiffer or longer plates, multiple quadricortical syndesmotic screws and bicortical medial screws. A retrograde TTC nail is an alternative.",
+    "cite": [
+     "D59",
+     "F14",
+     "F27",
+     "F28"
+    ]
+   },
+   {
+    "title": "Fibula-first exception?",
+    "text": "Fix the medial side first for severe fibular comminution or supination-adduction patterns, or when the fibular reduction blocks posterior malleolus reduction.",
+    "cite": [
+     "D33",
+     "D100"
+    ]
+   }
+  ],
+  "danger": [
+   {
+    "structure": "Superficial peroneal nerve",
+    "when": "At the proximal, anterior lateral incision, especially when extended for a high fibular fracture",
+    "protect": "Identify it subcutaneously and retract it with the anterior flap.",
+    "cite": [
+     "D41",
+     "A30"
+    ]
+   },
+   {
+    "structure": "Sural nerve and short saphenous vein",
+    "when": "Posterior to the lateral incision",
+    "protect": "Keep them in the posterior flap.",
+    "cite": [
+     "D42",
+     "A26"
+    ]
+   },
+   {
+    "structure": "Peroneal tendons",
+    "when": "Posterior plate placed too distally or prominent distal screws",
+    "protect": "Keep the plate above the distal malleolus. Preserve the paratenon.",
+    "cite": [
+     "D43",
+     "D78"
+    ]
+   },
+   {
+    "structure": "Saphenous vein and nerve",
+    "when": "Medial incision, especially a more anterior one",
+    "protect": "Vessel-loop and retract them.",
+    "cite": [
+     "D44",
+     "A36",
+     "A40"
+    ]
+   },
+   {
+    "structure": "Posterior tibial tendon",
+    "when": "Medial clamps, drills and posteromedial dissection",
+    "protect": "Stay anterior to it and watch drill and clamp tips.",
+    "cite": [
+     "D28",
+     "D44"
+    ]
+   },
+   {
+    "structure": "Ankle joint cartilage",
+    "when": "Distal bicortical lateral-plate screws",
+    "protect": "Check each distal screw on the mortise view.",
+    "cite": [
+     "D46"
+    ]
+   }
+  ],
+  "postop": {
+   "immobilization": "Padded posterior splint in neutral with elevation. At about 2 weeks, transition to a boot or cast.",
+   "weight_bearing": "Non-weight-bearing about 6 weeks, then protected weight-bearing. Diabetics: NWB 8-12 weeks, then about 6 more weeks protected.",
+   "motion": "Start early ankle ROM once the wound is healed at about 2 weeks, if the construct allows.",
+   "dvt": "Not addressed by the evidence. Follow the attending and institutional protocol.",
+   "follow_up": "Wound check and suture removal at about 2 weeks. Serial radiographs to confirm the mortise holds; CT if syndesmotic malreduction is suspected.",
+   "red_flags": [
+    "Wound breakdown or drainage, especially in smokers, neuropaths or patients with compromised skin",
+    "Medial clear space widening or talar shift on follow-up films",
+    "Poor glucose control in diabetics",
+    "Acute malreduction on postop imaging: revise rather than observe"
+   ],
+   "ask_attending": [
+    "Boot with early ROM or cast at 2 weeks?",
+    "Early protected weight-bearing or a strict 6 weeks NWB?",
+    "Which DVT prophylaxis and for how long?",
+    "Remove the syndesmotic screw routinely or only if symptomatic?"
+   ],
+   "cite": [
+    "D40",
+    "D81",
+    "D82",
+    "D83",
+    "D84",
+    "D87",
+    "D80",
+    "D77"
+   ]
+  },
+  "must_know": [
+   {
+    "text": "Fibular length and rotation are the most important determinants of outcome. Shortening and external rotation malreduce the syndesmosis and cause a painful malunion.",
+    "cite": [
+     "D88",
+     "F5",
+     "D68"
+    ]
+   },
+   {
+    "text": "Mortise targets: medial clear space ≤4 mm, talocrural angle 83±4°, talar tilt ≤2 mm, tibiofibular clear space <6 mm, intact dime sign.",
+    "cite": [
+     "D89",
+     "D60",
+     "F25"
+    ]
+   },
+   {
+    "text": "Assess the syndesmosis after fibular and medial fixation. Fix it only if stress testing shows widening.",
+    "cite": [
+     "D90",
+     "F9",
+     "F23"
+    ]
+   },
+   {
+    "text": "Syndesmotic malreduction occurs in 16-51% of cases. Long-term outcome correlates with anatomic syndesmotic reduction.",
+    "cite": [
+     "D69",
+     "F13",
+     "D91"
+    ]
+   },
+   {
+    "text": "The PITFL originates on the posterior malleolus. Posterior malleolus fixation restores about 70% of syndesmotic stability and is stiffer than a syndesmotic screw.",
+    "cite": [
+     "F22",
+     "F2",
+     "D104"
+    ]
+   },
+   {
+    "text": "Supination-adduction gives a vertical medial malleolus fracture with anteromedial impaction. Treat with CT, disimpaction and an antiglide plate with screws parallel to the joint.",
+    "cite": [
+     "F4",
+     "F10",
+     "D93",
+     "F1"
+    ]
+   },
+   {
+    "text": "Ex-fix beats splinting for unstable fracture-dislocations, with less loss of reduction and less skin necrosis. Delay incision through blisters.",
+    "cite": [
+     "F8",
+     "D94",
+     "F20"
+    ]
+   }
+  ],
+  "oral_questions": [
+   {
+    "q": "What is a bimalleolar-equivalent fracture and how do you diagnose it?",
+    "a": "A fibula fracture with an incompetent deltoid and medial clear space widening. Diagnose it with gravity or manual ER stress films, which are equivalent. Medial tenderness is unreliable.",
+    "cite": [
+     "D96",
+     "F6"
+    ]
+   },
+   {
+    "q": "What happens with 1 mm of lateral talar shift?",
+    "a": "Tibiotalar contact area falls by about 42%.",
+    "cite": [
+     "D99"
+    ]
+   },
+   {
+    "q": "How do you know fibular length is restored?",
+    "a": "An unbroken dime sign and a talocrural angle around 83°.",
+    "cite": [
+     "D98",
+     "D61",
+     "F25"
+    ]
+   },
+   {
+    "q": "Cotton test versus external rotation stress test?",
+    "a": "Cotton: a bone hook pulls the fibula laterally under fluoro. ER stress: rotate the foot with the tibia stabilized. Either is positive if the syndesmosis widens.",
+    "cite": [
+     "D101",
+     "D63"
+    ]
+   },
+   {
+    "q": "How do you avoid syndesmotic malreduction?",
+    "a": "Reduce open and visualize the anterolateral joint line. Clamp on axis 1-2 cm above the mortise on the ridges, ankle neutral, and compare with the other side.",
+    "cite": [
+     "D102",
+     "F26",
+     "D65",
+     "D66"
+    ]
+   },
+   {
+    "q": "Fibular malunion presenting late: osteotomy or fusion?",
+    "a": "Depends on arthritis. Minimal arthritis: lengthening and rotational fibular osteotomy, regardless of time from injury. Advanced arthritis: arthrodesis.",
+    "cite": [
+     "D110",
+     "F3"
+    ]
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "bimalleolar",
+   "label": "Bimalleolar / bimalleolar-equivalent (SER IV, Weber B)",
+   "your_case": "Weber B fibula with a medial malleolus fracture or deltoid incompetence on stress films; supine, lateral plus medial incisions.",
+   "match_terms": [
+    "bimalleolar",
+    "bimal",
+    "weber b",
+    "ser",
+    "ser iv",
+    "supination external rotation",
+    "deltoid",
+    "bimalleolar equivalent",
+    "lateral malleolus"
+   ],
+   "is_default": true,
+   "plan": "Supine: fibula first (lag plus plate), then the medial malleolus with two screws or a tension band, then stress the syndesmosis.",
+   "approach_name": "",
+   "approach_notes": [
+    {
+     "text": "With a deltoid-only medial injury, a medial incision is needed only if the talus will not seat (interposed deltoid).",
+     "cite": [
+      "D39"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Reduce the oblique fibula out to length with a pointed clamp and place the lag screw before plating.",
+     "check": "Mortise view shows an unbroken dime sign and talocrural angle 83±4°.",
+     "mistake": "A shortened, externally rotated fibula leaves the talus shifted and malreduces the syndesmosis, causing a painful malunion.",
+     "cite": [
+      "D32",
+      "D34",
+      "D61",
+      "D68",
+      "F5"
+     ]
+    },
+    {
+     "step": "Clear interposed periosteum, reduce the medial malleolus under direct vision and place screws perpendicular to the fracture.",
+     "check": "Fracture visibly anatomic at the anterior cortex and joint. Medial clear space ≤4 mm.",
+     "mistake": "Interposed periosteum or deltoid blocks reduction, leaving a medial gap and medial clear space widening.",
+     "cite": [
+      "D36",
+      "D51",
+      "D39",
+      "D60"
+     ]
+    },
+    {
+     "step": "Stress the syndesmosis with a hook or ER after both malleoli are fixed.",
+     "check": "No widening of the tibiofibular or medial clear space on the mortise, and no AP translation on the lateral.",
+     "mistake": "Skipping the lateral misses sagittal instability. Fixing a stable syndesmosis adds malreduction risk.",
+     "cite": [
+      "D37",
+      "D62",
+      "D64"
+     ]
+    }
+   ],
+   "decisions": [],
+   "danger": [],
+   "weight_bearing": "",
+   "postop_notes": []
+  },
+  {
+   "id": "trimalleolar_pm",
+   "label": "Trimalleolar with direct posterior malleolus fixation",
+   "your_case": "Displaced posterior malleolus fragment on CT; prone posterolateral approach for PM plus fibula, then medial side.",
+   "match_terms": [
+    "trimalleolar",
+    "trimal",
+    "posterior malleolus",
+    "volkmann",
+    "posterolateral",
+    "prone",
+    "pm fragment",
+    "bosworth"
+   ],
+   "is_default": false,
+   "plan": "Prone: buttress the posterior malleolus and plate the fibula through one posterolateral incision, then fix the medial side and retest the syndesmosis.",
+   "approach_name": "Posterolateral approach (peroneals / FHL interval)",
+   "approach_notes": [
+    {
+     "text": "Incise along the posteromedial fibular border, never medial to the lateral Achilles border. Keep the sural nerve in the lateral flap.",
+     "cite": [
+      "A3",
+      "A4"
+     ]
+    },
+    {
+     "text": "For the tibia, retract the peroneals laterally and FHL medially; the internervous plane is SPN versus tibial nerve. For the fibula, retract the peroneals medially.",
+     "cite": [
+      "D25",
+      "A5",
+      "A4",
+      "D105"
+     ]
+    },
+    {
+     "text": "Choose posterolateral or posteromedial from fragment location on CT. A posteromedial approach needs a separate fibular incision.",
+     "cite": [
+      "D19",
+      "D13",
+      "D27",
+      "A21"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Reduce the posterior malleolus directly through the peroneal-FHL interval and apply a buttress plate.",
+     "check": "Articular step-off ≤2 mm on the lateral, and congruent incisura.",
+     "mistake": "Step-off ≥2 mm predicts arthritis. A malreduced PM translates the fibula and malreduces the syndesmosis.",
+     "cite": [
+      "D31",
+      "D55",
+      "D67",
+      "D72"
+     ]
+    },
+    {
+     "step": "Plate the fibula posteriorly through the same incision, keeping the distal plate end off the peroneals.",
+     "check": "Dime sign intact and the plate ends above the distal third of the malleolus on the lateral.",
+     "mistake": "A plate too distal or prominent distal screws irritate the peroneal tendons.",
+     "cite": [
+      "D26",
+      "F11",
+      "D78"
+     ]
+    },
+    {
+     "step": "Turn supine, fix the medial side, then repeat the syndesmotic stress test.",
+     "check": "No widening on the mortise or lateral stress views; often no syndesmotic fixation needed.",
+     "mistake": "Adding a syndesmotic screw by habit after PM fixation, which already restores PITFL stability.",
+     "cite": [
+      "D56",
+      "F2",
+      "D62"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Direct or indirect PM?",
+     "text": "Ligamentotaxis via the PITFL after fibular reduction can work, but direct reduction gives better articular and incisural control.",
+     "cite": [
+      "D35"
+     ]
+    },
+    {
+     "title": "Prone first?",
+     "text": "Prone-first direct PM fixation was associated with less syndesmotic instability than supine-first fixation (retrospective).",
+     "cite": [
+      "D20"
+     ]
+    },
+    {
+     "title": "Bosworth?",
+     "text": "If the fibula is locked behind the posterolateral tibial ridge and closed reduction fails, plan open reduction.",
+     "cite": [
+      "D74",
+      "F29",
+      "D107"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Posteromedial neurovascular bundle",
+     "when": "Developing the tibial exposure medial to FHL",
+     "protect": "Stay lateral to FHL and retract FHL medially.",
+     "cite": [
+      "A5",
+      "A8"
+     ]
+    },
+    {
+     "structure": "Peroneal artery and vein branches",
+     "when": "Deep posterolateral dissection",
+     "protect": "Anticipate them. Deflate the tourniquet before deep closure for hemostasis.",
+     "cite": [
+      "A7",
+      "A8",
+      "A11"
+     ]
+    },
+    {
+     "structure": "Sural nerve",
+     "when": "Superficial dissection posterolaterally",
+     "protect": "Keep it in the lateral flap and leave it untethered at closure.",
+     "cite": [
+      "A4",
+      "A11",
+      "D42"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Posterolateral fixation is associated with loss of dorsiflexion, so push early dorsiflexion ROM once the wound is healed.",
+     "cite": [
+      "D79"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "supination_adduction",
+   "label": "Supination-adduction (vertical medial malleolus)",
+   "your_case": "Vertical medial malleolus shear fracture, often with anteromedial plafond impaction on CT; medial side first.",
+   "match_terms": [
+    "supination adduction",
+    "sad",
+    "vertical medial malleolus",
+    "impaction",
+    "anteromedial impaction",
+    "weber a"
+   ],
+   "is_default": false,
+   "plan": "Medial first: arthrotomy, elevate the anteromedial impaction, then apply an antiglide plate with screws parallel to the joint. Fix the fibula afterward.",
+   "approach_name": "Anteromedial approach to the medial malleolus",
+   "approach_notes": [
+    {
+     "text": "Get a preop CT: anteromedial impaction is present in nearly 50%.",
+     "cite": [
+      "D13",
+      "D73",
+      "F10"
+     ]
+    },
+    {
+     "text": "Open the anteromedial capsule to see the plafond and talus. Keep the saphenous vein and nerve in a vessel loop.",
+     "cite": [
+      "A38",
+      "A37",
+      "D36"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Through the arthrotomy, elevate the impacted anteromedial plafond against the talus and bone graft the void.",
+     "check": "Direct view shows a congruent plafond, and the fluoro mortise shows a congruent joint.",
+     "mistake": "Missing the impaction leaves varus incongruity and the fixation fails.",
+     "cite": [
+      "D36",
+      "D73",
+      "D106"
+     ]
+    },
+    {
+     "step": "Apply a medial buttress/antiglide plate with screws parallel to the joint and perpendicular to the vertical fracture.",
+     "check": "AP fluoro shows screws parallel to the plafond and none in the joint.",
+     "mistake": "Oblique tip-to-proximal screws alone shear off and fail.",
+     "cite": [
+      "D53",
+      "F1",
+      "D73"
+     ]
+    }
+   ],
+   "decisions": [],
+   "danger": [
+    {
+     "structure": "Posterior tibial tendon",
+     "when": "Plate and clamp placement on the posterior medial malleolus",
+     "protect": "Stay anterior to the tendon and check drill tips.",
+     "cite": [
+      "D44",
+      "D28"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": []
+  },
+  {
+   "id": "syndesmotic",
+   "label": "Syndesmotic injury (Weber C, PER, Maisonneuve)",
+   "your_case": "High fibula or Maisonneuve with syndesmotic disruption; restore fibular length, then open syndesmotic reduction and fixation.",
+   "match_terms": [
+    "syndesmosis",
+    "syndesmotic",
+    "weber c",
+    "maisonneuve",
+    "high fibula",
+    "pronation",
+    "per",
+    "pronation abduction",
+    "suture button",
+    "tightrope",
+    "syndesmotic screw"
+   ],
+   "is_default": false,
+   "plan": "Restore fibular length and rotation, then reduce the syndesmosis open under direct vision and fix it with a screw or suture button.",
+   "approach_name": "",
+   "approach_notes": [
+    {
+     "text": "Bias the lateral incision anterior to see the anterolateral joint line and incisura. Identify the SPN if the incision extends proximally.",
+     "cite": [
+      "D22",
+      "D41",
+      "D65"
+     ]
+    },
+    {
+     "text": "Get full-length tib-fib films: a proximal fibula fracture is missed in 14-44% of cases.",
+     "cite": [
+      "D14",
+      "F18",
+      "F15"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Restore fibular length first; use a push-pull screw and lamina spreader in a comminuted PER fibula.",
+     "check": "Intact dime sign and talocrural angle 83±4°.",
+     "mistake": "Reducing the syndesmosis on a short fibula locks in malreduction and talar shift.",
+     "cite": [
+      "D32",
+      "F21",
+      "D68",
+      "D61"
+     ]
+    },
+    {
+     "step": "Clamp on the trans-syndesmotic axis 1-2 cm above the mortise, on the lateral malleolar ridge, ankle neutral. Watch the anterolateral joint line.",
+     "check": "Fibula sits flush at the anterolateral plafond. Lateral view shows no AP translation. Width within 1.5 mm of the contralateral side.",
+     "mistake": "Off-axis clamp, wrong tine position, over-compression or dorsiflexion malreduces the fibula; this happens in 16-51% of cases.",
+     "cite": [
+      "D38",
+      "F26",
+      "D70",
+      "D71",
+      "D65",
+      "D66",
+      "D69"
+     ]
+    },
+    {
+     "step": "Place a 3.5 mm screw through ≥3 cortices about 3 cm above the plafond aimed 30° anterior, or a suture button.",
+     "check": "Mortise and lateral views confirm the reduction held after fixation.",
+     "mistake": "Fixing without rechecking lets the clamp-induced malreduction persist; CT later shows it.",
+     "cite": [
+      "D57",
+      "D58",
+      "D80"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Maisonneuve plating?",
+     "text": "Treat Maisonneuve injuries operatively by reducing and stabilizing the syndesmosis.",
+     "cite": [
+      "D6"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Superficial peroneal nerve",
+     "when": "Proximal extension for a high fibula fracture",
+     "protect": "Identify and protect it before deepening the proximal wound.",
+     "cite": [
+      "D41",
+      "A30"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "If the syndesmotic screw is removed, leave it ≥12 weeks. Remove for painful prominence or restricted dorsiflexion.",
+     "cite": [
+      "D86"
+     ]
+    },
+    {
+     "text": "If syndesmotic malreduction is suspected, get a CT. Revise with open reduction rather than observe.",
+     "cite": [
+      "D80",
+      "D87"
+     ]
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  "DVT prophylaxis agent and duration not in evidence.",
+  "Antibiotic choice and duration not specified.",
+  "Tourniquet pressure and time not specified.",
+  "Weight-bearing timing specific to syndesmotic fixation not specified.",
+  "Deltoid repair technique and indications beyond persistent tilt not detailed.",
+  "Lauge-Hansen lateral fracture morphology for supination-adduction (transverse infrasyndesmotic fibula) not in evidence.",
+  "Whether the proximal fibula is fixed in Maisonneuve injuries is not specified."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 1
+  }
+ ]
+}

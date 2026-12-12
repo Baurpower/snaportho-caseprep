@@ -1,0 +1,56 @@
+{
+ "slug": "tibial_shaft_im_nail",
+ "fixed": [
+  {
+   "location": "common.postop.red_flags[1]",
+   "severity": "critical",
+   "before": "New EHL weakness or first webspace numbness: deep peroneal neurapraxia.",
+   "after": "New EHL weakness or first web-space numbness: assume anterior compartment syndrome; examine, measure pressures, call the attending now."
+  },
+  {
+   "location": "common.oral_questions[5]",
+   "severity": "major",
+   "before": "Peroneal neurapraxia of the deep peroneal branch, which interlocking screw placement can cause.",
+   "after": "Anterior compartment syndrome until proven otherwise; once excluded, deep peroneal injury from an interlocking screw or traction neurapraxia."
+  },
+  {
+   "location": "common.danger[0] (neurapraxia framing + common peroneal nerve)",
+   "severity": "major/minor",
+   "before": "{\"structure\": \"Deep peroneal nerve branches\", \"when\": \"Interlocking screw placement\", \"protect\": \"Place screws carefully. EHL weakness and first webspace numbness signal neurapraxia.\", \"cite\": [\"D36\", \"D89\"]}",
+   "after": "{\"structure\": \"Deep and common peroneal nerves\", \"when\": \"Anterior distal screws; overlong proximal lateral or oblique screws near the fibular head\", \"protect\": \"Blunt dissection to bone; measure length; avoid the tibiofibular joint. New EHL weakness: rule out compartment syndrome first.\", \"cite\": [\"D36\", \"D39\", \"R2\", \"R1\"]}"
+  },
+  {
+   "location": "common.steps[7]",
+   "severity": "major",
+   "before": "Lock distally freehand with perfect circles. Backslap to close any gap, then lock proximally through the jig.",
+   "after": "Confirm rotation against the contralateral leg (foot position, cortical widths). Lock distally with perfect circles, backslap, then lock proximally through the jig."
+  },
+  {
+   "location": "variants[2].match_terms",
+   "severity": "minor",
+   "before": "[\"distal\", \"distal third\", \"lower third\", \"spiral distal\", \"plafond\", \"pilon\", \"distal tibia\", \"metaphyseal\", \"distal shaft\"]",
+   "after": "[\"distal\", \"distal third\", \"lower third\", \"spiral distal\", \"distal tibia\", \"metaphyseal\", \"distal shaft\"]"
+  },
+  {
+   "location": "variants[2].critical_moments[1].step",
+   "severity": "minor",
+   "before": "Plate the fibula before nailing, then reduce the tibia.",
+   "after": "If the fibula fracture is simple and near the tibial fracture, consider plating it first; confirm with attending."
+  },
+  {
+   "location": "variants[2].critical_moments[1].mistake (consistency)",
+   "severity": "minor",
+   "before": "Without fibular plate, distal screw toggle causes late loss of alignment.",
+   "after": "Fibular malreduction locks in tibial malalignment; without fibular support distal screw toggle can lose alignment."
+  },
+  {
+   "location": "variants[2].plan (consistency with fibula and pilon edits)",
+   "severity": "minor",
+   "before": "Image the ankle. Fix plafond or posterior malleolus fragment and fibula first, then nail with lateral blocking screws. Consider plating instead.",
+   "after": "Image the ankle. Fix any posterior malleolus fragment, and a simple fibula fracture if chosen, then nail with lateral blocking screws. Consider plating instead."
+  }
+ ],
+ "declined": [],
+ "variants_added": [],
+ "structural": []
+}

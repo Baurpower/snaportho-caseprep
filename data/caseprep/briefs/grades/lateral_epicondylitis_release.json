@@ -1,0 +1,54 @@
+{
+ "slug": "lateral_epicondylitis_release",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "ai_draft",
+ "brief_generated_at": "2026-12-09T04:54:09Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship_after_fixes",
+ "scores": {
+  "accuracy": 4,
+  "safety": 4,
+  "completeness": 4,
+  "variants": 3,
+  "oral_board": 5
+ },
+ "issues": [
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "variants[1].critical_moments[0]",
+   "quote": "Proximal anterolateral portal injures the radial nerve. Distal anterolateral portal injures the lateral antebrachial cutaneous nerve.",
+   "problem": "This gets the risk backwards. The distal anterolateral portal sits closest to the radial nerve, and the proximal anterolateral portal is the safer working portal for ECRB release.",
+   "fix": "Distal anterolateral portals sit closest to the radial nerve; view from the proximal anteromedial portal and work through a proximal anterolateral portal."
+  },
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "variants[1].critical_moments[2]",
+   "quote": "STEP: Close the capsule and portals. | CHECK: Capsule is closed, with no fluid leak.",
+   "problem": "Arthroscopic release resects the lateral capsule to reach the ECRB undersurface, and the capsule is not closed. This open-release step was copied into the wrong variant.",
+   "fix": "STEP: Close portals only; the resected lateral capsule is left open. | CHECK: LUCL intact posterior to the radial head midline."
+  },
+  {
+   "severity": "minor",
+   "confidence": "low",
+   "location": "variants[1].critical_moments[1]",
+   "quote": "Scratch test is negative, and the posterior LUCL is intact.",
+   "problem": "The Nirschl scratch test is an open maneuver. Arthroscopic completion is judged by seeing the ECRB undersurface released down to the ECRL fibres.",
+   "fix": "ECRB released until ECRL muscle fibres are seen, and resection stays anterior to the radial head midline to spare the LUCL."
+  },
+  {
+   "severity": "minor",
+   "confidence": "low",
+   "location": "common.indication[2]",
+   "quote": "Exclude radial tunnel syndrome (pain on resisted supination), thumb paresthesias, and pain relief with shoulder abduction before operating.",
+   "problem": "Radial tunnel is distinguished mainly by tenderness about 4 cm distal over the supinator. The last two items describe C6 radiculopathy but are not named as such.",
+   "fix": "Exclude radial tunnel syndrome (tenderness over the supinator, about 4 cm distal) and C6 radiculopathy (thumb paresthesias, shoulder abduction relief)."
+  }
+ ],
+ "missing_variants": [],
+ "summary": "The open release content is accurate and board-ready. The arthroscopic variant has open-technique steps (capsule closure, scratch test) and reversed portal-risk teaching."
+}

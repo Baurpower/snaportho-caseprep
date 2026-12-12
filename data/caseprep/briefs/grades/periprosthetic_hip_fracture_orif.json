@@ -1,0 +1,49 @@
+{
+ "slug": "periprosthetic_hip_fracture_orif",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "ai_draft",
+ "brief_generated_at": "2026-12-09T04:56:21Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship_after_fixes",
+ "scores": {
+  "accuracy": 4,
+  "safety": 4,
+  "completeness": 4,
+  "variants": 4,
+  "oral_board": 4
+ },
+ "issues": [
+  {
+   "severity": "major",
+   "confidence": "high",
+   "location": "variants[1].plan",
+   "quote": "Retain both well-fixed components. Use a locking plate with or without cerclage, bypassing the fracture on both sides.",
+   "problem": "For Vancouver C fractures the key teaching is that the plate must extend proximally to overlap the stem; leaving a gap between stem tip and plate end creates a stress riser and refracture.",
+   "fix": "Retain the well-fixed stem. Use a long lateral locking plate that bridges the fracture and overlaps the stem proximally, leaving no unprotected bone between stem tip and plate."
+  },
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "common.steps[4]",
+   "quote": "Apply a long lateral femoral locking plate that overlaps the stem and bypasses the fracture by at least 2 cortical diameters.",
+   "problem": "The 2-cortical-diameter rule is the revision-stem rule (long stem bypassing the fracture). Periprosthetic plates should be long, typically spanning most of the femur to the distal metaphysis; this wording invites a short plate (repeated in must_know[3] and oral_questions[3]).",
+   "fix": "Apply a long lateral locking plate that overlaps the stem and extends well distal to the fracture, ideally to the distal femoral metaphysis, to avoid a new stress riser."
+  },
+  {
+   "severity": "minor",
+   "confidence": "high",
+   "location": "variants[1].match_terms",
+   "quote": "c, vancouver c, distal to stem, below stem, well distal, distal femur",
+   "problem": "A bare 'c' will match almost anything, and 'distal femur' will pull native or TKA periprosthetic distal femur fractures into this hip brief.",
+   "fix": "vancouver c, distal to stem, below stem tip, well distal to stem"
+  }
+ ],
+ "missing_variants": [
+  "Vancouver B2/B3 loose stem found at surgery: revision to a long tapered fluted or extensively coated stem plus cerclage",
+  "Vancouver AG displaced greater trochanter fracture: trochanteric claw plate or cable-grip"
+ ],
+ "summary": "Solid Vancouver B1/C/interprosthetic brief with correct stem-stability logic, bicortical screws around the stem and perforator/cerclage protection. Fix the Vancouver C plan to overlap the stem and replace the misapplied 2-cortical-diameter rule with a long-plate rule."
+}

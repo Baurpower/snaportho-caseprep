@@ -1,0 +1,104 @@
+{
+ "slug": "acetabulum_fracture_orif_anterior",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "certified",
+ "brief_generated_at": "2026-12-09T05:03:22Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship_after_fixes",
+ "scores": {
+  "accuracy": 3,
+  "safety": 3,
+  "completeness": 3,
+  "variants": 3,
+  "oral_board": 3
+ },
+ "issues": [
+  {
+   "severity": "major",
+   "confidence": "high",
+   "location": "common.must_know[1]",
+   "quote": "Femoral nerve palsy is the most common neuropraxia, from medial retraction in the middle window",
+   "problem": "LFCN injury is the most common nerve complication of the ilioinguinal approach (roughly 10-25%); femoral nerve palsy is uncommon. Classic pimp question answered wrongly.",
+   "fix": "LFCN injury is the most common nerve complication of the ilioinguinal approach; femoral nerve palsy is uncommon and comes from prolonged iliopsoas retraction in the middle window."
+  },
+  {
+   "severity": "major",
+   "confidence": "high",
+   "location": "variants[1].your_case",
+   "quote": "Both anterior and posterior columns fractured; hemipelvis disconnected from the sacrum.",
+   "problem": "In a both-column fracture the articular segments are detached from the intact posterior ilium, which stays attached to the sacrum through the SI joint. The hemipelvis is not disconnected from the sacrum; that describes a ring injury.",
+   "fix": "Both columns fractured; no articular segment remains attached to the intact posterior ilium and sacrum (floating acetabulum). Spur sign on obturator oblique."
+  },
+  {
+   "severity": "major",
+   "confidence": "high",
+   "location": "variants[1].approach_notes[1]",
+   "quote": "Both-column fractures lose the sacral connection; column reduction needs stable, broad exposure.",
+   "problem": "Same error: the posterior ilium keeps its SI connection; it is the acetabular dome and columns that lose continuity with the axial skeleton.",
+   "fix": "In both-column fractures the whole articular surface is detached from the intact ilium; reduce from the iliac crest down to the columns, building the acetabulum back onto the intact ilium."
+  },
+  {
+   "severity": "major",
+   "confidence": "high",
+   "location": "common.steps[7]",
+   "quote": "Fix with plate along the anterior column and iliac fossa. Check screw paths on iliac oblique inlet view.",
+   "problem": "No check for intra-articular screw penetration. Periarticular screws over the acetabulum must be confirmed extra-articular on AP and both Judet views (live rotation); a single inlet view is insufficient.",
+   "fix": "Fix with a pelvic brim plate. Confirm every periarticular screw is extra-articular on AP, obturator and iliac oblique views, rolling the beam through the joint."
+  },
+  {
+   "severity": "major",
+   "confidence": "high",
+   "location": "common.steps[3]",
+   "quote": "Develop between iliopsoas and femoral vessels. Retract with limited force and for limited time.",
+   "problem": "External iliac artery and vein (with lymphatics) are retracted throughout the middle and medial windows and are at real risk of laceration or thrombosis, but are missing from the danger list and have no pulse check.",
+   "fix": "Divide iliopectineal fascia to separate iliopsoas/femoral nerve from external iliac vessels. Keep vessels and lymphatics in their sheath; check distal pulses after prolonged retraction and at closure."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.steps[4]",
+   "quote": "Medial window and corona mortis: Divide iliopectineal fascia only under direct vision.",
+   "problem": "Division of the iliopectineal fascia is the key step that creates the middle window (separating lacuna musculorum from lacuna vasorum), not a medial-window step.",
+   "fix": "Divide the iliopectineal fascia down to the brim to separate iliopsoas and femoral nerve from the external iliac vessels; this opens the middle window."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "variants[0].your_case",
+   "quote": "Isolated anterior column or anterior wall fracture; lateral and middle windows usually suffice.",
+   "problem": "Anterior wall and most anterior column fractures need a brim plate running from the iliac fossa onto the superior ramus, which usually requires the medial window (or working under the vessels).",
+   "fix": "Isolated anterior column or anterior wall fracture; a brim plate from iliac fossa to superior ramus usually needs lateral, middle and often medial windows."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "variants[1].decisions[0]",
+   "quote": "The ilioinguinal alone may not reach posterior column fixation.",
+   "problem": "Omits the standard technique: in most both-column fractures the posterior column is reduced indirectly through the middle window and fixed with lag screws from the iliac fossa along the brim.",
+   "fix": "Posterior column is usually reduced through the middle window and fixed with lag screws from the iliac fossa; add a posterior approach only if it cannot be reduced."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "variants[1].postop_notes[1]",
+   "quote": "Heterotopic ossification risk; radiation timing per attending.",
+   "problem": "HO risk after an ilioinguinal approach is low (it does not violate the abductors); HO prophylaxis is mainly for Kocher-Langenbeck and extended iliofemoral approaches.",
+   "fix": "HO risk is low with the ilioinguinal approach; prophylaxis is usually reserved for posterior or extensile approaches. Confirm with attending."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.postop.weight_bearing",
+   "quote": "Not specified in evidence; confirm duration and status with attending.",
+   "problem": "Gives the resident nothing; standard is protected (touch-down) weight bearing for about 8-12 weeks, with LMWH chemoprophylaxis.",
+   "fix": "Typically touch-down weight bearing for 8-12 weeks, advancing with radiographic healing; confirm with attending."
+  }
+ ],
+ "missing_variants": [
+  "Anterior column-posterior hemitransverse (often elderly with quadrilateral plate/medial wall displacement; ilioinguinal or AIP/Stoppa with infrapectineal buttress)"
+ ],
+ "summary": "Solid ilioinguinal brief with sound window anatomy and corona mortis guidance, but it wrongly names femoral nerve palsy the most common nerve injury, mis-defines the both-column fracture, and omits the external iliac vessels and an intra-articular screw check. Fixable with line edits."
+}

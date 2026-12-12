@@ -1,0 +1,86 @@
+{
+ "slug": "humerus_im_nail",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "ai_draft",
+ "brief_generated_at": "2026-12-09T04:53:44Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship_after_fixes",
+ "scores": {
+  "accuracy": 3,
+  "safety": 3,
+  "completeness": 3,
+  "variants": 2,
+  "oral_board": 3
+ },
+ "issues": [
+  {
+   "severity": "major",
+   "confidence": "high",
+   "location": "common.danger[3]",
+   "quote": "Deltoid split extended too far; nerve runs on the deep deltoid.",
+   "problem": "This omits the classic antegrade-nail axillary nerve risk: lateral-to-medial proximal locking screws. common.steps[5] also places proximal screws through the jig with no blunt dissection or sleeve.",
+   "fix": "Axillary nerve | when: Deltoid split over 5 cm and lateral-to-medial proximal locking screws | protect: Split 5 cm or less; spread bluntly to bone and sleeve proximal screws."
+  },
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "common.danger[1]",
+   "quote": "Dissect to bone before placing distal screws. Avoid anterior-to-posterior trajectories.",
+   "problem": "Anterior-to-posterior distal locking is standard for many humeral nails. The rule is a small open approach with blunt dissection to bone, not avoiding AP screws. variants[0].critical_moments[2] repeats this as a mistake.",
+   "fix": "For AP distal screws, make a small open incision, split brachialis bluntly to bone, protect the musculocutaneous nerve, and drill through a sleeve."
+  },
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "common.setup[1]",
+   "quote": "Beach-chair position, arm draped free.",
+   "problem": "Common setup, approach, entry and supraspinatus repair are written for antegrade nailing only. They are not true for the retrograde variant, which is done prone or lateral through a posterior elbow approach.",
+   "fix": "Antegrade: beach-chair, arm draped free. Retrograde: prone or lateral with the arm over a bolster and the elbow flexed."
+  },
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "variants[1].critical_moments[0]",
+   "quote": "Entry in the olecranon fossa, collinear with the canal before reaming.",
+   "problem": "The standard retrograde entry is in the posterior distal humeral cortex, about 2-2.5 cm proximal to the olecranon fossa, not in the fossa itself. Entering too distally raises supracondylar fracture risk.",
+   "fix": "STEP: Open an oval entry in the posterior cortex about 2 cm proximal to the olecranon fossa, collinear with the canal, before reaming."
+  },
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "variants[1].critical_moments[2]",
+   "quote": "Place distal locks freehand, blunt to bone.",
+   "problem": "In retrograde nailing the elbow-end locks go through the jig. The freehand locks are at the shoulder end, where the axillary nerve and biceps tendon are at risk, not the radial nerve.",
+   "fix": "STEP: Place shoulder-end locks freehand, blunt to bone. | MISTAKE: Lateral screws injure the axillary nerve; anterior screws the biceps tendon."
+  },
+  {
+   "severity": "minor",
+   "confidence": "high",
+   "location": "common.plan",
+   "quote": "{'plan': 'Stabilize the shaft fracture",
+   "problem": "A formatting artifact: the plan renders as a raw Python dict string.",
+   "fix": "Antegrade nail through the superior humeral head: reduce closed, lock proximally and distally, and repair the supraspinatus split."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.indication[1]",
+   "quote": "Absolute fixation: open fracture, vascular repair, brachial plexus injury",
+   "problem": "An ipsilateral brachial plexus injury is a relative indication, not an absolute one.",
+   "fix": "Absolute: open fracture, vascular injury needing repair, floating elbow. Relative: brachial plexus injury, polytrauma, pathologic fracture."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.indication[2]",
+   "quote": "intra-articular extension",
+   "problem": "Intra-articular extension favors plating, not nailing, so it should not be listed as an indication in a nailing brief.",
+   "fix": "Relative: polytrauma, bilateral, segmental or pathologic fracture, failed closed treatment, significant distraction. Intra-articular extension favors plating."
+  }
+ ],
+ "missing_variants": [],
+ "summary": "The antegrade default is largely correct, but it omits the axillary nerve risk from proximal locking screws and wrongly says to avoid AP distal screws. The retrograde variant has the wrong entry point and locking-end logic, and the beach-chair and supraspinatus common content does not apply to it."
+}

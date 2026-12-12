@@ -1,0 +1,48 @@
+{
+ "slug": "calcaneus_fracture_orif",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "ai_draft",
+ "brief_generated_at": "2026-12-09T04:48:26Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship_after_fixes",
+ "scores": {
+  "accuracy": 4,
+  "safety": 4,
+  "completeness": 4,
+  "variants": 3,
+  "oral_board": 5
+ },
+ "issues": [
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "common.decisions[0]",
+   "quote": "Tongue-type displacement needs urgent fixation.",
+   "problem": "The brief flags displaced tongue-type fractures as urgent but gives no variant or technique; their usual operation (Essex-Lopresti reduction with percutaneous lag screws) differs from the extensile ORIF default.",
+   "fix": "Displaced tongue-type: urgent closed or percutaneous Essex-Lopresti reduction with posterior-to-anterior lag screws, ideally within 24 hours, to save posterior skin."
+  },
+  {
+   "severity": "minor",
+   "confidence": "low",
+   "location": "variants[0].critical_moments[2]",
+   "quote": "Missed tuberosity varus gives a wide, shoe-wear-prone heel.",
+   "problem": "A wide heel comes from unreduced lateral wall blowout (width); residual varus overloads the lateral foot and hindfoot.",
+   "fix": "Missed tuberosity varus overloads the lateral foot; an unreduced lateral wall leaves a wide heel with peroneal and subfibular impingement."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "variants[2].critical_moments[1]",
+   "quote": "Position the subtalar fusion in neutral hindfoot alignment.",
+   "problem": "Subtalar arthrodesis is typically set in about 5 degrees of valgus; neutral risks a functional varus heel.",
+   "fix": "Position the subtalar fusion in about 5 degrees of hindfoot valgus with restored talar declination."
+  }
+ ],
+ "missing_variants": [
+  "Displaced tongue-type / tuberosity fracture: urgent percutaneous (Essex-Lopresti) reduction and lag screw fixation"
+ ],
+ "summary": "Accurate, board-strong extensile ORIF brief with correct Sanders logic, flap anatomy and FHL and SPR pitfalls. It lacks a tongue-type variant despite calling that injury urgent, plus minor fusion-position and varus wording fixes."
+}

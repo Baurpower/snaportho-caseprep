@@ -1,0 +1,28 @@
+{
+ "slug": "supracondylar_humerus_fracture_pediatric",
+ "fixed": [
+  {
+   "location": "variants[1].approach_notes[0]",
+   "severity": "major",
+   "before": "{\"text\": \"Use the interval between brachioradialis and brachialis, or split the brachialis, to reach the brachial artery, median nerve and anterior spike.\", \"cite\": [\"D26\"]}",
+   "after": "{\"text\": \"Transverse or lazy-S antecubital incision extended medially; divide the lacertus fibrosus and find the brachial artery and median nerve medial to the biceps tendon.\", \"cite\": [\"R1\"]}"
+  },
+  {
+   "location": "variants[1].postop_notes[0]",
+   "severity": "minor",
+   "before": "Admit for frequent vascular and compartment checks. Track analgesic requirement closely.",
+   "after": "Admit for frequent checks. After revascularization or prolonged ischemia (over about 6 hours), consider forearm fasciotomy at the index operation."
+  },
+  {
+   "location": "common.decisions[3]",
+   "severity": "minor",
+   "before": "Absent pulse with a pink hand, brisk capillary refill or Doppler signal is not an absolute indication for exploration. Admit and observe closely.",
+   "after": "A pink pulseless hand is not an absolute indication to explore; a median nerve deficit or worsening perfusion raises concern for entrapment, and many explore."
+  }
+ ],
+ "declined": [],
+ "variants_added": [
+  "Gartland type IV (multidirectionally unstable) fracture"
+ ],
+ "structural": []
+}

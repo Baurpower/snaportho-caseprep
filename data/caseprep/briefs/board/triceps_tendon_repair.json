@@ -1,0 +1,180 @@
+{
+ "slug": "triceps_tendon_repair",
+ "topics": [
+  "triceps-rupture"
+ ],
+ "boards_build": "boards-2026-11-08",
+ "facts": [
+  {
+   "id": "b8c0105d-1cdc-4b82-a3a7-5d65374d4869",
+   "label": "Flake sign on lateral radiograph signals distal triceps rupture",
+   "statement": "A flake sign or avulsion of the olecranon tip on lateral radiograph suggests distal triceps tendon rupture.",
+   "tier": "core",
+   "tested": 2
+  },
+  {
+   "id": "dfff065d-5c04-48b3-a223-fd660dc9fe62",
+   "label": "Inability to extend against gravity signals complete rupture",
+   "statement": "Inability to extend the elbow against gravity on clinical examination suggests a complete triceps tendon rupture.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "0017c4cd-b500-4166-8dfe-94dbbbec82d4",
+   "label": "Fluoroquinolone use is a risk factor for triceps rupture",
+   "statement": "Fluoroquinolone antibiotic use is associated with triceps tendon rupture.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "102e0ad1-2fc5-40df-aa80-66456923445d",
+   "label": "Renal osteodystrophy is a risk factor for triceps rupture",
+   "statement": "Renal osteodystrophy is a risk factor for triceps tendon rupture.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "a7410e72-7439-4f38-8346-ce8af5c21efe",
+   "label": "Anabolic steroid use is a risk factor for triceps rupture",
+   "statement": "Anabolic steroid use is an established risk factor for triceps tendon rupture.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "e5b1d084-d612-43a8-aaf1-b98f499d5fab",
+   "label": "Creatine supplement use not linked to triceps rupture",
+   "statement": "Triceps tendon rupture has not been linked to creatine supplementation.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "f59c97d1-e9d3-4046-84fa-0d4731936f61",
+   "label": "MRI confirms triceps rupture, classifies injury, guides management",
+   "statement": "MRI is often used to confirm the diagnosis of triceps tendon rupture, classify the injury, and guide management.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "fc7ccbd7-32cf-4061-b5f8-2bad6f2fe5a9",
+   "label": "Repeated local steroid injections risk triceps tendon rupture",
+   "statement": "Repeated local corticosteroid injections into the triceps tendon are a risk factor for triceps tendon rupture.",
+   "tier": "standard",
+   "tested": 1
+  }
+ ],
+ "practice": [
+  {
+   "fact_id": "b8c0105d-1cdc-4b82-a3a7-5d65374d4869",
+   "stem": "A 45-year-old weightlifter falls on an outstretched, flexed arm and has posterior elbow pain with a palpable gap above the olecranon and weak extension. Lateral radiograph shows a small bony fleck lying proximal to the olecranon tip, with the olecranon itself intact. Most likely diagnosis?",
+   "choices": [
+    "Distal triceps tendon rupture",
+    "Displaced transverse olecranon fracture",
+    "Olecranon bursitis with calcification",
+    "Posterolateral elbow dislocation"
+   ],
+   "answer": 0,
+   "why": "A small flake pulled proximal to an intact olecranon is the flake sign of triceps tendon avulsion; the palpable gap and weak extension after a fall on a flexed arm complete the picture.",
+   "trap": 1,
+   "trap_why": "A displaced transverse olecranon fracture shows a fracture line through the olecranon with a large proximal fragment; here the olecranon is intact.",
+   "tier": "core",
+   "tested": 2
+  },
+  {
+   "fact_id": "dfff065d-5c04-48b3-a223-fd660dc9fe62",
+   "stem": "A 45-year-old weightlifter feels a pop at the posterior elbow while bench pressing. Wrist and finger extension and hand sensation are normal, but with the shoulder flexed overhead he cannot straighten the elbow against gravity. Most likely injury?",
+   "choices": [
+    "Complete distal triceps tendon rupture",
+    "Partial distal triceps tendon tear",
+    "Acute traumatic olecranon bursitis",
+    "Radial nerve palsy"
+   ],
+   "answer": 0,
+   "why": "Losing all active extension against gravity means the extensor mechanism is fully disrupted, which points to a complete triceps tendon rupture.",
+   "trap": 1,
+   "trap_why": "A partial tear keeps some extension against gravity, though weak. Total loss of extension against gravity means a complete rupture. A partial tear fits if extension is merely weak.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "fact_id": "0017c4cd-b500-4166-8dfe-94dbbbec82d4",
+   "stem": "A 58-year-old man feels a pop at the posterior elbow while catching himself from a fall, and imaging confirms a distal triceps tendon rupture. Which recent medication most likely contributed?",
+   "choices": [
+    "Ciprofloxacin",
+    "Amoxicillin-clavulanate",
+    "Doxycycline",
+    "Cephalexin"
+   ],
+   "answer": 0,
+   "why": "Fluoroquinolones such as ciprofloxacin are associated with tendinopathy and tendon rupture, including triceps rupture, likely via matrix metalloproteinase upregulation and tenocyte toxicity.",
+   "trap": 2,
+   "trap_why": "Doxycycline, a tetracycline, actually inhibits matrix metalloproteinases and is not a recognized tendon rupture risk; the fluoroquinolone is.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "fact_id": "a7410e72-7439-4f38-8346-ce8af5c21efe",
+   "stem": "A 28-year-old competitive bodybuilder feels a pop in the posterior elbow while bench pressing and now has weak elbow extension. Which supplement or drug in his history is an established risk factor for this injury?",
+   "choices": [
+    "Creatine monohydrate",
+    "Anabolic steroids",
+    "Whey protein",
+    "Caffeine pre-workout"
+   ],
+   "answer": 1,
+   "why": "Anabolic steroid use is an established risk factor for distal triceps tendon rupture. Steroids increase muscle strength faster than the tendon adapts, raising tendon load.",
+   "trap": 0,
+   "trap_why": "Creatine is common in lifters but has not been linked to triceps rupture. Anabolic steroids, not creatine, are the recognized risk.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "fact_id": "e5b1d084-d612-43a8-aaf1-b98f499d5fab",
+   "stem": "A 28-year-old weightlifter sustains a distal triceps tendon rupture while bench pressing. Which item in his history has NOT been associated with increased risk of this injury?",
+   "choices": [
+    "Creatine supplementation",
+    "Anabolic steroid use",
+    "Recent fluoroquinolone course",
+    "Repeated olecranon bursa steroid injections"
+   ],
+   "answer": 0,
+   "why": "Creatine has not been linked to triceps tendon rupture. Anabolic steroids, fluoroquinolones and local steroid injections all weaken tendon and are recognized risk factors.",
+   "trap": 1,
+   "trap_why": "Anabolic steroids are a true risk factor for triceps rupture. Creatine is often lumped with them as a gym supplement, but it carries no established link.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "fact_id": "f59c97d1-e9d3-4046-84fa-0d4731936f61",
+   "stem": "A 35-year-old weightlifter felt a pop at the posterior elbow during bench press. He has posterior swelling and weak but present extension against gravity; radiographs are normal. Which study best confirms the injury and determines partial vs complete tear to guide treatment?",
+   "choices": [
+    "MRI of the elbow",
+    "CT scan of the elbow",
+    "Dedicated lateral radiograph for an olecranon flake",
+    "Electromyography of the radial nerve"
+   ],
+   "answer": 0,
+   "why": "MRI shows soft-tissue tendon detail. It confirms triceps rupture, grades it as partial or complete, and shows retraction, which directs operative vs nonoperative care.",
+   "trap": 2,
+   "trap_why": "Radiographs are already normal, and a flake shows avulsion but cannot grade a partial vs complete tear. It is a useful first clue when the initial films are not yet done.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "fact_id": "fc7ccbd7-32cf-4061-b5f8-2bad6f2fe5a9",
+   "stem": "A 52-year-old man has posterior elbow pain after a fall onto an outstretched hand. Lateral radiograph shows a small avulsed bony fleck proximal to the olecranon. Which prior history most increased his risk of this injury?",
+   "choices": [
+    "Repeated local corticosteroid injections for olecranon bursitis",
+    "Oral creatine supplementation for weight training",
+    "Prior ulnar nerve transposition",
+    "Remote nondisplaced radial head fracture"
+   ],
+   "answer": 0,
+   "why": "The flake sign indicates distal triceps rupture. Repeated local steroid injections weaken tendon collagen and are a recognized risk factor for triceps tendon rupture.",
+   "trap": 1,
+   "trap_why": "Creatine has not been linked to triceps rupture. Anabolic steroids, by contrast, are a recognized risk factor.",
+   "tier": "standard",
+   "tested": 1
+  }
+ ],
+ "guidance": []
+}

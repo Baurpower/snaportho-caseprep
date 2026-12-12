@@ -1,0 +1,22 @@
+{
+ "slug": "intertrochanteric_hip_fracture_orif",
+ "fixed": [
+  {
+   "location": "common.steps[1]",
+   "severity": "major",
+   "before": "title: Confirm reduction | text: Check AP and lateral fluoroscopy before any implant goes in. Reduction quality matters more than implant choice.",
+   "after": "title: Confirm reduction | text: Before any implant: neck-shaft angle equal to or slightly valgus versus the other side, no varus, no posterior sag on the lateral, anteromedial cortices in contact."
+  },
+  {
+   "location": "variants[1].your_case",
+   "severity": "minor",
+   "before": "Stable IT fracture (31A1 to A2.1) with an intact posteromedial cortex and lateral wall of at least 20.5 mm",
+   "after": "Stable IT fracture (AO/OTA 31A1) with an intact posteromedial cortex and lateral wall thickness over 20.5 mm"
+  }
+ ],
+ "declined": [],
+ "variants_added": [],
+ "structural": [
+  "Match terms with hyphens can never match the normalized prompt; rewrote them with spaces: shs: 'two-part' -> 'two part'"
+ ]
+}

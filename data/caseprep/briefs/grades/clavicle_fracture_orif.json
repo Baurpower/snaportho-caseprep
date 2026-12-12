@@ -1,0 +1,54 @@
+{
+ "slug": "clavicle_fracture_orif",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-opus-5-5",
+ "evidence_base": "ai_draft",
+ "brief_generated_at": "2026-12-09T05:02:17Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship",
+ "scores": {
+  "accuracy": 4,
+  "safety": 5,
+  "completeness": 5,
+  "variants": 5,
+  "oral_board": 4
+ },
+ "issues": [
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.approach.exposure[0]",
+   "quote": "then open the clavipectoral fascia and periosteum",
+   "problem": "The clavipectoral fascia lies deep to pectoralis major around subclavius, below the clavicle. Clavicle ORIF opens the investing myofascial (deltotrapezial) layer and periosteum.",
+   "fix": "Raise only limited subcutaneous flaps, then incise the myofascial layer and periosteum as one sleeve for repair over the plate."
+  },
+  {
+   "severity": "minor",
+   "confidence": "high",
+   "location": "common.must_know[2]",
+   "quote": ">2 cm shortening",
+   "problem": "This conflicts with the >15 mm shortening threshold in common.indication[1]. One brief should not give two thresholds.",
+   "fix": "Nonunion risk factors: >100% displacement, shortening of about 1.5-2 cm or more, comminution, female sex, advanced age."
+  },
+  {
+   "severity": "minor",
+   "confidence": "low",
+   "location": "variants[2].critical_moments[1]",
+   "quote": "Using a hook plate or CC screw commits the patient to a second procedure for removal.",
+   "problem": "The hook plate is an accepted standard option for Neer II fractures. Calling it a technical mistake is wrong; it is a surgeon-dependent trade-off.",
+   "fix": "MISTAKE: Too few screws in the small lateral fragment, or screws into the AC joint, lead to fixation failure."
+  },
+  {
+   "severity": "minor",
+   "confidence": "low",
+   "location": "common.oral_questions[5]",
+   "quote": "Nonoperative care leaves strength deficits of about 80% of the other side.",
+   "problem": "The wording is garbled. McKee-type data show nonoperative patients keep about 80% of contralateral strength and endurance, which is a deficit of about 20%.",
+   "fix": "Nonoperative care can leave shoulder strength and endurance at about 80% of the other side."
+  }
+ ],
+ "missing_variants": [],
+ "summary": "Accurate, safe brief with appropriate variants (midshaft plate, MIPO, Neer II, nonunion). Only minor wording problems: a misnamed fascial layer, inconsistent shortening thresholds, and the hook plate framed as an error."
+}

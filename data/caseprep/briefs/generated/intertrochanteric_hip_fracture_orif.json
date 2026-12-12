@@ -1,0 +1,1896 @@
+{
+ "format_version": 1,
+ "slug": "intertrochanteric_hip_fracture_orif",
+ "status": "ai_brief",
+ "prompt_version": "brief-v1",
+ "model": "claude-opus-5-5",
+ "generated_at": "2026-12-09T05:02:17Z",
+ "evidence_base": "ai_draft",
+ "approach_ids": [
+  "approach_lower_ext_thigh_lateral",
+  "femur_antegrade_trochanteric_entry",
+  "proximal_femur_cephalomedullary_nail_entry",
+  "proximal_femur_limited_lateral"
+ ],
+ "evidence": {
+  "D1": {
+   "text": "Internal fixation is indicated for the vast majority of intertrochanteric fractures. Nonoperative care is reserved for displaced fractures in nonambulatory patients or those with prohibitive operative risk.",
+   "kind": "draft:indications",
+   "source": [
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.756)"
+   ]
+  },
+  "D2": {
+   "text": "Stability depends on posteromedial or calcar comminution, lateral wall integrity, fracture obliquity (reverse obliquity is unstable) and the amount of subtrochanteric extension.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: intertrochanteric-fractures — Stability determinants of intertrochanteric fractures",
+    "Orthobullets: intertrochanteric-fractures — Features defining an unstable intertrochanteric fracture"
+   ]
+  },
+  "D3": {
+   "text": "Stable patterns (typically AO 31A1 to 31A2.1, intact posteromedial cortex) can be fixed with either a sliding hip screw (SHS) or a cephalomedullary nail (CMN). RCTs have not shown nails to be superior.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: intertrochanteric-fractures — Stable intertrochanteric fracture: sliding hip screw vs cephalomedullary nail choice",
+    "Orthobullets: intertrochanteric-fractures — Implant choice for stable intertrochanteric fractures"
+   ]
+  },
+  "D4": {
+   "text": "Unstable patterns are generally better treated with a CMN. SHS fixation has been associated with more collapse and failure in these patterns.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: intertrochanteric-fractures — Unstable intertrochanteric fracture: cephalomedullary nail preferred over sliding hip screw",
+    "Orthobullets: intertrochanteric-fractures — Implant choice for unstable intertrochanteric fractures"
+   ]
+  },
+  "D5": {
+   "text": "Lateral wall thickness below 20.5 mm suggests instability and argues against an SHS alone. Use a nail, or an SHS with an adjunct trochanteric stabilizing plate.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: intertrochanteric-fractures — Lateral wall thickness and sliding hip screw contraindication in intertrochanteric fractures",
+    "Orthobullets: intertrochanteric-fractures — Lateral wall thickness as a predictor of lateral wall fracture after sliding hip screw fixation"
+   ]
+  },
+  "D6": {
+   "text": "Reverse obliquity fractures are a contraindication to SHS. Shear forces medialize the shaft and cause screw cut-out, so an intramedullary nail is preferred.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: intertrochanteric-fractures — Unstable intertrochanteric fracture: cephalomedullary nail preferred over sliding hip screw",
+    "Orthobullets: intertrochanteric-fractures — Implant choice for unstable intertrochanteric fractures"
+   ]
+  },
+  "D7": {
+   "text": "A lesser trochanteric fracture alone does not contraindicate an SHS, provided the medial buttress is not comminuted and there is no subtrochanteric extension.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: intertrochanteric-fractures — Lesser trochanteric fracture and sliding hip screw eligibility"
+   ]
+  },
+  "D8": {
+   "text": "A traction-internal rotation view accounts for femoral neck anteversion. It may improve classification and better delineate the pattern, including telling a stable IT fracture from a displaced neck fracture.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: intertrochanteric-fractures — Imaging views for classifying intertrochanteric fractures",
+    "Orthobullets: intertrochanteric-fractures — Traction-internal rotation radiograph purpose in intertrochanteric or femoral neck imaging"
+   ]
+  },
+  "D9": {
+   "text": "An apparently isolated greater trochanteric fracture may have occult intertrochanteric extension. MRI is the next study; extension indicates fixation, whereas isolated fractures are often treated nonoperatively.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: intertrochanteric-fractures — Isolated greater trochanteric fracture with possible intertrochanteric extension"
+   ]
+  },
+  "D10": {
+   "text": "Aim for surgery within 24-48 hours of presentation. Delay beyond 48 hours is associated with increased mortality, and one-year mortality after IT fracture can reach 30%.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: intertrochanteric-fractures — Intertrochanteric fracture surgical timing in elderly patients",
+    "Orthobullets: intertrochanteric-fractures — Surgical delay and one-year mortality after hip fracture fixation"
+   ]
+  },
+  "D11": {
+   "text": "Do not delay surgery for tests that will not change management. Echocardiography without clear cardiac risk factors is associated with longer time to surgery without changing treatment.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: intertrochanteric-fractures — Intertrochanteric fracture surgical timing in elderly patients",
+    "Orthobullets: intertrochanteric-fractures — Preoperative echocardiography in elderly hip fracture patients"
+   ]
+  },
+  "D12": {
+   "text": "Get a full-length femur radiograph preoperatively to look for distal hardware or deformity that could block nail passage.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "Orthobullets: intertrochanteric-fractures — Preoperative full-length femur radiograph for intertrochanteric fractures",
+    "Pocket Pimped"
+   ]
+  },
+  "D13": {
+   "text": "Patients presenting more than two days after fracture should be evaluated for DVT preoperatively.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "Orthobullets: femoral-neck-fractures — Delayed presentation and DVT evaluation in hip fracture patients"
+   ]
+  },
+  "D14": {
+   "text": "Spinal or general anesthesia, per anesthesia and surgeon preference. Give preoperative antibiotics before incision; no tourniquet.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D15": {
+   "text": "Nerve blocks and other non-opioid strategies can reduce narcotic-related risks in elderly hip fracture patients.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "Orthobullets: femoral-neck-fractures — Hip fracture in elderly: nerve block perioperative analgesia"
+   ]
+  },
+  "D16": {
+   "text": "Position supine on a fracture table (or lateral), with access to the pelvis and greater trochanter and the ability to obtain true AP and lateral images. Fluoroscopy may be harder in the lateral position.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Approach for proximal femoral nailing",
+    "Orthobullets: orthopaedic-implants — Fluoroscopy difficulty in lateral versus supine intramedullary nailing"
+   ]
+  },
+  "D17": {
+   "text": "Use a well-padded perineal post. Place the contralateral leg in hemilithotomy or scissored, per surgeon preference, so the lateral C-arm view is unobstructed. Pad all bony prominences.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D18": {
+   "text": "Confirm that adequate AP and lateral fluoroscopic views of the hip can be obtained, and that reduction is achievable, before prepping and draping.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D19": {
+   "text": "CMN: mark the greater trochanter tip and the femoral axis, using the image intensifier if body habitus prevents palpation.",
+   "kind": "draft:approach",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Approach for proximal femoral nailing",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Approach for proximal femoral nailing"
+   ]
+  },
+  "D20": {
+   "text": "CMN: make a 3-5 cm incision several centimetres proximal to the trochanter tip, on the proximal extension of the bowed femoral axis (slightly posterior to a purely lateral line).",
+   "kind": "draft:approach",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Approach for proximal femoral nailing",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Approach for proximal femoral nailing"
+   ]
+  },
+  "D21": {
+   "text": "CMN: incise the gluteal fascia longitudinally and split the gluteal fibres bluntly down to the trochanter tip. Layers: skin, subcutaneous tissue, gluteal fascia, abductor fibres, trochanteric cortex.",
+   "kind": "draft:approach",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Approach for proximal femoral nailing",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Approach for proximal femoral nailing"
+   ]
+  },
+  "D22": {
+   "text": "CMN entry: most trochanteric nails enter at the tip of the greater trochanter, not the fossa. The wire should sit at the tip on AP and be centred in the canal on the lateral; the exact start is implant-specific.",
+   "kind": "draft:approach",
+   "source": [
+    "AAOS ROCK: Biomechanics of Plates, Screws, Rods, and External Fixation (p.24)",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Approach for proximal femoral nailing"
+   ]
+  },
+  "D23": {
+   "text": "SHS: make a direct lateral longitudinal incision starting at about the vastus ridge and running distally, its length set by the side plate. Split the fascia lata in line with the incision.",
+   "kind": "draft:approach",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D24": {
+   "text": "SHS deep exposure: reflect the vastus lateralis anteriorly off the intermuscular septum, or split it, per surgeon preference, controlling perforating vessels as encountered.",
+   "kind": "draft:approach",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D25": {
+   "text": "Closed reduction on the table: longitudinal traction, then rotation (usually internal) and abduction or adduction as the pattern requires. Confirm on AP and lateral fluoroscopy before any implant.",
+   "kind": "draft:key_steps",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D26": {
+   "text": "Proximal flexion or abduction deformity can hide the nail entry. Realign the proximal fragment with percutaneous aids (Schanz screw, ball-spiked pusher) before establishing the start point.",
+   "kind": "draft:key_steps",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Approach for proximal femoral nailing",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Approach for proximal femoral nailing"
+   ]
+  },
+  "D27": {
+   "text": "CMN: place the entry guidewire, open the proximal femur, pass the ball-tipped guidewire, ream proximally (and the canal for long nails), then insert the nail by hand without levering against the trochanter.",
+   "kind": "draft:key_steps",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D28": {
+   "text": "Keep the working path collinear with the canal. Never lever instruments against the trochanter to make up for a poorly aligned skin portal.",
+   "kind": "draft:key_steps",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Approach for proximal femoral nailing"
+   ]
+  },
+  "D29": {
+   "text": "Remove the central guidewire from the nail before inserting the guidewire for the lag screw.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: intertrochanteric-fractures — Central guidewire removal sequencing in cephalomedullary nailing with lag screw"
+   ]
+  },
+  "D30": {
+   "text": "Head fixation (nail or SHS): advance the guide pin centre-centre into the subchondral bone, measure, drill or ream, and insert the lag screw or blade. Avoid joint penetration.",
+   "kind": "draft:key_steps",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D31": {
+   "text": "SHS: drill carefully at the base of the lateral wall to avoid iatrogenic lateral wall fracture. The wall can also break with the triple reamer or during compression against the plate.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: intertrochanteric-fractures — Lateral wall iatrogenic fracture risk during intertrochanteric drilling",
+    "AAOS ROCK: Geriatric Hip Fractures (p.44)"
+   ]
+  },
+  "D32": {
+   "text": "SHS: apply a side plate whose barrel angle matches the guide pin angle, fix it to the shaft, and use the compression screw cautiously, per surgeon preference.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: intertrochanteric-fractures — Side plate angle relative to guide pin angle in dynamic hip screw revision"
+   ]
+  },
+  "D33": {
+   "text": "Short nails are suited to standard oblique fractures, and distal interlocking is optional in them. Long nails are distally locked.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.756)"
+   ]
+  },
+  "D34": {
+   "text": "Closure: repair the gluteal fascia without tethering the abductors, then close the subcutaneous tissue and skin.",
+   "kind": "draft:key_steps",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Approach for proximal femoral nailing",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Approach for proximal femoral nailing"
+   ]
+  },
+  "D35": {
+   "text": "Hip abductors and gluteus medius insertion: reaming and nail insertion through a trochanteric start can injure them. Split rather than cut the fibres and protect them during reaming.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "Orthobullets: intertrochanteric-fractures — Hip abductor injury: cephalomedullary nail versus sliding hip screw",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Approach for proximal femoral nailing"
+   ]
+  },
+  "D36": {
+   "text": "Posterior femoral cortex: a too-anterior or off-axis portal promotes eccentric reaming or posterior perforation, especially with long nails.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Approach for proximal femoral nailing",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Approach for proximal femoral nailing"
+   ]
+  },
+  "D37": {
+   "text": "Anterior distal femoral cortex: long nails with a larger radius of curvature (straighter) mismatch the femoral bow and risk anterior perforation. A posterior starting point also contributes.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "Orthobullets: intertrochanteric-fractures — Nail radius of curvature and anterior distal femoral perforation",
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.757)"
+   ]
+  },
+  "D38": {
+   "text": "Pudendal nerve: excessive traction against the perineal post is associated with pudendal nerve injury. Minimize the magnitude and duration of traction.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.759)"
+   ]
+  },
+  "D39": {
+   "text": "Perforating branches of the profunda femoris under the vastus lateralis during the SHS exposure: identify and control them as you work.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D40": {
+   "text": "The non-arthroplasty options are a sliding hip screw (SHS) and a cephalomedullary nail (CMN).",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: intertrochanteric-fractures — Intertrochanteric fracture: non-arthroplasty surgical options (SHS and CMN)",
+    "Pocket Pimped"
+   ]
+  },
+  "D41": {
+   "text": "A CMN sits closer to the hip's centre of rotation, which shortens the moment arm and reduces implant forces. It also acts as a medial buttress, so collapse is less than with an SHS.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: intertrochanteric-fractures — Cephalomedullary nail versus sliding hip screw: mechanics and blood loss",
+    "Orthobullets: intertrochanteric-fractures — Cephalomedullary nail mechanical support in proximal femur fractures"
+   ]
+  },
+  "D42": {
+   "text": "Blood loss with an SHS is equal to or greater than with a CMN. Most studies favour nails or show no difference.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: intertrochanteric-fractures — Cephalomedullary nail versus sliding hip screw: mechanics and blood loss"
+   ]
+  },
+  "D43": {
+   "text": "SHS implants are generally cheaper and a cost-effective choice for stable fractures with an intact lateral wall. They avoid the iatrogenic abductor injury caused by nail insertion.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: intertrochanteric-fractures — Cost comparison of sliding hip screw and cephalomedullary nail",
+    "Orthobullets: intertrochanteric-fractures — Stable intertrochanteric fracture: sliding hip screw vs cephalomedullary nail choice"
+   ]
+  },
+  "D44": {
+   "text": "A two-hole side plate is sufficient for stable fractures. One 69-patient series had no side plate failures, and two- and four-hole plates showed similar peak load to failure.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: intertrochanteric-fractures — Two-hole side plate for sliding hip screw in stable fractures",
+    "Orthobullets: intertrochanteric-fractures — Two-hole versus four-hole side plate performance in dynamic hip screw fixation"
+   ]
+  },
+  "D45": {
+   "text": "Standard inventory DHS barrel angles are 130-150 degrees.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: intertrochanteric-fractures — Standard dynamic hip screw side plate barrel angle inventory"
+   ]
+  },
+  "D46": {
+   "text": "Helical blade nails have more cut-through (central head perforation) than lag screw nails; cut-out rates do not differ (meta-analysis).",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: intertrochanteric-fractures — Helical blade versus lag screw in cephalomedullary fixation failure"
+   ]
+  },
+  "D47": {
+   "text": "With less than 3 cm subtrochanteric extension, short and long nails give similar function. Short nails have shorter operative time; long nails have more anemia and transfusion.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: intertrochanteric-fractures — Intertrochanteric fracture: short versus long cephalomedullary nail length outcomes",
+    "Orthobullets: intertrochanteric-fractures — Short versus long cephalomedullary nails for intertrochanteric fractures with subtrochanteric extension"
+   ]
+  },
+  "D48": {
+   "text": "Long CMNs are suggested for reverse obliquity fractures. A blade plate is an alternative, but in an RCT a 95-degree screw-plate failed substantially more often than a CMN.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: intertrochanteric-fractures — Unstable intertrochanteric fracture: cephalomedullary nail preferred over sliding hip screw",
+    "Orthobullets: intertrochanteric-fractures — Reverse obliquity intertrochanteric fracture: cephalomedullary nail and alternative fixation options"
+   ]
+  },
+  "D49": {
+   "text": "Peri-implant fracture is more common with nails than with plates, but the risk is low with current nail designs.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.786)",
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.757)"
+   ]
+  },
+  "D50": {
+   "text": "Nonunion and DVT rates do not differ consistently between SHS and CMN. Reduction and screw placement matter more than implant type.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: intertrochanteric-fractures — Intertrochanteric fracture: nonunion and DVT comparison of sliding hip screw vs cephalomedullary nail"
+   ]
+  },
+  "D51": {
+   "text": "Tip-apex distance (TAD) is the sum of the screw-tip-to-apex distances on AP and lateral views. Keep it below 25 mm, with a centre-centre position, for nail or plate.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "Orthobullets: intertrochanteric-fractures — Tip-apex distance as a predictor of lag screw cut-out",
+    "Orthobullets: femoral-neck-fractures — Tip-apex distance as an intraoperative lag screw check in femoral head fixation"
+   ]
+  },
+  "D52": {
+   "text": "Before committing to fixation, confirm reduction on both AP and lateral views. Reduction quality affects outcome more than implant choice.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "Orthobullets: intertrochanteric-fractures — Reduction quality versus implant choice in intertrochanteric fixation",
+    "Orthobullets: intertrochanteric-fractures — Non-TAD mechanical risk factors for peritrochanteric fixation failure"
+   ]
+  },
+  "D53": {
+   "text": "After SHS reaming and compression, recheck lateral wall integrity. An intraoperative lateral wall fracture predicts collapse and reoperation and should prompt a change of strategy.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "Orthobullets: intertrochanteric-fractures — Intraoperative lateral wall fracture in intertrochanteric fixation",
+    "Orthobullets: intertrochanteric-fractures — Lateral wall thickness and sliding hip screw contraindication in intertrochanteric fractures"
+   ]
+  },
+  "D54": {
+   "text": "For left-sided unstable fractures fixed with a DHS, check the lateral view for an anterior spike (flexion malreduction) created by clockwise torque on the head-neck fragment.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "Orthobullets: intertrochanteric-fractures — Rotational malreduction with dynamic hip screw in left-sided unstable fractures",
+    "Orthobullets: intertrochanteric-fractures — Left-sided malreduction risk in unstable dynamic hip screw fixation"
+   ]
+  },
+  "D55": {
+   "text": "Final fluoroscopy: confirm the implant is seated, the nail tip sits within the distal canal, any distal locking is completed, and limb length and rotation match the contralateral side.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D56": {
+   "text": "Implant cut-out with varus nonunion is the most common complication. TAD is a stronger predictor than reduction quality, side plate angle, fracture pattern or age.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: intertrochanteric-fractures — Most common complication of intertrochanteric fracture fixation",
+    "Orthobullets: intertrochanteric-fractures — Tip-apex distance as a predictor of lag screw cut-out"
+   ]
+  },
+  "D57": {
+   "text": "Using an SHS in an unstable pattern causes excessive collapse, shortening and shaft medialization. The shorter abductor moment arm may leave a functional deficit.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.757)",
+    "Orthobullets: intertrochanteric-fractures — Unstable intertrochanteric fracture: cephalomedullary nail preferred over sliding hip screw"
+   ]
+  },
+  "D58": {
+   "text": "Using a side plate angle smaller than the guide pin angle (e.g., 110 or 95 degrees with a 130-degree pin) creates an undesirable varus-producing correction.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: intertrochanteric-fractures — Side plate angle relative to guide pin angle in dynamic hip screw revision"
+   ]
+  },
+  "D59": {
+   "text": "Stuck central guidewire with no cortical fragment interposed: do not re-ream. Remove the nail and wire, replace the wire with one of less bend, and reinsert the nail.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: intertrochanteric-fractures — Stuck or bent guidewire management during cephalomedullary nailing of intertrochanteric fractures"
+   ]
+  },
+  "D60": {
+   "text": "In right-sided unstable fractures, DHS torque tends to compress and reduce the fracture. The anterior spike risk is mainly on the left side.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: orthopaedic-implants — Unstable intertrochanteric fracture DHS rotational mechanics",
+    "Orthobullets: intertrochanteric-fractures — Rotational malreduction with dynamic hip screw in left-sided unstable fractures"
+   ]
+  },
+  "D61": {
+   "text": "Salvage of failed fixation in older patients: arthroplasty is preferred over revision fixation. Lag screw penetration with acetabular erosion indicates conversion THA.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: intertrochanteric-fractures — Intertrochanteric fracture salvage after failed fixation",
+    "Orthobullets: intertrochanteric-fractures — Salvage options after failed intertrochanteric fixation (cutout)"
+   ]
+  },
+  "D62": {
+   "text": "Revising to a nail with a better TAD does not fix femoral or acetabular bone loss after cut-out. Conversion THA is typically harder after a nail than after an SHS.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: intertrochanteric-fractures — Salvage options after failed intertrochanteric fixation (cutout)"
+   ]
+  },
+  "D63": {
+   "text": "The goal is early weight bearing as tolerated. Collapse rates have not been shown to differ between weight-bearing protocols.",
+   "kind": "draft:postop",
+   "source": [
+    "Orthobullets: intertrochanteric-fractures — Postoperative weight bearing after intertrochanteric fracture repair"
+   ]
+  },
+  "D64": {
+   "text": "Watch for implant failure and cut-out, which after CMN fixation most commonly occur within 3 months. After an SHS, failure may appear as superior lag screw cut-out.",
+   "kind": "draft:postop",
+   "source": [
+    "Orthobullets: intertrochanteric-fractures — Timing and presentation of fixation failure"
+   ]
+  },
+  "D65": {
+   "text": "Delirium risk is higher with advanced age, pre-injury dementia and pre-admission nursing care. Delirium is associated with longer length of stay.",
+   "kind": "draft:postop",
+   "source": [
+    "Orthobullets: femoral-neck-fractures — Postoperative delirium after geriatric hip fracture fixation"
+   ]
+  },
+  "D66": {
+   "text": "Evidence that orthogeriatric comanagement reduces complications and mortality is conflicting, although several studies report improvement.",
+   "kind": "draft:postop",
+   "source": [
+    "Orthobullets: femoral-neck-fractures — Orthogeriatric comanagement outcomes in hip fracture patients",
+    "Orthobullets: femoral-neck-fractures — Hip fracture in elderly: orthopaedic-geriatric co-management"
+   ]
+  },
+  "D67": {
+   "text": "Start postoperative VTE prophylaxis per institutional protocol and continue antibiotics for up to 24 hours.",
+   "kind": "draft:postop",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D68": {
+   "text": "Mobilize with physical therapy from postoperative day 1. Typical follow-up is a wound check at about 2 weeks and serial hip radiographs until union.",
+   "kind": "draft:postop",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D69": {
+   "text": "Quality of reduction affects outcome more than implant choice in intertrochanteric fractures.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D70": {
+   "text": "Keep the tip-apex distance below 25 mm with a centre-centre position; TAD is the strongest predictor of cut-out.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D71": {
+   "text": "Stable fractures can take an SHS or a CMN, while unstable patterns (reverse obliquity, subtrochanteric extension, posteromedial comminution, thin lateral wall) generally call for a CMN.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D72": {
+   "text": "Lateral wall thickness under 20.5 mm argues against an SHS alone and predicts postoperative lateral wall fracture.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D73": {
+   "text": "Surgery within 24-48 hours is associated with lower mortality, so avoid delays for tests that will not change management.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D74": {
+   "text": "Implant cut-out with varus nonunion is the most common complication, usually within 3 months after nailing.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D75": {
+   "text": "Remove the nail's central guidewire before placing the lag screw guidewire.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D76": {
+   "text": "Early weight bearing as tolerated is the postoperative goal, since collapse does not differ between protocols.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D77": {
+   "text": "Q: What is the tip-apex distance and what is the target? A: It is the sum of the distances from the lag screw tip to the femoral head apex on AP and lateral views. TAD greater than 25 mm is associated with cut-out; below 25 mm minimizes it in stable and unstable fractures.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D78": {
+   "text": "Q: Which radiographic features make an intertrochanteric fracture unstable? A: Reverse obliquity, subtrochanteric extension, a disrupted medial calcar or posteromedial comminution, and lateral cortex disruption or lateral wall thickness under 20.5 mm.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D79": {
+   "text": "Q: How is lateral wall thickness measured and why does it matter? A: Start 3 cm distal to the innominate tubercle and measure at 135 degrees to the fracture line, midway between the cortices. Under 20.5 mm predicts postoperative lateral wall fracture and argues against an SHS alone.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D80": {
+   "text": "Q: Why not use a sliding hip screw for a reverse obliquity fracture? A: The fracture line is parallel to the sliding axis, so shear forces medialize the shaft and cause screw cut-out. A (long) cephalomedullary nail is preferred.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D81": {
+   "text": "Q: Why is a nail biomechanically advantageous in unstable patterns? A: Its intramedullary position shortens the moment arm to the hip centre and it acts as a medial buttress, which limits collapse and shaft medialization.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D82": {
+   "text": "Q: What must you do before inserting the lag screw guidewire through a nail? A: Remove the central guidewire from the nail.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D83": {
+   "text": "Q: Short or long nail? A: With less than 3 cm subtrochanteric extension either works with similar function. Short nails are faster; long nails have more anemia and transfusion. Long nails are suggested for reverse obliquity.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D84": {
+   "text": "Q: Helical blade or lag screw? A: A meta-analysis found fixation failure, especially cut-through, more common with helical blades, while cut-out rates were similar.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D85": {
+   "text": "Q: What is the most common complication of IT fracture fixation? A: Implant cut-out with varus nonunion. After a CMN it most commonly occurs within 3 months.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D86": {
+   "text": "Q: Why get a full-length femur film? A: To find distal hardware or anatomy that could prevent nail passage.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D87": {
+   "text": "Q: What causes anterior distal femoral perforation with long nails? A: Mismatch between the nail's radius of curvature (straighter nail) and the femoral bow, plus a posterior starting point.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D88": {
+   "text": "Q: Why does a left-sided DHS risk malreduction? A: Clockwise torque on the head-neck fragment during screw insertion can flex it, creating an anterior spike. On the right side the torque tends to compress the fracture instead.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D89": {
+   "text": "Q: How is failed fixation with cut-out salvaged in an elderly patient? A: Usually with hip arthroplasty, typically THA when the acetabulum is eroded. Revision to a nail does not correct the bone defects.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D90": {
+   "text": "Q: What predicts mortality after IT fracture surgery? A: ASA class. Others include age 85 or older, male sex, multiple comorbidities and poor pre-injury cognition or mobility.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D91": {
+   "text": "Q: When can the patient bear weight? A: Early weight bearing as tolerated is the goal. Collapse rates do not differ between weight-bearing protocols.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "A1": {
+   "text": "[Lateral approach to the femur (thigh)] corridor: Extraperiosteal plane along the lateral femur, elevating vastus lateralis anteriorly off the lateral intermuscular septum",
+   "kind": "approach:corridor",
+   "source": [
+    "Lateral approach to the femur (thigh)"
+   ]
+  },
+  "A2": {
+   "text": "[Lateral approach to the femur (thigh)] positioning: Position the patient supine on a radiolucent table with a bump under the ipsilateral hip, or lateral, with the limb free-draped so length, rotation, and alignment can be controlled.",
+   "kind": "approach:positioning",
+   "source": [
+    "Lateral approach to the femur (thigh)"
+   ]
+  },
+  "A3": {
+   "text": "[Lateral approach to the femur (thigh)] incision: Make a longitudinal lateral incision along the line from the greater trochanter to the lateral femoral condyle, centered over the fracture or planned implant and extended only as far as needed.",
+   "kind": "approach:incision",
+   "source": [
+    "Lateral approach to the femur (thigh)"
+   ]
+  },
+  "A4": {
+   "text": "[Lateral approach to the femur (thigh)] superficial interval: Incise the fascia lata and iliotibial tract in line with the skin incision to expose the vastus lateralis.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Lateral approach to the femur (thigh)"
+   ]
+  },
+  "A5": {
+   "text": "[Lateral approach to the femur (thigh)] deep interval: Reflect vastus lateralis anteriorly off the lateral intermuscular septum and elevate it extraperiosteally from the lateral femur; there is no true internervous plane because vastus lateralis is femoral-nerve innervated throughout.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Lateral approach to the femur (thigh)"
+   ]
+  },
+  "A6": {
+   "text": "[Lateral approach to the femur (thigh)] layers: Skin, subcutaneous tissue, fascia lata and iliotibial tract, vastus lateralis, and the periosteum of the lateral femur.",
+   "kind": "approach:layers",
+   "source": [
+    "Lateral approach to the femur (thigh)"
+   ]
+  },
+  "A7": {
+   "text": "[Lateral approach to the femur (thigh)] structures at risk: The perforating branches of the profunda femoris artery are the principal structures at risk; avulsion causes brisk bleeding and retraction into the posterior compartment.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Lateral approach to the femur (thigh)"
+   ]
+  },
+  "A8": {
+   "text": "[Lateral approach to the femur (thigh)] structures at risk: Femoral-nerve motor branches to vastus lateralis are endangered by dissection carried too far anteriorly or proximally into the muscle belly.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Lateral approach to the femur (thigh)"
+   ]
+  },
+  "A9": {
+   "text": "[Lateral approach to the femur (thigh)] danger zones: Control the profunda perforators as they traverse the lateral intermuscular septum before they are divided, because a retracted perforator bleeds into the posterior thigh and is difficult to retrieve.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Lateral approach to the femur (thigh)"
+   ]
+  },
+  "A10": {
+   "text": "[Lateral approach to the femur (thigh)] exposure: Provides access to the entire lateral femoral shaft for plate or nail fixation and is readily extensile both proximally and distally.",
+   "kind": "approach:exposure",
+   "source": [
+    "Lateral approach to the femur (thigh)"
+   ]
+  },
+  "A11": {
+   "text": "[Lateral approach to the femur (thigh)] indications: Used for femoral-shaft plating (open or minimally invasive), intertrochanteric and subtrochanteric fixation, and periprosthetic femoral fracture fixation.",
+   "kind": "approach:indications",
+   "source": [
+    "Lateral approach to the femur (thigh)"
+   ]
+  },
+  "A12": {
+   "text": "[Lateral approach to the femur (thigh)] closure: Reapproximate vastus lateralis to the intermuscular septum where feasible, repair the fascia lata and iliotibial tract, and close subcutaneous tissue and skin.",
+   "kind": "approach:closure",
+   "source": [
+    "Lateral approach to the femur (thigh)"
+   ]
+  },
+  "A13": {
+   "text": "[Antegrade femoral nailing through a trochanteric entry] corridor: Proximal gluteal split aligned with the femoral bow to a centered start at the greater-trochanter tip",
+   "kind": "approach:corridor",
+   "source": [
+    "Antegrade femoral nailing through a trochanteric entry"
+   ]
+  },
+  "A14": {
+   "text": "[Antegrade femoral nailing through a trochanteric entry] positioning: Position supine or lateral with the pelvis accessible and obtain true AP and axial/lateral images of the greater trochanter and proximal femur.",
+   "kind": "approach:positioning",
+   "source": [
+    "Antegrade femoral nailing through a trochanteric entry"
+   ]
+  },
+  "A15": {
+   "text": "[Antegrade femoral nailing through a trochanteric entry] incision: Make a 3–5 cm incision about 10–15 cm proximal to the trochanter tip, farther proximal in obesity, along the proximal extension of the femoral bow.",
+   "kind": "approach:incision",
+   "source": [
+    "Antegrade femoral nailing through a trochanteric entry"
+   ]
+  },
+  "A16": {
+   "text": "[Antegrade femoral nailing through a trochanteric entry] superficial interval: Open fascia and split gluteal fibers longitudinally, maintaining a direct soft-tissue track aligned with the femoral shaft.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Antegrade femoral nailing through a trochanteric entry"
+   ]
+  },
+  "A17": {
+   "text": "[Antegrade femoral nailing through a trochanteric entry] deep interval: Palpate the trochanter and establish a guidewire start adjacent to its tip on AP view and exactly centered on the axial view.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Antegrade femoral nailing through a trochanteric entry"
+   ]
+  },
+  "A18": {
+   "text": "[Antegrade femoral nailing through a trochanteric entry] layers: Skin, subcutaneous tissue, gluteal fascia, longitudinal gluteal split, trochanteric cortex, then femoral canal.",
+   "kind": "approach:layers",
+   "source": [
+    "Antegrade femoral nailing through a trochanteric entry"
+   ]
+  },
+  "A19": {
+   "text": "[Antegrade femoral nailing through a trochanteric entry] structures at risk: The superior gluteal nerve, abductor tissue, anterior and posterior trochanteric walls, femoral neck, and posterior shaft cortex are at risk.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Antegrade femoral nailing through a trochanteric entry"
+   ]
+  },
+  "A20": {
+   "text": "[Antegrade femoral nailing through a trochanteric entry] danger zones: An off-center axial start or distal skin portal produces anterior/posterior trochanter blowout, eccentric reaming, medial cortical weakening, or neck stress.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Antegrade femoral nailing through a trochanteric entry"
+   ]
+  },
+  "A21": {
+   "text": "[Antegrade femoral nailing through a trochanteric entry] exposure: Provides a relatively accessible start for proximally curved antegrade nails with limited fracture-site dissection.",
+   "kind": "approach:exposure",
+   "source": [
+    "Antegrade femoral nailing through a trochanteric entry"
+   ]
+  },
+  "A22": {
+   "text": "[Antegrade femoral nailing through a trochanteric entry] indications: Use for selected shaft and distal-third fractures treated with a compatible proximally curved antegrade nail.",
+   "kind": "approach:indications",
+   "source": [
+    "Antegrade femoral nailing through a trochanteric entry"
+   ]
+  },
+  "A23": {
+   "text": "[Antegrade femoral nailing through a trochanteric entry] closure: Irrigate, repair fascia without abductor tethering, and close subcutaneous tissue and skin.",
+   "kind": "approach:closure",
+   "source": [
+    "Antegrade femoral nailing through a trochanteric entry"
+   ]
+  },
+  "A24": {
+   "text": "[Approach for proximal femoral nailing] corridor: Proximal gluteal split several centimeters above the greater-trochanter tip, along the posterior bowed femoral axis, to an implant-specific trochanteric start",
+   "kind": "approach:corridor",
+   "source": [
+    "Approach for proximal femoral nailing"
+   ]
+  },
+  "A25": {
+   "text": "[Approach for proximal femoral nailing] positioning: Position supine or lateral so the pelvis and greater trochanter are accessible and true AP and lateral images of the proximal femur can be obtained.",
+   "kind": "approach:positioning",
+   "source": [
+    "Approach for proximal femoral nailing"
+   ]
+  },
+  "A26": {
+   "text": "[Approach for proximal femoral nailing] incision: Make a 3–5 cm incision several centimeters proximal to the greater-trochanter tip on the proximal extension of the bowed femoral axis, which lies somewhat posterior to a purely lateral line; shift the portal with soft-tissue thickness and the insertion handle.",
+   "kind": "approach:incision",
+   "source": [
+    "Approach for proximal femoral nailing"
+   ]
+  },
+  "A27": {
+   "text": "[Approach for proximal femoral nailing] superficial interval: Incise the gluteal fascia 3–8 cm longitudinally and split gluteal fibers by blunt dissection to the trochanter tip.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Approach for proximal femoral nailing"
+   ]
+  },
+  "A28": {
+   "text": "[Approach for proximal femoral nailing] deep interval: Identify the trochanter tip with a finger or instrument and place the entry according to the selected nail; most trochanteric-fracture nails enter through the greater trochanter rather than the trochanteric fossa.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Approach for proximal femoral nailing"
+   ]
+  },
+  "A29": {
+   "text": "[Approach for proximal femoral nailing] layers: Skin, subcutaneous tissue, gluteal fascia, longitudinal gluteal split, trochanteric cortex, then the femoral canal.",
+   "kind": "approach:layers",
+   "source": [
+    "Approach for proximal femoral nailing"
+   ]
+  },
+  "A30": {
+   "text": "[Approach for proximal femoral nailing] structures at risk: The posterior femoral shaft cortex, abductor muscle, and an eccentric canal track are at risk if the incision and instruments do not follow the bowed femoral axis.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Approach for proximal femoral nailing"
+   ]
+  },
+  "A31": {
+   "text": "[Approach for proximal femoral nailing] danger zones: A too-anterior or off-axis incision promotes eccentric reaming or posterior cortical perforation, especially with long nails.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Approach for proximal femoral nailing"
+   ]
+  },
+  "A32": {
+   "text": "[Approach for proximal femoral nailing] exposure: Provides a proximal portal for implant-specific trochanteric-entry nailing without opening the fracture.",
+   "kind": "approach:exposure",
+   "source": [
+    "Approach for proximal femoral nailing"
+   ]
+  },
+  "A33": {
+   "text": "[Approach for proximal femoral nailing] indications: Used to insert trochanteric-entry intramedullary nails for trochanteric fractures after the proximal femur is aligned.",
+   "kind": "approach:indications",
+   "source": [
+    "Approach for proximal femoral nailing"
+   ]
+  },
+  "A34": {
+   "text": "[Approach for proximal femoral nailing] closure: Repair fascia without tethering abductors and close subcutaneous tissue and skin.",
+   "kind": "approach:closure",
+   "source": [
+    "Approach for proximal femoral nailing"
+   ]
+  },
+  "A35": {
+   "text": "[Limited lateral approach for implant insertion in the proximal femur] corridor: Lateral incision through the iliotibial band and vastus lateralis over the proximal femur, exposing only the lateral surface needed to place a sliding hip screw, plate, or blade plate",
+   "kind": "approach:corridor",
+   "source": [
+    "Limited lateral approach for implant insertion in the proximal femur"
+   ]
+  },
+  "A36": {
+   "text": "[Limited lateral approach for implant insertion in the proximal femur] positioning: Position supine on a traction table or radiolucent table with the lateral proximal femur accessible and imaging available.",
+   "kind": "approach:positioning",
+   "source": [
+    "Limited lateral approach for implant insertion in the proximal femur"
+   ]
+  },
+  "A37": {
+   "text": "[Limited lateral approach for implant insertion in the proximal femur] incision: Center the incision over the femoral neck axis line slightly posterior to the trochanteric midline; for a 135-degree two-hole sliding hip screw begin a few centimeters proximal to the trochanter and extend about 10 cm distally, longer for a 95-degree blade plate.",
+   "kind": "approach:incision",
+   "source": [
+    "Limited lateral approach for implant insertion in the proximal femur"
+   ]
+  },
+  "A38": {
+   "text": "[Limited lateral approach for implant insertion in the proximal femur] superficial interval: Incise the iliotibial band in line with the skin incision and then the vastus lateralis fascia, either reflecting the muscle anteriorly or splitting it longitudinally depending on bulk.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Limited lateral approach for implant insertion in the proximal femur"
+   ]
+  },
+  "A39": {
+   "text": "[Limited lateral approach for implant insertion in the proximal femur] deep interval: Use one or two small elevators to expose only the lateral femoral shaft needed and place a Hohmann retractor anteriorly.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Limited lateral approach for implant insertion in the proximal femur"
+   ]
+  },
+  "A40": {
+   "text": "[Limited lateral approach for implant insertion in the proximal femur] layers: Skin, subcutaneous tissue, iliotibial band, vastus lateralis, and the lateral proximal femur.",
+   "kind": "approach:layers",
+   "source": [
+    "Limited lateral approach for implant insertion in the proximal femur"
+   ]
+  },
+  "A41": {
+   "text": "[Limited lateral approach for implant insertion in the proximal femur] structures at risk: The first perforating vessels, typically just distal to a short sliding hip screw side plate, can cause persistent bleeding if divided carelessly.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Limited lateral approach for implant insertion in the proximal femur"
+   ]
+  },
+  "A42": {
+   "text": "[Limited lateral approach for implant insertion in the proximal femur] danger zones: The distal end of the exposure, where the first perforating vessels lie, is the danger zone for bleeding.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Limited lateral approach for implant insertion in the proximal femur"
+   ]
+  },
+  "A43": {
+   "text": "[Limited lateral approach for implant insertion in the proximal femur] exposure: Exposes the lateral proximal femur sufficient for a sliding hip screw, plate, or blade plate.",
+   "kind": "approach:exposure",
+   "source": [
+    "Limited lateral approach for implant insertion in the proximal femur"
+   ]
+  },
+  "A44": {
+   "text": "[Limited lateral approach for implant insertion in the proximal femur] indications: Indicated for insertion of sliding hip screws, side plates, and angled blade plates in the proximal femur.",
+   "kind": "approach:indications",
+   "source": [
+    "Limited lateral approach for implant insertion in the proximal femur"
+   ]
+  },
+  "A45": {
+   "text": "[Limited lateral approach for implant insertion in the proximal femur] closure: Repair the vastus lateralis fascia and iliotibial band and close subcutaneous tissue and skin.",
+   "kind": "approach:closure",
+   "source": [
+    "Limited lateral approach for implant insertion in the proximal femur"
+   ]
+  },
+  "F1": {
+   "text": "For a stable (standard obliquity, intact lateral wall) intertrochanteric hip fracture, a sliding hip screw is a cost-effective fixation option compared with cephalomedullary nailing. (board fact, tested 4x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Stable IT fractures: sliding hip screw is appropriate"
+   ]
+  },
+  "F2": {
+   "text": "Tip-apex distance greater than 25 mm is associated with increased risk of screw cut-out and loss of reduction after dynamic hip screw fixation of intertrochanteric fractures. (board fact, tested 4x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Tip-apex distance above 25 mm predicts lag screw cutout"
+   ]
+  },
+  "F3": {
+   "text": "Unstable intertrochanteric fractures are better treated with a cephalomedullary nail than a sliding hip screw. (board fact, tested 4x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Unstable IT fractures: cephalomedullary nail preferred over sliding hip screw"
+   ]
+  },
+  "F4": {
+   "text": "Surgical stabilization of hip fractures within 48 hours is associated with lower short-term and 30-day mortality in elderly patients. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Surgery within 48 hours lowers hip fracture mortality"
+   ]
+  },
+  "F5": {
+   "text": "Anterior perforation of the distal femur during antegrade femoral nailing can result from a mismatch between the radius of curvature of the implant and the anterior bow of the femur. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Straight nails cause anterior distal femur perforation"
+   ]
+  },
+  "F6": {
+   "text": "Cephalomedullary nail fixation is an appropriate treatment for reverse obliquity intertrochanteric femur fractures. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Reverse obliquity fractures: avoid sliding hip screw, use nail"
+   ]
+  },
+  "F7": {
+   "text": "A two-hole side plate is sufficient for sliding hip screw fixation of stable 2-part intertrochanteric fractures, as no side plate construct failures were reported in one 69-patient series. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Two-hole side plate: no failures in 69-patient series"
+   ]
+  },
+  "F8": {
+   "text": "In the referenced review by Haidukewych and Berry, total hip arthroplasty is recommended for salvage of failed intertrochanteric hip fracture fixation with lag screw cutout in elderly patients, to restore function, decrease pain, and limit periods of immobilization. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Failed IT fixation: total hip arthroplasty salvage"
+   ]
+  },
+  "F9": {
+   "text": "Helical blade cephalomedullary nail constructs carry a markedly higher risk of 'cut through' than lag screw constructs in intertrochanteric fracture fixation. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Helical blade nails cut through far more than lag screw constructs"
+   ]
+  },
+  "F10": {
+   "text": "Short cephalomedullary nails have shorter operative times than long cephalomedullary nails. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Short nails have shorter operative times"
+   ]
+  },
+  "F11": {
+   "text": "Long cephalomedullary nails are associated with a higher rate of postoperative blood transfusion than short nails for intertrochanteric femur fractures. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Long nails increase transfusion and anemia"
+   ]
+  },
+  "F12": {
+   "text": "If a bent guidewire is stuck, it should be replaced with a guidewire having less bend, after which the nail is reinserted. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Bent central guidewire: replace and reinsert nail"
+   ]
+  },
+  "F13": {
+   "text": "Tip-apex distance: the sum of the lag screw tip-to-femoral head apex distances measured on AP and lateral radiographs. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Tip-apex distance definition on AP and lateral views"
+   ]
+  },
+  "F14": {
+   "text": "In unstable intertrochanteric fractures fixed with a dynamic hip screw, left-sided fractures are at increased risk of malreduction compared with right-sided fractures. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Left-sided DHS fractures malreduce via clockwise torque"
+   ]
+  },
+  "F15": {
+   "text": "Implant failure and cutout is the most common complication following cephalomedullary nail fixation of intertrochanteric hip fractures. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Cephalomedullary nail cutout is most common complication"
+   ]
+  },
+  "F16": {
+   "text": "Among older patients with hip fracture, predictors of increased one-year mortality include age 85 years or older, male sex, two or more pre-existing medical conditions, ASA grade III or IV, and intertrochanteric fracture. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Predictors of one-year mortality after hip fracture"
+   ]
+  },
+  "F17": {
+   "text": "Short cephalomedullary nailing can maintain stability of intertrochanteric hip fractures with subtrochanteric extension up to 3-4 cm without significant proximal fragment toggling. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Short nail stable with subtrochanteric extension up to 4 cm"
+   ]
+  },
+  "F18": {
+   "text": "Reaming and insertion of a cephalomedullary nail through a standard trochanteric entry point can violate the gluteus medius tendon insertion and injure the hip abductors. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Nail use in IT fractures: avoid abductor injury"
+   ]
+  },
+  "F19": {
+   "text": "A lateral wall thickness below 20.5 mm on hip radiographs suggests an unstable intertrochanteric fracture and argues against treatment with a sliding hip screw. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Lateral wall thickness below 20.5 mm signals instability"
+   ]
+  },
+  "F20": {
+   "text": "'Cut through' is defined as central perforation of the femoral head by the blade without subsequent collapse, and it is a failure mode unique to helical blade constructs. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Helical blade cut-through is unique failure mode"
+   ]
+  },
+  "F21": {
+   "text": "A posterior starting point on the greater trochanter is a risk factor for anterior cortex perforation of the distal femur during long intramedullary nailing. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Posterior starting point risks distal anterior perforation"
+   ]
+  },
+  "F22": {
+   "text": "The central guidewire must be removed from the nail before the guidewire for the lag screw is inserted. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Remove central guidewire before lag screw guidewire"
+   ]
+  },
+  "F23": {
+   "text": "An excessively bent central guidewire may catch on the nail and become difficult to remove during cephalomedullary nailing. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Over-bent guidewire may catch in cephalomedullary nail"
+   ]
+  },
+  "F24": {
+   "text": "If a central guidewire cannot be extracted from a cephalomedullary nail, and no cortical fragment is interposed, the nail and guidewire should be removed and the guidewire bend assessed. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Stuck guidewire: remove nail and wire, then assess the bend"
+   ]
+  },
+  "F25": {
+   "text": "Lateral wall comminution is a contraindication to dynamic hip screw use because it can allow excessive medialization of the femoral shaft as the screw slides. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Lateral wall comminution contraindicates dynamic hip screw"
+   ]
+  },
+  "F26": {
+   "text": "Unstable peritrochanteric hip fractures have a worse outcome, with failure in 9 of 16 cases, when treated with a sliding hip screw. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Unstable peritrochanteric fractures fail with SHS in 9 of 16"
+   ]
+  },
+  "F27": {
+   "text": "Use of intramedullary (cephalomedullary) nails for intertrochanteric hip fractures has increased substantially over the last decade. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Intramedullary nail use rising for hip fractures"
+   ]
+  },
+  "F28": {
+   "text": "Lateral wall thickness is a reliable predictor of postoperative lateral wall fracture after sliding hip screw fixation of unstable AO/OTA 31-A2 intertrochanteric fractures. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Lateral wall thickness predicts lateral wall fracture after SHS"
+   ]
+  },
+  "F29": {
+   "text": "MRI is the recommended next study to evaluate for intertrochanteric extension in patients with an isolated greater trochanteric fracture on plain radiographs. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Bi-specific occult intertrochanteric extension needs MRI"
+   ]
+  },
+  "F30": {
+   "text": "Operative fixation of hip fractures within 48 hours is not associated with increased one-year mortality, whereas operative delay of 3 or more calendar days is associated with greater one-year mortality. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Hip fracture surgery delay of 3+ days raises 1-year mortality"
+   ]
+  },
+  "R1": {
+   "text": "An acceptable intertrochanteric reduction has a neck-shaft angle equal to or slightly valgus versus the contralateral side, no varus, no posterior sag on the lateral, and anteromedial cortical contact.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "In the 2018 AO/OTA classification 31A1 fractures are stable with a competent lateral wall (over 20.5 mm); 31A2 is defined by an incompetent lateral wall of 20.5 mm or less.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  }
+ },
+ "common": {
+  "plan": "Closed reduction on a fracture table, then fluoroscopic fixation with a sliding hip screw or cephalomedullary nail chosen by stability, aiming for a centre-centre lag screw with TAD under 25 mm.",
+  "indication": [
+   {
+    "text": "Internal fixation for nearly all IT fractures; nonoperative care only for displaced fractures in nonambulatory patients or those with prohibitive operative risk.",
+    "cite": [
+     "D1"
+    ]
+   },
+   {
+    "text": "Operate within 24-48 hours. A delay of 3 or more days is associated with higher mortality. Do not wait on tests that will not change management.",
+    "cite": [
+     "F4",
+     "F30",
+     "D10",
+     "D11"
+    ]
+   },
+   {
+    "text": "Implant follows stability: assess posteromedial comminution, lateral wall integrity and thickness, reverse obliquity, and subtrochanteric extension.",
+    "cite": [
+     "D2",
+     "D78"
+    ]
+   }
+  ],
+  "setup": [
+   {
+    "text": "Pre-op: full-length femur film for distal hardware or deformity; screen for DVT if more than 2 days since injury; consider a nerve block to spare opioids.",
+    "cite": [
+     "D12",
+     "D13",
+     "D15"
+    ]
+   },
+   {
+    "text": "Spinal or general anesthesia. Give antibiotics before incision. No tourniquet.",
+    "cite": [
+     "D14"
+    ]
+   },
+   {
+    "text": "Supine on a fracture table with a well-padded perineal post. Put the well leg in hemilithotomy or scissored so the lateral C-arm view is clear. Pad all bony prominences.",
+    "cite": [
+     "D16",
+     "D17"
+    ]
+   },
+   {
+    "text": "C-arm comes in from the contralateral side, between the legs. Torso and arms are tilted away from the operative side to free the trochanter.",
+    "cite": [
+     "K"
+    ]
+   },
+   {
+    "text": "Before prepping, confirm true AP and lateral hip images and an acceptable reduction.",
+    "cite": [
+     "D18",
+     "D25"
+    ]
+   }
+  ],
+  "approach": {
+   "name": "Proximal femoral nailing approach (gluteal split)",
+   "incision": {
+    "text": "3-5 cm incision several cm proximal to the greater trochanter tip, on the proximal extension of the bowed femoral axis, slightly posterior to a purely lateral line.",
+    "cite": [
+     "D20",
+     "A26"
+    ]
+   },
+   "intervals": [
+    {
+     "text": "Incise the gluteal fascia longitudinally and split the gluteal fibres bluntly down to the trochanter tip. There is no internervous plane.",
+     "cite": [
+      "D21",
+      "A27"
+     ]
+    }
+   ],
+   "exposure": [
+    {
+     "text": "Mark the trochanter tip and femoral axis on fluoro if habitus prevents palpation.",
+     "cite": [
+      "D19"
+     ]
+    },
+    {
+     "text": "Palpate the tip and place an implant-specific start, usually at the tip rather than the fossa. The fracture is not opened.",
+     "cite": [
+      "D22",
+      "A28",
+      "A32"
+     ]
+    },
+    {
+     "text": "Layers: skin, subcutaneous tissue, gluteal fascia, abductor fibres, trochanteric cortex, canal.",
+     "cite": [
+      "D21",
+      "A29"
+     ]
+    }
+   ]
+  },
+  "steps": [
+   {
+    "title": "Reduce on table",
+    "text": "Longitudinal traction, then rotation (usually internal) and abduction or adduction as needed. Use the minimum traction for the shortest time.",
+    "cite": [
+     "D25",
+     "D38"
+    ]
+   },
+   {
+    "title": "Confirm reduction",
+    "text": "Before any implant: neck-shaft angle equal to or slightly valgus versus the other side, no varus, no posterior sag on the lateral, anteromedial cortices in contact.",
+    "cite": [
+     "R1",
+     "D52",
+     "D69"
+    ]
+   },
+   {
+    "title": "Exposure and entry",
+    "text": "Use the variant-specific approach: a gluteal split for a nail, a limited lateral approach for an SHS.",
+    "cite": [
+     "D20",
+     "D23"
+    ]
+   },
+   {
+    "title": "Head guide pin",
+    "text": "Advance the guide pin centre-centre into subchondral bone on AP and lateral views. Do not enter the joint.",
+    "cite": [
+     "D30"
+    ]
+   },
+   {
+    "title": "Measure and check TAD",
+    "text": "Sum the tip-to-apex distances on AP and lateral views. Accept only under 25 mm, then measure the screw length.",
+    "cite": [
+     "D51",
+     "F13"
+    ]
+   },
+   {
+    "title": "Ream and insert",
+    "text": "Drill or ream over the pin and insert the lag screw or blade. Watch the pin so it does not advance into the pelvis.",
+    "cite": [
+     "D30",
+     "K"
+    ]
+   },
+   {
+    "title": "Final fluoro",
+    "text": "Confirm the implant is seated and any locking is complete. Check limb length and rotation against the contralateral side.",
+    "cite": [
+     "D55"
+    ]
+   },
+   {
+    "title": "Close",
+    "text": "Repair the fascia without tethering the abductors, then close subcutaneous tissue and skin.",
+    "cite": [
+     "D34",
+     "A34"
+    ]
+   }
+  ],
+  "decisions": [
+   {
+    "title": "SHS or nail?",
+    "text": "Stable pattern with an intact lateral wall: SHS or CMN, SHS being cost-effective. Unstable, reverse obliquity, or thin or comminuted lateral wall: CMN.",
+    "cite": [
+     "F1",
+     "F3",
+     "D3",
+     "D71",
+     "F25"
+    ]
+   },
+   {
+    "title": "Lateral wall thin?",
+    "text": "Thickness under 20.5 mm argues against an SHS alone. Use a nail, or an SHS plus a trochanteric stabilizing plate.",
+    "cite": [
+     "F19",
+     "D5"
+    ]
+   },
+   {
+    "title": "Short or long nail?",
+    "text": "Subtrochanteric extension under 3 cm: short and long nails give similar function, and a short nail is faster. Reverse obliquity: long nail.",
+    "cite": [
+     "D47",
+     "F10",
+     "F17",
+     "D48"
+    ]
+   },
+   {
+    "title": "Blade or lag screw?",
+    "text": "A helical blade carries more cut-through (central head perforation). Cut-out rates are similar.",
+    "cite": [
+     "F9",
+     "F20",
+     "D46"
+    ]
+   },
+   {
+    "title": "Isolated GT fracture?",
+    "text": "Get an MRI. Intertrochanteric extension means fixation; a truly isolated GT fracture is usually treated nonoperatively.",
+    "cite": [
+     "F29",
+     "D9"
+    ]
+   },
+   {
+    "title": "Pattern unclear?",
+    "text": "A traction-internal rotation view helps distinguish a stable IT fracture from a displaced neck fracture.",
+    "cite": [
+     "D8"
+    ]
+   }
+  ],
+  "danger": [
+   {
+    "structure": "Pudendal nerve",
+    "when": "During traction against the perineal post",
+    "protect": "Use a well-padded post and minimize the magnitude and duration of traction.",
+    "cite": [
+     "D38",
+     "D17"
+    ]
+   },
+   {
+    "structure": "Hip joint and femoral head",
+    "when": "Guide pin advancement, drilling or reaming, and lag screw insertion",
+    "protect": "Stop in subchondral bone and check both views. Watch for pin advancement during reaming.",
+    "cite": [
+     "D30",
+     "K"
+    ]
+   },
+   {
+    "structure": "Skin over bony prominences and well leg",
+    "when": "Positioning on the fracture table",
+    "protect": "Pad all prominences and position the well leg carefully.",
+    "cite": [
+     "D17"
+    ]
+   }
+  ],
+  "postop": {
+   "immobilization": "None.",
+   "weight_bearing": "Weight bearing as tolerated immediately.",
+   "motion": "PT from POD1 with gait training. No hip precautions are needed for fixation.",
+   "dvt": "VTE prophylaxis per institutional protocol, starting post-op.",
+   "follow_up": "Wound check at about 2 weeks, then serial hip radiographs until union.",
+   "red_flags": [
+    "New groin or thigh pain, shortening or varus on film: think cut-out, most often within 3 months",
+    "Delirium, especially in the very old, patients with dementia, or nursing-home residents",
+    "Superior migration of the lag screw on follow-up films"
+   ],
+   "ask_attending": [
+    "Which VTE agent, and for how long?",
+    "Antibiotics for 24 hours, or a single dose?",
+    "Orthogeriatric comanagement consult for this patient?"
+   ],
+   "cite": [
+    "D63",
+    "D67",
+    "D68",
+    "D64",
+    "D65",
+    "D66",
+    "D76"
+   ]
+  },
+  "must_know": [
+   {
+    "text": "TAD is the sum of AP and lateral tip-to-apex distances. Keep it under 25 mm, centre-centre. It is the strongest predictor of cut-out.",
+    "cite": [
+     "F2",
+     "F13",
+     "D56",
+     "D70"
+    ]
+   },
+   {
+    "text": "Cut-out with varus collapse is the most common complication, usually within 3 months of nailing.",
+    "cite": [
+     "F15",
+     "D74"
+    ]
+   },
+   {
+    "text": "Unstable patterns (reverse obliquity, subtrochanteric extension, posteromedial comminution, thin lateral wall) are better treated with a CMN.",
+    "cite": [
+     "F3",
+     "D71"
+    ]
+   },
+   {
+    "text": "Lateral wall thickness under 20.5 mm predicts postoperative lateral wall fracture and argues against an SHS.",
+    "cite": [
+     "F19",
+     "F28"
+    ]
+   },
+   {
+    "text": "Surgery within 48 hours lowers mortality. Delay of 3 or more days raises one-year mortality.",
+    "cite": [
+     "F4",
+     "F30"
+    ]
+   },
+   {
+    "text": "Reduction quality affects outcome more than implant choice.",
+    "cite": [
+     "D69",
+     "D50"
+    ]
+   },
+   {
+    "text": "Weight bearing as tolerated: collapse does not differ between weight-bearing protocols.",
+    "cite": [
+     "D63",
+     "D91"
+    ]
+   }
+  ],
+  "oral_questions": [
+   {
+    "q": "What is TAD and what is the target?",
+    "a": "The sum of the lag screw tip-to-apex distances on AP and lateral views. Keep it under 25 mm; above 25 mm raises cut-out risk.",
+    "cite": [
+     "F13",
+     "F2",
+     "D77"
+    ]
+   },
+   {
+    "q": "Why not an SHS for reverse obliquity?",
+    "a": "The fracture line runs parallel to the sliding axis, so shear medializes the shaft and the screw cuts out. Use a long CMN.",
+    "cite": [
+     "D80",
+     "F6",
+     "D48"
+    ]
+   },
+   {
+    "q": "How do you measure lateral wall thickness?",
+    "a": "Start 3 cm distal to the innominate tubercle and measure at 135 degrees to the fracture line, midway between the cortices. Under 20.5 mm is unstable.",
+    "cite": [
+     "D79"
+    ]
+   },
+   {
+    "q": "Why is a nail better in unstable patterns?",
+    "a": "It sits closer to the hip centre, shortening the moment arm, and acts as a medial buttress that limits collapse and medialization.",
+    "cite": [
+     "D81",
+     "D41"
+    ]
+   },
+   {
+    "q": "Who is at highest risk of one-year mortality?",
+    "a": "Patients aged 85 or older, men, those with two or more comorbidities, ASA III-IV, and IT fracture patients.",
+    "cite": [
+     "F16"
+    ]
+   },
+   {
+    "q": "How is cut-out salvaged in an elderly patient?",
+    "a": "Arthroplasty, typically THA if the acetabulum is eroded. Revising to a nail does not fix the bone loss.",
+    "cite": [
+     "F8",
+     "D61",
+     "D62"
+    ]
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "short_cmn",
+   "label": "Short cephalomedullary nail",
+   "your_case": "Standard-obliquity IT fracture, stable or unstable, with subtrochanteric extension under 3 cm",
+   "match_terms": [
+    "short nail",
+    "cmn",
+    "cephalomedullary",
+    "gamma",
+    "tfn",
+    "intramedullary",
+    "unstable",
+    "31a2",
+    "posteromedial comminution",
+    "imhs"
+   ],
+   "is_default": true,
+   "plan": "Closed reduction, gluteal-split trochanteric entry, short CMN with a centre-centre lag screw, distal lock optional.",
+   "approach_name": "",
+   "approach_notes": [
+    {
+     "text": "Keep the skin portal collinear with the canal. Never lever instruments against the trochanter to make up for a bad portal.",
+     "cite": [
+      "D28",
+      "A30"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Correct proximal fragment flexion or abduction with a Schanz screw or ball-spike pusher, then place the entry wire.",
+     "check": "Wire at the trochanter tip on AP and centred in the canal on the lateral view.",
+     "mistake": "An off-axis or too-anterior start gives eccentric reaming, trochanteric blowout, or posterior cortex perforation, and the nail drives the fracture into varus.",
+     "cite": [
+      "D26",
+      "D22",
+      "D36",
+      "A20"
+     ]
+    },
+    {
+     "step": "Ream the proximal femur, insert the nail by hand, then remove the central guidewire before placing the lag screw guide pin.",
+     "check": "Central wire is out. Lag pin is centre-centre on AP and lateral with TAD under 25 mm.",
+     "mistake": "Pin placed with the central wire still in the nail; the screw path is blocked and an off-centre screw risks cut-out.",
+     "cite": [
+      "D27",
+      "F22",
+      "D51"
+     ]
+    },
+    {
+     "step": "If the central guidewire is stuck with no cortical fragment interposed, take the nail and wire out.",
+     "check": "The new wire has less bend and the nail is reinserted over it.",
+     "mistake": "Re-reaming or forcing the stuck wire damages the construct and canal.",
+     "cite": [
+      "F24",
+      "F12",
+      "D59",
+      "F23"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Distal lock?",
+     "text": "Optional in standard oblique fractures fixed with a short nail.",
+     "cite": [
+      "D33"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Hip abductors and gluteus medius insertion",
+     "when": "Trochanteric entry reaming and nail insertion",
+     "protect": "Split the fibres rather than cutting them, and use a soft-tissue protector during reaming.",
+     "cite": [
+      "F18",
+      "D35"
+     ]
+    },
+    {
+     "structure": "Superior gluteal nerve",
+     "when": "Proximal gluteal split",
+     "protect": "Keep the split limited and blunt, and stay in line with the femoral axis.",
+     "cite": [
+      "A19"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": []
+  },
+  {
+   "id": "shs",
+   "label": "Sliding hip screw (stable pattern)",
+   "your_case": "Stable IT fracture (AO/OTA 31A1) with an intact posteromedial cortex and lateral wall thickness over 20.5 mm",
+   "match_terms": [
+    "sliding hip screw",
+    "shs",
+    "dhs",
+    "dynamic hip screw",
+    "stable",
+    "31a1",
+    "two part",
+    "side plate"
+   ],
+   "is_default": false,
+   "plan": "Closed reduction, limited lateral approach, centre-centre lag screw and side plate matched to the pin angle.",
+   "approach_name": "Limited lateral approach to the proximal femur",
+   "approach_notes": [
+    {
+     "text": "Lateral incision from the vastus ridge distally, slightly posterior to the trochanteric midline. A two-hole plate needs about 10 cm.",
+     "cite": [
+      "D23",
+      "A37"
+     ]
+    },
+    {
+     "text": "Split the fascia lata in line with the incision. Reflect the vastus lateralis anteriorly off the septum or split it. Place a Hohmann retractor anteriorly.",
+     "cite": [
+      "D23",
+      "D24",
+      "A38",
+      "A39"
+     ]
+    },
+    {
+     "text": "Close by repairing the vastus fascia and the IT band.",
+     "cite": [
+      "A45"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Place the guide pin with the angle guide at the base of the lateral wall, centre-centre in the head.",
+     "check": "Centre-centre on AP and lateral with TAD under 25 mm.",
+     "mistake": "Drilling high in the wall fractures it. A superior or anterior pin leads to superior cut-out.",
+     "cite": [
+      "D31",
+      "D51",
+      "D64"
+     ]
+    },
+    {
+     "step": "Ream and insert the lag screw. On left hips, watch the lateral view while turning.",
+     "check": "No anterior spike on the lateral view, and the lateral wall is intact after reaming.",
+     "mistake": "Clockwise torque flexes the left head-neck fragment and creates an anterior spike malreduction.",
+     "cite": [
+      "D54",
+      "F14",
+      "D88",
+      "D60"
+     ]
+    },
+    {
+     "step": "Apply a side plate whose barrel matches the pin angle and compress cautiously. Recheck the lateral wall.",
+     "check": "Barrel angle equals pin angle and the lateral wall is still intact on fluoro.",
+     "mistake": "A smaller plate angle forces varus. An intraoperative lateral wall fracture predicts collapse, so convert strategy.",
+     "cite": [
+      "D32",
+      "D58",
+      "D53"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Plate length?",
+     "text": "A two-hole side plate is sufficient for stable two-part fractures.",
+     "cite": [
+      "F7",
+      "D44"
+     ]
+    },
+    {
+     "title": "Lesser trochanter off?",
+     "text": "Not a contraindication to an SHS if the medial buttress is not comminuted and there is no subtrochanteric extension.",
+     "cite": [
+      "D7"
+     ]
+    },
+    {
+     "title": "Lateral wall breaks?",
+     "text": "Change strategy: convert to a nail or add a trochanteric stabilizing plate.",
+     "cite": [
+      "D53",
+      "D5",
+      "F25"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Perforating branches of the profunda femoris",
+     "when": "Distal end of the vastus exposure, just distal to a short plate",
+     "protect": "Identify and ligate or coagulate before dividing. A retracted perforator bleeds into the posterior thigh.",
+     "cite": [
+      "D39",
+      "A41",
+      "A9",
+      "A7"
+     ]
+    },
+    {
+     "structure": "Motor branches of the femoral nerve to vastus lateralis",
+     "when": "Dissection too far anterior or proximal in the muscle",
+     "protect": "Stay on the lateral femur and expose only what the plate needs.",
+     "cite": [
+      "A8",
+      "A39"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Expect some controlled sliding. Superior lag screw cut-out is the failure pattern to watch for on follow-up films.",
+     "cite": [
+      "D64"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "long_cmn",
+   "label": "Long CMN (reverse obliquity or subtrochanteric extension)",
+   "your_case": "Reverse obliquity, or subtrochanteric extension beyond about 3 cm",
+   "match_terms": [
+    "reverse obliquity",
+    "long nail",
+    "subtrochanteric extension",
+    "31a3",
+    "subtroch",
+    "intertrochanteric with subtrochanteric extension"
+   ],
+   "is_default": false,
+   "plan": "Reduce, then place a long distally locked CMN through a trochanteric entry with a centre-centre lag screw.",
+   "approach_name": "",
+   "approach_notes": [
+    {
+     "text": "Add small lateral distal incisions for distal locking screws.",
+     "cite": [
+      "D33",
+      "K"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Reduce the shaft to the proximal fragment (traction, clamps, pusher) before reaming. Medialization is the deforming tendency.",
+     "check": "Reduction on AP and lateral views with the wire centred down the canal.",
+     "mistake": "Nailing a malreduced reverse obliquity fracture locks in varus and medialization, leading to failure.",
+     "cite": [
+      "D25",
+      "D52",
+      "D6"
+     ]
+    },
+    {
+     "step": "Avoid a posterior start, ream the canal, and pass a nail whose curvature suits the femoral bow.",
+     "check": "Lateral view of the distal femur shows the ball-tip wire and nail tip centred in the canal, not against the anterior cortex.",
+     "mistake": "A straight nail or posterior start perforates the anterior distal cortex.",
+     "cite": [
+      "F5",
+      "F21",
+      "D37",
+      "D87",
+      "D55"
+     ]
+    },
+    {
+     "step": "Distally lock using perfect circles, then compare length and rotation with the other side.",
+     "check": "Locking screw is through the nail hole on AP, and rotation matches the contralateral profile.",
+     "mistake": "Missed distal screws or a rotational malunion.",
+     "cite": [
+      "D33",
+      "D55",
+      "K"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Blade plate instead?",
+     "text": "An alternative, but a 95-degree screw-plate failed much more often than a CMN in an RCT.",
+     "cite": [
+      "D48"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Posterior femoral shaft cortex",
+     "when": "Reaming through a too-anterior or off-axis portal",
+     "protect": "Keep the portal on the bowed femoral axis and the reamers centred.",
+     "cite": [
+      "D36",
+      "A31"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Long nails carry more anemia and transfusion. Check post-op hemoglobin.",
+     "cite": [
+      "F11",
+      "D47"
+     ]
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  "No evidence on transfusion thresholds or hemoglobin targets.",
+  "No evidence on a specific VTE agent or its duration.",
+  "No evidence on nail neck-shaft angle selection or anti-rotation screw use.",
+  "No technique detail for the trochanteric stabilizing plate.",
+  "No evidence on acceptable reduction parameters (neck-shaft angle, translation limits)."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 3
+  }
+ ]
+}

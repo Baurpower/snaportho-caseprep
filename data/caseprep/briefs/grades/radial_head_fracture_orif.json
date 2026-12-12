@@ -1,0 +1,54 @@
+{
+ "slug": "radial_head_fracture_orif",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "ai_draft",
+ "brief_generated_at": "2026-12-09T04:57:11Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship_after_fixes",
+ "scores": {
+  "accuracy": 4,
+  "safety": 4,
+  "completeness": 4,
+  "variants": 4,
+  "oral_board": 3
+ },
+ "issues": [
+  {
+   "severity": "major",
+   "confidence": "high",
+   "location": "variants[1].decisions[0]",
+   "quote": "can often skip coronoid fixation if the MCL is repaired first when stability returns",
+   "problem": "The logic is wrong. Small type I tip fragments may be left, or lassoed with the anterior capsule, if the elbow is stable after radial head and LCL treatment. MCL repair comes last, only for residual instability.",
+   "fix": "Small type I tip fragments may be left or lassoed with the anterior capsule if the elbow is stable after radial head and LCL treatment; fix larger fragments first."
+  },
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "variants[1].plan",
+   "quote": "Fix or replace the radial head first, repair the LUCL to the humerus, address the coronoid as indicated",
+   "problem": "Terrible triad repair goes deep to superficial: coronoid or anterior capsule first (often through the radial head defect), then radial head, then LCL, then MCL if needed. critical_moments[0] also starts with the head.",
+   "fix": "Fix the coronoid or anterior capsule first, then fix or replace the radial head, repair the LCL to the humerus, and add MCL repair only for residual instability."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.indication[0]",
+   "quote": "Operate for a displaced fracture (>2 mm), a mechanical block to forearm rotation, or elbow or forearm instability.",
+   "problem": "Displacement over 2 mm without a block or instability is not a firm indication. Many isolated displaced partial head fractures do well nonoperatively.",
+   "fix": "Operate for a mechanical block, instability, or a displaced (>2 mm) large articular fragment in an active patient; isolated displaced fractures without a block may be treated nonoperatively."
+  },
+  {
+   "severity": "minor",
+   "confidence": "high",
+   "location": "common.decisions[2]",
+   "quote": "Board fact says resection or arthroplasty; draft says ORIF beats resection.",
+   "problem": "The line shows the writer's source conflict instead of a clinical answer.",
+   "fix": "Mason III: fix if there are 3 or fewer reconstructable fragments, otherwise replace. Resect only in a low-demand patient with a stable elbow and an intact IOM and DRUJ."
+  }
+ ],
+ "missing_variants": [],
+ "summary": "The isolated radial head content (safe zone, PIN, LUCL, fragment count, Essex-Lopresti) is sound. The terrible triad variant gives the wrong repair sequence and garbled coronoid and MCL logic, a high-yield board topic."
+}

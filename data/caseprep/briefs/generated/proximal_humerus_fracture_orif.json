@@ -1,0 +1,1702 @@
+{
+ "format_version": 1,
+ "slug": "proximal_humerus_fracture_orif",
+ "status": "ai_brief",
+ "prompt_version": "brief-v1",
+ "model": "claude-opus-5-5",
+ "generated_at": "2026-12-09T05:02:17Z",
+ "evidence_base": "ai_draft",
+ "approach_ids": [
+  "proximal_humerus_anterolateral_deltoid_split",
+  "proximal_humerus_deltopectoral"
+ ],
+ "evidence": {
+  "D1": {
+   "text": "Greater tuberosity displacement >5 mm is an operative indication. The threshold is >3 mm in active patients who do frequent overhead activity.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: proximal-humerus-fractures — Greater tuberosity displacement threshold for surgical fixation",
+    "Orthobullets: proximal-humerus-fractures — Greater tuberosity displacement thresholds for operative treatment of proximal humerus fracture"
+   ]
+  },
+  "D2": {
+   "text": "Displaced 3- and 4-part fractures in younger patients are generally treated with ORIF, unless a comminuted head split involving the articular surface is present.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: proximal-humerus-fractures — Displaced proximal humerus fracture ORIF indications by pattern and age",
+    "Orthobullets: proximal-humerus-fractures — Operative indications for proximal humerus fractures (list of 3)"
+   ]
+  },
+  "D3": {
+   "text": "Head-split fractures should be treated operatively. ORIF is typically preferred in younger patients, even with isolated head-split patterns.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: proximal-humerus-fractures — Head-split proximal humerus fracture: ORIF versus arthroplasty",
+    "Orthobullets: proximal-humerus-fractures — Young patient ORIF preference for proximal humerus fractures"
+   ]
+  },
+  "D4": {
+   "text": "Comminuted head-split fractures carry a high risk of ORIF failure from AVN or nonunion, which supports arthroplasty.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: proximal-humerus-fractures — Head-split proximal humerus fracture: ORIF versus arthroplasty"
+   ]
+  },
+  "D5": {
+   "text": "Three-part fractures with combined cortical thickness >4 mm are best treated with ORIF, typically with a locking plate.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: proximal-humerus-fractures — Displaced proximal humerus fracture ORIF indications by pattern and age",
+    "Orthobullets: proximal-humerus-fractures — Combined cortical thickness as a predictor for internal fixation of displaced proximal humerus fracture"
+   ]
+  },
+  "D6": {
+   "text": "Severely impacted valgus fractures in young patients can achieve good to excellent results with ORIF when anatomic reduction re-establishes the normal head-neck angle.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: proximal-humerus-fractures — Severely impacted valgus proximal humerus fracture ORIF"
+   ]
+  },
+  "D7": {
+   "text": "A fracture-dislocation that cannot be reduced is an indication to consider operative management.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: proximal-humerus-fractures — Nonoperative versus operative management of proximal humerus fracture-dislocation"
+   ]
+  },
+  "D8": {
+   "text": "AO type C pattern, metaphyseal extension <8 mm, or medial hinge displacement >2 mm are likely best treated with arthroplasty.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: proximal-humerus-fractures — Arthroplasty versus ORIF for displaced or highly ischemic proximal humerus fracture patterns"
+   ]
+  },
+  "D9": {
+   "text": "Relative contraindications to ORIF include unreconstructible fracture patterns and fracture-dislocations in elderly patients.",
+   "kind": "draft:indications",
+   "source": [
+    "AAOS ROCK: Shoulder Trauma: Proximal Humerus Fractures (p.23)",
+    "Orthobullets: proximal-humerus-fractures — Complications of ORIF for proximal humerus fracture-dislocations"
+   ]
+  },
+  "D10": {
+   "text": "Many geriatric and low-demand fractures can be treated nonoperatively; optimal treatment remains controversial.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: proximal-humerus-fractures — Nonoperative management of geriatric and low-demand proximal humerus fractures"
+   ]
+  },
+  "D11": {
+   "text": "PROFHER: for displaced surgical neck fractures in adults, sling treatment and surgery showed no difference in function, complications or revision rates.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: proximal-humerus-fractures — Surgical neck fracture nonoperative versus operative treatment"
+   ]
+  },
+  "D12": {
+   "text": "In geriatric fractures, initial varus angulation >20 degrees is an indication for arthroplasty rather than fixation.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: proximal-humerus-fractures — Arthroplasty threshold for initial varus angulation in geriatric proximal humerus fractures",
+    "Orthobullets: proximal-humerus-fractures — Arthroplasty choice for complex proximal humerus fractures in older patients"
+   ]
+  },
+  "D13": {
+   "text": "Examine and document the axillary nerve preoperatively (deltoid, teres minor, lateral arm sensation).",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "Orthobullets: proximal-humerus-fractures — Axillary nerve assessment and nerve injury after proximal humerus fracture",
+    "Orthobullets: axillary-nerve — Axillary nerve injury clinical deficits: teres minor, deltoid, and lateral arm sensation"
+   ]
+  },
+  "D14": {
+   "text": "Obtain a CT for preoperative planning of complex fractures and fracture-dislocations.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "Orthobullets: proximal-humerus-fractures — Preoperative CT planning for complex proximal humerus fracture-dislocation"
+   ]
+  },
+  "D15": {
+   "text": "Anesthesia: general, commonly combined with an interscalene block, per surgeon and anesthesia preference.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D16": {
+   "text": "Beach-chair position with the arm draped free and image intensifier access to the shoulder.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Deltopectoral approach to the proximal humerus"
+   ]
+  },
+  "D17": {
+   "text": "Positioning details: secure the head in neutral, pad bony prominences, and move the patient lateral enough that the arm can extend off the table edge. No tourniquet is used.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D18": {
+   "text": "Confirm that true AP (Grashey) and axillary fluoroscopic views can be obtained before prepping. The C-arm usually comes from the head or the contralateral side.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D19": {
+   "text": "The deltopectoral approach is the standard approach for proximal humerus fracture ORIF. The lateral deltoid split is the other common approach.",
+   "kind": "draft:approach",
+   "source": [
+    "Orthobullets: proximal-humerus-fractures — Two most common surgical approaches to the proximal humerus",
+    "Pocket Pimped"
+   ]
+  },
+  "D20": {
+   "text": "Landmarks: palpate the coracoid and the proximal humeral shaft at the axilla, then mark the deltopectoral groove.",
+   "kind": "draft:approach",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Deltopectoral approach to the proximal humerus"
+   ]
+  },
+  "D21": {
+   "text": "Incision: 12-14 cm from the coracoid toward the proximal humeral shaft.",
+   "kind": "draft:approach",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Deltopectoral approach to the proximal humerus"
+   ]
+  },
+  "D22": {
+   "text": "Superficial interval: deltoid (axillary n.) and pectoralis major. Preserve the cephalic vein, retracting it laterally or medially.",
+   "kind": "draft:approach",
+   "source": [
+    "Orthobullets: proximal-humerus-fractures — Deltopectoral approach intermuscular plane",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Deltopectoral approach to the proximal humerus"
+   ]
+  },
+  "D23": {
+   "text": "Deep: incise the clavipectoral fascia lateral to the conjoined tendon to expose the anterior proximal humerus.",
+   "kind": "draft:approach",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Deltopectoral approach to the proximal humerus",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Deltopectoral approach to the proximal humerus"
+   ]
+  },
+  "D24": {
+   "text": "Use the bicipital groove and long head of biceps tendon as the landmark between the lesser and greater tuberosities.",
+   "kind": "draft:approach",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D25": {
+   "text": "The deltopectoral approach exposes almost the entire anterior proximal humerus, but posterior and greater tuberosity access is limited.",
+   "kind": "draft:approach",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Deltopectoral approach to the proximal humerus",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Deltopectoral approach to the proximal humerus"
+   ]
+  },
+  "D26": {
+   "text": "Deltoid split: used for valgus-impacted or isolated greater tuberosity fractures. It risks the axillary nerve and deltoid detachment.",
+   "kind": "draft:approach",
+   "source": [
+    "AAOS ROCK: Fractures of the Humeral Shaft (p.28)",
+    "Orthobullets: proximal-humerus-fractures — Deltoid-splitting versus deltopectoral approach: vascular and axillary risks"
+   ]
+  },
+  "D27": {
+   "text": "Anterolateral acromial approach: uses the avascular anterior deltoid raphe and gives direct access to the lateral plating zone. The axillary nerve must be identified and protected.",
+   "kind": "draft:approach",
+   "source": [
+    "Orthobullets: proximal-humerus-fractures — Anterolateral acromial approach to the proximal humerus: rationale",
+    "Orthobullets: axillary-nerve — Iatrogenic axillary nerve injury risk in proximal humerus fixation and shoulder arthroplasty"
+   ]
+  },
+  "D28": {
+   "text": "Clear fracture hematoma, identify the head, tuberosity and shaft fragments, and preserve soft-tissue attachments, especially the medial hinge.",
+   "kind": "draft:key_steps",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D29": {
+   "text": "Pass heavy nonabsorbable sutures at the tendon-bone junction of subscapularis, supraspinatus and infraspinatus. Use them as traction for reduction and later as a tension band to the plate.",
+   "kind": "draft:key_steps",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D30": {
+   "text": "Reduce the head out of varus onto the shaft with an elevator or K-wire joystick, then bring the tuberosities to the head. Hold with provisional K-wires.",
+   "kind": "draft:key_steps",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D31": {
+   "text": "Reduction goal: an anatomic or slightly impacted, stable reduction that restores medial calcar support.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: proximal-humerus-fractures — Medial calcar and medial column support in locked plating of proximal humerus fractures"
+   ]
+  },
+  "D32": {
+   "text": "Apply a precontoured locking plate laterally, posterior to the bicipital groove, at a height set by the system guide.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: proximal-humerus-fractures — Osteonecrosis risk after proximal humerus fracture"
+   ]
+  },
+  "D33": {
+   "text": "Place a cortical screw through the shaft oblong hole first so plate height can be adjusted on fluoroscopy before locking.",
+   "kind": "draft:key_steps",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D34": {
+   "text": "Fill the head with locking screws, including superiorly directed inferomedial calcar screws. Use an appropriate number and length of screws, then complete shaft fixation.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: proximal-humerus-fractures — Prevention of screw cut-out after locked plating of proximal humerus fractures"
+   ]
+  },
+  "D35": {
+   "text": "Tie the rotator cuff sutures through the plate suture holes. Irrigate, consider a drain under the deltoid, and close in layers.",
+   "kind": "draft:key_steps",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Deltopectoral approach to the proximal humerus"
+   ]
+  },
+  "D36": {
+   "text": "Axillary nerve: closest and most at-risk nerve. It runs superficial to subscapularis medially, then inferior and posterior around the humerus. Deep inferior retractors endanger it.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "Orthobullets: axillary-nerve — Axillary nerve subscapularis relationship during deltopectoral approach",
+    "AAOS ROCK: Proximal Humerus Fractures and Humeral Shaft Fractures (p.7)"
+   ]
+  },
+  "D37": {
+   "text": "Axillary nerve in the deltoid split: roughly 5-7 cm distal to the acromion (estimates vary with arm length), on the deep surface of the deltoid.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "Orthobullets: axillary-nerve — Axillary nerve distance from acromion tip: conflicting estimates",
+    "Orthobullets: axillary-nerve — Axillary nerve origin and course through the quadrilateral space"
+   ]
+  },
+  "D38": {
+   "text": "Musculocutaneous nerve: may enter coracobrachialis as close as 2.5 cm distal to the coracoid. Avoid vigorous retraction under the conjoined tendon.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Deltopectoral approach to the proximal humerus",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Deltopectoral approach to the proximal humerus"
+   ]
+  },
+  "D39": {
+   "text": "Anterior humeral circumflex artery and its two venae comitantes ('3 sisters') lie at the inferior border of subscapularis.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "Orthobullets: proximal-humerus-fractures — In the deltopectoral approach , the vessels encountered at the distal margin of the subscapularis tendon (list of 3)",
+    "AAOS ROCK: Fractures of the Humeral Shaft (p.28)"
+   ]
+  },
+  "D40": {
+   "text": "Ascending branch of the anterior humeral circumflex artery: the main humeral head supply. Placing the plate too anteriorly increases AVN risk.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "AAOS ROCK: Proximal Humerus Fractures and Humeral Shaft Fractures (p.7)",
+    "Orthobullets: proximal-humerus-fractures — Osteonecrosis risk after proximal humerus fracture"
+   ]
+  },
+  "D41": {
+   "text": "Cephalic vein in the deltopectoral interval: injury can cause postoperative edema.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Deltopectoral approach to the proximal humerus",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Deltopectoral approach to the proximal humerus"
+   ]
+  },
+  "D42": {
+   "text": "Long head of biceps tendon in the bicipital groove: keep the plate posterior to the groove and avoid capturing the tendon with sutures or screws.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D43": {
+   "text": "Precontoured locking plate is the standard implant. In osteoporotic bone, locked screws improve the mechanics of fixation.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: proximal-humerus-fractures — Locked screw fixation in osteoporotic proximal humerus fractures",
+    "AAOS ROCK: Shoulder Trauma: Proximal Humerus Fractures (p.23)"
+   ]
+  },
+  "D44": {
+   "text": "Medial calcar support (anatomic reduction or calcar screws) decreases postoperative loss of reduction and fixation failure.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: proximal-humerus-fractures — Medial calcar and medial column support in locked plating of proximal humerus fractures",
+    "Orthobullets: proximal-humerus-fractures — Prevention of screw cut-out after locked plating of proximal humerus fractures"
+   ]
+  },
+  "D45": {
+   "text": "Endosteal fibular strut allograft within a locking construct may help restore medial column integrity when support cannot otherwise be achieved.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: proximal-humerus-fractures — Medial calcar and medial column support in locked plating of proximal humerus fractures",
+    "Orthobullets: proximal-humerus-fractures — Medial calcar support and varus collapse after ORIF of displaced proximal humerus fracture"
+   ]
+  },
+  "D46": {
+   "text": "Combined cortical thickness on the AP radiograph predicts bone density and the likelihood that internal fixation will succeed.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: proximal-humerus-fractures — Combined cortical thickness as a predictor for internal fixation of displaced proximal humerus fracture"
+   ]
+  },
+  "D47": {
+   "text": "Isolated greater tuberosity fractures may be fixed with suture anchors, transosseous sutures, tension bands, or plate and screws.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: proximal-humerus-fractures — Greater tuberosity displacement threshold for surgical fixation",
+    "AAOS ROCK: Shoulder Trauma: Proximal Humerus Fractures (p.23)"
+   ]
+  },
+  "D48": {
+   "text": "Restore the head-shaft angle. Varus malreduction (head-shaft angle <120 degrees) was the most common failure mode in a 153-patient series.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "Orthobullets: proximal-humerus-fractures — Most common complication or failure mode after locked plating of proximal humerus fractures",
+    "Orthobullets: proximal-humerus-fractures — Medial calcar and medial column support in locked plating of proximal humerus fractures"
+   ]
+  },
+  "D49": {
+   "text": "Confirm the greater tuberosity is reduced below the top of the head; it normally sits about 5-8 mm below.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "Orthobullets: proximal-humerus-fractures — Greater tuberosity displacement thresholds for operative treatment of proximal humerus fracture"
+   ]
+  },
+  "D50": {
+   "text": "Confirm no intra-articular screw penetration on true AP and axillary views, rotating the arm under live fluoroscopy.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D51": {
+   "text": "Check that the calcar screws sit in the inferomedial head, supporting the medial column.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "Orthobullets: proximal-humerus-fractures — Prevention of screw cut-out after locked plating of proximal humerus fractures",
+    "Orthobullets: proximal-humerus-fractures — Medial calcar and medial column support in locked plating of proximal humerus fractures"
+   ]
+  },
+  "D52": {
+   "text": "Screw penetration into the joint is the most common complication of locked plating.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: proximal-humerus-fractures — Most common complication or failure mode after locked plating of proximal humerus fractures",
+    "Pocket Pimped"
+   ]
+  },
+  "D53": {
+   "text": "Cut-out typically begins with inadequate head fixation, leading to varus settling and screw penetration. It can occur even in 2-part fractures.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: proximal-humerus-fractures — Screw cut-out and penetration after locked plating: occurrence and mechanism"
+   ]
+  },
+  "D54": {
+   "text": "Inadequate inferomedial calcar support increases the risk of varus collapse, the most common deformity after failed ORIF.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: proximal-humerus-fractures — Medial calcar support and varus collapse after ORIF of displaced proximal humerus fracture",
+    "Orthobullets: proximal-humerus-fractures — Varus deformity after failed ORIF of proximal humerus fractures"
+   ]
+  },
+  "D55": {
+   "text": "In patients over 60, locking plate ORIF carries a high complication and failure rate. Failure rises with complexity (2-part < 3-part < 4-part), lower bone density and older biological age.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: proximal-humerus-fractures — Complications after ORIF of proximal humerus fractures in older patients",
+    "Orthobullets: proximal-humerus-fractures — Predictors of fixation failure after proximal humerus fracture ORIF"
+   ]
+  },
+  "D56": {
+   "text": "3- and 4-part fractures and fracture-dislocations carry higher AVN and reoperation risk, including conversion to arthroplasty.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: proximal-humerus-fractures — Avascular necrosis risk by fracture pattern in proximal humerus fractures",
+    "Orthobullets: proximal-humerus-fractures — Complications of ORIF for proximal humerus fracture-dislocations"
+   ]
+  },
+  "D57": {
+   "text": "Takedown of subscapularis through any anterior approach may cause subscapularis insufficiency.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: proximal-humerus-fractures — Subscapularis insufficiency after anterior shoulder approach"
+   ]
+  },
+  "D58": {
+   "text": "Other complications to counsel on: shoulder stiffness, AVN, nerve injury (axillary, brachial plexus) and nonunion.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: proximal-humerus-fractures — Axillary nerve assessment and nerve injury after proximal humerus fracture"
+   ]
+  },
+  "D59": {
+   "text": "Sling for comfort. Begin immediate hand, wrist and elbow motion, with pendulums and gentle passive shoulder ROM early per surgeon preference.",
+   "kind": "draft:postop",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D60": {
+   "text": "Active ROM typically starts around 6 weeks, and strengthening once radiographic healing is evident (often about 3 months), per surgeon protocol.",
+   "kind": "draft:postop",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D61": {
+   "text": "Serial radiographs, commonly at about 2 weeks, 6 weeks and 3 months, watching for screw penetration, varus settling and AVN.",
+   "kind": "draft:postop",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D62": {
+   "text": "Persistent axillary nerve dysfunction beyond the early recovery period warrants electrodiagnostic testing. Surgery is considered if there is no recovery by 3-6 months.",
+   "kind": "draft:postop",
+   "source": [
+    "Orthobullets: axillary-nerve — Electrodiagnostic evaluation of persistent axillary nerve dysfunction after dislocation",
+    "Orthobullets: axillary-nerve — Surgical timing and reconstructive options for chronic axillary nerve palsy after dislocation"
+   ]
+  },
+  "D63": {
+   "text": "The axillary nerve is the nerve most at risk: examine it before surgery and protect it from deep inferior retractors.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D64": {
+   "text": "Intra-articular screw penetration is the most common complication of locked plating, and varus is the usual failure deformity.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D65": {
+   "text": "Restoring inferomedial calcar support reduces loss of reduction and varus collapse.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D66": {
+   "text": "A calcar segment <8 mm and a disrupted medial hinge are the best predictors of humeral head ischemia.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D67": {
+   "text": "Placing the plate too anteriorly rather than laterally increases AVN risk by endangering the anterior humeral circumflex supply.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D68": {
+   "text": "ORIF is generally indicated for >2-part fractures and head-split fractures in younger patients and for greater tuberosity displacement >5 mm (>3 mm in overhead athletes).",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D69": {
+   "text": "In patients over 60, locking plate ORIF carries a high complication rate that rises with fracture complexity and poor bone quality.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D70": {
+   "text": "Q: What defines a 'part' in the Neer classification, and what are the four parts? A: A part is ≥1 cm displacement and/or ≥45° angulation. The four parts are head/articular surface, greater tuberosity, lesser tuberosity and shaft.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D71": {
+   "text": "Q: What is the internervous plane of the deltopectoral approach? A: Deltoid (axillary n.) and pectoralis major, with the cephalic vein in the interval.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D72": {
+   "text": "Q: What vessels do you meet at the inferior border of subscapularis? A: The anterior humeral circumflex artery and its two venae comitantes, the '3 sisters'.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D73": {
+   "text": "Q: What is the main blood supply to the humeral head? A: The ascending branch of the anterior humeral circumflex artery. The posterior circumflex supplies the posterior greater tuberosity and a small posteroinferior part of the head.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D74": {
+   "text": "Q: Which fracture features predict humeral head ischemia? A: Hertel criteria: calcar (posteromedial metaphyseal extension) <8 mm is the most accurate predictor, followed by a disrupted medial hinge, plus the basic fracture pattern. A calcar ≥8 mm is favorable.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D75": {
+   "text": "Q: What is the most common complication of locked plating? A: Intra-articular screw penetration (cut-out).",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D76": {
+   "text": "Q: What deformity results when ORIF fails? A: Varus collapse.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D77": {
+   "text": "Q: How do you obtain inferomedial calcar support? A: Anatomic or slightly impacted reduction, long superiorly directed calcar screws, or medial reconstruction with a fibular strut.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D78": {
+   "text": "Q: How far below the acromion is the axillary nerve in a deltoid split? A: Roughly 5-7 cm; it varies with arm length.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D79": {
+   "text": "Q: How close to the coracoid can the musculocutaneous nerve enter coracobrachialis? A: As close as 2.5 cm distal to the coracoid, so avoid vigorous retraction under the conjoined tendon.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D80": {
+   "text": "Q: What are the greater tuberosity displacement thresholds for surgery? A: >5 mm in the general population; >3 mm in overhead athletes.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D81": {
+   "text": "Q: What are the deforming forces on the fragments? A: Pectoralis major pulls the shaft anteromedially. Supraspinatus, infraspinatus and teres minor externally rotate the greater tuberosity. Subscapularis internally rotates the lesser tuberosity.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D82": {
+   "text": "Q: How would you detect a postoperative axillary nerve injury? A: Deltoid weakness (best tested as abduction in internal rotation), teres minor weakness in external rotation, and lateral arm sensory loss.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D83": {
+   "text": "Q: What is the order of the insertions near the bicipital groove from lateral to medial? A: Pectoralis major, latissimus dorsi, teres major.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "A1": {
+   "text": "[Anterolateral (deltoid-split) approach to the proximal humerus] corridor: Anterolateral deltoid raphe split from the acromion, limited to about 5 cm to protect the axillary nerve, exposing the greater tuberosity and lateral proximal humerus",
+   "kind": "approach:corridor",
+   "source": [
+    "Anterolateral (deltoid-split) approach to the proximal humerus"
+   ]
+  },
+  "A2": {
+   "text": "[Anterolateral (deltoid-split) approach to the proximal humerus] positioning: Position beach-chair or supine with the lateral acromion and lateral proximal humerus accessible.",
+   "kind": "approach:positioning",
+   "source": [
+    "Anterolateral (deltoid-split) approach to the proximal humerus"
+   ]
+  },
+  "A3": {
+   "text": "[Anterolateral (deltoid-split) approach to the proximal humerus] incision: Incise from the anterior border of the acromion about 5 cm distally, parallel to the humeral axis, between the clavicular and acromial parts of the deltoid.",
+   "kind": "approach:incision",
+   "source": [
+    "Anterolateral (deltoid-split) approach to the proximal humerus"
+   ]
+  },
+  "A4": {
+   "text": "[Anterolateral (deltoid-split) approach to the proximal humerus] superficial interval: Split the deltoid raphe in line with its fibers for a fairly avascular approach, not extending more than 5 cm from the origin to protect the axillary nerve.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Anterolateral (deltoid-split) approach to the proximal humerus"
+   ]
+  },
+  "A5": {
+   "text": "[Anterolateral (deltoid-split) approach to the proximal humerus] deep interval: Identify the anterior motor branch of the axillary nerve crossing about 6 cm below the acromion and place a stay suture at the inferior border of the split to guard it while exposing the tuberosity.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Anterolateral (deltoid-split) approach to the proximal humerus"
+   ]
+  },
+  "A6": {
+   "text": "[Anterolateral (deltoid-split) approach to the proximal humerus] layers: Skin, subcutaneous tissue, the deltoid raphe, the subdeltoid space with the axillary nerve, and the lateral proximal humerus.",
+   "kind": "approach:layers",
+   "source": [
+    "Anterolateral (deltoid-split) approach to the proximal humerus"
+   ]
+  },
+  "A7": {
+   "text": "[Anterolateral (deltoid-split) approach to the proximal humerus] structures at risk: The axillary nerve crossing about 5 to 9.5 cm below the top of the humeral head is the principal structure at risk.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Anterolateral (deltoid-split) approach to the proximal humerus"
+   ]
+  },
+  "A8": {
+   "text": "[Anterolateral (deltoid-split) approach to the proximal humerus] danger zones: The subdeltoid zone roughly 5 to 9.5 cm below the humeral head top, where the axillary nerve runs, is the danger zone; do not split the deltoid beyond 5 cm.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Anterolateral (deltoid-split) approach to the proximal humerus"
+   ]
+  },
+  "A9": {
+   "text": "[Anterolateral (deltoid-split) approach to the proximal humerus] exposure: Exposes the greater tuberosity and lateral proximal humerus for tuberosity fixation, nailing, or MIPO.",
+   "kind": "approach:exposure",
+   "source": [
+    "Anterolateral (deltoid-split) approach to the proximal humerus"
+   ]
+  },
+  "A10": {
+   "text": "[Anterolateral (deltoid-split) approach to the proximal humerus] indications: Indicated for greater tuberosity fractures, nailing or minimally invasive plate osteosynthesis of proximal humeral fractures, and limited-access osteosynthesis of periprosthetic greater-tuberosity fractures around an anatomic prosthesis.",
+   "kind": "approach:indications",
+   "source": [
+    "Anterolateral (deltoid-split) approach to the proximal humerus"
+   ]
+  },
+  "A11": {
+   "text": "[Anterolateral (deltoid-split) approach to the proximal humerus] closure: Close the anteromedial raphe, subcutaneous tissue, and skin.",
+   "kind": "approach:closure",
+   "source": [
+    "Anterolateral (deltoid-split) approach to the proximal humerus"
+   ]
+  },
+  "A12": {
+   "text": "[Deltopectoral approach to the proximal humerus] corridor: Deltopectoral interval between deltoid (axillary nerve) and pectoralis major, through the clavipectoral fascia lateral to the conjoined tendon, to the anterior proximal humerus",
+   "kind": "approach:corridor",
+   "source": [
+    "Deltopectoral approach to the proximal humerus"
+   ]
+  },
+  "A13": {
+   "text": "[Deltopectoral approach to the proximal humerus] positioning: Position in a beach-chair position with the arm draped free and image intensifier access to the shoulder.",
+   "kind": "approach:positioning",
+   "source": [
+    "Deltopectoral approach to the proximal humerus"
+   ]
+  },
+  "A14": {
+   "text": "[Deltopectoral approach to the proximal humerus] incision: Make a 12 to 14 cm incision between the coracoid process and the proximal humeral shaft.",
+   "kind": "approach:incision",
+   "source": [
+    "Deltopectoral approach to the proximal humerus"
+   ]
+  },
+  "A15": {
+   "text": "[Deltopectoral approach to the proximal humerus] superficial interval: Dissect between deltoid and pectoralis major to the clavipectoral fascia, retracting and preserving the cephalic vein either laterally or medially.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Deltopectoral approach to the proximal humerus"
+   ]
+  },
+  "A16": {
+   "text": "[Deltopectoral approach to the proximal humerus] deep interval: Incise the clavipectoral fascia lateral to the conjoined tendon, avoiding vigorous retraction under the conjoined tendon because the musculocutaneous nerve enters coracobrachialis as close as 2.5 cm distal to the coracoid, and keep the axillary nerve protected inferiorly.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Deltopectoral approach to the proximal humerus"
+   ]
+  },
+  "A17": {
+   "text": "[Deltopectoral approach to the proximal humerus] layers: Skin, subcutaneous tissue, the deltopectoral interval with the cephalic vein, clavipectoral fascia, the conjoined tendon, and the anterior proximal humerus.",
+   "kind": "approach:layers",
+   "source": [
+    "Deltopectoral approach to the proximal humerus"
+   ]
+  },
+  "A18": {
+   "text": "[Deltopectoral approach to the proximal humerus] structures at risk: The axillary nerve inferiorly, the musculocutaneous nerve under the conjoined tendon, the cephalic vein, and the anterior humeral circumflex artery are at risk.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Deltopectoral approach to the proximal humerus"
+   ]
+  },
+  "A19": {
+   "text": "[Deltopectoral approach to the proximal humerus] danger zones: Retraction under the conjoined tendon endangers the musculocutaneous nerve, and deep inferior retractors endanger the axillary nerve.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Deltopectoral approach to the proximal humerus"
+   ]
+  },
+  "A20": {
+   "text": "[Deltopectoral approach to the proximal humerus] exposure: Exposes almost the entire anterior proximal humerus for fracture fixation or arthroplasty.",
+   "kind": "approach:exposure",
+   "source": [
+    "Deltopectoral approach to the proximal humerus"
+   ]
+  },
+  "A21": {
+   "text": "[Deltopectoral approach to the proximal humerus] indications: Indicated for almost any proximal humeral fracture and highly recommended for revision surgery and arthroplasty.",
+   "kind": "approach:indications",
+   "source": [
+    "Deltopectoral approach to the proximal humerus"
+   ]
+  },
+  "A22": {
+   "text": "[Deltopectoral approach to the proximal humerus] closure: Irrigate, consider a drain under the deltoid, and close the deltopectoral groove, subcutaneous tissue, and skin.",
+   "kind": "approach:closure",
+   "source": [
+    "Deltopectoral approach to the proximal humerus"
+   ]
+  },
+  "F1": {
+   "text": "Among predictors of humeral head ischemia at surgery in intracapsular proximal humerus fractures, a calcar length less than 8 mm is the most accurate predictor. (board fact, tested 6x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Calcar length under 8 mm predicts head ischemia"
+   ]
+  },
+  "F2": {
+   "text": "Greater tuberosity healing after reverse total shoulder arthroplasty for proximal humerus fracture helps restore some degree of external rotation, so the tuberosity should be repaired and allowed to heal. (board fact, tested 4x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: GT healing after rTSA improves external rotation"
+   ]
+  },
+  "F3": {
+   "text": "Greater tuberosity fractures with displacement greater than 5 mm are generally treated with open reduction and surgical fixation, such as suture anchors, transosseous sutures, tension bands, or plates and screws, unless a medical contraindication exists. (board fact, tested 4x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: GT displacement over 5 mm needs ORIF"
+   ]
+  },
+  "F4": {
+   "text": "Proximal humerus fracture-dislocations in low-demand elderly patients with comminution and poor bone quality are best treated definitively with arthroplasty rather than open reduction internal fixation. (board fact, tested 4x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Complex PHF in low-demand elderly: arthroplasty over ORIF"
+   ]
+  },
+  "F5": {
+   "text": "Locked plating of proximal humerus fractures is associated with a substantial rate of complications, most commonly screw perforation through the humeral head. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Screw cut-out or penetration is the common locked plating complication"
+   ]
+  },
+  "F6": {
+   "text": "Anatomic reduction with restoration of medial calcar (medial cortical) support reduces failure of fixation for unstable proximal humerus fractures. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Inferomedial calcar support prevents varus collapse"
+   ]
+  },
+  "F7": {
+   "text": "The superior border of the pectoralis major insertion serves as a reliable intraoperative landmark for determining humeral prosthesis height in shoulder hemiarthroplasty. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Pectoralis major insertion sets hemiarthroplasty height"
+   ]
+  },
+  "F8": {
+   "text": "In hemiarthroplasty for displaced four-part proximal humerus fractures, anatomic healing of the tuberosities is the best predictor of a successful outcome. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: GT healing determines hemiarthroplasty success"
+   ]
+  },
+  "F9": {
+   "text": "Severely impacted valgus proximal humeral fractures in young patients can achieve good to excellent results with open reduction internal fixation when anatomic reduction re-establishes the normal head-neck angle. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Valgus impacted fractures can be fixed with ORIF"
+   ]
+  },
+  "F10": {
+   "text": "Greater tuberosity displacement greater than 5 mm causes subacromial impingement with loss of abduction and external rotation. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Displaced GT causes impingement with loss of motion"
+   ]
+  },
+  "F11": {
+   "text": "Hemiarthroplasty is indicated for displaced four-part proximal humerus fractures with a comminuted head split involving the articular surface, particularly in younger patients. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Head-split fractures favor hemiarthroplasty over ORIF"
+   ]
+  },
+  "F12": {
+   "text": "Head-split proximal humerus fractures should be treated with operative management, with open reduction internal fixation or hemiarthroplasty used for this fracture type. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Head-splitting fractures predict osteonecrosis; treat operatively"
+   ]
+  },
+  "F13": {
+   "text": "Disruption of the medial hinge is a predictor of humeral head ischemia after proximal humerus fracture. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Medial hinge disruption predicts head ischemia"
+   ]
+  },
+  "F14": {
+   "text": "Open reduction internal fixation of proximal humerus fracture-dislocations is associated with relatively high avascular necrosis and reoperation rates, including conversion to arthroplasty. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Fracture-dislocation ORIF: high AVN and reoperation rates"
+   ]
+  },
+  "F15": {
+   "text": "Failure rate after locking plate ORIF of proximal humerus fractures in patients over 60 years increases with fracture complexity (2-part < 3-part < 4-part). (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Failure after locked plating rises with fracture complexity"
+   ]
+  },
+  "F16": {
+   "text": "After shoulder hemiarthroplasty for proximal humerus fracture, passive external rotation should be limited in the immediate postoperative period because of stress on the lesser tuberosity repair. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Lesser tuberosity healing limits ER after hemiarthroplasty"
+   ]
+  },
+  "F17": {
+   "text": "Combined cortical thickness is used as a predictor of bone mineral density and potential for successful internal fixation of displaced proximal humerus fractures. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Combined cortical thickness predicts bone density and fixation success"
+   ]
+  },
+  "F18": {
+   "text": "Initial varus angulation greater than 20 degrees is an indication for arthroplasty rather than fixation in geriatric proximal humerus fractures. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Varus over 20 degrees favors arthroplasty"
+   ]
+  },
+  "F19": {
+   "text": "External rotation of the shoulder, especially at 90 degrees of abduction, depends largely on the teres minor, which inserts on the greater tuberosity. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Teres minor drives external rotation at 90 degrees abduction"
+   ]
+  },
+  "F20": {
+   "text": "Displacement greater than 10 mm and angulation greater than 45 degrees are associated with disruption of the vascular supply to the humeral head in proximal humerus fractures. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Displacement over 10 mm and angulation over 45 degrees: ischemia"
+   ]
+  },
+  "F21": {
+   "text": "Injury to the posterior humeral circumflex artery is most likely to lead to avascular necrosis of the humeral head after proximal humerus fracture. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: PHCA is main humeral head blood supply; injury causes AVN"
+   ]
+  },
+  "F22": {
+   "text": "Subscapularis inserts on the lesser tuberosity. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Subscapularis inserts on lesser tuberosity"
+   ]
+  },
+  "F23": {
+   "text": "Acute reverse total shoulder arthroplasty in low-demand elderly patients with proximal humerus fracture-dislocation offers more predictable function because it relies less on healing of the tuberosities than hemiarthroplasty. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Acute RTSA more predictable: less reliance on tuberosity healing"
+   ]
+  },
+  "F24": {
+   "text": "Hemiarthroplasty and standard total shoulder arthroplasty are unreliable for complex proximal humerus fractures because outcomes depend on tuberosity healing. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Hemi and TSA unreliable for complex PHF: tuberosity dependent"
+   ]
+  },
+  "F25": {
+   "text": "The superior border of the pectoralis major insertion can also be used to position the humeral prosthesis for retroversion, relative to the posterior fin of the implant. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Pectoralis landmark used for prosthesis retroversion"
+   ]
+  },
+  "F26": {
+   "text": "After humeral hemiarthroplasty for proximal humerus fracture, the humeral head should be positioned above the level of the greater tuberosity to prevent subacromial impingement. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Humeral head height relative to GT after hemiarthroplasty"
+   ]
+  },
+  "F27": {
+   "text": "Cemented fixation of the reverse total shoulder arthroplasty stem is preferred when metaphyseal bone loss from comminuted fracture compromises stem fixation. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Cemented RTSA stem when metaphyseal bone loss"
+   ]
+  },
+  "F28": {
+   "text": "Three-part proximal humerus fractures with adequate combined cortical thickness (>4mm) are best treated with open reduction and internal fixation, typically with a locking plate. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Three-part fractures with thick cortex: ORIF with locking plate"
+   ]
+  },
+  "F29": {
+   "text": "Persistent loss of active shoulder elevation after hemiarthroplasty for proximal humerus fracture may be due to greater tuberosity malunion. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: GT malunion causes loss of elevation after hemiarthroplasty"
+   ]
+  },
+  "F30": {
+   "text": "Persistent pain and dysfunction 3-6 months after a shoulder injury warrants MRI to evaluate for an underlying rotator cuff tear, particularly after shoulder dislocation. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Persistent pain after shoulder injury warrants MRI for cuff tear"
+   ]
+  },
+  "R1": {
+   "text": "Perfusion studies (Hettrich) show the posterior humeral circumflex artery supplies about 64% of humeral head blood flow; the anterior circumflex ascending (arcuate) branch was the classic answer.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  }
+ },
+ "common": {
+  "plan": "Beach-chair, deltopectoral approach. Use cuff traction sutures to reduce the head out of varus onto the shaft and restore calcar support. Fix with a lateral precontoured locking plate, then tension-band the cuff to the plate.",
+  "indication": [
+   {
+    "text": "ORIF for displaced 3- and 4-part fractures and head-split fractures in younger patients, and for greater tuberosity displacement >5 mm (>3 mm in overhead athletes).",
+    "cite": [
+     "D68",
+     "D2",
+     "D3",
+     "F3",
+     "D80"
+    ]
+   },
+   {
+    "text": "3-part fractures with combined cortical thickness >4 mm do best with locking plate ORIF.",
+    "cite": [
+     "F28",
+     "D5"
+    ]
+   },
+   {
+    "text": "Favor arthroplasty for geriatric varus >20 degrees, comminuted head split, AO type C, calcar <8 mm, medial hinge displaced >2 mm, or elderly fracture-dislocation.",
+    "cite": [
+     "F18",
+     "F11",
+     "D8",
+     "F4",
+     "D9"
+    ]
+   }
+  ],
+  "setup": [
+   {
+    "text": "Document axillary nerve function before the block: deltoid, teres minor and lateral arm sensation.",
+    "cite": [
+     "D13",
+     "D63"
+    ]
+   },
+   {
+    "text": "Get a CT for complex fractures and fracture-dislocations. Measure calcar length and medial hinge displacement.",
+    "cite": [
+     "D14",
+     "D74"
+    ]
+   },
+   {
+    "text": "General anesthesia, commonly with an interscalene block. No tourniquet.",
+    "cite": [
+     "D15",
+     "D17"
+    ]
+   },
+   {
+    "text": "Beach-chair with the head neutral and bony prominences padded. Bring the patient lateral so the arm extends off the table edge, and drape the arm free.",
+    "cite": [
+     "D16",
+     "D17"
+    ]
+   },
+   {
+    "text": "Before prepping, confirm a true AP (Grashey) and an axillary view. C-arm comes from the head or the contralateral side.",
+    "cite": [
+     "D18"
+    ]
+   }
+  ],
+  "approach": {
+   "name": "Deltopectoral approach",
+   "incision": {
+    "text": "12-14 cm from the coracoid toward the proximal humeral shaft, along the marked deltopectoral groove.",
+    "cite": [
+     "D20",
+     "D21",
+     "A14"
+    ]
+   },
+   "intervals": [
+    {
+     "text": "Internervous plane: deltoid (axillary n.) and pectoralis major (medial/lateral pectoral nn.). Take the cephalic vein laterally or medially.",
+     "cite": [
+      "D22",
+      "D71",
+      "A15"
+     ]
+    },
+    {
+     "text": "Incise the clavipectoral fascia lateral to the conjoined tendon to reach the anterior proximal humerus.",
+     "cite": [
+      "D23",
+      "A16"
+     ]
+    }
+   ],
+   "exposure": [
+    {
+     "text": "Find the bicipital groove and LHB. They separate the lesser tuberosity (anterior/medial) from the greater tuberosity (posterior/lateral).",
+     "cite": [
+      "D24"
+     ]
+    },
+    {
+     "text": "Abduct the arm to relax the deltoid for lateral plate access. Posterior and greater tuberosity access is limited.",
+     "cite": [
+      "K",
+      "D25"
+     ]
+    },
+    {
+     "text": "Do not take down the subscapularis. Work through the fracture lines to avoid subscapularis insufficiency.",
+     "cite": [
+      "D57",
+      "K"
+     ]
+    }
+   ]
+  },
+  "steps": [
+   {
+    "title": "Clean the fracture",
+    "text": "Evacuate hematoma and identify the head, tuberosities and shaft. Do not strip soft tissue, especially the medial hinge.",
+    "cite": [
+     "D28"
+    ]
+   },
+   {
+    "title": "Cuff traction sutures",
+    "text": "Pass heavy nonabsorbable sutures at the tendon-bone junction of subscapularis, supraspinatus and infraspinatus. Use them for traction now and tension band later.",
+    "cite": [
+     "D29"
+    ]
+   },
+   {
+    "title": "Reduce the head",
+    "text": "Lever the head out of varus onto the shaft with an elevator or K-wire joystick. Aim for anatomic or slightly impacted reduction with medial calcar contact.",
+    "cite": [
+     "D30",
+     "D31"
+    ]
+   },
+   {
+    "title": "Reduce tuberosities, pin",
+    "text": "Bring the tuberosities to the head with the sutures. Hold with provisional K-wires placed away from the plate footprint.",
+    "cite": [
+     "D30",
+     "K"
+    ]
+   },
+   {
+    "title": "Position the plate",
+    "text": "Place the plate lateral, posterior to the bicipital groove, at the height set by the system guide.",
+    "cite": [
+     "D32",
+     "D40",
+     "D42"
+    ]
+   },
+   {
+    "title": "Oblong-hole shaft screw",
+    "text": "Place a cortical screw in the shaft oblong hole first. Adjust plate height on fluoro before any locking screw.",
+    "cite": [
+     "D33"
+    ]
+   },
+   {
+    "title": "Head and calcar screws",
+    "text": "Fill the head with locking screws, including superiorly directed inferomedial calcar screws. Then complete shaft fixation.",
+    "cite": [
+     "D34",
+     "D51"
+    ]
+   },
+   {
+    "title": "Fluoro check",
+    "text": "Check head-shaft angle, tuberosity height and calcar screws. Rotate the arm under live AP and axillary fluoro to exclude joint penetration.",
+    "cite": [
+     "D48",
+     "D49",
+     "D50",
+     "D51"
+    ]
+   },
+   {
+    "title": "Tension band and close",
+    "text": "Tie the cuff sutures through the plate suture holes. Irrigate, consider a subdeltoid drain, close in layers.",
+    "cite": [
+     "D35",
+     "A22"
+    ]
+   }
+  ],
+  "decisions": [
+   {
+    "title": "ORIF or arthroplasty?",
+    "text": "Over 60, failure rises with complexity, poor bone and age. Elderly comminuted fracture-dislocations and varus >20 degrees go to arthroplasty.",
+    "cite": [
+     "F15",
+     "D55",
+     "F4",
+     "F18"
+    ]
+   },
+   {
+    "title": "Bone good enough?",
+    "text": "Combined cortical thickness on AP predicts bone density and fixation success. >4 mm supports ORIF of 3-part fractures.",
+    "cite": [
+     "F17",
+     "D46",
+     "F28"
+    ]
+   },
+   {
+    "title": "Calcar support achieved?",
+    "text": "If anatomic or impacted medial contact plus calcar screws cannot be obtained, consider an endosteal fibular strut within the locking construct.",
+    "cite": [
+     "D44",
+     "D45",
+     "D77"
+    ]
+   },
+   {
+    "title": "Which approach?",
+    "text": "Deltopectoral works for almost any fracture. Use an anterolateral deltoid split for isolated greater tuberosity, valgus-impacted fractures, nailing or MIPO.",
+    "cite": [
+     "D19",
+     "D26",
+     "A10",
+     "A21"
+    ]
+   },
+   {
+    "title": "Head viability concern?",
+    "text": "Calcar <8 mm and a disrupted medial hinge predict ischemia. Weigh this when choosing ORIF and counseling on AVN.",
+    "cite": [
+     "F1",
+     "F13",
+     "D66"
+    ]
+   }
+  ],
+  "danger": [
+   {
+    "structure": "Axillary nerve",
+    "when": "Deep inferior retraction and dissection near the inferior subscapularis",
+    "protect": "No deep retractors under the inferior humerus. Palpate the nerve on subscapularis when working inferiorly.",
+    "cite": [
+     "D36",
+     "A19",
+     "D63"
+    ]
+   },
+   {
+    "structure": "Musculocutaneous nerve",
+    "when": "Retracting the conjoined tendon medially",
+    "protect": "Gentle retraction only. The nerve can enter coracobrachialis 2.5 cm below the coracoid.",
+    "cite": [
+     "D38",
+     "D79",
+     "A16"
+    ]
+   },
+   {
+    "structure": "Anterior humeral circumflex artery and venae comitantes ('3 sisters')",
+    "when": "Dissection at the inferior border of subscapularis; anterior plate placement",
+    "protect": "Coagulate or ligate if crossing the field. Keep the plate lateral to protect the ascending branch.",
+    "cite": [
+     "D39",
+     "D40",
+     "D67"
+    ]
+   },
+   {
+    "structure": "Cephalic vein",
+    "when": "Developing the deltopectoral interval",
+    "protect": "Mobilize with a fat cuff and retract it with its muscle. Injury causes postoperative edema.",
+    "cite": [
+     "D22",
+     "D41"
+    ]
+   },
+   {
+    "structure": "Long head of biceps",
+    "when": "Plate placement, suture passage, screw insertion",
+    "protect": "Keep the plate posterior to the groove. Do not capture the tendon with sutures or screws.",
+    "cite": [
+     "D42"
+    ]
+   }
+  ],
+  "postop": {
+   "immobilization": "Sling for comfort.",
+   "weight_bearing": "No lifting or weight bearing through the operative arm until radiographic healing, often about 3 months.",
+   "motion": "Hand, wrist and elbow motion on day 0. Pendulums and gentle passive shoulder ROM early. Active ROM around 6 weeks, strengthening after radiographic healing (about 3 months).",
+   "dvt": "Early mobilization. Decide chemical prophylaxis from individual VTE risk with the attending.",
+   "follow_up": "X-rays at about 2 weeks, 6 weeks and 3 months, watching for screw penetration, varus settling and AVN.",
+   "red_flags": [
+    "New deltoid weakness or lateral arm numbness (axillary nerve)",
+    "Screw prominence or loss of head-shaft angle on films",
+    "Wound drainage, fever or escalating pain",
+    "Axillary nerve deficit persisting past early recovery: get EMG; surgery considered if no recovery by 3-6 months"
+   ],
+   "ask_attending": [
+    "Start passive ROM in week 1 or week 2?",
+    "Drain or no drain?",
+    "Chemical DVT prophylaxis for this patient?",
+    "What to do with the LHB: leave, tenotomize or tenodese?"
+   ],
+   "cite": [
+    "D59",
+    "D60",
+    "D61",
+    "D62",
+    "D82"
+   ]
+  },
+  "must_know": [
+   {
+    "text": "The axillary nerve is most at risk. Examine it pre-op and keep deep retractors off the inferior humerus.",
+    "cite": [
+     "D63",
+     "D36"
+    ]
+   },
+   {
+    "text": "Intra-articular screw penetration is the most common complication of locked plating.",
+    "cite": [
+     "F5",
+     "D52",
+     "D75"
+    ]
+   },
+   {
+    "text": "Varus collapse is the usual failure deformity. Head-shaft angle <120 degrees was the most common failure mode.",
+    "cite": [
+     "D48",
+     "D54",
+     "D76"
+    ]
+   },
+   {
+    "text": "Restoring medial calcar support reduces loss of reduction and fixation failure.",
+    "cite": [
+     "F6",
+     "D44",
+     "D65"
+    ]
+   },
+   {
+    "text": "Hertel: calcar <8 mm is the most accurate ischemia predictor, followed by a disrupted medial hinge.",
+    "cite": [
+     "F1",
+     "F13",
+     "D74"
+    ]
+   },
+   {
+    "text": "Plate goes lateral, posterior to the bicipital groove. Anterior placement endangers head blood supply and the LHB.",
+    "cite": [
+     "D32",
+     "D40",
+     "D67",
+     "D42"
+    ]
+   },
+   {
+    "text": "Greater tuberosity displacement >5 mm causes impingement and loss of abduction/ER. It sits 5-8 mm below the head top.",
+    "cite": [
+     "F10",
+     "F3",
+     "D49"
+    ]
+   }
+  ],
+  "oral_questions": [
+   {
+    "q": "What is a 'part' in Neer, and what are the parts?",
+    "a": "≥1 cm displacement and/or ≥45 degrees angulation. Parts: head, greater tuberosity, lesser tuberosity, shaft.",
+    "cite": [
+     "D70"
+    ]
+   },
+   {
+    "q": "What are the deforming forces?",
+    "a": "Pec major pulls the shaft anteromedially. Supraspinatus, infraspinatus and teres minor externally rotate the GT. Subscapularis internally rotates the LT.",
+    "cite": [
+     "D81"
+    ]
+   },
+   {
+    "q": "What is the blood supply to the humeral head?",
+    "a": "The posterior humeral circumflex supplies most of the head (about 64%). The anterior circumflex ascending (arcuate) branch was the classic answer and is at risk with anterior plating.",
+    "cite": [
+     "R1",
+     "F21",
+     "D40"
+    ]
+   },
+   {
+    "q": "Which fracture features predict head ischemia?",
+    "a": "Calcar <8 mm (most accurate) and a disrupted medial hinge. Displacement >10 mm and angulation >45 degrees are also associated.",
+    "cite": [
+     "F1",
+     "F13",
+     "F20"
+    ]
+   },
+   {
+    "q": "How do you get calcar support?",
+    "a": "Anatomic or slightly impacted reduction, long superiorly directed inferomedial calcar screws, or an endosteal fibular strut.",
+    "cite": [
+     "D77",
+     "D45"
+    ]
+   },
+   {
+    "q": "How do you test the axillary nerve after surgery?",
+    "a": "Deltoid strength in abduction with internal rotation, teres minor ER strength, and lateral arm sensation.",
+    "cite": [
+     "D82"
+    ]
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "locking_plate_3_4_part",
+   "label": "Displaced 2-, 3- or 4-part fracture: locking plate via deltopectoral",
+   "your_case": "Displaced surgical neck or multipart fracture, head intact, reasonable bone, younger or active patient.",
+   "match_terms": [
+    "3-part",
+    "4-part",
+    "three part",
+    "four part",
+    "surgical neck",
+    "locking plate",
+    "philos",
+    "varus",
+    "deltopectoral"
+   ],
+   "is_default": true,
+   "plan": "Deltopectoral approach, reduce the head out of varus with cuff sutures and a joystick, restore the calcar, fix with a lateral locking plate.",
+   "approach_name": "",
+   "approach_notes": [],
+   "critical_moments": [
+    {
+     "step": "Lever the head out of varus onto the shaft and impact slightly onto the medial calcar.",
+     "check": "AP fluoro shows a restored head-shaft angle (not <120 degrees) with medial cortical contact.",
+     "mistake": "Accepting varus or medial gap leads to varus settling, cut-out and screw penetration.",
+     "cite": [
+      "D30",
+      "D31",
+      "D48",
+      "D53"
+     ]
+    },
+    {
+     "step": "Set plate height with the oblong-hole cortical screw, then place inferomedial calcar screws.",
+     "check": "AP fluoro shows calcar screws in the inferomedial head, aimed superiorly.",
+     "mistake": "A plate too high or low misses the calcar. Lost medial support means varus collapse.",
+     "cite": [
+      "D33",
+      "D34",
+      "D51",
+      "D54"
+     ]
+    },
+    {
+     "step": "Measure and confirm every head screw length.",
+     "check": "Live fluoro with arm rotation in AP and axillary views shows no screw breaching subchondral bone.",
+     "mistake": "Long screws penetrate the joint, the most common complication, causing glenoid damage and reoperation.",
+     "cite": [
+      "D50",
+      "F5",
+      "D52"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Elderly 2-part surgical neck?",
+     "text": "PROFHER found no functional difference between sling and surgery for displaced surgical neck fractures. Confirm the operative indication.",
+     "cite": [
+      "D11",
+      "D10"
+     ]
+    }
+   ],
+   "danger": [],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Failure in over-60s rises 2-part < 3-part < 4-part. Scrutinize films at 2 and 6 weeks for varus settling.",
+     "cite": [
+      "F15",
+      "D61"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "isolated_greater_tuberosity",
+   "label": "Isolated greater tuberosity fracture",
+   "your_case": "Greater tuberosity displaced >5 mm (>3 mm in overhead athlete), rest of the humerus intact.",
+   "match_terms": [
+    "greater tuberosity",
+    "gt fracture",
+    "isolated tuberosity",
+    "deltoid split",
+    "anterolateral",
+    "suture anchor",
+    "tuberosity"
+   ],
+   "is_default": false,
+   "plan": "Anterolateral deltoid split, reduce the GT with cuff sutures and fix with sutures/anchors, tension band, or small plate and screws.",
+   "approach_name": "Anterolateral (deltoid-split) approach",
+   "approach_notes": [
+    {
+     "text": "Incise from the anterior acromion about 5 cm distally, splitting the avascular raphe between the clavicular and acromial deltoid.",
+     "cite": [
+      "A3",
+      "A4",
+      "D27"
+     ]
+    },
+    {
+     "text": "Do not split beyond 5 cm. The axillary nerve crosses about 5-9.5 cm below the head top. Place a stay suture at the split apex.",
+     "cite": [
+      "A5",
+      "A7",
+      "A8",
+      "D37"
+     ]
+    },
+    {
+     "text": "Close the raphe, subcutaneous tissue and skin.",
+     "cite": [
+      "A11"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Limit the deltoid split and place an inferior stay suture before retracting.",
+     "check": "The split stays ≤5 cm from the acromion and the axillary nerve branch is protected below the stay suture.",
+     "mistake": "Extending the split or tearing it with retractors denervates the anterior deltoid.",
+     "cite": [
+      "A4",
+      "A5",
+      "A8",
+      "D26"
+     ]
+    },
+    {
+     "step": "Reduce the GT with sutures through the supraspinatus/infraspinatus tendon-bone junction.",
+     "check": "AP fluoro shows the GT about 5-8 mm below the top of the head, not superiorly displaced.",
+     "mistake": "A GT left high causes subacromial impingement with lost abduction and ER.",
+     "cite": [
+      "D29",
+      "D49",
+      "F10"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Fixation type?",
+     "text": "Choose sutures/anchors, transosseous sutures, tension band, or plate and screws, based on fragment size and comminution.",
+     "cite": [
+      "F3",
+      "D47"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Axillary nerve (anterior motor branch)",
+     "when": "Distal deltoid split and retraction",
+     "protect": "Split ≤5 cm and use an inferior stay suture. The nerve lies on the deep deltoid surface.",
+     "cite": [
+      "A5",
+      "A8",
+      "D37",
+      "D78"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": []
+  },
+  {
+   "id": "valgus_impacted",
+   "label": "Valgus-impacted 4-part fracture",
+   "your_case": "Head impacted into valgus between split tuberosities, medial hinge often intact, younger patient.",
+   "match_terms": [
+    "valgus",
+    "valgus impacted",
+    "impacted",
+    "4-part valgus",
+    "valgus-impacted"
+   ],
+   "is_default": false,
+   "plan": "Elevate the head out of valgus through the tuberosity fracture lines, restore the head-neck angle, reduce the tuberosities beneath it, and plate.",
+   "approach_name": "Deltopectoral or anterolateral deltoid split",
+   "approach_notes": [
+    {
+     "text": "The deltoid split is a recognized option for valgus-impacted fractures. Respect the 5 cm limit.",
+     "cite": [
+      "D26",
+      "A8"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Insert an elevator through the tuberosity fracture interval and lift the head out of valgus without disrupting the medial hinge.",
+     "check": "AP fluoro shows a restored normal head-neck angle with medial soft-tissue hinge intact.",
+     "mistake": "Disrupting the medial hinge devascularizes the head and raises AVN risk.",
+     "cite": [
+      "D6",
+      "F9",
+      "D28",
+      "F13"
+     ]
+    },
+    {
+     "step": "Close the tuberosities beneath the elevated head with cuff sutures before plating.",
+     "check": "Tuberosities support the head, and the GT sits about 5-8 mm below the head top.",
+     "mistake": "An unsupported elevated head falls back. A high GT impinges.",
+     "cite": [
+      "D30",
+      "D49",
+      "F10"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Medial hinge intact?",
+     "text": "An intact hinge and calcar ≥8 mm are favorable for head perfusion and support ORIF.",
+     "cite": [
+      "D74",
+      "F1"
+     ]
+    }
+   ],
+   "danger": [],
+   "weight_bearing": "",
+   "postop_notes": []
+  },
+  {
+   "id": "fracture_dislocation_head_split",
+   "label": "Fracture-dislocation or head-split",
+   "your_case": "Head dislocated or articular surface split, younger patient with reconstructible fragments on CT.",
+   "match_terms": [
+    "fracture dislocation",
+    "fracture-dislocation",
+    "head split",
+    "head-split",
+    "dislocated",
+    "articular"
+   ],
+   "is_default": false,
+   "plan": "In a young patient, deltopectoral ORIF: gently reduce the head, fix the articular split, then plate. Arthroplasty if comminuted or elderly.",
+   "approach_name": "",
+   "approach_notes": [
+    {
+     "text": "Get a CT to map head fragments and decide reconstructibility before committing to ORIF.",
+     "cite": [
+      "D14",
+      "D3"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Reduce the dislocated head gently, preserving any remaining capsular or medial soft-tissue attachments.",
+     "check": "The head is concentric in the glenoid on axillary fluoro with soft tissue still attached.",
+     "mistake": "Stripping attachments or forceful levering devascularizes the head and injures the plexus/axillary nerve.",
+     "cite": [
+      "D28",
+      "D58",
+      "K"
+     ]
+    },
+    {
+     "step": "Reduce and provisionally fix head-split fragments before plating.",
+     "check": "Articular surface is congruent on AP and axillary fluoro, and no screw is intra-articular on live rotation.",
+     "mistake": "Residual step-off or a missed long screw leads to joint damage and early failure.",
+     "cite": [
+      "D3",
+      "D50",
+      "K"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Reconstructible or replace?",
+     "text": "Comminuted head split or an elderly low-demand patient goes to arthroplasty. Reverse is more predictable than hemi because it relies less on tuberosity healing.",
+     "cite": [
+      "D4",
+      "F11",
+      "F4",
+      "F23",
+      "F24"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Brachial plexus and axillary nerve",
+     "when": "Reducing a medially or anteriorly dislocated head",
+     "protect": "Document neuro status pre-op. Reduce with controlled traction, not blind levering.",
+     "cite": [
+      "D13",
+      "D58",
+      "K"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Counsel on relatively high AVN and reoperation rates, including conversion to arthroplasty.",
+     "cite": [
+      "F14",
+      "D56"
+     ]
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  "Head blood supply conflict: D40/D73 name the anterior circumflex ascending branch as the main supply; F21 says posterior circumflex injury most likely causes AVN. Board fact presented.",
+  "No evidence on DVT prophylaxis after proximal humerus ORIF.",
+  "No evidence on LHB management (tenodesis vs tenotomy) during ORIF.",
+  "No evidence on sling duration or the exact timing for starting passive ROM.",
+  "No evidence on the number of calcar screws or the minimum head screw count.",
+  "No evidence on head-split fixation technique (countersunk screws, implant choice)."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 1
+  }
+ ]
+}

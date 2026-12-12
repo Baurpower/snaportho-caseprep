@@ -1,0 +1,1402 @@
+{
+ "format_version": 1,
+ "slug": "fasciotomy_leg",
+ "status": "ai_brief",
+ "prompt_version": "brief-v1",
+ "model": "claude-haiku-5-5",
+ "generated_at": "2026-12-09T04:51:54Z",
+ "evidence_base": "ai_draft",
+ "approach_ids": [],
+ "evidence": {
+  "D1": {
+   "text": "Acute compartment syndrome is an orthopaedic emergency. Treatment is emergent fasciotomy, and fasciotomy should not be delayed for confirmatory testing when clinical suspicion is high.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: leg-compartment-syndrome — Emergent fasciotomy indication for acute leg compartment syndrome",
+    "Orthobullets: leg-compartment-syndrome — Leg compartment syndrome clinical versus pressure-measurement role in diagnosis"
+   ]
+  },
+  "D2": {
+   "text": "In a patient with clinical acute leg compartment syndrome, immediate fasciotomy of all four compartments (anterior, lateral, superficial posterior, deep posterior) is recommended.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: leg-compartment-syndrome — Fasciotomy extent in acute leg compartment syndrome",
+    "Orthobullets: leg-compartment-syndrome — Four osteofascial compartments of the leg"
+   ]
+  },
+  "D3": {
+   "text": "Pressure criterion: delta p (diastolic BP minus compartment pressure) less than 30 mmHg indicates compartment syndrome and supports fasciotomy.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: leg-compartment-syndrome — Leg compartment syndrome delta-P versus absolute pressure as diagnostic criterion",
+    "AAOS ROCK: Compartment Syndrome (p.12)"
+   ]
+  },
+  "D4": {
+   "text": "In a prospective study of 116 tibial diaphyseal fractures, a 30 mmHg delta p threshold missed no acute compartment syndrome cases.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: leg-compartment-syndrome — Delta pressure in fasciotomy decisions and postoperative monitoring"
+   ]
+  },
+  "D5": {
+   "text": "In obtunded, sedated or intubated patients the exam is unreliable. Needle manometry is needed to make the diagnosis, and continuous monitoring is the most effective objective method.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: leg-compartment-syndrome — Leg compartment syndrome diagnosis in obtunded or sedated patients",
+    "Orthobullets: leg-compartment-syndrome — Leg compartment syndrome serial versus single compartment pressure measurement"
+   ]
+  },
+  "D6": {
+   "text": "Observation with serial reassessment, rather than fasciotomy, is appropriate when delta p exceeds 30 mmHg and the clinical picture is not unequivocally consistent with compartment syndrome.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: leg-compartment-syndrome — Indications for observation when delta pressure exceeds 30 mmHg"
+   ]
+  },
+  "D7": {
+   "text": "Early or evolving cases: improve the perfusion gradient (treat hypotension, coagulopathy, vascular compromise), reduce the fracture and remove circumferential dressings. For a casted limb, bivalve the cast and cut the padding first.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: leg-compartment-syndrome — Early nonoperative management of leg compartment syndrome",
+    "Orthobullets: leg-compartment-syndrome — Cast bivalving as first step for suspected cast-related leg compartment syndrome"
+   ]
+  },
+  "D8": {
+   "text": "If the clinical diagnosis persists despite efforts to improve limb perfusion and reassessment, urgent fasciotomy is indicated. Delaying for observation when pressures are markedly elevated is negligent.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: leg-compartment-syndrome — Leg compartment syndrome urgency of fasciotomy once established or persistent"
+   ]
+  },
+  "D9": {
+   "text": "Perform fasciotomy in the same operation as a temporizing vascular shunt, or at vascular repair after a long period of ischemia, to avoid reperfusion compartment syndrome.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: leg-compartment-syndrome — Leg fasciotomy timing with temporizing vascular shunt or vascular repair"
+   ]
+  },
+  "D10": {
+   "text": "Prophylactic fasciotomy is indicated after roughly 4-6 hours of ischemia once revascularization has been achieved.",
+   "kind": "draft:indications",
+   "source": [
+    "AAOS ROCK: Treatment of the Polytrauma Patient and Damage Control Orthopaedics (p.17)"
+   ]
+  },
+  "D11": {
+   "text": "Painless passive stretch of all leg compartments does not support the diagnosis; fasciotomy is not indicated on examination alone in that setting.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: leg-compartment-syndrome — Emergent fasciotomy indication for acute leg compartment syndrome"
+   ]
+  },
+  "D12": {
+   "text": "High-risk settings include closed tibial shaft fracture in adults (most common cause), diaphyseal rather than proximal or distal tibial fractures, comminution, ballistic fractures, crush injuries and young men.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: leg-compartment-syndrome — Traumatic causes of leg compartment syndrome",
+    "Orthobullets: tibial-shaft-fractures — Diaphyseal tibial fracture compartment syndrome risk by location and age"
+   ]
+  },
+  "D13": {
+   "text": "Young men are at increased risk of acute compartment syndrome after lower extremity injury, thought to relate to greater muscle mass within the compartment.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: leg-compartment-syndrome — Patient-level risk factors for leg compartment syndrome",
+    "Orthobullets: leg-compartment-syndrome — Compartment syndrome risk in younger patients"
+   ]
+  },
+  "D14": {
+   "text": "Non-traumatic causes include tight casts or dressings, IV extravasation, burns and post-ischemic swelling.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: leg-compartment-syndrome — Non-traumatic etiologies of leg compartment syndrome"
+   ]
+  },
+  "D15": {
+   "text": "Have anesthesia record the pre-induction diastolic BP. Intraoperative pressures should be compared with the preoperative diastolic, because anesthetic diastolic BP may be falsely low.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "Orthobullets: leg-compartment-syndrome — Leg compartment pressure interpretation during intraoperative anesthesia",
+    "AAOS ROCK: Compartment Syndrome (p.12)"
+   ]
+  },
+  "D16": {
+   "text": "Under anesthesia, diastolic BP averages about 18 mmHg below baseline, which can give spurious delta p values.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.733)"
+   ]
+  },
+  "D17": {
+   "text": "Regional nerve blocks and PCA can mask evolving compartment syndrome; take this into account in the anesthetic and analgesic plan, especially for limbs not being released.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "Orthobullets: leg-compartment-syndrome — Analgesia and sedation masking leg compartment syndrome during evaluation"
+   ]
+  },
+  "D18": {
+   "text": "General anesthesia, supine, with a bump under the ipsilateral hip. Prep the entire leg from above the knee to the toes.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D19": {
+   "text": "Tourniquet use varies by surgeon. If one is placed, it is generally left uninflated to avoid adding ischemic time.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D20": {
+   "text": "Have fluoroscopy and external fixation (or definitive fixation) available when an associated tibial fracture will be stabilized in the same sitting.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D21": {
+   "text": "Two-incision technique, anterolateral incision: halfway between the tibial crest and the fibula. It releases the anterior and lateral compartments.",
+   "kind": "draft:approach",
+   "source": [
+    "Orthobullets: leg-compartment-syndrome — Two-incision lower leg fasciotomy incision sites",
+    "AAOS ROCK: Compartment Syndrome (p.19)"
+   ]
+  },
+  "D22": {
+   "text": "Two-incision technique, medial incision: just posterior to the posteromedial border of the tibia (about 1-2 cm behind it). It releases the superficial and deep posterior compartments.",
+   "kind": "draft:approach",
+   "source": [
+    "Orthobullets: leg-compartment-syndrome — Two-incision lower leg fasciotomy incision sites",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Posteromedial approach to the tibial shaft"
+   ]
+  },
+  "D23": {
+   "text": "Medial approach: identify the saphenous vein and nerve and mobilize them anteriorly before incising the fascia in line with the skin.",
+   "kind": "draft:approach",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Posteromedial approach to the tibial shaft",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Posteromedial approach to the tibial shaft"
+   ]
+  },
+  "D24": {
+   "text": "Single-incision (perifibular) technique: incise just posterior and parallel to the fibula, starting distal to the fibular neck and extending toward the tip of the lateral malleolus.",
+   "kind": "draft:approach",
+   "source": [
+    "Orthobullets: leg-compartment-syndrome — Superficial peroneal nerve risk in single lateral perifibular fasciotomy",
+    "AAOS ROCK: Tibial Shaft Fractures (p.14)"
+   ]
+  },
+  "D25": {
+   "text": "Perifibular technique: raise anterior and posterior skin flaps to reach the compartments. Reach the deep posterior compartment by retracting the lateral and superficial posterior compartments and following the interosseous membrane from the posterior fibula.",
+   "kind": "draft:approach",
+   "source": [
+    "AAOS ROCK: Compartment Syndrome (p.19)",
+    "AAOS ROCK: Tibial Shaft Fractures (p.14)"
+   ]
+  },
+  "D26": {
+   "text": "Skin incisions should be long, generally spanning most of the length of the compartments, so the skin does not act as a constricting envelope. Exact length per surgeon preference.",
+   "kind": "draft:approach",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D27": {
+   "text": "Make the anterolateral skin incision and identify the intermuscular septum between the anterior and lateral compartments, often through a small transverse fascial window.",
+   "kind": "draft:key_steps",
+   "source": [
+    "AAOS ROCK: Tibial Shaft Fractures (p.14)"
+   ]
+  },
+  "D28": {
+   "text": "Release the anterior compartment fascia about 1 cm anterior to the septum, and the lateral compartment fascia about 1 cm posterior to it, preserving the superficial peroneal nerve.",
+   "kind": "draft:key_steps",
+   "source": [
+    "AAOS ROCK: Tibial Shaft Fractures (p.14)"
+   ]
+  },
+  "D29": {
+   "text": "Extend each fascial release the full length of the compartment, proximally and distally, with long scissors (for example a push-cut technique) under direct vision.",
+   "kind": "draft:key_steps",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D30": {
+   "text": "Through the medial incision, protect the saphenous structures and open the superficial posterior (gastrocnemius-soleus) fascia along its length.",
+   "kind": "draft:key_steps",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Posteromedial approach to the tibial shaft",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Posteromedial approach to the tibial shaft"
+   ]
+  },
+  "D31": {
+   "text": "Elevate the soleus off the posterior tibia to reach and release the deep posterior compartment (FDL, tibialis posterior, FHL), which lies mainly in the distal two-thirds of the leg.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: leg-compartment-syndrome — Deep posterior compartment release requiring soleus elevation",
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.733)"
+   ]
+  },
+  "D32": {
+   "text": "Assess the muscle in each compartment for viability (colour, consistency, contractility, bleeding). Debride clearly necrotic muscle and leave questionable muscle for second look.",
+   "kind": "draft:key_steps",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D33": {
+   "text": "Stabilize an associated tibial fracture in the same procedure, for example with external fixation.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: leg-compartment-syndrome — Concomitant fracture fixation with fasciotomy in tibial fractures"
+   ]
+  },
+  "D34": {
+   "text": "Leave skin and fascia open and apply a sterile dressing (moist dressings or negative-pressure dressing per surgeon preference).",
+   "kind": "draft:key_steps",
+   "source": [
+    "AAOS ROCK: Compartment Syndrome (p.19)"
+   ]
+  },
+  "D35": {
+   "text": "Superficial peroneal nerve: in the lateral compartment, it exits the lateral compartment fascia and runs anteriorly in the distal third. Identify and protect it during anterior and lateral release.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "Orthobullets: leg-compartment-syndrome — Superficial peroneal nerve risk in single lateral perifibular fasciotomy",
+    "Orthobullets: leg-compartment-syndrome — Lateral compartment contents of the leg"
+   ]
+  },
+  "D36": {
+   "text": "Deep peroneal nerve and anterior tibial artery: in the anterior compartment, posterior to tibialis anterior. In the distal third they meet the lateral tibia.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "Orthobullets: leg-compartment-syndrome — Anterior compartment neurovascular structures",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Anterolateral approach to the tibial shaft"
+   ]
+  },
+  "D37": {
+   "text": "Tibial nerve, posterior tibial vessels and peroneal vessels lie in the deep posterior compartment. They are at risk while elevating the soleus and opening the deep fascia.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "Orthobullets: leg-compartment-syndrome — Structures within the deep posterior compartment of the leg (list of 6)",
+    "Orthobullets: leg-compartment-syndrome — Anterior compartment neurovascular structures"
+   ]
+  },
+  "D38": {
+   "text": "Saphenous vein and nerve are at risk in the medial incision. Mobilize them anteriorly.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Posteromedial approach to the tibial shaft",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Posteromedial approach to the tibial shaft"
+   ]
+  },
+  "D39": {
+   "text": "Common peroneal nerve at the fibular neck: keep the proximal end of the perifibular incision distal to the fibular neck.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "Orthobullets: leg-compartment-syndrome — Superficial peroneal nerve risk in single lateral perifibular fasciotomy"
+   ]
+  },
+  "D40": {
+   "text": "Single-incision and dual-incision fasciotomies are associated with equivalent outcomes. The choice is per surgeon preference and soft-tissue condition.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "AAOS ROCK: Compartment Syndrome (p.19)",
+    "Orthobullets: leg-compartment-syndrome — Operative incision approach for exertional compartment syndrome"
+   ]
+  },
+  "D41": {
+   "text": "Stabilize associated tibial fractures together with the fasciotomy. In damage-control situations, especially open fractures, an external fixator may be more appropriate than intramedullary nailing.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: leg-compartment-syndrome — Concomitant fracture fixation with fasciotomy in tibial fractures",
+    "Orthobullets: tibial-shaft-fractures — Damage control orthopaedics: external fixation vs nailing for open tibial fractures"
+   ]
+  },
+  "D42": {
+   "text": "Proximal tibial external fixator pins: the knee capsule inserts about 14 mm below the articular surface posteromedially and posterolaterally. Pins placed too proximally risk capsular penetration and septic arthritis.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: tibial-shaft-fractures — Proximal tibial pin placement: safe location and capsule penetration risk"
+   ]
+  },
+  "D43": {
+   "text": "Reamed versus unreamed nailing of closed tibial shaft fractures showed no increase in complications, including compartment syndrome, with reaming.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: tibial-shaft-fractures — Closed tibial shaft fracture: reamed vs unreamed nailing outcomes"
+   ]
+  },
+  "D44": {
+   "text": "Before closing the case, confirm all four compartments are open. Directly see deep posterior muscle, the compartment most commonly inadequately released.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "Orthobullets: leg-compartment-syndrome — Deep posterior compartment release requiring soleus elevation",
+    "Pocket Pimped"
+   ]
+  },
+  "D45": {
+   "text": "Interpret intraoperative pressures against the preoperative diastolic BP. Hypotension may make delta p spuriously low, so a low intraoperative value alone does not establish need for fasciotomy.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "Orthobullets: leg-compartment-syndrome — Leg compartment pressure interpretation during intraoperative anesthesia",
+    "AAOS ROCK: Compartment Syndrome (p.12)"
+   ]
+  },
+  "D46": {
+   "text": "Use the pre-sedation diastolic BP for anesthetized patients unless the procedure is prolonged (for example more than 4 hours).",
+   "kind": "draft:checkpoints",
+   "source": [
+    "AAOS ROCK: Compartment Syndrome (p.12)"
+   ]
+  },
+  "D47": {
+   "text": "A transient pressure rise during external fixator placement may drop delta p below 30 mmHg without progressing to compartment syndrome if it is not sustained.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "Orthobullets: leg-compartment-syndrome — Leg compartment pressure interpretation during intraoperative anesthesia"
+   ]
+  },
+  "D48": {
+   "text": "When measuring pressures with a fracture present, place the needle within 5 cm of the fracture site.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "Orthobullets: leg-compartment-syndrome — Leg compartment pressure measurement technique and reliability"
+   ]
+  },
+  "D49": {
+   "text": "Palpate the fascial edges proximally and distally to confirm there is no residual constricting band, and check that muscle bulges freely.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D50": {
+   "text": "Incomplete deep posterior release is the classic error. It cannot be done without proper soleus elevation, and a missed deep posterior compartment syndrome results in claw foot.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: leg-compartment-syndrome — Deep posterior compartment release requiring soleus elevation",
+    "AAOS ROCK: Compartment Syndrome (p.19)"
+   ]
+  },
+  "D51": {
+   "text": "Delay worsens outcome. Function is inversely related to duration of elevated pressure, and late myonecrosis and scarring cause significant functional limitation.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: leg-compartment-syndrome — Functional prognosis after leg compartment syndrome",
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.571)"
+   ]
+  },
+  "D52": {
+   "text": "Relying on an absolute pressure of 30 mmHg alone is poorly specific and may lead to unnecessary fasciotomies; delta p is more reliable.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: leg-compartment-syndrome — Leg compartment syndrome delta-P versus absolute pressure as diagnostic criterion",
+    "AAOS ROCK: Compartment Syndrome (p.12)"
+   ]
+  },
+  "D53": {
+   "text": "A single one-time measurement is inadequate because pressures change. Repeated manometry over 2 hours or continuous monitoring is more reliable.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: leg-compartment-syndrome — Leg compartment syndrome serial versus single compartment pressure measurement"
+   ]
+  },
+  "D54": {
+   "text": "Pressure monitoring has poor interobserver reliability and technique errors are common.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: leg-compartment-syndrome — Leg compartment pressure measurement technique and reliability"
+   ]
+  },
+  "D55": {
+   "text": "Absent pain does not exclude compartment syndrome. Nerve injury, sedation and analgesia can all mask it.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: leg-compartment-syndrome — Pain alone does not exclude leg compartment syndrome",
+    "Orthobullets: leg-compartment-syndrome — Analgesia and sedation masking leg compartment syndrome during evaluation"
+   ]
+  },
+  "D56": {
+   "text": "Palpated compartment firmness is insensitive; do not rely on it alone in obtunded patients.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: leg-compartment-syndrome — Leg compartment syndrome diagnosis in obtunded or sedated patients"
+   ]
+  },
+  "D57": {
+   "text": "Pulselessness, pallor, paresthesias and paralysis are late findings. Pulselessness and pallor suggest arterial compromise; do not wait for them.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: leg-compartment-syndrome — Late indicators of established leg compartment syndrome",
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.733)"
+   ]
+  },
+  "D58": {
+   "text": "After tibial nailing, delta p may rise postoperatively once anesthetic hypotension resolves. Continue serial exams and pressures as needed when intraoperative delta p was low.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: leg-compartment-syndrome — Delta pressure in fasciotomy decisions and postoperative monitoring",
+    "Orthobullets: tibial-shaft-fractures — Intramedullary nailing of tibial shaft fractures: compartment syndrome risk"
+   ]
+  },
+  "D59": {
+   "text": "Early wound closure is associated with recurrent compartment syndrome.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "AAOS ROCK: Compartment Syndrome (p.19)"
+   ]
+  },
+  "D60": {
+   "text": "Rhabdomyolysis may follow crush injury or untreated compartment syndrome. Myoglobinuria (dark urine) can lead to renal failure.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.733)"
+   ]
+  },
+  "D61": {
+   "text": "Return to the OR at 48-72 hours for debridement of nonviable tissue. Primary closure is typically at 4-5 days; split-thickness skin graft after 7 days if closure is not possible.",
+   "kind": "draft:postop",
+   "source": [
+    "AAOS ROCK: Compartment Syndrome (p.19)"
+   ]
+  },
+  "D62": {
+   "text": "Prioritize closure of the incision covering exposed bone, for example the medial leg wound.",
+   "kind": "draft:postop",
+   "source": [
+    "AAOS ROCK: Compartment Syndrome (p.19)"
+   ]
+  },
+  "D63": {
+   "text": "Splint the ankle in neutral to prevent equinus contracture. Keep the limb roughly at heart level rather than markedly elevated.",
+   "kind": "draft:postop",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D64": {
+   "text": "Monitor CK, urine colour and renal function, and maintain hydration per protocol.",
+   "kind": "draft:postop",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D65": {
+   "text": "Weight bearing and range of motion are dictated by fracture fixation and wound status. Begin knee, ankle and toe motion as soon as wounds and fixation allow.",
+   "kind": "draft:postop",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D66": {
+   "text": "Flexible foot drop from weak or devitalized dorsiflexors after anterior compartment syndrome is commonly managed with bracing and therapy. Bracing limits ankle motion and can be uncomfortable.",
+   "kind": "draft:postop",
+   "source": [
+    "Orthobullets: leg-compartment-syndrome — Flexible foot drop after anterior compartment syndrome management"
+   ]
+  },
+  "D67": {
+   "text": "Acute compartment syndrome is a clinical diagnosis and an emergency; treat with emergent four-compartment fasciotomy without delaying for confirmatory testing when suspicion is high.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D68": {
+   "text": "Delta p (diastolic minus compartment pressure) less than 30 mmHg supports fasciotomy; absolute pressure alone is poorly specific.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D69": {
+   "text": "Under anesthesia, compare compartment pressures with the preoperative diastolic BP, because intraoperative hypotension spuriously lowers delta p.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D70": {
+   "text": "Pain out of proportion is the earliest symptom and pain with passive stretch the most sensitive sign; pulselessness, pallor, paresthesia and paralysis are late.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D71": {
+   "text": "Two-incision fasciotomy uses an anterolateral incision halfway between the tibial crest and fibula, and a medial incision just posterior to the posteromedial tibial border.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D72": {
+   "text": "The deep posterior compartment is the one most commonly inadequately released; it requires elevating the soleus off the posterior tibia.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D73": {
+   "text": "Protect the superficial peroneal nerve where it exits the lateral compartment fascia in the distal third of the leg.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D74": {
+   "text": "Leave wounds open, return at 48-72 hours for debridement, and close at about 4-5 days or skin graft after 7 days; early closure risks recurrence.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D75": {
+   "text": "Q: Name the four leg compartments and the nerve in each. A: Anterior compartment: deep peroneal nerve, with the anterior tibial artery. Lateral compartment: superficial peroneal nerve. Superficial posterior compartment: gastrocnemius, soleus, plantaris; no major nerve trunk. Deep posterior compartment: tibial nerve, posterior tibial vessels and peroneal vessels.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D76": {
+   "text": "Q: What muscles are in the anterior, lateral and deep posterior compartments? A: Anterior: tibialis anterior, EHL, EDL, peroneus tertius. Lateral: peroneus longus and brevis. Deep posterior: tibialis posterior, FDL, FHL.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D77": {
+   "text": "Q: What is the earliest symptom, and what is the most sensitive exam finding? A: Pain out of proportion to the injury is the earliest symptom. Pain with passive stretch of the compartment's muscles is the most sensitive exam finding.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D78": {
+   "text": "Q: How do you calculate delta p, and what threshold supports fasciotomy? A: Delta p is diastolic BP minus compartment pressure. A value less than 30 mmHg supports fasciotomy. Under anesthesia, use the pre-induction diastolic BP, because intraoperative diastolic BP may be falsely low (about 18 mmHg).",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D79": {
+   "text": "Q: Why not just use an absolute pressure of 30 mmHg? A: An isolated absolute pressure above 30 mmHg is poorly specific and may lead to many unnecessary fasciotomies. Delta p is considered more reliable.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D80": {
+   "text": "Q: Where are the incisions for a two-incision fasciotomy, and what does each release? A: Anterolateral incision: halfway between the tibial crest and fibula; releases the anterior and lateral compartments. Medial incision: just posterior to the posteromedial tibial border; releases the superficial and deep posterior compartments.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D81": {
+   "text": "Q: Which compartment is most often inadequately released, and how do you get into it? A: The deep posterior compartment. Through the medial incision, elevate the soleus off the posterior tibia to reach it.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D82": {
+   "text": "Q: Which compartment is most commonly involved? A: The anterior compartment is almost always involved; the lateral compartment is second.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D83": {
+   "text": "Q: Which nerve do you worry about in the lateral incision, and where is it? A: The superficial peroneal nerve. It exits the lateral compartment fascia and runs anteriorly in the distal third of the leg, so identify and protect it.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D84": {
+   "text": "Q: What sensory deficits localize to which compartment? A: First webspace numbness points to the deep peroneal nerve and the anterior compartment. Dorsal foot numbness points to the superficial peroneal nerve and the lateral compartment.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D85": {
+   "text": "Q: How long can muscle tolerate ischemia? A: Muscle tolerates about 4 hours well. The result is uncertain by 6 hours, and damage is irreversible after 8 hours. In uncertain cases, repeat the exam at least hourly.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D86": {
+   "text": "Q: How is the fasciotomy wound managed afterwards? A: Leave skin and fascia open with a sterile dressing. Return to the OR at 48-72 hours for debridement. Close primarily at about 4-5 days, or skin graft after 7 days. Early closure risks recurrence.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D87": {
+   "text": "Q: When do you do a fasciotomy at the time of vascular surgery? A: In most cases during the same operation as a temporizing shunt, or at vascular repair after a long period of ischemia, to avoid reperfusion compartment syndrome.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D88": {
+   "text": "Q: Single-incision versus dual-incision: which is better? A: Outcomes are equivalent. The single lateral perifibular incision reaches the deep posterior compartment by following the interosseous membrane from the posterior fibula.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D89": {
+   "text": "Q: How do you diagnose compartment syndrome in an intubated polytrauma patient? A: The exam is unreliable, so measure pressures. Continuous monitoring is the most effective objective method; a slit catheter in the anterior compartment has an estimated sensitivity of 94% and specificity of 98%.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "F1": {
+   "text": "A delta p (diastolic blood pressure minus intracompartmental pressure) less than 30 mmHg indicates compartment syndrome and supports fasciotomy. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Delta P below 30 mmHg diagnoses compartment syndrome"
+   ]
+  },
+  "F2": {
+   "text": "In obtunded or intubated patients, continuous compartment pressure monitoring is the most effective objective method for diagnosing acute compartment syndrome. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Measure compartment pressure in obtunded or sedated patients"
+   ]
+  },
+  "F3": {
+   "text": "Acute compartment syndrome after pediatric tibial shaft fracture is diagnosed clinically using the three As: anxiety, agitation, and increasing analgesic requirement, because classic adult pain findings are unreliable in young or non-verbal patients. (board fact, tested 2x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Children and young patients: rely on analgesia and agitation signs"
+   ]
+  },
+  "F4": {
+   "text": "Elevated lateral compartment pressure in acute leg compartment syndrome typically produces numbness of the dorsum of the foot involving the hallux, 3rd, and 4th toes due to superficial peroneal nerve compromise. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Lateral compartment syndrome causes superficial peroneal numbness"
+   ]
+  },
+  "F5": {
+   "text": "Intraoperative compartment pressure measurements taken during hypotension may spuriously underestimate delta pressure, so a low intraoperative delta pressure alone does not establish need for fasciotomy. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Intraoperative hypotension falsely lowers delta pressure"
+   ]
+  },
+  "F6": {
+   "text": "Compartment syndrome initially results from decreased venous outflow relative to arterial inflow, causing rising compartment pressure that later compromises arterial perfusion. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Venous outflow failure drives compartment pressure rise"
+   ]
+  },
+  "F7": {
+   "text": "Pain out of proportion to the injury, exacerbated by passive stretch of the muscles in the compartment, is the most sensitive finding of compartment syndrome. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Pain out of proportion is the most sensitive early sign"
+   ]
+  },
+  "F8": {
+   "text": "In a casted lower leg, neutral to about 30 degrees of plantar flexion is the ankle position associated with the safest compartment pressures. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Cast ankle position minimizes compartment pressure"
+   ]
+  },
+  "F9": {
+   "text": "The most accurate way to diagnose compartment syndrome is measuring the differential pressure (diastolic blood pressure minus intracompartmental pressure), termed delta p. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Delta pressure is the most accurate diagnostic measure"
+   ]
+  },
+  "F10": {
+   "text": "In the single lateral perifibular approach for leg compartment syndrome, the superficial peroneal nerve is at risk at the proximal end of the incision and must be identified and protected. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Superficial peroneal nerve at risk in lateral approach"
+   ]
+  },
+  "F11": {
+   "text": "In dual incision leg fasciotomy via the medial approach, the soleus is elevated off the posterior tibia to gain access to the deep posterior compartment. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Soleus elevation accesses deep posterior compartment"
+   ]
+  },
+  "F12": {
+   "text": "In a patient with clinical acute leg compartment syndrome, immediate fasciotomy of all four leg compartments is recommended. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Fasciotomy must release all four leg compartments"
+   ]
+  },
+  "F13": {
+   "text": "Intracompartmental pressure monitoring has poor interobserver reliability, and measurement technique errors are common, which narrows its indications. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Intracompartmental pressure monitoring has poor interobserver reliability"
+   ]
+  },
+  "F14": {
+   "text": "Younger age (roughly under 20 to 29 years) is the strongest patient-level risk factor for tibial shaft compartment syndrome, with the highest prevalence in patients aged 12-19 years. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Younger age is strongest risk factor for tibial compartment syndrome"
+   ]
+  },
+  "F15": {
+   "text": "Mechanism of injury is not the best predictor of pediatric compartment syndrome development or diagnosis. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Mechanism of injury does not predict pediatric compartment syndrome"
+   ]
+  },
+  "F16": {
+   "text": "Observation with serial clinical reassessment, rather than fasciotomy, is appropriate when the delta pressure exceeds 30 mmHg and the clinical picture is not unequivocally consistent with compartment syndrome. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Delta pressure above 30 mmHg with unclear picture: observe"
+   ]
+  },
+  "F17": {
+   "text": "Early compartment syndrome is initially managed by improving the limb perfusion pressure gradient, including treating hypotension, coagulopathy, vascular compromise, or external compression, with frequent reassessment. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Early management: restore limb perfusion pressure gradient"
+   ]
+  },
+  "F18": {
+   "text": "The superficial peroneal nerve is the only nerve located within the lateral compartment of the leg. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Superficial peroneal nerve is the only lateral compartment nerve"
+   ]
+  },
+  "F19": {
+   "text": "The posterolateral approach to the tibial shaft uses the internervous plane between the tibial nerve and the superficial peroneal nerve. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Posterolateral tibia approach uses tibial-superficial peroneal internervous plan"
+   ]
+  },
+  "F20": {
+   "text": "The superficial peroneal nerve runs in the lateral compartment of the leg and supplies sensation to the dorsum of the foot, including the hallux and 3rd and 4th toes. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Superficial peroneal nerve: lateral compartment, dorsal foot"
+   ]
+  },
+  "F21": {
+   "text": "In the posterolateral approach to the tibia, the flexor digitorum longus and tibialis posterior are detached from the posterior tibia and interosseous membrane and elevated to expose the bone. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Posterolateral tibia approach elevates FDL and tibialis posterior"
+   ]
+  },
+  "F22": {
+   "text": "For suspected compartment syndrome in a cast, loosening the cast by bivalving, spreading, or cutting underlying stockinette and softroll should be the first step in management. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: First step for cast compartment syndrome: loosen the cast"
+   ]
+  },
+  "F23": {
+   "text": "In children, acute compartment syndrome often presents with anxiety, agitation, and increased analgesic requirement (the three As) rather than classic adult signs. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Compartment syndrome in children presents with the three As"
+   ]
+  },
+  "F24": {
+   "text": "Once established compartment syndrome develops, emergent fasciotomy is indicated as the next step in management. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Established compartment syndrome requires emergent fasciotomy"
+   ]
+  },
+  "F25": {
+   "text": "Repeated needle manometry over 2 hours or continuous compartment pressure monitoring is more reliable for diagnosing compartment syndrome than a single pressure measurement. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Repeated or continuous pressure measurement beats single reading"
+   ]
+  },
+  "F26": {
+   "text": "In uncertain cases of suspected lower leg compartment syndrome, clinical examinations should be repeated at least every hour because irreversible damage may occur within 3 hours. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Repeat lower leg compartment exams hourly when uncertain"
+   ]
+  },
+  "F27": {
+   "text": "A compartment pressure within 30 mm Hg of diastolic pressure (delta P ≤30) indicates emergent fasciotomy. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Compartment pressure within 30 mmHg of diastolic: fasciotomy"
+   ]
+  },
+  "F28": {
+   "text": "Higher body mass index is an independent risk factor for acute compartment syndrome after pediatric tibial shaft fracture, possibly due to greater soft tissue bulk raising intracompartmental pressure. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Higher BMI raises pediatric tibial compartment syndrome risk"
+   ]
+  },
+  "F29": {
+   "text": "Compartment syndrome can present with diminished pulses, paresthesias, or calf tightness despite good pain control, so pain control alone does not exclude it. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Pain control alone does not exclude compartment syndrome"
+   ]
+  },
+  "F30": {
+   "text": "In young or otherwise unreliable patients who cannot give a dependable pain history, a high index of suspicion for compartment syndrome should exist and intracompartmental pressure monitoring should be performed when clinical findings are ambiguous. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Unreliable patients: measure compartment pressure if exam ambiguous"
+   ]
+  }
+ },
+ "common": {
+  "plan": "Emergent four-compartment fasciotomy for clinical acute leg compartment syndrome, with debridement of nonviable muscle, open wound management, and fixation of any associated tibial fracture.",
+  "indication": [
+   {
+    "text": "Acute compartment syndrome is an emergency: muscle tolerates about 4 hours of ischemia, is uncertain by 6, irreversible by 8. If suspicion is high, do not delay for testing.",
+    "cite": [
+     "D1",
+     "F24",
+     "D85"
+    ]
+   },
+   {
+    "text": "Delta p (diastolic BP minus compartment pressure) below 30 mmHg supports fasciotomy. Absolute pressure alone is poorly specific.",
+    "cite": [
+     "F1",
+     "D52"
+    ]
+   },
+   {
+    "text": "High-risk settings: adult closed tibial shaft fracture (especially comminuted, ballistic or crush), young men, tight casts, IV extravasation, burns.",
+    "cite": [
+     "D12",
+     "D13",
+     "D14"
+    ]
+   }
+  ],
+  "setup": [
+   {
+    "text": "Ask anesthesia for the pre-induction diastolic BP. Compare intraoperative delta p against it, because anesthetic diastolic BP runs low.",
+    "cite": [
+     "D15",
+     "D16"
+    ]
+   },
+   {
+    "text": "Regional blocks and PCA can mask evolving compartment syndrome. Flag any limb being observed rather than released.",
+    "cite": [
+     "D17"
+    ]
+   },
+   {
+    "text": "General anesthesia, supine, bump under ipsilateral hip. Prep the entire leg from above the knee to the toes.",
+    "cite": [
+     "D18"
+    ]
+   },
+   {
+    "text": "Tourniquet use varies. If one is placed, leave it uninflated to avoid adding ischemic time.",
+    "cite": [
+     "D19"
+    ]
+   },
+   {
+    "text": "Have fluoroscopy and an external fixator (or definitive fixation) available if the tibia will be stabilized in the same sitting.",
+    "cite": [
+     "D20",
+     "D33"
+    ]
+   }
+  ],
+  "approach": {
+   "name": "Two-incision: anterolateral and medial",
+   "incision": {
+    "text": "Anterolateral incision halfway between tibial crest and fibula. Medial incision 1-2 cm posterior to the posteromedial tibial border. Make both long, spanning most of the compartment length.",
+    "cite": [
+     "D21",
+     "D22",
+     "D26",
+     "D71"
+    ]
+   },
+   "intervals": [
+    {
+     "text": "Anterolateral: release anterior compartment about 1 cm anterior to the intermuscular septum and lateral compartment about 1 cm posterior to it.",
+     "cite": [
+      "D27",
+      "D28"
+     ]
+    },
+    {
+     "text": "Medial: mobilize saphenous vein and nerve anteriorly, then open the superficial posterior (gastrocnemius-soleus) fascia along its length.",
+     "cite": [
+      "D23",
+      "D30"
+     ]
+    },
+    {
+     "text": "Medial: elevate the soleus off the posterior tibia to reach the deep posterior compartment (FDL, tibialis posterior, FHL).",
+     "cite": [
+      "D31",
+      "F11"
+     ]
+    }
+   ],
+   "exposure": [
+    {
+     "text": "Identify the septum, often through a small transverse fascial window.",
+     "cite": [
+      "D27"
+     ]
+    },
+    {
+     "text": "Extend each release the full length of its compartment, proximally and distally, with long scissors (push-cut) under direct vision.",
+     "cite": [
+      "D29"
+     ]
+    }
+   ]
+  },
+  "steps": [
+   {
+    "title": "Anterolateral skin and septum",
+    "text": "Make the anterolateral skin incision and identify the septum between anterior and lateral compartments.",
+    "cite": [
+     "D27"
+    ]
+   },
+   {
+    "title": "Anterior and lateral fascia",
+    "text": "Release anterior fascia about 1 cm anterior to the septum and lateral fascia about 1 cm posterior to it, full length. Protect the superficial peroneal nerve.",
+    "cite": [
+     "D28",
+     "D29",
+     "F18"
+    ]
+   },
+   {
+    "title": "Medial exposure",
+    "text": "Make the medial incision. Mobilize saphenous vein and nerve anteriorly before incising fascia.",
+    "cite": [
+     "D23",
+     "D38"
+    ]
+   },
+   {
+    "title": "Superficial posterior fascia",
+    "text": "Open the gastrocnemius-soleus fascia along its full length.",
+    "cite": [
+     "D30"
+    ]
+   },
+   {
+    "title": "Deep posterior compartment",
+    "text": "Elevate the soleus off the posterior tibia and release FDL, tibialis posterior and FHL under vision.",
+    "cite": [
+     "D31",
+     "D72"
+    ]
+   },
+   {
+    "title": "Muscle viability",
+    "text": "Assess each compartment for colour, consistency, contractility and bleeding. Debride clearly necrotic muscle; mark questionable muscle for second look.",
+    "cite": [
+     "D32"
+    ]
+   },
+   {
+    "title": "Fixation of tibia",
+    "text": "Stabilize any associated tibial fracture in the same procedure, for example with external fixation.",
+    "cite": [
+     "D33"
+    ]
+   },
+   {
+    "title": "Confirm release",
+    "text": "Palpate fascial edges proximally and distally for residual constricting bands. Confirm muscle bulges freely in all four compartments.",
+    "cite": [
+     "D44",
+     "D49"
+    ]
+   },
+   {
+    "title": "Leave open",
+    "text": "Leave skin and fascia open and apply a sterile dressing (moist or negative-pressure per surgeon preference).",
+    "cite": [
+     "D34"
+    ]
+   }
+  ],
+  "decisions": [
+   {
+    "title": "Tibia fixation method?",
+    "text": "In damage-control situations, especially open fractures, external fixation may be more appropriate than intramedullary nailing.",
+    "cite": [
+     "D41"
+    ]
+   },
+   {
+    "title": "Questionable muscle?",
+    "text": "Debride clearly necrotic muscle only. Leave questionable muscle and plan a second look at 48-72 hours.",
+    "cite": [
+     "D32",
+     "D61"
+    ]
+   },
+   {
+    "title": "Low intraoperative delta p?",
+    "text": "Low delta p during hypotension does not establish need for fasciotomy. Interpret against pre-operative diastolic BP.",
+    "cite": [
+     "F5",
+     "D45"
+    ]
+   },
+   {
+    "title": "Vascular surgery involved?",
+    "text": "Perform fasciotomy with a temporizing shunt, or at vascular repair after long ischemia, to avoid reperfusion compartment syndrome.",
+    "cite": [
+     "D9",
+     "D10"
+    ]
+   }
+  ],
+  "danger": [
+   {
+    "structure": "Superficial peroneal nerve",
+    "when": "Lateral release, distal third of leg, where it exits the lateral compartment fascia.",
+    "protect": "Identify it before releasing the lateral fascia and keep the release just posterior to the septum.",
+    "cite": [
+     "D35",
+     "D73"
+    ]
+   },
+   {
+    "structure": "Deep peroneal nerve and anterior tibial artery",
+    "when": "Anterior release, posterior to tibialis anterior; they meet the lateral tibia distally.",
+    "protect": "Release fascia only 1 cm anterior to the septum and stay in the anterior compartment.",
+    "cite": [
+     "D36",
+     "D28"
+    ]
+   },
+   {
+    "structure": "Tibial nerve, posterior tibial and peroneal vessels",
+    "when": "Elevating the soleus and opening the deep posterior fascia.",
+    "protect": "Elevate the soleus under direct vision and open deep fascia in line with the vessels, not across them.",
+    "cite": [
+     "D37",
+     "D31"
+    ]
+   },
+   {
+    "structure": "Saphenous vein and nerve",
+    "when": "Medial incision.",
+    "protect": "Mobilize them anteriorly before incising the fascia.",
+    "cite": [
+     "D38",
+     "D23"
+    ]
+   }
+  ],
+  "postop": {
+   "immobilization": "Splint the ankle in neutral to prevent equinus. Keep the limb roughly at heart level, not markedly elevated.",
+   "weight_bearing": "Set by fracture fixation and wound status. Not defined in evidence; confirm with attending.",
+   "motion": "Begin knee, ankle and toe motion as soon as wounds and fixation allow.",
+   "dvt": "Chemoprophylaxis not addressed in evidence. Follow institutional protocol and confirm with attending.",
+   "follow_up": "Return to OR at 48-72 hours for debridement. Primary closure about 4-5 days; split-thickness graft after 7 days if closure not possible.",
+   "red_flags": [
+    "Rising pain, pain on passive stretch, or tense compartments after fasciotomy: reassess exam and pressures for recurrence.",
+    "Dark urine, rising CK or falling renal function: rhabdomyolysis and renal failure risk.",
+    "Flexible foot drop from weak dorsiflexors: bracing and therapy are common."
+   ],
+   "ask_attending": [
+    "Second-look timing and closure plan: 48-72 h debridement, closure at 4-5 days or graft at 7 days?",
+    "Dressing choice: moist or negative pressure?",
+    "Weight bearing and fixation plan for the tibia?",
+    "Chemoprophylaxis and CK/urine monitoring schedule?"
+   ],
+   "cite": [
+    "D61",
+    "D34",
+    "D63",
+    "D64",
+    "D65",
+    "D66"
+   ]
+  },
+  "must_know": [
+   {
+    "text": "Delta p below 30 mmHg supports fasciotomy. Under anesthesia, compare against the pre-operative diastolic BP.",
+    "cite": [
+     "F1",
+     "F5",
+     "D15"
+    ]
+   },
+   {
+    "text": "Clinical acute leg compartment syndrome: open all four compartments immediately.",
+    "cite": [
+     "F12",
+     "D2"
+    ]
+   },
+   {
+    "text": "Pain out of proportion is the earliest symptom. Pain on passive stretch is the most sensitive sign. Pulselessness and paralysis are late.",
+    "cite": [
+     "F7",
+     "D70",
+     "D57"
+    ]
+   },
+   {
+    "text": "The deep posterior compartment is the one most commonly inadequately released. Release it by elevating the soleus off the posterior tibia.",
+    "cite": [
+     "D72",
+     "D50"
+    ]
+   },
+   {
+    "text": "Protect the superficial peroneal nerve where it exits the lateral compartment fascia in the distal third of the leg.",
+    "cite": [
+     "D73",
+     "F18"
+    ]
+   },
+   {
+    "text": "Leave wounds open. Return at 48-72 hours for debridement. Early closure risks recurrence.",
+    "cite": [
+     "D74",
+     "D59"
+    ]
+   }
+  ],
+  "oral_questions": [
+   {
+    "q": "What is delta p, and what value supports fasciotomy?",
+    "a": "Diastolic BP minus compartment pressure. Less than 30 mmHg supports fasciotomy.",
+    "cite": [
+     "F1",
+     "D78"
+    ]
+   },
+   {
+    "q": "Why use the pre-induction diastolic BP in the OR?",
+    "a": "Anesthetic diastolic BP runs low (about 18 mmHg), which spuriously lowers delta p.",
+    "cite": [
+     "D16",
+     "F5"
+    ]
+   },
+   {
+    "q": "Which compartment is most often inadequately released, and how do you reach it?",
+    "a": "Deep posterior. Elevate the soleus off the posterior tibia through the medial incision.",
+    "cite": [
+     "D81",
+     "F11"
+    ]
+   },
+   {
+    "q": "Which nerve is at risk in the lateral release?",
+    "a": "Superficial peroneal nerve, in the distal third where it exits the lateral compartment fascia.",
+    "cite": [
+     "D83",
+     "F20"
+    ]
+   },
+   {
+    "q": "When would you do fasciotomy during a vascular case?",
+    "a": "With a temporizing shunt, or at vascular repair after long ischemia, to avoid reperfusion compartment syndrome.",
+    "cite": [
+     "D87"
+    ]
+   },
+   {
+    "q": "How is the wound managed afterwards?",
+    "a": "Leave open. Debride at 48-72 h. Close about 4-5 days or graft after 7 days.",
+    "cite": [
+     "D86"
+    ]
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "two_incision",
+   "label": "Two-incision (anterolateral + medial)",
+   "your_case": "Standard four-compartment release through an anterolateral and a medial incision.",
+   "match_terms": [
+    "two incision",
+    "two-incision",
+    "dual incision",
+    "anterolateral",
+    "medial incision",
+    "standard"
+   ],
+   "is_default": true,
+   "plan": "Anterolateral incision releases anterior and lateral compartments. Medial incision releases superficial and deep posterior compartments.",
+   "approach_name": "",
+   "approach_notes": [
+    {
+     "text": "Anterolateral incision halfway between tibial crest and fibula. Medial incision just posterior to the posteromedial tibial border.",
+     "cite": [
+      "D21",
+      "D22"
+     ]
+    },
+    {
+     "text": "Place the medial incision so the soleus can be reached and elevated off the posterior tibia.",
+     "cite": [
+      "D22",
+      "D31"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Anterolateral fascial release: open anterior fascia about 1 cm anterior to the septum and lateral fascia about 1 cm posterior to it.",
+     "check": "Muscle bulges through full length. Superficial peroneal nerve identified and preserved in the distal third.",
+     "mistake": "Releasing on the septum or too deep risks superficial and deep peroneal nerve or artery injury and an incomplete release.",
+     "cite": [
+      "D28",
+      "D35"
+     ]
+    },
+    {
+     "step": "Medial soleus elevation: lift the soleus off the posterior tibia and release the deep posterior compartment.",
+     "check": "Deep posterior muscle (FDL, tibialis posterior, FHL) visible full length after release.",
+     "mistake": "Incomplete deep posterior release is the classic error. It leads to missed deep compartment syndrome and claw foot.",
+     "cite": [
+      "D31",
+      "D50"
+     ]
+    },
+    {
+     "step": "Medial exposure: mobilize saphenous vein and nerve anteriorly before incising fascia.",
+     "check": "Saphenous structures move freely out of the field before the superficial posterior fascia is opened.",
+     "mistake": "Injury to the saphenous vein or nerve from incising fascia over it.",
+     "cite": [
+      "D23",
+      "D38"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Medial incision placement?",
+     "text": "Place the medial incision 1-2 cm behind the posteromedial tibial border so the deep posterior compartment is reachable.",
+     "cite": [
+      "D22"
+     ]
+    }
+   ],
+   "danger": [],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "If the tibia is exposed, prioritize closure of the medial incision covering the bone at definitive closure.",
+     "cite": [
+      "D62"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "single_perifibular",
+   "label": "Single lateral perifibular incision",
+   "your_case": "All four compartments released through one incision along the posterior fibula. Chosen per surgeon and soft-tissue condition.",
+   "match_terms": [
+    "single incision",
+    "single-incision",
+    "perifibular",
+    "one incision",
+    "lateral incision only",
+    "fibula incision"
+   ],
+   "is_default": false,
+   "plan": "One incision along the posterior fibula releases lateral and posterior compartments. The deep posterior is reached by following the interosseous membrane from the posterior fibula.",
+   "approach_name": "Single perifibular (posterolateral to fibula) incision",
+   "approach_notes": [
+    {
+     "text": "Incise just posterior and parallel to the fibula, starting distal to the fibular neck and extending toward the lateral malleolus tip.",
+     "cite": [
+      "D24"
+     ]
+    },
+    {
+     "text": "Raise anterior and posterior skin flaps to reach the compartments. Keep the incision long enough to avoid a constricting envelope.",
+     "cite": [
+      "D25",
+      "D26"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Proximal end of incision: start distal to the fibular neck and identify the superficial peroneal nerve before deepening.",
+     "check": "Incision begins distal to the fibular neck. Superficial peroneal nerve seen before fascia is opened.",
+     "mistake": "Proximal incision at the neck risks common peroneal and superficial peroneal nerve injury.",
+     "cite": [
+      "D39",
+      "F10"
+     ]
+    },
+    {
+     "step": "Deep posterior access: retract lateral and superficial posterior compartments and follow the interosseous membrane from the posterior fibula.",
+     "check": "Interosseous membrane identified. Deep posterior muscle visible through full length.",
+     "mistake": "Missed or incomplete deep posterior release, which leads to claw foot.",
+     "cite": [
+      "D25",
+      "D50"
+     ]
+    },
+    {
+     "step": "Anterior compartment release through the flap: open fascia full length.",
+     "check": "Anterior muscle bulges freely along the length. Deep peroneal nerve and anterior tibial artery protected.",
+     "mistake": "Incomplete anterior release leaves the anterior compartment constricted.",
+     "cite": [
+      "D29",
+      "D36"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Single or dual incision?",
+     "text": "Outcomes are equivalent. Choose per surgeon preference and soft-tissue condition.",
+     "cite": [
+      "D40"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Common peroneal nerve",
+     "when": "Proximal end of perifibular incision at the fibular neck.",
+     "protect": "Keep the proximal end distal to the fibular neck.",
+     "cite": [
+      "D39"
+     ]
+    },
+    {
+     "structure": "Deep peroneal nerve and anterior tibial artery",
+     "when": "Anterior release through the lateral flap.",
+     "protect": "Release fascia under vision, staying anterior to the septum.",
+     "cite": [
+      "D36"
+     ]
+    },
+    {
+     "structure": "Tibial nerve, posterior tibial and peroneal vessels",
+     "when": "Following the interosseous membrane to reach the deep posterior compartment.",
+     "protect": "Retract under direct vision along the interosseous membrane.",
+     "cite": [
+      "D37",
+      "D25"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Confirm the skin flaps are not constricting after release. Long incisions prevent the skin acting as an envelope.",
+     "cite": [
+      "D26"
+     ]
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  "Conflict: F26 says irreversible damage may occur within 3 hours; D85 says irreversible after 8 hours. Board fact F26 used for exam frequency; ischemia tolerance not resolved.",
+  "Conflict: F27 gives delta P ≤30 while F1 gives <30. F1 used.",
+  "Weight-bearing duration, immobilization length and tibial fixation specifics are not in the evidence.",
+  "DVT chemoprophylaxis is not addressed in the evidence.",
+  "Tourniquet preference and pre-op pressure protocol timing are surgeon-dependent and not defined.",
+  "Pressure monitoring device/technique details (needle placement within 5 cm of fracture only) are partially covered; no measurement intervals beyond 2-hour repeat."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 1
+  }
+ ]
+}

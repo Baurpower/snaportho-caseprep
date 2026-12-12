@@ -1,0 +1,1237 @@
+{
+ "format_version": 1,
+ "slug": "posterior_lumbar_decompression_fusion",
+ "status": "ai_brief",
+ "prompt_version": "brief-v1",
+ "model": "claude-haiku-5-5",
+ "generated_at": "2026-12-09T04:56:45Z",
+ "evidence_base": "certified",
+ "approach_ids": [],
+ "evidence": {
+  "D1": {
+   "text": "Posterior midline approach for lumbar decompression (laminectomy, foraminotomy, discectomy), nerve root exploration, and instrumented fusion (pedicle screws, interbody or posterolateral). Key anatomy: spinous processes, lamina, facet/pars, ligamentum flavum, traversing and exiting nerve roots, dura/cauda equina, and pedicle screw starting points (intersection of transverse process and facet). Level identification wit",
+   "kind": "certified:overview",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D2": {
+   "text": "Posterior midline exposure: incision over the spinous processes at the target level(s). Iliac crest highest point approximates L4-5 interspace (useful landmark). Incise lumbodorsal fascia to the spinous process tip, preserve the interspinous ligament if possible. Detach paraspinal muscles (erector spinae / multifidus) subperiosteally from the spinous process and lamina out to the facet joint and transverse process.",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D3": {
+   "text": "Ligamentum flavum: attaches to the undersurface of the lamina above from about its midpoint down and the superior edge of the lamina below. Resection begins at the midline or lateral edge; it is thinner in the midline and thicker laterally. Removal exposes the dura and traversing nerve root in the lateral recess.",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D4": {
+   "text": "Neural elements: the thecal sac (dura/cauda equina) lies in the central canal. Traversing nerve root (e.g., L5 root at L4-5) is medial in the lateral recess and exits under the pedicle of the level below. Exiting nerve root (L4 at L4-5) exits through the foramen above the disc. Decompression must address both central stenosis (lamina/flavum) and lateral recess/foraminal stenosis (facet, ligamentum, disc).",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D5": {
+   "text": "Facet and pars anatomy for decompression and fusion: the pars interarticularis is the isthmus between superior and inferior articular processes. Over-resection of the pars or facet during decompression can cause iatrogenic instability. For fusion, pedicle screws start at the intersection of the transverse process and the facet (or mammillary process); trajectory is ~15-20° medial (convergent) and 10-15° caudal on lat",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D6": {
+   "text": "Pedicle screw landmarks and medial breach risk: the pedicle is bounded medially by the thecal sac and traversing root. A medial breach (too medial starting point or trajectory) can injure the dura or nerve root. The safe starting point is the upslope of the transverse process at the facet junction; confirm with AP fluoro (screw should not cross the medial pedicle border on AP before entering the body).",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D7": {
+   "text": "Vascular and epidural anatomy: epidural veins are prominent in the lateral recess and foramen; bleeding can obscure the nerve root and dura. Bone wax, bipolar, and hemostatic agents are used. The anterior structures (great vessels, sympathetic chain) are not directly exposed but are at risk with anterior perforation by screws or aggressive disc work.",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D8": {
+   "text": "Dura / cauda equina (thecal sac)",
+   "kind": "certified:structures_at_risk",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D9": {
+   "text": "Traversing and exiting nerve roots (lateral recess and foramen)",
+   "kind": "certified:structures_at_risk",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D10": {
+   "text": "Pedicle medial wall (and traversing root / dura with medial breach)",
+   "kind": "certified:structures_at_risk",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D11": {
+   "text": "Epidural veins and bone bleeding (lateral recess / foramen)",
+   "kind": "certified:structures_at_risk",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D12": {
+   "text": "Iliac crest (highest point ~ L4-5 interspace for level identification)",
+   "kind": "certified:key_landmarks",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D13": {
+   "text": "Spinous processes (midline, palpable; confirm level with fluoro or needle)",
+   "kind": "certified:key_landmarks",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D14": {
+   "text": "Facet joint and transverse process junction (pedicle screw starting point)",
+   "kind": "certified:key_landmarks",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D15": {
+   "text": "Lateral edge of lamina / pars interarticularis (lateral recess decompression landmark)",
+   "kind": "certified:key_landmarks",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D16": {
+   "text": "Ligamentum flavum attachment (halfway up undersurface of superior lamina)",
+   "kind": "certified:key_landmarks",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D17": {
+   "text": "Wrong level surgery (failure to confirm with fluoro or iliac crest landmark before decompression)",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D18": {
+   "text": "Dural tear from aggressive flavum or lamina resection without developing the plane or protecting the dura",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D19": {
+   "text": "Medial pedicle screw breach (starting point too medial or trajectory too convergent) injuring traversing root or dura",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D20": {
+   "text": "Inadequate lateral recess or foraminal decompression (persistent radiculopathy from under-decompressed traversing or exiting root)",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D21": {
+   "text": "Over-resection of pars or facet without fusion leading to iatrogenic spondylolysis or instability",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D22": {
+   "text": "AP and lateral (or oblique) to confirm level (spinous process marker or needle) before incision or decompression.",
+   "kind": "certified:fluoroscopy_checkpoints",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D23": {
+   "text": "AP view during pedicle screw placement: starting point at transverse process-facet junction; screw should not cross medial pedicle border on AP until it has entered the vertebral body on lateral view.",
+   "kind": "certified:fluoroscopy_checkpoints",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D24": {
+   "text": "Final AP/lateral (and oblique if needed) to confirm screw position (no medial breach, appropriate depth, no anterior perforation), interbody cage position (if used), and alignment.",
+   "kind": "certified:fluoroscopy_checkpoints",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D25": {
+   "text": "{\"layer_name\": \"Superficial (skin to lumbodorsal fascia and spinous process)\", \"what_user_should_know\": \"Midline incision over the spinous processes at the planned levels (confirm with iliac crest landmark ~L4-5 and fluoro). Divide subcutaneous fat. Incise the lumbodorsal fascia in the midline down to the spinous process tip. Preserve the supraspinous and interspinous ligaments if the segment will not be fused or if ",
+   "kind": "certified:surgical_layers",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D26": {
+   "text": "{\"layer_name\": \"Paraspinal muscle elevation (to facet and transverse process)\", \"what_user_should_know\": \"Using Cobb or periosteal elevator, detach the erector spinae and multifidus subperiosteally from the spinous process and lamina, working laterally to the facet joint and base of the transverse process. Self-retaining retractors maintain exposure. The facet capsule is preserved unless fusion or decompression requi",
+   "kind": "certified:surgical_layers",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D27": {
+   "text": "{\"layer_name\": \"Deep bony and ligamentous decompression (flavum, lamina, lateral recess)\", \"what_user_should_know\": \"Remove spinous process (if needed). Resect lamina with Leksell rongeur or burr. Identify and resect ligamentum flavum (begin laterally or midline, develop plane with Woodson elevator between flavum and dura). Undercut the medial facet and lateral recess to decompress the traversing nerve root. Foramino",
+   "kind": "certified:surgical_layers",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D28": {
+   "text": "Dura / cauda equina immediately deep to ligamentum flavum and lamina - develop plane with blunt elevator, protect with cottonoid; tear causes CSF leak, headache, infection risk, possible root injury",
+   "kind": "certified:danger_zones",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D29": {
+   "text": "Traversing nerve root in lateral recess (medial to pedicle) - identify early, protect during flavum and facet resection; injury causes radiculopathy or motor deficit (e.g., foot drop)",
+   "kind": "certified:danger_zones",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D30": {
+   "text": "Medial pedicle wall during screw placement - starting point too medial or trajectory too convergent leads to breach and direct root/dura injury; confirm on AP fluoro (screw should not cross medial border until in body on lateral)",
+   "kind": "certified:danger_zones",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D31": {
+   "text": "Epidural veins in lateral recess/foramen - control with bipolar and hemostatics before using sharp instruments near neural structures; poor visualization is a major cause of dural/nerve injury",
+   "kind": "certified:danger_zones",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D32": {
+   "text": "Review the posterior lumbar approach OB page (12003) and the lumbar decompression modules (approach_lumbar_posterior, decompression_posterior_lumbar, nerve course) for flavum, neural elements, and pedicle landmarks (ignore any cervical content in the files)",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D33": {
+   "text": "Memorize: iliac crest ~L4-5, flavum attachment (halfway up undersurface), traversing root medial in lateral recess, pedicle screw start at TP-facet junction with convergent trajectory",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D34": {
+   "text": "Know the difference between traversing root (lateral recess, under pedicle of level below) and exiting root (foramen)",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D35": {
+   "text": "Review pimp on flavum resection technique, medial breach avoidance on AP fluoro, and sciatic-level protection maneuvers",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D36": {
+   "text": "Confirm the exact levels (MRI + plain films), planned decompression (central vs lateral recess vs foraminal), and fusion construct (screws only, TLIF/PLIF, etc.)",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D37": {
+   "text": "Be prepared to discuss dura protection, epidural vein control, and when to fuse vs decompress only",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "F1": {
+   "text": "Surgical decompression is indicated for lumbar spinal stenosis after failure of an appropriate trial of nonoperative care, which typically includes 3-6 months of physical therapy. (board fact, tested 5x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Decompression indicated after failed 3-6 months nonoperative care"
+   ]
+  },
+  "F2": {
+   "text": "Neurogenic claudication from lumbar spinal stenosis causes buttock and leg pain worsened by standing and walking and relieved by sitting or flexing the back. (board fact, tested 5x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Neurogenic claudication relieved by flexion and sitting"
+   ]
+  },
+  "F3": {
+   "text": "Fusion is generally reserved for lumbar spinal stenosis when concomitant instability, such as spondylolisthesis, is present; decompression alone is indicated for stenosis with a stable spine. (board fact, tested 5x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Fusion only when instability or spondylolisthesis is present"
+   ]
+  },
+  "F4": {
+   "text": "In lumbar spinal stenosis without spondylolisthesis, after failed initial nonoperative management, decompressive laminectomy with bilateral medial facetectomy and foraminotomy is the appropriate next step. (board fact, tested 4x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Laminectomy is mainstay for stenosis without instability"
+   ]
+  },
+  "F5": {
+   "text": "Unlike vascular claudication, neurogenic claudication from lumbar stenosis is not relieved by going from walking to standing upright. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Neurogenic claudication not relieved by standing; vascular is"
+   ]
+  },
+  "F6": {
+   "text": "Genitofemoral nerve injury is the most common lumbar plexus nerve injury during the lateral transpsoas approach to lumbar interbody fusion. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Genitofemoral nerve injury in transpsoas approach"
+   ]
+  },
+  "F7": {
+   "text": "In symptomatic lumbar spinal stenosis, surgical decompression produces greater improvement in pain, function, and satisfaction than nonsurgical management at 4 years. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: SPORT: surgery beats nonoperative care through 4 years"
+   ]
+  },
+  "F8": {
+   "text": "Total facetectomy, even when created unilaterally, makes the lumbar spine unstable in cadaveric functional spinal unit studies. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Extensive facetectomy destabilizes spine, requires instrumentation"
+   ]
+  },
+  "F9": {
+   "text": "Neurogenic claudication from lumbar spinal stenosis is exacerbated by lumbar extension, such as walking down stairs or leaning backwards. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Neurogenic claudication worse with extension, walking downstairs"
+   ]
+  },
+  "F10": {
+   "text": "Injury to the lumbar sympathetic chain causes ipsilateral lower extremity anhidrosis. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Sympathetic chain injury causes ipsilateral anhidrosis"
+   ]
+  },
+  "F11": {
+   "text": "Lumbar spinal stenosis is a degenerative narrowing of the lumbar spinal canal from bony or soft tissue structures. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Lumbar stenosis is degenerative narrowing of the canal"
+   ]
+  },
+  "F12": {
+   "text": "Surgical diskectomy for far lateral disc herniation is indicated after failure of nonoperative management such as physical therapy, NSAIDs, and steroid injections. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Far lateral herniation: surgery after failed nonoperative care"
+   ]
+  },
+  "F13": {
+   "text": "Vascular claudication is exertional pain, aching, or fatigue of the buttocks, thigh, and/or calf caused by failure to meet muscle oxygen demand, usually from peripheral vascular disease impeding blood flow. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Vascular claudication is exertional pain from poor muscle perfusion"
+   ]
+  },
+  "F14": {
+   "text": "An intraoperative dural tear that is primarily repaired water-tight during lumbar spine surgery generally does not adversely affect long-term clinical outcomes. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Watertight primary dural tear repair has good outcomes"
+   ]
+  },
+  "F15": {
+   "text": "Comorbid medical conditions are the most powerful preoperative prognostic factor for clinical outcomes after surgical treatment of lumbar spinal stenosis. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Comorbidities are strongest preoperative outcome predictor"
+   ]
+  },
+  "F16": {
+   "text": "Persistent leg pain without interval improvement after decompressive laminectomy most often reflects inadequate neural decompression, such as residual foraminal stenosis. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Persistent leg pain signals inadequate decompression"
+   ]
+  },
+  "F17": {
+   "text": "For a confirmed postoperative CSF leak, less invasive options include percutaneous fibrin glue, subarachnoid drainage, or epidural blood patch, with reoperation reserved for failure of these measures. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Postoperative CSF leak: less invasive options first"
+   ]
+  },
+  "F18": {
+   "text": "Prone spine surgery: the padded iliac crest support can compress the lateral femoral cutaneous nerve, causing meralgia paresthetica. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Lateral femoral cutaneous nerve compression in prone surgery"
+   ]
+  },
+  "F19": {
+   "text": "The lumbar sympathetic chain runs along the anterolateral aspect of the spine and is at risk during anterior lumbar interbody fusion (ALIF) and trans-psoas lateral approaches. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Lumbar sympathetic chain at risk in ALIF"
+   ]
+  },
+  "F20": {
+   "text": "First-line treatment of lumbar spinal stenosis is nonoperative care, including physical therapy, NSAIDs, weight loss, and epidural steroid injections. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Stenosis needs first-line nonoperative care"
+   ]
+  },
+  "F21": {
+   "text": "Far lateral disc herniations are best accessed through a lateral paraspinal (Wiltse) approach, since the typical midline approach does not provide adequate visualization of the foraminal disc. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Far lateral discs accessed via lateral paraspinal approach"
+   ]
+  },
+  "F22": {
+   "text": "Neurogenic claudication from lumbar stenosis must be differentiated from vascular claudication, beginning with physical examination including peripheral pulse evaluation. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Differentiate claudication with physical exam and pulse check"
+   ]
+  },
+  "F23": {
+   "text": "Microdiscectomy is not indicated for lumbar stenosis unless the culprit lesion is a disc herniation. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Microdiscectomy only for disc herniation causing stenosis"
+   ]
+  },
+  "F24": {
+   "text": "Surgical treatment in hip-spine syndrome should be directed at the identified primary pain generator rather than the secondary one. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Hip-spine: operate on primary pain generator"
+   ]
+  },
+  "F25": {
+   "text": "Lumbar spinal stenosis with neurogenic claudication often presents with a normal neurologic exam without focal deficits. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Neurogenic claudication often has normal neurologic exam"
+   ]
+  },
+  "F26": {
+   "text": "Hypertrophy and infolding of the ligamentum flavum is a common contributor to lumbar spinal stenosis and neurogenic claudication. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Ligamentum flavum hypertrophy contributes to stenosis"
+   ]
+  },
+  "F27": {
+   "text": "The ligamentum flavum originates on the ventral surface of the lamina closer to its superior edge than its inferior edge, at approximately 60-70% of the distance from inferior to superior. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Ligamentum flavum origin lies superior on lamina"
+   ]
+  },
+  "F28": {
+   "text": "The ligamentum flavum inserts on the superior edge of the caudal lamina. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Ligamentum flavum inserts on superior edge of caudal lamina"
+   ]
+  },
+  "F29": {
+   "text": "Critical lumbar spinal stenosis on axial CT is defined by an AP canal diameter less than 10 mm. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Critical stenosis on axial CT: AP diameter or area"
+   ]
+  },
+  "F30": {
+   "text": "Teriparatide improves spinal fusion rates in postmenopausal women with osteoporosis undergoing lumbar fusion. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Teriparatide improves fusion rates in osteoporotic patients"
+   ]
+  },
+  "R1": {
+   "text": "The aorta, vena cava and iliac vessels lie anterior to the lumbar bodies and discs; anterior screw perforation or instruments through the anterior annulus can cause lethal bleeding, often seen as unexplained hypotension.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "TLIF: unilateral total facetectomy opens Kambin's triangle, bounded by the exiting root above, the traversing root and dura medially and the caudal endplate below; disc prep stays inside the anterior annulus and the cage sits anteriorly.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R3": {
+   "text": "PLIF retracts the thecal sac bilaterally and is avoided above about L3, where the conus may lie; TLIF needs less dural retraction.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R4": {
+   "text": "Exiting root or dorsal root ganglion irritation after TLIF causes dysesthetic leg pain; a posterior or migrated cage can compress the dura or traversing root.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R5": {
+   "text": "After lumbar decompression and fusion patients are weight bearing as tolerated and walk on postoperative day 0-1; brace, bending and lifting limits are per surgeon.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R6": {
+   "text": "Fusion is indicated for spondylolisthesis, dynamic or iatrogenic instability (pars fracture, more than about 50% bilateral facet resection) or deformity; stable stenosis is decompressed alone.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R7": {
+   "text": "Interbody fusion is added for disc height and foraminal restoration, anterior column support, or high-grade or unstable listhesis; the choice is surgeon dependent.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  }
+ },
+ "common": {
+  "plan": "Decompress the stenotic canal (central, lateral recess, foraminal) through a midline posterior approach. Add instrumented fusion only if instability or spondylolisthesis is present.",
+  "indication": [
+   {
+    "text": "Lumbar stenosis with neurogenic claudication after failed nonoperative care, typically 3-6 months of physical therapy.",
+    "cite": [
+     "F1",
+     "F20",
+     "F2"
+    ]
+   },
+   {
+    "text": "Pain worse with standing, walking, or leaning back; relieved by sitting or flexing forward. Standing upright does not relieve it.",
+    "cite": [
+     "F2",
+     "F5",
+     "F9"
+    ]
+   },
+   {
+    "text": "Examine peripheral pulses first; vascular claudication is exertional and must be ruled out. Axial CT AP canal under 10 mm defines critical stenosis.",
+    "cite": [
+     "F22",
+     "F13",
+     "F29"
+    ]
+   }
+  ],
+  "setup": [
+   {
+    "text": "Confirm exact levels against MRI and plain films. Know whether the stenosis is central, lateral recess, or foraminal.",
+    "cite": [
+     "D36"
+    ]
+   },
+   {
+    "text": "Position prone with abdomen free. Pad the iliac crest and check the lateral femoral cutaneous nerve is not compressed.",
+    "cite": [
+     "F18",
+     "K"
+    ]
+   },
+   {
+    "text": "Place a marker needle or spinous process marker, then take AP and lateral fluoro before incision to confirm level.",
+    "cite": [
+     "D22",
+     "D13"
+    ]
+   },
+   {
+    "text": "Iliac crest highest point approximates the L4-5 interspace. Use it only as a cross-check against fluoro.",
+    "cite": [
+     "D12",
+     "D17"
+    ]
+   },
+   {
+    "text": "Have fluoroscopy ready for AP and lateral views; image during screw placement and at the end.",
+    "cite": [
+     "D23",
+     "D24"
+    ]
+   }
+  ],
+  "approach": {
+   "name": "Midline posterior approach: laminectomy, flavum resection, lateral recess decompression; pedicle screws if fusion",
+   "incision": {
+    "text": "Midline incision over the spinous processes at the target levels, confirmed on fluoro.",
+    "cite": [
+     "D25",
+     "D2"
+    ]
+   },
+   "intervals": [
+    {
+     "text": "Divide subcutaneous fat. Incise lumbodorsal fascia in the midline down to the spinous process tip.",
+     "cite": [
+      "D25",
+      "D2"
+     ]
+    },
+    {
+     "text": "Preserve supraspinous and interspinous ligaments if the segment will not be fused.",
+     "cite": [
+      "D25",
+      "D2"
+     ]
+    },
+    {
+     "text": "Elevate erector spinae and multifidus subperiosteally off spinous processes and lamina, out to facet and transverse process.",
+     "cite": [
+      "D26",
+      "D2"
+     ]
+    }
+   ],
+   "exposure": [
+    {
+     "text": "Use self-retaining retractors. Keep the facet capsule intact unless decompression or fusion requires opening it.",
+     "cite": [
+      "D26"
+     ]
+    },
+    {
+     "text": "Expose the pars and lateral lamina to identify lateral recess landmarks.",
+     "cite": [
+      "D15"
+     ]
+    }
+   ]
+  },
+  "steps": [
+   {
+    "title": "Confirm level",
+    "text": "Fluoro AP and lateral with marker before incision. Cross-check iliac crest, then re-verify after exposure before any bone removal.",
+    "cite": [
+     "D22",
+     "D12",
+     "D17"
+    ]
+   },
+   {
+    "title": "Expose",
+    "text": "Midline incision, fascia to spinous tip, subperiosteal elevation to facet and transverse process.",
+    "cite": [
+     "D25",
+     "D26"
+    ]
+   },
+   {
+    "title": "Laminectomy",
+    "text": "Remove spinous process if needed. Resect lamina with Leksell rongeur or burr, working from the midline.",
+    "cite": [
+     "D27"
+    ]
+   },
+   {
+    "title": "Flavum resection",
+    "text": "Start at midline or lateral edge. Develop a plane between flavum and dura with Woodson elevator before cutting.",
+    "cite": [
+     "D27",
+     "D3",
+     "D18"
+    ]
+   },
+   {
+    "title": "Lateral recess",
+    "text": "Undercut medial facet and lateral recess to free the traversing root under the pedicle of the level below.",
+    "cite": [
+     "D27",
+     "D4",
+     "D34"
+    ]
+   },
+   {
+    "title": "Foraminotomy",
+    "text": "Decompress the exiting root in the foramen above the disc. Confirm the root is free with a nerve hook.",
+    "cite": [
+     "D4",
+     "D20",
+     "K"
+    ]
+   },
+   {
+    "title": "Hemostasis",
+    "text": "Control epidural veins with bipolar and hemostatics before any sharp work near root or dura.",
+    "cite": [
+     "D31",
+     "D7"
+    ]
+   },
+   {
+    "title": "Closure",
+    "text": "Irrigate, confirm hemostasis and dura intact, close in layers. Drain per attending.",
+    "cite": [
+     "K"
+    ]
+   }
+  ],
+  "decisions": [
+   {
+    "title": "Fuse or decompress only?",
+    "text": "Fuse for spondylolisthesis, dynamic or iatrogenic instability (pars fracture, over 50% bilateral facet resection) or deformity; decompress alone for stable stenosis.",
+    "cite": [
+     "F3",
+     "F4",
+     "D37",
+     "R6"
+    ]
+   },
+   {
+    "title": "Lateral recess or foramen needed?",
+    "text": "Decompress lateral recess and foramen if the traversing or exiting root remains compressed.",
+    "cite": [
+     "D20",
+     "F16"
+    ]
+   },
+   {
+    "title": "Dural tear found?",
+    "text": "Primary water-tight repair generally does not adversely affect long-term outcome. Confirmed leak: fibrin glue, drainage, or blood patch first.",
+    "cite": [
+     "F14",
+     "F17"
+    ]
+   },
+   {
+    "title": "Levels confirmed?",
+    "text": "Do not decompress until fluoro and MRI agree on the level.",
+    "cite": [
+     "D17",
+     "D36"
+    ]
+   }
+  ],
+  "danger": [
+   {
+    "structure": "Dura and cauda equina",
+    "when": "Flavum and lamina removal, before the plane is developed.",
+    "protect": "Cottonoid and blunt elevator; slow resection. Tear causes CSF leak and infection risk.",
+    "cite": [
+     "D8",
+     "D28",
+     "D18"
+    ]
+   },
+   {
+    "structure": "Traversing nerve root in lateral recess",
+    "when": "Medial facet undercutting and flavum resection.",
+    "protect": "Identify early, medial to pedicle. Injury causes radiculopathy or foot drop.",
+    "cite": [
+     "D9",
+     "D29",
+     "D4"
+    ]
+   },
+   {
+    "structure": "Epidural veins",
+    "when": "Bleeding in lateral recess and foramen obscures root and dura.",
+    "protect": "Bipolar and hemostatics. Poor visualization drives dural and nerve injury.",
+    "cite": [
+     "D11",
+     "D31"
+    ]
+   },
+   {
+    "structure": "Lateral femoral cutaneous nerve",
+    "when": "Padded iliac crest in prone position.",
+    "protect": "Check padding position and avoid crest compression.",
+    "cite": [
+     "F18"
+    ]
+   }
+  ],
+  "postop": {
+   "immobilization": "Brace per attending; not specified in evidence. Confirm before leaving OR.",
+   "weight_bearing": "Weight bearing as tolerated; ambulate on POD 0-1. Brace, bending and lifting limits per attending.",
+   "motion": "Per attending protocol. Confirm before leaving OR.",
+   "dvt": "Per institutional protocol; confirm agent and timing with attending.",
+   "follow_up": "Clinical and imaging follow-up per attending; interval not in evidence.",
+   "red_flags": [
+    "Clear fluid from wound or headache when upright: possible CSF leak.",
+    "New foot drop or leg weakness: possible root injury.",
+    "Bowel, bladder, or saddle numbness: cauda equina compression.",
+    "Wound drainage or fever: infection risk, higher after dural tear."
+   ],
+   "ask_attending": [
+    "Brace and weight-bearing order for this construct?",
+    "VTE prophylaxis agent and start time?",
+    "Which post-op imaging, and when?",
+    "Teriparatide adjunct if osteoporotic fusion?"
+   ],
+   "cite": [
+    "F17",
+    "F30",
+    "D29",
+    "K",
+    "R5"
+   ]
+  },
+  "must_know": [
+   {
+    "text": "Surgery follows 3-6 months of failed PT for stenosis; fuse only with instability or spondylolisthesis.",
+    "cite": [
+     "F1",
+     "F3"
+    ]
+   },
+   {
+    "text": "Neurogenic claudication worsens with standing, walking, and leaning back; relieved by sitting or flexing forward.",
+    "cite": [
+     "F2",
+     "F9",
+     "F5"
+    ]
+   },
+   {
+    "text": "Iliac crest highest point approximates L4-5. Confirm with fluoro, not crest alone.",
+    "cite": [
+     "D12",
+     "D22"
+    ]
+   },
+   {
+    "text": "Ligamentum flavum origin lies about 60-70% of the distance from inferior to superior lamina.",
+    "cite": [
+     "F27"
+    ]
+   },
+   {
+    "text": "Traversing root sits medial in the lateral recess under the pedicle of the level below. Exiting root exits the foramen above the disc.",
+    "cite": [
+     "D4",
+     "D34"
+    ]
+   },
+   {
+    "text": "Dura lies immediately deep to flavum and lamina. Develop the plane before cutting.",
+    "cite": [
+     "D28",
+     "D3"
+    ]
+   },
+   {
+    "text": "Total facetectomy destabilizes the spine, even when unilateral.",
+    "cite": [
+     "F8"
+    ]
+   }
+  ],
+  "oral_questions": [
+   {
+    "q": "What is the indication for decompression?",
+    "a": "Failed 3-6 months of nonoperative care, neurogenic claudication, and imaging-confirmed stenosis.",
+    "cite": [
+     "F1",
+     "F2"
+    ]
+   },
+   {
+    "q": "When do you add fusion?",
+    "a": "For instability or spondylolisthesis. Decompression alone for stable stenosis without spondylolisthesis.",
+    "cite": [
+     "F3",
+     "F4"
+    ]
+   },
+   {
+    "q": "How do you confirm level?",
+    "a": "AP and lateral fluoro with a marker before incision. Iliac crest near L4-5 is a cross-check only.",
+    "cite": [
+     "D22",
+     "D12"
+    ]
+   },
+   {
+    "q": "Where is the traversing root and why does it matter?",
+    "a": "Medial in the lateral recess under the pedicle of the level below. Injury from undercutting causes radiculopathy or foot drop.",
+    "cite": [
+     "D4",
+     "D29"
+    ]
+   },
+   {
+    "q": "Where is the screw starting point?",
+    "a": "Transverse process and facet junction, medial and caudal trajectory. Check AP fluoro for medial breach.",
+    "cite": [
+     "D14",
+     "D5",
+     "D23"
+    ]
+   },
+   {
+    "q": "What do you do with a dural tear?",
+    "a": "Primary water-tight repair. A confirmed leak is managed with fibrin glue, drainage, or blood patch before reoperation.",
+    "cite": [
+     "F14",
+     "F17"
+    ]
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "decompression_fusion",
+   "label": "Decompression with instrumented posterolateral fusion",
+   "your_case": "Stenosis with spondylolisthesis or instability that needs pedicle screw fixation.",
+   "match_terms": [
+    "posterolateral",
+    "plf",
+    "no interbody",
+    "without interbody",
+    "screws only",
+    "pedicle screw fusion"
+   ],
+   "is_default": true,
+   "plan": "Decompress, then place pedicle screws, rods, and graft to stabilize the decompressed segment.",
+   "approach_name": "",
+   "approach_notes": [
+    {
+     "text": "Expose the transverse process and facet junction for screw starts. Preserve facet capsule where possible.",
+     "cite": [
+      "D14",
+      "D26"
+     ]
+    },
+    {
+     "text": "Preserve pars and facet bone for fusion; over-resection without fusion causes instability.",
+     "cite": [
+      "D5",
+      "D21"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Develop the flavum-dura plane before resection",
+     "check": "Dura is visibly free of flavum with Woodson elevator. Cottonoid is in place.",
+     "mistake": "Dural tear from cutting flavum without a plane. Causes CSF leak and root injury.",
+     "cite": [
+      "D18",
+      "D28",
+      "D3"
+     ]
+    },
+    {
+     "step": "Decompress lateral recess and foramen",
+     "check": "Traversing root is free and mobile. Exiting root is decompressed under nerve hook.",
+     "mistake": "Under-decompressed root causes persistent radiculopathy.",
+     "cite": [
+      "D20",
+      "D4",
+      "F16"
+     ]
+    },
+    {
+     "step": "Place pedicle screws under AP fluoro",
+     "check": "Start at transverse process and facet junction. On AP, screw does not cross medial pedicle border until in body on lateral.",
+     "mistake": "Medial breach injures traversing root or dura. Too convergent a trajectory causes it.",
+     "cite": [
+      "D23",
+      "D30",
+      "D19"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Interbody support needed?",
+     "text": "Add an interbody cage (TLIF or PLIF) for disc height and foraminal restoration, anterior column support, or a high-grade or unstable slip. Attending decision.",
+     "cite": [
+      "D36",
+      "R7"
+     ]
+    },
+    {
+     "title": "Facet handling for fusion?",
+     "text": "Preserve facet and pars bone for fusion. Over-resection destabilizes the spine.",
+     "cite": [
+      "D5",
+      "D21",
+      "F8"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Medial pedicle wall",
+     "when": "Starting point too medial or trajectory too convergent during screw placement.",
+     "protect": "AP fluoro check. Screw must not cross medial border until it enters the body on lateral.",
+     "cite": [
+      "D6",
+      "D30"
+     ]
+    },
+    {
+     "structure": "Great vessels anterior to the spine",
+     "when": "Screw perforation of the anterior cortex, or a curette through the anterior annulus. Aorta, vena cava and iliac vessels lie anterior; injury can be lethal.",
+     "protect": "Confirm depth on lateral fluoro. Unexplained hypotension: suspect vascular injury and alert anesthesia.",
+     "cite": [
+      "D7",
+      "D24",
+      "R1"
+     ]
+    }
+   ],
+   "weight_bearing": "Weight bearing as tolerated; ambulate on POD 0-1. Confirm brace order before leaving OR.",
+   "postop_notes": [
+    {
+     "text": "Instrumented construct: confirm brace and weight-bearing order before leaving OR.",
+     "cite": [
+      "D24"
+     ]
+    },
+    {
+     "text": "Osteoporosis: teriparatide may improve fusion rate. Ask attending about adjuvant use.",
+     "cite": [
+      "F30"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "decompression_only",
+   "label": "Decompression alone for stable stenosis",
+   "your_case": "Stenosis without spondylolisthesis or instability; no screws.",
+   "match_terms": [
+    "decompression only",
+    "laminectomy alone",
+    "stable",
+    "no fusion",
+    "without fusion",
+    "no screws"
+   ],
+   "is_default": false,
+   "plan": "Laminectomy with flavum resection, bilateral medial facetectomy, and foraminotomy. No instrumentation.",
+   "approach_name": "",
+   "approach_notes": [
+    {
+     "text": "Keep interspinous ligament if the segment is not fused.",
+     "cite": [
+      "D25"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Develop the flavum-dura plane before resection",
+     "check": "Dura is free. Cottonoid is on dura before flavum resection.",
+     "mistake": "Dural tear. Causes CSF leak and infection risk.",
+     "cite": [
+      "D18",
+      "D28"
+     ]
+    },
+    {
+     "step": "Bilateral medial facetectomy",
+     "check": "Enough facet removed to decompress the root. Pars and lateral facet preserved where possible.",
+     "mistake": "Excess facet removal destabilizes the spine.",
+     "cite": [
+      "F4",
+      "F8",
+      "D21"
+     ]
+    },
+    {
+     "step": "Clear the lateral recess traversing root",
+     "check": "Root is free medial to the pedicle before closing.",
+     "mistake": "Root injury causes radiculopathy or foot drop.",
+     "cite": [
+      "D29",
+      "D4"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Facetectomy extent?",
+     "text": "Bilateral medial facetectomy is standard for stenosis without spondylolisthesis. Limit beyond that to avoid instability.",
+     "cite": [
+      "F4",
+      "F8"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Facet and pars",
+     "when": "Over-resection during decompression.",
+     "protect": "Limit resection to what decompresses the root. Preserve pars.",
+     "cite": [
+      "D5",
+      "D21",
+      "F8"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "No construct. Early mobilization per attending protocol.",
+     "cite": [
+      "K"
+     ]
+    },
+    {
+     "text": "Persistent leg pain without improvement suggests residual foraminal stenosis. Reassess.",
+     "cite": [
+      "F16"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "interbody_tlif_plif",
+   "label": "Decompression and fusion with interbody cage (TLIF or PLIF)",
+   "your_case": "Instrumented fusion with an interbody cage through a unilateral facetectomy (TLIF) or a bilateral posterior approach (PLIF).",
+   "match_terms": [
+    "tlif",
+    "plif",
+    "interbody",
+    "cage",
+    "transforaminal",
+    "posterior lumbar interbody"
+   ],
+   "is_default": false,
+   "plan": "Decompress and place pedicle screws, remove the approach-side facet, prepare the disc through Kambin's triangle, place graft and cage anteriorly, then compress.",
+   "approach_name": "Midline posterior approach with unilateral total facetectomy for transforaminal interbody access",
+   "approach_notes": [
+    {
+     "text": "Remove the inferior articular process and the superior articular process down to the pedicle below to open the transforaminal window.",
+     "cite": [
+      "R2"
+     ]
+    },
+    {
+     "text": "Kambin's triangle: exiting root above and laterally, traversing root and dura medially, caudal vertebral endplate as the base.",
+     "cite": [
+      "R2"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Total facetectomy on the approach side.",
+     "check": "Exiting root seen under the pedicle above; traversing root and dura retracted medially before annulotomy.",
+     "mistake": "Working too cranial and lateral injures the exiting root or ganglion, causing dysesthetic leg pain.",
+     "cite": [
+      "R2",
+      "R4"
+     ]
+    },
+    {
+     "step": "Disc preparation through Kambin's triangle.",
+     "check": "Cartilage cleared without breaching bony endplates; instrument depth stays inside the anterior annulus on lateral fluoro.",
+     "mistake": "A curette or shaver through the anterior annulus can lacerate the aorta, vena cava or iliac vessels.",
+     "cite": [
+      "R1",
+      "R2"
+     ]
+    },
+    {
+     "step": "Pack graft, place the cage anteriorly, then compress across the screws.",
+     "check": "Cage in the anterior disc space and centered on AP and lateral fluoro; dura and roots free.",
+     "mistake": "A posterior or retropulsed cage compresses the dura; endplate breach causes subsidence.",
+     "cite": [
+      "R2",
+      "R4",
+      "D24"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "TLIF or PLIF?",
+     "text": "TLIF works from one side with less dural retraction. PLIF retracts the dura bilaterally and is avoided above about L3, near the conus.",
+     "cite": [
+      "R3"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Exiting nerve root and dorsal root ganglion",
+     "when": "Facetectomy and annulotomy in Kambin's triangle; retractors under the pedicle above.",
+     "protect": "Identify the exiting root first; keep the annulotomy medial and caudal, near the lower pedicle.",
+     "cite": [
+      "R2",
+      "R4"
+     ]
+    },
+    {
+     "structure": "Great vessels anterior to the disc",
+     "when": "Curettes, shavers or rongeurs passing through the anterior annulus.",
+     "protect": "Control instrument depth on lateral fluoro. Unexplained hypotension: suspect vascular injury and alert anesthesia.",
+     "cite": [
+      "R1",
+      "D7"
+     ]
+    }
+   ],
+   "weight_bearing": "Weight bearing as tolerated; ambulate on POD 0-1. Confirm brace order before leaving OR.",
+   "postop_notes": [
+    {
+     "text": "New dysesthetic leg pain in the exiting root distribution suggests root or ganglion irritation; new weakness needs imaging for cage or screw position.",
+     "cite": [
+      "R4",
+      "D24"
+     ]
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  "No patient-specific levels, MRI, or films in evidence. Levels must be verified before the case.",
+  "Neuromonitoring, antibiotics, VTE dosing, brace, weight-bearing, motion, and follow-up interval are not in evidence.",
+  "Flavum origin conflict: D16 and D33 say halfway up the undersurface; F27 says 60-70% from inferior edge. Used F27.",
+  "Screw trajectory line D5 is truncated at the lateral view. Only the medial and caudal angles are stated.",
+  "Graft material, interbody technique, and screw sizing are not in evidence."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 6
+  }
+ ]
+}

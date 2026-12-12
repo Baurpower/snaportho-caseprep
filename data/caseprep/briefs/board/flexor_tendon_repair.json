@@ -1,0 +1,383 @@
+{
+ "slug": "flexor_tendon_repair",
+ "topics": [
+  "flexor-tendon-injuries",
+  "flexor-pulley-system"
+ ],
+ "boards_build": "boards-2026-11-08",
+ "facts": [
+  {
+   "id": "cee411a1-bcc4-484f-b5ae-623fb0e674e5",
+   "label": "Tenodesis test: FDP rupture keeps DIP extended",
+   "statement": "With a flexor digitorum profundus rupture, the affected finger's DIP joint cannot flex actively or passively, and it remains extended when the wrist is passively extended (tenodesis test).",
+   "tier": "core",
+   "tested": 2
+  },
+  {
+   "id": "0603daf7-3147-4aac-ae85-491da19541f1",
+   "label": "Wide-awake repair: active motion reveals gaps intraoperatively",
+   "statement": "In wide-awake repair, the awake patient actively flexes and extends the digit through full range of motion intraoperatively, allowing on-the-spot identification of gaps and tightening of the repair.",
+   "tier": "core",
+   "tested": 2
+  },
+  {
+   "id": "06d23a35-4c47-4a63-badd-d7d58574496e",
+   "label": "Partial lacerations 60-75%: epitendinous-only repair suffices",
+   "statement": "Partial flexor tendon lacerations of 60% to 75% of tendon width can be repaired with an epitendinous-only repair without gap formation.",
+   "tier": "core",
+   "tested": 2
+  },
+  {
+   "id": "f581fd46-e091-4990-b2ca-0b536abadaff",
+   "label": "Two-stage reconstruction after failed or chronic repair",
+   "statement": "Two-stage flexor tendon reconstruction is indicated when primary repair has failed or the injury is chronic, with the first stage placing a temporary silicone rod.",
+   "tier": "high",
+   "tested": 2
+  },
+  {
+   "id": "0fca8778-55bb-456c-8207-17f84036f73e",
+   "label": "More core strands crossing repair increase strength",
+   "statement": "In end-to-end tendon repair, strength rises most with more suture strands crossing the repair site.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "497e2b85-e85e-4a5b-b207-74bcee54ecc3",
+   "label": "Simple running epitendinous suture: least gliding resistance",
+   "statement": "Among epitendinous suture techniques, a simple running suture produces lower gliding resistance than the Silfverskiold or Halsted repairs and is the recommended epitendinous technique when one is needed.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "5fa79f5c-7a11-46dc-abb2-bc87d2fa94c9",
+   "label": "Partial laceration at most half width: nonoperative early motion",
+   "statement": "Partial flexor tendon lacerations involving one-half or less of the tendon width can be managed nonoperatively with early protected range of motion when there is no triggering on full passive finger extension and flexion under digital block.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "7550e7cd-e942-47ea-ac5a-378c43be2f6a",
+   "label": "Wide-awake anesthesia: lidocaine with epinephrine is safe",
+   "statement": "Wide-awake flexor tendon repair uses local lidocaine with epinephrine injection rather than regional block or general anesthesia.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "166fa75e-94b4-4fbb-b3b9-ab68f4cdfc5b",
+   "label": "Second stage at 3 months: rod removal and graft",
+   "statement": "The second stage of two-stage flexor reconstruction, typically at least 3 months after the first, involves silicone rod removal and autograft insertion.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "4826c727-a122-4fd9-902e-ae260ff0ced4",
+   "label": "Intact sheath allows single-stage primary tendon graft",
+   "statement": "When the flexor tendon sheath is intact and allows easy catheter passage, tendon reconstruction can be performed as a single-stage primary tendon graft rather than two-stage reconstruction.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "65f58d22-1f45-4e91-9f44-27a49e919074",
+   "label": "Palmaris longus is common autograft for reconstruction",
+   "statement": "Palmaris longus is a commonly used autograft for flexor tendon reconstruction because it is the most accessible tendon in the operative field.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "790a4ca4-e6c1-4eae-849e-fabdb46725c5",
+   "label": "10 mm core suture purchase gives highest strength",
+   "statement": "Core suture purchase of 10 mm from the cut edge gives the highest 2-mm gap force and ultimate failure load compared with purchase at 3, 5, 7 mm in flexor tendon repair.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "81d692d1-35c0-4a8b-9f07-beca7ce1087b",
+   "label": "FPL rupture after distal radius fixation: graft or FDS transfer",
+   "statement": "For attritional flexor pollicis longus rupture after distal radius fixation with a healed fracture, options include free tendon graft reconstruction and flexor digitorum superficialis transfer to the thumb.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "aee82734-5f74-4794-917c-b21d64a09e3a",
+   "label": "Early active motion risks rerupture despite fewer adhesions",
+   "statement": "Early active range of motion protocols for flexor tendon repair carry a risk of rerupture or gap formation, even though they may decrease adhesions.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "bd7a8901-fd9c-4c27-a79c-2ecc21ce073c",
+   "label": "Partial lacerations 60% width or less: no repair needed",
+   "statement": "In zone II, partial flexor tendon lacerations involving 60% or less of the tendon cross-sectional area can be treated without tenorrhaphy, with early mobilization.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "dff39f8e-109a-461c-be7b-951201db0e1b",
+   "label": "Zone 2 flexor tendons nourished by synovial diffusion",
+   "statement": "Flexor tendons within zone 2 of the finger receive their primary nutritional supply from diffusion through the synovial sheath, not from direct arterial perfusion.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "a5b52f83-4bd5-4ddf-a32b-b86a7fe3e23d",
+   "label": "Partial flexor tendon lacerations >60% need surgical repair",
+   "statement": "Partial flexor tendon lacerations greater than 60% of tendon width should be surgically repaired.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "c576d3a0-b451-422c-b793-23a42e73f115",
+   "label": "Flexor tendon lacerations >60% width should be repaired",
+   "statement": "Flexor tendon lacerations greater than 60% of tendon width are indicated for repair rather than non-repair with early motion.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "d4b03021-458d-472d-bd4c-36716a06a0c0",
+   "label": "Vincula are main blood supply to sheathed flexor tendons",
+   "statement": "Vincula are the main blood supply to sheathed flexor tendons, which is why their disruption compromises tendon vascularity.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "dc4f3154-4288-48ff-9a49-7b0cca05ee5d",
+   "label": "Volar plate placement causes attritional FPL rupture",
+   "statement": "Attritional flexor pollicis longus rupture after distal radius fixation is commonly caused by volar plate placement distal to the watershed line or prominent volar plate position, leading to chronic tendinopathy.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "dc5cdaab-ffc8-4e81-a8dd-c2ef97dab517",
+   "label": "Gap over 1 cm after failed repair needs grafting",
+   "statement": "Flexor tendon gap of more than 1 cm after failed repair is treated with tendon grafting rather than primary repair or tendon advancement.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "e123b6f2-9a9c-4ca6-8af1-2d073e6d3880",
+   "label": "Epitendinous suture adds repair strength and gliding",
+   "statement": "Adding a circumferential epitendinous suture improves repair strength and tendon gliding compared with core suture alone without epitendinous suture.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "eb5ca05c-eebe-404a-8c96-ecb09de81558",
+   "label": "Two-stage reconstruction requires supple skin, sensate digit, vascularity",
+   "statement": "Two-stage flexor tendon reconstruction requires supple skin, a sensate digit, and adequate vascularity.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "fec4011e-31ff-44d6-82e1-a1fe4fd43ff8",
+   "label": "Core strands needed match rehab: 4 for active, 2 for passive",
+   "statement": "Active muscle-force exercises such as place-and-hold after flexor tendon repair require at least a 4-strand core suture with epitendinous repair.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "0517ef46-98fc-4929-a477-44fa76f689ca",
+   "label": "Wide-awake repair: pulley adjustment checks tendon gliding",
+   "statement": "Wide-awake flexor tendon repair allows inspection of tendon gliding through the A2 pulley and tendon sheath, enabling pulley adjustment to facilitate gliding.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "4108b7bc-cadf-4c67-bb77-37a88068536a",
+   "label": "Phentolamine reverses epinephrine-induced digital vasoconstriction",
+   "statement": "Epinephrine-induced vasoconstriction can be reversed by phentolamine, an alpha antagonist injected at the same site.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "07a57ba6-62cf-47da-820b-867731838048",
+   "label": "A1, A3, A5 pulleys arise from palmar plates of MCP, PIP, DIP",
+   "statement": "The A1, A3, and A5 flexor tendon pulleys are joint pulleys that arise from the palmar plates of the MP, PIP, and DIP joints, respectively.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "ab76b8ce-c651-47bf-b362-abf819fb455f",
+   "label": "Oblique pulley plus annular pulleys loss causes FPL bowstringing",
+   "statement": "Loss of both the oblique pulley and the proximal annular pulleys (A1 and Av) causes flexor pollicis longus bowstringing.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "29e9d343-ea8a-49a1-a2ad-7367d49de850",
+   "label": "Schoffl grade II: complete A4 or partial A2/A3 rupture",
+   "statement": "Schoffl classification Grade II flexor pulley injury is defined as complete rupture of the A4 pulley or partial rupture of the A2 or A3 pulley.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "33e778ad-67b9-460f-b54c-0f5f320dbf22",
+   "label": "Grade IV pulley injury needs surgical reconstruction",
+   "statement": "Severe (grade IV) flexor pulley injuries require surgical reconstruction, whereas most pulley injuries can be treated nonoperatively.",
+   "tier": "standard",
+   "tested": 1
+  }
+ ],
+ "practice": [
+  {
+   "fact_id": "cee411a1-bcc4-484f-b5ae-623fb0e674e5",
+   "stem": "A rugby player grabbed a jersey and now cannot actively flex the ring finger DIP joint. With passive wrist extension, the PIP flexes but the DIP stays straight. Which structure is injured?",
+   "choices": [
+    "Flexor digitorum profundus tendon",
+    "Flexor digitorum superficialis tendon",
+    "Terminal extensor tendon",
+    "Oblique retinacular ligament"
+   ],
+   "answer": 0,
+   "why": "On tenodesis the intact flexors pull as the wrist extends. PIP flexion shows FDS works; a DIP that stays straight means FDP, the only DIP flexor, is ruptured (jersey finger, ring finger most often).",
+   "trap": 1,
+   "trap_why": "FDS rupture would fail PIP flexion while FDP still flexes the DIP. Here the PIP flexes and the DIP is the joint that fails, so FDS is intact.",
+   "tier": "core",
+   "tested": 2
+  },
+  {
+   "fact_id": "0603daf7-3147-4aac-ae85-491da19541f1",
+   "stem": "A 34-year-old undergoes zone 2 FDP and FDS repair under local anesthesia with epinephrine and no tourniquet or sedation. After core suture placement, what is the main advantage of this technique for assessing the repair?",
+   "choices": [
+    "Patient performs active full flexion and extension to reveal gapping",
+    "Surgeon performs passive tenodesis wrist motion to assess cascade",
+    "Two-point discrimination confirms digital nerve integrity before closure",
+    "Traction test on the proximal stump measures repair tension"
+   ],
+   "answer": 0,
+   "why": "An unsedated, tourniquet-free patient can actively flex and extend through full range, so gapping, bunching or pulley impingement shows under real muscle load and is fixed before closure.",
+   "trap": 1,
+   "trap_why": "Passive tenodesis checks cascade under any anesthetic, so it is no awake advantage; it is the fallback under sedation or general anesthesia.",
+   "tier": "core",
+   "tested": 2
+  },
+  {
+   "fact_id": "06d23a35-4c47-4a63-badd-d7d58574496e",
+   "stem": "A 28-year-old cuts the volar ring finger in zone II; exploration shows about 70% of FDP width lacerated with the remainder intact. What is the least bulky repair that still prevents gap formation with early motion?",
+   "choices": [
+    "Epitendinous running suture alone",
+    "Four-strand core suture alone",
+    "Four-strand core plus epitendinous suture",
+    "Two-strand core plus epitendinous suture"
+   ],
+   "answer": 0,
+   "why": "Partial lacerations of about 60-75% can be repaired with an epitendinous running suture alone without gapping under early motion. The intact fibers share the load, so no bulky core suture is added in the zone II sheath.",
+   "trap": 2,
+   "trap_why": "Core plus epitendinous is standard for complete lacerations. Here it is not the least bulky option, and the core adds bulk the intact fibers make unnecessary.",
+   "tier": "core",
+   "tested": 2
+  },
+  {
+   "fact_id": "f581fd46-e091-4990-b2ca-0b536abadaff",
+   "stem": "A 34-year-old had zone II FDP and FDS repair 4 months ago that ruptured; the finger now has scarred sheath with collapsed pulleys but supple joints, intact sensation, and good perfusion. What is the best management?",
+   "choices": [
+    "Staged reconstruction beginning with a silicone rod in the sheath",
+    "Direct end-to-end re-repair of the FDP with early motion",
+    "Flexor tenolysis with pulley preservation",
+    "DIP arthrodesis in functional flexion"
+   ],
+   "answer": 0,
+   "why": "A failed zone II repair with a scarred sheath and collapsed pulleys needs a new gliding bed. Stage 1 places a silicone rod (pseudosheath, pulley reconstruction); stage 2 swaps it for a tendon graft.",
+   "trap": 1,
+   "trap_why": "Re-repair fits early rerupture with retrievable tendon ends and a healthy sheath; at 4 months the ends are retracted and the bed is scarred.",
+   "tier": "high",
+   "tested": 2
+  },
+  {
+   "fact_id": "497e2b85-e85e-4a5b-b207-74bcee54ecc3",
+   "stem": "During zone II flexor tendon repair, the surgeon wants to add a peripheral epitendinous suture while minimizing gliding resistance through the sheath. Which epitendinous technique best achieves this?",
+   "choices": [
+    "Simple running suture",
+    "Silfverskiold cross-stitch",
+    "Halsted horizontal mattress",
+    "Silfverskiold with simple running backup"
+   ],
+   "answer": 0,
+   "why": "A simple running epitendinous suture adds little bulk and has less exposed suture on the tendon surface, so it produces the lowest gliding resistance and is the recommended choice.",
+   "trap": 1,
+   "trap_why": "The Silfverskiold cross-stitch adds strength but increases surface bulk and gliding resistance. Pick it only when repair strength matters more than glide.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "fact_id": "5fa79f5c-7a11-46dc-abb2-bc87d2fa94c9",
+   "stem": "A 30-year-old cuts his palm on glass. Under digital block, exploration shows a zone II FDP laceration involving 40% of tendon width; full passive flexion and extension produce no catching or triggering. What is the best management?",
+   "choices": [
+    "Early protected range of motion without tendon repair",
+    "Core suture plus epitendinous repair of the FDP",
+    "Debridement of the cut edge plus 6 weeks of cast immobilization",
+    "Excision of the A2 pulley to prevent later catching"
+   ],
+   "answer": 0,
+   "why": "Lacerations of half the width or less that do not trigger can be left unrepaired. Early protected motion allows healing, and suture would only add bulk and adhesions.",
+   "trap": 1,
+   "trap_why": "Formal repair is for larger partial lacerations (core plus epitendinous above ~75%) or any laceration that triggers. It is excessive at 40% with no catching.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "fact_id": "7550e7cd-e942-47ea-ac5a-378c43be2f6a",
+   "stem": "A 34-year-old has a zone II FDP laceration of the ring finger. The surgeon plans repair with the patient fully awake, no sedation and no tourniquet, so that active flexion can be tested intraoperatively. Which anesthetic technique is used?",
+   "choices": [
+    "Local lidocaine with epinephrine injection",
+    "Infraclavicular brachial plexus block",
+    "Intravenous regional (Bier) block",
+    "Digital block with plain lidocaine and tourniquet"
+   ],
+   "answer": 0,
+   "why": "Wide-awake (WALANT) repair uses lidocaine with epinephrine. Epinephrine gives hemostasis without a tourniquet and is safe in digits. Motor function stays intact for active testing.",
+   "trap": 3,
+   "trap_why": "Plain lidocaine gives no hemostasis, so a tourniquet would be needed, and awake patients tolerate tourniquets poorly. It suits brief procedures under a short tourniquet.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "fact_id": "166fa75e-94b4-4fbb-b3b9-ab68f4cdfc5b",
+   "stem": "A laborer with a chronic FDP laceration and scarred flexor sheath underwent silicone rod placement with pulley reconstruction. When is the next stage performed and what does it involve?",
+   "choices": [
+    "At least 3 months later: rod removal and tendon autograft insertion",
+    "At 6 weeks: rod removal and direct primary tendon repair",
+    "At least 3 months later: tenolysis with the rod left in place",
+    "At 6 weeks: rod removal and tendon autograft insertion"
+   ],
+   "answer": 0,
+   "why": "The rod induces a mesothelial-lined pseudosheath over roughly 3 months. The rod is then removed and a tendon graft (e.g., palmaris) is passed through the mature sheath.",
+   "trap": 3,
+   "trap_why": "The pseudosheath around the rod needs about 3 months to mature. Six weeks is too early for grafting. Six weeks is a typical timeline for other tendon healing milestones.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "fact_id": "4826c727-a122-4fd9-902e-ae260ff0ced4",
+   "stem": "A patient presents 4 months after an untreated zone II FDP and FDS laceration. Passive motion is full and skin is supple. At exploration, a pediatric feeding tube passes easily through the intact flexor sheath and pulleys. What is the best reconstruction?",
+   "choices": [
+    "Single-stage flexor tendon grafting",
+    "Two-stage reconstruction with silicone rod",
+    "DIP arthrodesis",
+    "Primary end-to-end tenorrhaphy"
+   ],
+   "answer": 0,
+   "why": "An intact sheath that allows easy catheter passage provides a gliding bed, so a free tendon graft can be placed in one stage without first forming a pseudosheath.",
+   "trap": 1,
+   "trap_why": "Silicone rod staging is for a scarred or collapsed sheath, damaged pulleys, or a failed prior repair, where a pseudosheath must form first.(Not this case.)",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "fact_id": "65f58d22-1f45-4e91-9f44-27a49e919074",
+   "stem": "A 34-year-old has a chronic zone II FDP laceration with a scarred, retracted tendon and intact pulleys. Single-stage tendon grafting is planned. Which donor tendon is most commonly used because it is readily accessible in the operative field?",
+   "choices": [
+    "Palmaris longus",
+    "Plantaris",
+    "Extensor indicis proprius",
+    "Long toe extensor"
+   ],
+   "answer": 0,
+   "why": "Palmaris longus lies in the same extremity, right in or next to the prepped field. It is easily harvested and has adequate length and calibre for digital flexor grafting.",
+   "trap": 1,
+   "trap_why": "Plantaris gives a longer graft and is used when palmaris is absent or more length is needed. It needs a separate lower-limb harvest, so it is less accessible.",
+   "tier": "standard",
+   "tested": 1
+  }
+ ],
+ "guidance": []
+}

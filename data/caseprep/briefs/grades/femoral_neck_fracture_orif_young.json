@@ -1,0 +1,62 @@
+{
+ "slug": "femoral_neck_fracture_orif_young",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "ai_draft",
+ "brief_generated_at": "2026-12-09T04:52:02Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship_after_fixes",
+ "scores": {
+  "accuracy": 4,
+  "safety": 4,
+  "completeness": 4,
+  "variants": 4,
+  "oral_board": 4
+ },
+ "issues": [
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "common.decisions[0]",
+   "quote": "Accept closed reduction only if malangulation is \u226410\u00b0 and displacement is <5 mm in every view; otherwise go to open reduction.",
+   "problem": "In the young patient the goal is anatomic reduction; 5-10\u00b0 or 2-5 mm is a 'fair' reduction with higher failure, and any varus is unacceptable. The stated threshold invites accepting a poor reduction (repeated in must_know[1] and the variant checks).",
+   "fix": "Goal is anatomic: displacement under 2 mm, angulation under 5\u00b0, no varus and no posterior sag. If closed reduction cannot achieve this, open it."
+  },
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "variants[2].critical_moments[2]",
+   "quote": "STEP: Place the derotation screw to control rotation.",
+   "problem": "Sequence: the anti-rotation wire or screw must be placed superior to the guide pin before reaming and inserting the lag screw, or the head can spin and displace during lag screw insertion.",
+   "fix": "STEP: Place the anti-rotation wire superior to the guide pin before reaming; insert the lag screw, then convert the wire to a cannulated derotation screw."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.danger[1]",
+   "quote": "A posterior-cranial screw can injure the head supply. | protect: Place screws along the calcar and inferior-posterior neck; avoid the posterior-cranial neck.",
+   "problem": "Contradicts the inverted triangle, which includes a posterior-superior neck screw. The AVN risk is a screw tip in the posterosuperior quadrant of the head, near the lateral epiphyseal vessels.",
+   "fix": "Keep the posterior-superior screw against the posterior neck cortex but avoid screw tips in the posterosuperior head quadrant, where the lateral epiphyseal vessels enter."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "variants[2].critical_moments[1]",
+   "quote": "Tip-apex distance (sum of AP and lateral tip-to-apex) indicates deep central position.",
+   "problem": "Gives no threshold; residents are expected to know TAD under 25 mm with a center-center lag screw.",
+   "fix": "Tip-apex distance under 25 mm, lag screw center-center or center-inferior on AP and center on lateral."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.decisions[3]",
+   "quote": "Fixation within 24 hours; delay beyond 4 days is associated with higher mortality, so do not defer without reason.",
+   "problem": "Mortality-by-timing data come from elderly hip fractures; in the young patient urgency is about protecting head perfusion and reducing AVN, not mortality.",
+   "fix": "Fix urgently (ideally within 24 hours) to restore head perfusion; delay is linked to worse reduction and possibly higher AVN risk."
+  }
+ ],
+ "missing_variants": [],
+ "summary": "Strong young femoral neck brief with correct inverted triangle order, starting point, Smith-Petersen anatomy and variant split. Reduction tolerance is too lenient for a young patient and the derotation screw is sequenced after the lag screw."
+}

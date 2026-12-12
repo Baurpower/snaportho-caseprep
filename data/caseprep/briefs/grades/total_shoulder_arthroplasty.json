@@ -1,0 +1,65 @@
+{
+ "slug": "total_shoulder_arthroplasty",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "certified",
+ "brief_generated_at": "2026-12-09T04:59:45Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship_after_fixes",
+ "scores": {
+  "accuracy": 4,
+  "safety": 4,
+  "completeness": 3,
+  "variants": 3,
+  "oral_board": 4
+ },
+ "issues": [
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "variants[1].decisions[0]",
+   "quote": "Eccentric reaming only for mild retroversion; posterior graft for significant retroversion with bone loss.",
+   "problem": "This is outdated and incomplete. For B2/B3 glenoids beyond about 15 degrees, current options are posteriorly augmented glenoid components or RSA (especially in older patients); bone grafting under an anatomic glenoid has high failure rates.",
+   "fix": "Eccentric reaming up to about 15 degrees. Beyond that, use a posteriorly augmented glenoid, bone graft, or convert to RSA (favored in older patients), per attending and CT plan."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.steps[6]",
+   "quote": "Ream the glenoid per the preoperative plan, then cement or press-fit the component.",
+   "problem": "Presents press-fit as equal. The standard is a cemented all-polyethylene (usually pegged) glenoid; metal-backed uncemented glenoids have higher failure rates.",
+   "fix": "Ream to a concentric bed per the CT plan and cement an all-polyethylene pegged glenoid, unless the attending uses a specific alternative design."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.decisions[1]",
+   "quote": "Subscapularis technique: Tenotomy versus lesser tuberosity peel; no technique is established as superior, so follow attending preference.",
+   "problem": "Leaves out the lesser tuberosity osteotomy, the third standard option, which variant 2 refers to anyway.",
+   "fix": "Subscapularis technique: tenotomy, peel, or lesser tuberosity osteotomy; none is clearly superior, so follow attending preference and get a secure repair."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.danger[1]",
+   "quote": "Identify the nerve before conjoint release; keep retraction brief and gentle.",
+   "problem": "Anatomic TSA has no conjoint release. The protection is avoiding deep or forceful medial retraction under the conjoint.",
+   "fix": "Palpate the nerve on the deep surface of the conjoint when needed. Keep medial retractors superficial to the muscle, with retraction brief and gentle."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "variants[2].match_terms",
+   "quote": "magnuson, stack, prior subscap, lesser tuberosity osteotomy, revision, altered subscap",
+   "problem": "\"revision\" routes revision shoulder arthroplasty, and \"lesser tuberosity osteotomy\" routes a routine subscapularis technique, into the rare Magnuson-Stack variant.",
+   "fix": "magnuson, stack, prior subscap transfer, prior instability surgery, capsulorrhaphy arthropathy, altered subscap"
+  }
+ ],
+ "missing_variants": [
+  "Capsulorrhaphy arthropathy after prior instability surgery (Putti-Platt, Latarjet) with internal rotation contracture needing subscapularis lengthening",
+  "Hemiarthroplasty or ream-and-run for the young, high-demand patient"
+ ],
+ "summary": "Safe, accurate anatomic TSA brief with correct nerve anatomy, subscapularis teaching and cuff-integrity rules. The retroverted glenoid plan leaves out augmented glenoids and RSA, and press-fit glenoids should not be presented as equal to cemented all-poly."
+}

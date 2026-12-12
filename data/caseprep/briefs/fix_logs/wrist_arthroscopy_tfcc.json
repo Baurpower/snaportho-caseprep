@@ -1,0 +1,26 @@
+{
+ "slug": "wrist_arthroscopy_tfcc",
+ "fixed": [
+  {
+   "location": "variants[2].decisions[0].text",
+   "severity": "minor",
+   "before": "Wafer avoids osteotomy nonunion but alters the DRUJ. Shortening aims for slightly negative variance, nonunion about 5%.",
+   "after": "Wafer for up to about 4 mm positive variance with a stable DRUJ; ulnar shortening for larger variance or instability, aiming slightly negative. Shortening nonunion about 5%."
+  },
+  {
+   "location": "variants[2].decisions[0].cite",
+   "severity": "minor",
+   "before": "[\"D45\"]",
+   "after": "[\"D45\", \"R1\"]"
+  },
+  {
+   "location": "variants[0].match_terms",
+   "severity": "minor",
+   "before": "[\"1b\", \"1c\", \"1d\", \"peripheral\", \"repair\", \"foveal\", \"avulsion\", \"radial\", \"ulnar\", \"detached\", \"suture\"]",
+   "after": "[\"1b\", \"1c\", \"1d\", \"peripheral\", \"repair\", \"foveal\", \"avulsion\", \"radial avulsion\", \"detached\", \"suture\"]"
+  }
+ ],
+ "declined": [],
+ "variants_added": [],
+ "structural": []
+}

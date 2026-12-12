@@ -1,0 +1,149 @@
+{
+ "slug": "plantar_fasciitis_release",
+ "fixed": [
+  {
+   "location": "common.approach.intervals[1]",
+   "severity": "critical",
+   "before": "{\"text\": \"Deep plane between abductor hallucis and quadratus plantae to reach the central band; Baxter nerve lies in this plane.\"}",
+   "after": "{\"text\": \"Stay plantar to abductor hallucis and retract it dorsally to expose the medial plantar fascia; Baxter nerve lies deeper, between abductor and quadratus plantae.\"}"
+  },
+  {
+   "location": "common.steps[4]",
+   "severity": "major",
+   "before": "{\"title\": \"Identify Baxter nerve\", \"text\": \"Find Baxter nerve in the abductor-quadratus plane before any fascial cut.\"}",
+   "after": "{\"title\": \"Protect Baxter nerve\", \"text\": \"Stay superficial to the abductor; release the deep abductor hallucis fascia only if also decompressing the nerve.\"}"
+  },
+  {
+   "location": "common.decisions[2]",
+   "severity": "minor",
+   "before": "{\"title\": \"Nerve seen or not?\", \"text\": \"If Baxter nerve cannot be identified, stop and re-check anatomy before cutting fascia.\"}",
+   "after": "{\"title\": \"On the right layer?\", \"text\": \"Confirm you are on the plantar fascia, plantar to abductor and FDB, before cutting; the nerve is protected by staying superficial.\"}"
+  },
+  {
+   "location": "variants[1].critical_moments[0]",
+   "severity": "major",
+   "before": "{\"step\": \"Confirm portal position and visualize the central band before release.\", \"check\": \"Central band and Baxter nerve visible through the scope before any cut.\", \"mistake\": \"Blind or misdirected release risks Baxter and lateral band injury.\"}",
+   "after": "{\"step\": \"Confirm portal position and visualize the central band before release.\", \"check\": \"Fascia seen through the scope with the cannula against it before any cut; the nerve lies deeper and is protected, not seen.\", \"mistake\": \"Blind or misdirected release risks Baxter and lateral band injury.\"}"
+  },
+  {
+   "location": "common.steps[3]",
+   "severity": "minor",
+   "before": "{\"title\": \"Develop plane to fascia\", \"text\": \"Retract abductor hallucis medially; protect the plantar fat pad and keep dissection off it.\"}",
+   "after": "{\"title\": \"Develop plane to fascia\", \"text\": \"Retract abductor hallucis dorsally; protect the plantar fat pad and keep dissection off it.\"}"
+  },
+  {
+   "location": "common.approach.exposure[0]",
+   "severity": "major",
+   "before": "{\"text\": \"Retract abductor hallucis to expose the origin of the central band at the medial calcaneal tuberosity.\"}",
+   "after": "{\"text\": \"Retract abductor hallucis dorsally to expose the medial origin of the plantar fascia at the medial calcaneal tuberosity.\"}"
+  },
+  {
+   "location": "common.danger[0]",
+   "severity": "major",
+   "before": "{\"structure\": \"Baxter nerve (first branch of lateral plantar nerve)\", \"when\": \"Medial or plantar dissection and central band release.\", \"protect\": \"Identify deep to abductor hallucis, between it and quadratus plantae, before releasing.\"}",
+   "after": "{\"structure\": \"Baxter nerve (first branch of lateral plantar nerve)\", \"when\": \"Medial or plantar dissection and central band release.\", \"protect\": \"Stay plantar to abductor hallucis; the nerve lies deep to it, between abductor and quadratus plantae.\"}"
+  },
+  {
+   "location": "common.setup[3]",
+   "severity": "minor",
+   "before": "{\"text\": \"Have loupes or headlight and small nerve retractors ready to see the Baxter and medial calcaneal nerves before cutting.\"}",
+   "after": "{\"text\": \"Have loupes or headlight and small retractors ready to protect the medial calcaneal branches and stay out of the Baxter nerve plane.\"}"
+  },
+  {
+   "location": "variants[0].approach_notes[0]",
+   "severity": "major",
+   "before": "{\"text\": \"Direct vision lets you identify Baxter and medial calcaneal nerves before releasing.\"}",
+   "after": "{\"text\": \"Direct vision confirms the fascial layer and protects the medial calcaneal branches; Baxter nerve is protected by staying superficial.\"}"
+  },
+  {
+   "location": "variants[0].critical_moments[0]",
+   "severity": "major",
+   "before": "{\"step\": \"Identify Baxter nerve before any fascial cut.\", \"check\": \"Nerve seen deep to abductor hallucis, between it and quadratus plantae, before cutting fascia.\", \"mistake\": \"Missed or injured nerve causes heel neuritis, often worse than the original fasciitis.\"}",
+   "after": "{\"step\": \"Confirm you are on the plantar fascia before any fascial cut.\", \"check\": \"Abductor retracted dorsally; fascia seen plantar to abductor and FDB; no dissection into the abductor-quadratus plane.\", \"mistake\": \"Dissecting deep to the abductor injures Baxter nerve, causing neuritis often worse than the original fasciitis.\"}"
+  },
+  {
+   "location": "variants[1].decisions[0]",
+   "severity": "major",
+   "before": "{\"title\": \"Endoscopic or open?\", \"text\": \"Choose per attending; endoscopic requires adequate scope visualization of Baxter nerve.\"}",
+   "after": "{\"title\": \"Endoscopic or open?\", \"text\": \"Choose per attending; endoscopic needs a clear scope view of the fascia; the Baxter nerve is not seen.\"}"
+  },
+  {
+   "location": "variants[1].danger[0]",
+   "severity": "major",
+   "before": "{\"structure\": \"Baxter nerve\", \"when\": \"Endoscopic release near the nerve.\", \"protect\": \"Visualize the nerve before releasing; do not release blind.\"}",
+   "after": "{\"structure\": \"Baxter nerve\", \"when\": \"Endoscopic release near the nerve.\", \"protect\": \"Keep the cannula against the fascia and limit the release medially; the nerve lies deeper and is not seen.\"}"
+  },
+  {
+   "location": "variants[1].plan",
+   "severity": "minor",
+   "before": "Endoscopic release of the central band through portals, with visualization protecting Baxter and the fat pad.",
+   "after": "Endoscopic release of the medial central band through portals, cannula kept on the fascia to protect Baxter and the fat pad."
+  },
+  {
+   "location": "common.plan",
+   "severity": "minor",
+   "before": "Release the medial 1/3 to 2/3 of the central plantar fascia for recalcitrant plantar fasciitis, protecting Baxter and medial calcaneal nerves, the fat pad, and the lateral band.",
+   "after": "Release the medial third to half (under about 50%) of the plantar fascia for recalcitrant plantar fasciitis, protecting Baxter and medial calcaneal nerves, the fat pad, and the lateral band."
+  },
+  {
+   "location": "common.steps[5]",
+   "severity": "minor",
+   "before": "{\"title\": \"Release central band\", \"text\": \"Release only the medial 1/3 to 2/3 of the central band under direct vision.\"}",
+   "after": "{\"title\": \"Release central band\", \"text\": \"Release only the medial third to half of the central band under direct vision.\"}"
+  },
+  {
+   "location": "common.decisions[0]",
+   "severity": "minor",
+   "before": "{\"title\": \"How much to release?\", \"text\": \"Release the medial 1/3 to 2/3 of the central band only. Stop before the lateral band.\"}",
+   "after": "{\"title\": \"How much to release?\", \"text\": \"Release the medial third to half of the central band only. Stop before the lateral band.\"}"
+  },
+  {
+   "location": "common.danger[3]",
+   "severity": "minor",
+   "before": "{\"structure\": \"Lateral band and lateral column\", \"when\": \"Over-aggressive or misdirected release.\", \"protect\": \"Release only the medial 1/3 to 2/3 of the central band.\"}",
+   "after": "{\"structure\": \"Lateral band and lateral column\", \"when\": \"Over-aggressive or misdirected release.\", \"protect\": \"Release only the medial third to half of the central band.\"}"
+  },
+  {
+   "location": "common.must_know[0]",
+   "severity": "minor",
+   "before": "{\"text\": \"Release only the medial 1/3 to 2/3 of the central band; avoid the lateral band.\"}",
+   "after": "{\"text\": \"Release only the medial third to half of the central band; avoid the lateral band.\"}"
+  },
+  {
+   "location": "variants[0].critical_moments[1]",
+   "severity": "minor",
+   "before": "{\"step\": \"Release medial 1/3 to 2/3 of central band under direct vision.\", \"check\": \"Lateral band and fat pad intact; arch stable on exam; release stops before lateral band.\", \"mistake\": \"Over-release causes lateral column pain, flatfoot, arch collapse.\"}",
+   "after": "{\"step\": \"Release medial third to half of central band under direct vision.\", \"check\": \"Lateral band and fat pad intact; arch stable on exam; release stops before lateral band.\", \"mistake\": \"Over-release causes lateral column pain, flatfoot, arch collapse.\"}"
+  },
+  {
+   "location": "variants[1].critical_moments[1]",
+   "severity": "minor",
+   "before": "{\"step\": \"Release medial 1/3 to 2/3 of central band under endoscopic control.\", \"check\": \"Lateral band and lateral structures visualized and intact; release limited to the medial portion.\", \"mistake\": \"Over-release causes lateral column pain, flatfoot.\"}",
+   "after": "{\"step\": \"Release medial third to half of central band under endoscopic control.\", \"check\": \"Lateral band and lateral structures visualized and intact; release limited to the medial portion.\", \"mistake\": \"Over-release causes lateral column pain, flatfoot.\"}"
+  },
+  {
+   "location": "variants[1].danger[1]",
+   "severity": "minor",
+   "before": "{\"structure\": \"Lateral plantar vessels and nerves\", \"when\": \"Deeper over-aggressive or misdirected release.\", \"protect\": \"Release only the medial 1/3 to 2/3 under visualization.\"}",
+   "after": "{\"structure\": \"Lateral plantar vessels and nerves\", \"when\": \"Deeper over-aggressive or misdirected release.\", \"protect\": \"Release only the medial third to half under visualization.\"}"
+  },
+  {
+   "location": "common.oral_questions[1]",
+   "severity": "minor",
+   "before": "{\"q\": \"How much of the central band do you release?\", \"a\": \"Medial 1/3 to 2/3 of the central band, under direct vision, never the full band.\"}",
+   "after": "{\"q\": \"How much of the central band do you release?\", \"a\": \"Medial third to half of the fascia, under about 50%, under direct vision, never the full band.\"}"
+  },
+  {
+   "location": "variants[0].plan",
+   "severity": "minor",
+   "before": "Open medial release of the medial 1/3 to 2/3 of the central band under direct vision.",
+   "after": "Open medial release of the medial third to half of the central band under direct vision."
+  }
+ ],
+ "declined": [],
+ "variants_added": [
+  "gastroc_recession (Gastrocnemius recession (isolated or combined) for recalcitrant plantar fasciitis with gastrocnemius contracture)",
+  "release_baxter_decompression (Partial plantar fascia release combined with Baxter nerve (first branch of lateral plantar nerve) decompression)"
+ ],
+ "structural": []
+}

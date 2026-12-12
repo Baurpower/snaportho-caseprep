@@ -1,0 +1,382 @@
+{
+ "slug": "hallux_valgus_correction",
+ "topics": [
+  "hallux-valgus"
+ ],
+ "boards_build": "boards-2026-11-08",
+ "facts": [
+  {
+   "id": "13d0c937-a425-482b-af35-3c823b04769e",
+   "label": "Proximal first metatarsal osteotomy for IMA above 13 degrees",
+   "statement": "A proximal first metatarsal osteotomy is indicated for hallux valgus when the intermetatarsal angle is greater than 13 degrees, because distal osteotomy has difficulty fully correcting an elevated IMA.",
+   "tier": "core",
+   "tested": 4
+  },
+  {
+   "id": "e7fb3e43-6068-4e30-843a-d8e301f3d0c3",
+   "label": "Lapidus fusion indicated for first TMT hypermobility or arthritis",
+   "statement": "Lapidus fusion of the first TMT joint is indicated for first TMT hypermobility or first TMT arthritis, including end-stage or post-traumatic arthritis.",
+   "tier": "core",
+   "tested": 4
+  },
+  {
+   "id": "c1e6fdcb-bc36-4dbb-859c-206e1710cfda",
+   "label": "Transfer metatarsalgia from first ray shortening or overcorrection",
+   "statement": "Shortening of the first metatarsal after a Lapidus procedure can transfer weight-bearing load to the lesser metatarsal heads, causing transfer metatarsalgia.",
+   "tier": "core",
+   "tested": 4
+  },
+  {
+   "id": "87e41d9b-83c5-4839-bdc6-a01558365699",
+   "label": "Dorsomedial cutaneous nerve injury causes medial hallux numbness",
+   "statement": "The dorsomedial cutaneous nerve is commonly at risk during hallux valgus correction and its injury can cause decreased sensation over the dorsal and medial hallux.",
+   "tier": "core",
+   "tested": 3
+  },
+  {
+   "id": "c1aca9cb-60cf-44e3-81e3-91895b18a90c",
+   "label": "Isolated chevron for mild hallux valgus",
+   "statement": "An isolated distal metatarsal (chevron) osteotomy is indicated for mildly increased hallux valgus angle (15°-25°) with intermetatarsal angle <12° and distal metatarsal articular angle <10°.",
+   "tier": "core",
+   "tested": 3
+  },
+  {
+   "id": "539e308e-96f9-4ec0-9dae-ce218da64286",
+   "label": "Increased DMAA requires double or biplanar distal osteotomy",
+   "statement": "An increased distal metatarsal articular angle necessitates a double osteotomy rather than an isolated distal metatarsal osteotomy.",
+   "tier": "core",
+   "tested": 3
+  },
+  {
+   "id": "367fc8d9-a083-44ad-b9f0-12b2df4038da",
+   "label": "Neuromuscular disorders: MTP arthrodesis for hallux valgus",
+   "statement": "In patients with cerebral palsy or other neuromuscular disorders, first MTP arthrodesis is indicated for symptomatic hallux valgus that has failed non-operative treatment.",
+   "tier": "core",
+   "tested": 3
+  },
+  {
+   "id": "8f3f57d1-a116-4a31-befe-dff4ef15f01f",
+   "label": "Akin osteotomy for hallux valgus interphalangeus",
+   "statement": "The Akin medial closing wedge proximal phalanx osteotomy is indicated for hallux valgus interphalangeus with a congruent joint and DMAA less than 10 degrees.",
+   "tier": "core",
+   "tested": 3
+  },
+  {
+   "id": "f30e612a-b5f2-4d2a-bcca-c041bbcafb16",
+   "label": "Modified McBride is adjunct, not isolated; soft-tissue steps",
+   "statement": "The modified McBride procedure is a distal soft-tissue procedure used mostly as an adjunct to another hallux valgus correction, such as a proximal osteotomy or Lapidus procedure, rather than in isolation.",
+   "tier": "core",
+   "tested": 3
+  },
+  {
+   "id": "047f4ebc-96d5-4f55-b33e-b6660ec6d07d",
+   "label": "Fibular sesamoid resection causes unopposed medial pull and hallux varus",
+   "statement": "The most common cause of hallux varus after bunion surgery is fibular sesamoid excision.",
+   "tier": "high",
+   "tested": 2
+  },
+  {
+   "id": "e602e534-59db-41df-8348-e75b8f94e93c",
+   "label": "First metatarsal dorsiflexion overloads lesser metatarsals; keep plantarflexed",
+   "statement": "Dorsiflexion of the first metatarsal after metatarsocuneiform arthrodesis is undesirable because it overloads the lesser metatarsals; anatomic plantarflexion prevents this.",
+   "tier": "high",
+   "tested": 2
+  },
+  {
+   "id": "9423fe79-17c1-4578-9011-7c86cc658509",
+   "label": "Distal medial closing wedge for DMAA above 10 with congruent joint",
+   "statement": "A distal metatarsal medial closing wedge osteotomy is indicated when the distal metatarsal articular angle (DMAA) is greater than 10 degrees with a congruent metatarsophalangeal joint.",
+   "tier": "high",
+   "tested": 2
+  },
+  {
+   "id": "56602e69-83be-43db-86e8-0a1af59a4107",
+   "label": "Increased IMA or undercorrection risks hallux valgus recurrence",
+   "statement": "Increased preoperative first-second intermetatarsal angle is a risk factor for recurrence of hallux valgus after surgical correction.",
+   "tier": "high",
+   "tested": 2
+  },
+  {
+   "id": "f7627f99-5b42-4475-bd0d-4b121f2d087d",
+   "label": "Excessive medial eminence resection causes iatrogenic hallux varus",
+   "statement": "Complete excision of the medial eminence (bony support of the first metatarsal head) is a recognized cause of iatrogenic hallux varus after hallux valgus correction.",
+   "tier": "high",
+   "tested": 2
+  },
+  {
+   "id": "f9c0c6b2-f8ae-455c-a330-1b06ea33e3a6",
+   "label": "Incomplete sesamoid reduction causes recurrence",
+   "statement": "Residual incomplete reduction of the sesamoids following hallux valgus correction can be a risk factor for recurrence.",
+   "tier": "high",
+   "tested": 2
+  },
+  {
+   "id": "0f13aa21-1431-4826-899b-97f56b50cc8a",
+   "label": "Avascular necrosis of metatarsal head after bunion surgery",
+   "statement": "Osteonecrosis of the metatarsal head is a recognized, though relatively uncommon, complication of distal Chevron osteotomy with lateral capsular release for hallux valgus correction.",
+   "tier": "high",
+   "tested": 2
+  },
+  {
+   "id": "005db20c-9388-40cd-a6bd-d35eb0f84bf5",
+   "label": "Surgery threshold: IMA above 10 and HVA above 20 after failed conservative care",
+   "statement": "Surgical correction of hallux valgus is indicated in persistently symptomatic patients who have failed conservative treatment, with IMA greater than 10 degrees and HVA greater than 20 degrees.",
+   "tier": "high",
+   "tested": 2
+  },
+  {
+   "id": "2aa04b9b-f15b-453f-bcd1-25f0f62dcc77",
+   "label": "MTC fusion: better outcomes with first metatarsal in plantarflexion",
+   "statement": "Metatarsocuneiform arthrodesis for hallux valgus with hypermobile first ray is associated with better clinical outcomes when the first metatarsal is positioned in anatomic plantarflexion.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "34df1fd4-e127-4b56-9842-c15c7186b58b",
+   "label": "Metatarsocuneiform fusion outcomes with bone graft and multiple screws",
+   "statement": "Bone grafting and multiple screw fixation are associated with better results after metatarsocuneiform arthrodesis for hallux valgus.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "03982a66-125b-4ecf-8c4d-69aff16503a8",
+   "label": "Transfer metatarsalgia exam: plantar callosities under lesser heads",
+   "statement": "Transfer metatarsalgia causes plantar pain under the lesser metatarsal heads and may be identified on exam by pressure-induced callosities beneath them.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "bfd397e7-7816-4f4c-b3be-aacd827fac03",
+   "label": "Lapidus corrects valgus but not pronation; add McBride",
+   "statement": "The modified McBride procedure is added to a Lapidus procedure to correct first ray pronation through derotation via supination.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "fafabe3e-1c42-46be-915e-79042d20bbd5",
+   "label": "Distal first metatarsal osteotomy does not correct pronation",
+   "statement": "Isolated distal first metatarsal osteotomy does not correct first metatarsal rotational deformity (pronation), which is most accurately addressed with fusion or proximal metatarsal osteotomy.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "1dff4665-5f89-4d50-b01c-3adc26c64d11",
+   "label": "Physical exam: valgus with pronation, lateral pull by plantar flexors",
+   "statement": "Hallux valgus deformity of the great toe is described as valgus combined with pronation, with the great toe pulled laterally by plantar dynamic flexors.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "2aff1109-b029-41bb-a044-e447a05aa6aa",
+   "label": "Weil osteotomy shortens for long second metatarsal",
+   "statement": "A Weil osteotomy is an intra-articular metatarsal head osteotomy that achieves longitudinal decompression by shortening the metatarsal, correcting a relatively long second metatarsal.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "68b6d5c8-7e1f-45a8-b93f-30612f649c67",
+   "label": "Cerebral palsy raises hallux valgus recurrence risk after surgery",
+   "statement": "Patients with cerebral palsy are at risk for recurrence of hallux valgus after surgical correction, due to muscle imbalance and abnormal gait patterns.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "73ba8702-06e0-4289-ac5b-7c4867e0e9fb",
+   "label": "Akin alone inadequate for moderate-severe deformity",
+   "statement": "Using an Akin procedure alone for a moderate to severe hallux valgus deformity does not correct the deformity well and is associated with recurrence risk.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "7784a02d-7037-450e-8ba3-da8e6bb4854c",
+   "label": "Distal MT osteotomy for moderate HV if congruent and DMAA under 10°",
+   "statement": "A distal metatarsal osteotomy with lateral displacement of the metatarsal head is used to correct moderate hallux valgus when the 1st metatarsal joint is congruent and DMAA is less than 10 degrees.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "934b2f3d-dec8-4ac6-90fe-3f6ce88d9cb4",
+   "label": "Longer second metatarsal causes transfer metatarsalgia",
+   "statement": "Transfer metatarsalgia after hallux surgery can be caused by a longer second metatarsal that shifts forefoot weight-bearing from the first metatarsal head to the second metatarsal head.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "a1a9d621-e55f-4ad7-959b-1f4c120ee6a5",
+   "label": "Tibial and lateral sesamoid resection do not cause hallux varus or recurrence",
+   "statement": "Resection of the tibial sesamoid does not lead to hallux varus.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "b0d0ba28-33e2-471b-98e8-ef73b6112908",
+   "label": "Asymptomatic bunions are not an indication for surgery",
+   "statement": "Asymptomatic bunions, including cosmetic concerns alone, are not an indication for surgical correction.",
+   "tier": "standard",
+   "tested": 1
+  }
+ ],
+ "practice": [
+  {
+   "fact_id": "13d0c937-a425-482b-af35-3c823b04769e",
+   "stem": "A 45-year-old woman has painful hallux valgus failing shoe modification. Radiographs show HVA 35°, IMA 16°, normal DMAA, and a congruent-free, non-arthritic MTP joint. Which procedure best corrects her deformity?",
+   "choices": [
+    "Distal chevron osteotomy",
+    "Proximal first metatarsal osteotomy with distal soft-tissue release",
+    "Isolated modified McBride procedure",
+    "Akin osteotomy of the proximal phalanx"
+   ],
+   "answer": 1,
+   "why": "An IMA above 13° is moderate-severe deformity. A proximal osteotomy acts over a long lever arm and can close the wide IMA; the normal DMAA means no distal articular correction is needed.",
+   "trap": 0,
+   "trap_why": "Distal chevron suits mild-moderate deformity, with an IMA up to roughly 13-15°; an IMA of 16° with HVA 35° exceeds the correction it reliably achieves.",
+   "tier": "core",
+   "tested": 4
+  },
+  {
+   "fact_id": "e7fb3e43-6068-4e30-843a-d8e301f3d0c3",
+   "stem": "A 45-year-old woman has painful hallux valgus with IMA 16° and HVA 35°. Exam shows excessive dorsal-plantar translation of the first ray at the midfoot; lateral radiograph shows plantar gapping at the first tarsometatarsal joint. Best procedure?",
+   "choices": [
+    "First tarsometatarsal (Lapidus) arthrodesis",
+    "Proximal crescentic first metatarsal osteotomy",
+    "Distal chevron osteotomy",
+    "Modified McBride soft-tissue procedure"
+   ],
+   "answer": 0,
+   "why": "Dorsal-plantar translation with plantar gapping at the first TMT means hypermobility. Fusing the joint removes the instability and corrects the IMA at its apex, so the deformity is less likely to recur.",
+   "trap": 1,
+   "trap_why": "Proximal crescentic osteotomy corrects a moderate-severe IMA when the first ray is stable; it leaves the hypermobile TMT joint untreated, so recurrence is likely.",
+   "tier": "core",
+   "tested": 4
+  },
+  {
+   "fact_id": "c1e6fdcb-bc36-4dbb-859c-206e1710cfda",
+   "stem": "Six months after a modified Lapidus with aggressive joint preparation, a patient's radiographs show a united, well-aligned first TMT fusion with the first metatarsal now notably shorter than the second. She reports plantar pain under the second and third metatarsal heads. Most likely cause?",
+   "choices": [
+    "Transfer metatarsalgia from first ray shortening",
+    "Interdigital (Morton) neuroma of the third web space",
+    "Second metatarsal stress fracture from hardware prominence",
+    "Painful nonunion of the first tarsometatarsal joint"
+   ],
+   "answer": 0,
+   "why": "A shortened first ray bears less load, so weight shifts to the second and third metatarsal heads. This gives plantar pain beneath them after aggressive joint preparation removed bone.",
+   "trap": 3,
+   "trap_why": "Nonunion is a real Lapidus complication, but this TMT fusion is united and aligned. Nonunion pain localizes to the TMT joint, not under the lesser heads.",
+   "tier": "core",
+   "tested": 4
+  },
+  {
+   "fact_id": "87e41d9b-83c5-4839-bdc6-a01558365699",
+   "stem": "Six weeks after a distal chevron osteotomy through a dorsomedial incision, a patient reports numbness over the dorsum and dorsomedial aspect of the great toe; plantar-medial sensation is intact. Which nerve was most likely injured?",
+   "choices": [
+    "Dorsomedial cutaneous nerve of the hallux",
+    "Medial plantar proper digital nerve",
+    "Deep peroneal nerve",
+    "Saphenous nerve"
+   ],
+   "answer": 0,
+   "why": "The dorsomedial cutaneous nerve (superficial peroneal branch) crosses the dorsomedial first MTP approach and supplies dorsal and medial hallux skin, so a dorsomedial incision puts it at risk.",
+   "trap": 2,
+   "trap_why": "The deep peroneal nerve supplies the first web space; it fits numbness between the first and second toes, not dorsomedial hallux numbness.",
+   "tier": "core",
+   "tested": 3
+  },
+  {
+   "fact_id": "c1aca9cb-60cf-44e3-81e3-91895b18a90c",
+   "stem": "A 45-year-old woman has painful bunion despite wide shoes. Weight-bearing radiographs show hallux valgus angle 22°, intermetatarsal angle 10°, DMAA 6°, and a congruent-appearing joint without arthritis. What is the most appropriate surgical treatment?",
+   "choices": [
+    "Distal chevron osteotomy of the first metatarsal",
+    "Proximal first metatarsal osteotomy with distal soft-tissue release",
+    "Isolated modified McBride soft-tissue procedure",
+    "First metatarsophalangeal joint arthrodesis"
+   ],
+   "answer": 0,
+   "why": "Mild deformity (HVA 15-25°, IMA under 12°, DMAA under 10°) with a congruent, non-arthritic joint is corrected by a distal chevron, which shifts the metatarsal head laterally.",
+   "trap": 1,
+   "trap_why": "Proximal osteotomy fits moderate-severe deformity (IMA above about 13°) with a larger IMA to close; at IMA 10° it adds risk without benefit.",
+   "tier": "core",
+   "tested": 3
+  },
+  {
+   "fact_id": "539e308e-96f9-4ec0-9dae-ce218da64286",
+   "stem": "A 35-year-old woman has painful hallux valgus with HVA 28°, IMA 12°, a congruent first MTP joint, and a DMAA of 18°. Which procedure best corrects her deformity?",
+   "choices": [
+    "Biplanar distal chevron with medial closing wedge",
+    "Standard translational distal chevron osteotomy",
+    "Proximal metatarsal osteotomy with distal soft-tissue release",
+    "Modified Lapidus first TMT arthrodesis with soft-tissue release"
+   ],
+   "answer": 0,
+   "why": "IMA 12° is mild and the joint is congruent, so the deformity is distal: the cartilage is tilted laterally (DMAA 18°). A biplanar chevron with a medial closing wedge reorients the articular surface; translation alone cannot.",
+   "trap": 2,
+   "trap_why": "Proximal osteotomy with release fits a moderate-severe IMA (over about 13-15°) or incongruent joint; here the IMA is mild, DMAA stays uncorrected, and release risks incongruity.",
+   "tier": "core",
+   "tested": 3
+  },
+  {
+   "fact_id": "367fc8d9-a083-44ad-b9f0-12b2df4038da",
+   "stem": "A 16-year-old with spastic diplegic cerebral palsy and closed physes has a painful bunion with hallux valgus angle 38° and IMA 15°, persisting despite wide shoes and orthoses. What is the best surgical treatment?",
+   "choices": [
+    "First MTP arthrodesis",
+    "Proximal first metatarsal osteotomy with distal soft-tissue release",
+    "Distal chevron osteotomy",
+    "Modified McBride soft-tissue procedure"
+   ],
+   "answer": 0,
+   "why": "Spastic muscle imbalance makes hallux valgus recur after osteotomy or soft-tissue correction. With physes closed and nonoperative care failed, first MTP fusion gives a durable correction.",
+   "trap": 1,
+   "trap_why": "Proximal osteotomy with distal release fits moderate-severe deformity (IMA >13°) in a neuromuscular-free foot; here the persisting spastic imbalance drives recurrence.",
+   "tier": "core",
+   "tested": 3
+  },
+  {
+   "fact_id": "8f3f57d1-a116-4a31-befe-dff4ef15f01f",
+   "stem": "A 35-year-old woman has hallux valgus pain. Radiographs: HVA 18°, IMA 8°, congruent first MTP joint, DMAA 6°, hallux interphalangeal angle 18°. Which procedure best corrects her deformity?",
+   "choices": [
+    "Akin proximal phalanx osteotomy",
+    "Distal chevron metatarsal osteotomy",
+    "Proximal first metatarsal osteotomy",
+    "Biplanar distal metatarsal osteotomy"
+   ],
+   "answer": 0,
+   "why": "Normal IMA, congruent joint and DMAA <10° put the deformity in the phalanx (hallux valgus interphalangeus, IP angle 18°). A medial closing wedge Akin osteotomy corrects it directly.",
+   "trap": 1,
+   "trap_why": "Chevron fits mild-moderate HV with an increased IMA (about 11-16°); here the IMA is normal, and it does not touch the interphalangeal valgus.",
+   "tier": "core",
+   "tested": 3
+  },
+  {
+   "fact_id": "f30e612a-b5f2-4d2a-bcca-c041bbcafb16",
+   "stem": "A 45-year-old with hallux valgus (IMA 17°, HVA 38°) undergoes proximal first metatarsal osteotomy. Through a first web-space incision, the surgeon releases the adductor hallucis from the lateral sesamoid, then imbricates the medial capsule. What is this added procedure?",
+   "choices": [
+    "Modified McBride procedure",
+    "Akin osteotomy",
+    "Lapidus procedure",
+    "Distal chevron osteotomy"
+   ],
+   "answer": 0,
+   "why": "Adductor hallucis release from the lateral sesamoid with medial capsular imbrication is the modified McBride: a distal soft-tissue balancing step, added to a bony correction like this proximal osteotomy.",
+   "trap": 1,
+   "trap_why": "Akin is a medial closing-wedge osteotomy of the proximal phalanx, used as an adjunct for hallux valgus interphalangeus; it involves no web-space adductor release.",
+   "tier": "core",
+   "tested": 3
+  },
+  {
+   "fact_id": "e602e534-59db-41df-8348-e75b8f94e93c",
+   "stem": "Six months after first metatarsocuneiform arthrodesis for hypermobile hallux valgus, a 45-year-old woman has plantar calluses and pain under the second and third metatarsal heads. Lateral radiograph shows the first metatarsal elevated relative to the lesser metatarsals. What is the most likely cause?",
+   "choices": [
+    "Fusion with the first metatarsal dorsiflexed",
+    "Fusion with the first metatarsal plantarflexed",
+    "Undercorrection of the intermetatarsal angle",
+    "Lateral sesamoid subluxation from inadequate release"
+   ],
+   "answer": 0,
+   "why": "An elevated first ray carries less load, so weight shifts to the second and third metatarsal heads, causing transfer metatarsalgia and callosities. It is a sagittal malunion; fuse in anatomic plantarflexion.",
+   "trap": 1,
+   "trap_why": "Plantarflexion malunion overloads the first metatarsal head and sesamoids, giving medial plantar pain. Here the radiograph shows elevation and pain is under the lesser heads.",
+   "tier": "high",
+   "tested": 2
+  }
+ ],
+ "guidance": []
+}

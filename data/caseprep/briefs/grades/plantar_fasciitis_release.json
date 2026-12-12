@@ -1,0 +1,73 @@
+{
+ "slug": "plantar_fasciitis_release",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "certified",
+ "brief_generated_at": "2026-12-09T04:56:16Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "rework",
+ "scores": {
+  "accuracy": 2,
+  "safety": 3,
+  "completeness": 3,
+  "variants": 2,
+  "oral_board": 4
+ },
+ "issues": [
+  {
+   "severity": "critical",
+   "confidence": "medium",
+   "location": "common.approach.intervals[1]",
+   "quote": "Deep plane between abductor hallucis and quadratus plantae to reach the central band; Baxter nerve lies in this plane.",
+   "problem": "Wrong interval. The plantar fascia is plantar (superficial) to abductor hallucis and FDB. The abductor-quadratus plane is the nerve's own plane, deep to the fascia, so going there to reach the fascia endangers the Baxter nerve.",
+   "fix": "Stay plantar to abductor hallucis; retract it dorsally to expose the medial plantar fascia. The Baxter nerve lies deeper, between abductor and quadratus plantae."
+  },
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "common.steps[4]",
+   "quote": "Find Baxter nerve in the abductor-quadratus plane before any fascial cut.",
+   "problem": "Partial fasciotomy does not routinely require exposing the nerve, and dissecting for it adds risk. If decompression is intended, release the deep abductor fascia.",
+   "fix": "Protect the Baxter nerve by staying superficial to the abductor; release the deep abductor hallucis fascia only if decompressing the nerve."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.decisions[2]",
+   "quote": "If Baxter nerve cannot be identified, stop and re-check anatomy before cutting fascia.",
+   "problem": "Makes nerve visualization a precondition that standard partial release does not include.",
+   "fix": "Confirm you are on the plantar fascia (plantar to abductor and FDB) before cutting; the nerve is protected by staying superficial."
+  },
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "variants[1].critical_moments[0]",
+   "quote": "Central band and Baxter nerve visible through the scope before any cut.",
+   "problem": "Endoscopic plantar fasciotomy does not visualize the Baxter nerve. Safety comes from keeping the cannula on the fascia and limiting the medial release.",
+   "fix": "Fascia visualized through the scope with the cannula against it before any cut; the nerve lies deeper and is protected, not seen."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.plan",
+   "quote": "Release the medial 1/3 to 2/3 of the central plantar fascia",
+   "problem": "Releasing up to two-thirds exceeds the usual limit. Most sources cap release at the medial third to half (under about 50%) to avoid lateral column pain.",
+   "fix": "Release the medial third to half of the plantar fascia (under about 50%)"
+  },
+  {
+   "severity": "minor",
+   "confidence": "low",
+   "location": "common.steps[3]",
+   "quote": "Retract abductor hallucis medially; protect the plantar fat pad and keep dissection off it.",
+   "problem": "Abductor hallucis is already the medial structure; it is retracted dorsally (superiorly) to expose the fascia.",
+   "fix": "Retract abductor hallucis dorsally; protect the plantar fat pad and keep dissection off it."
+  }
+ ],
+ "missing_variants": [
+  "Gastrocnemius recession (isolated or combined) for recalcitrant plantar fasciitis with gastrocnemius contracture",
+  "Partial plantar fascia release combined with Baxter nerve (first branch of lateral plantar nerve) decompression"
+ ],
+ "summary": "Release limits, fat pad and lateral column warnings are right, but the approach sends the resident into the Baxter nerve plane to reach the fascia, and both variants make nerve visualization a required step. Gastrocnemius recession, now a mainstream option, is missing."
+}

@@ -1,0 +1,54 @@
+{
+ "slug": "tha_lateral",
+ "fixed": [
+  {
+   "location": "variants[1].decisions[1]",
+   "severity": "major",
+   "before": "{\"title\": \"More anteversion?\", \"text\": \"Spinal stiffness may justify more anteversion to avoid femoral neck impingement, but excess combined version raises anterior risk.\", \"cite\": [\"D43\", \"F24\"]}",
+   "after": "{\"title\": \"Which way to adjust version?\", \"text\": \"Stuck-standing (cannot tilt back to sit): posterior risk, add anteversion or use dual mobility. Stuck-sitting: anterior risk, avoid excess anteversion.\", \"cite\": [\"D43\", \"F24\", \"D89\", \"R1\"]}"
+  },
+  {
+   "location": "variants[1].critical_moments[0]",
+   "severity": "major",
+   "before": "{\"step\": \"Set cup version with spinal stiffness in mind.\", \"check\": \"Combined anteversion reviewed against standing and sitting pelvic position.\", \"mistake\": \"Excess combined anteversion with a stuck-sitting pelvis increases anterior dislocation risk.\", \"cite\": [\"D43\", \"D89\", \"F24\"]}",
+   "after": "{\"step\": \"Set cup version from the spinopelvic pattern on standing and sitting films.\", \"check\": \"Stuck-standing: more anteversion. Stuck-sitting: no excess anteversion. Combined version checked against both films.\", \"mistake\": \"Too little anteversion when stuck-standing dislocates posteriorly; too much when stuck-sitting dislocates anteriorly.\", \"cite\": [\"D43\", \"D89\", \"F24\", \"R1\"]}"
+  },
+  {
+   "location": "variants[1].your_case",
+   "severity": "minor",
+   "before": "Lumbar fusion, especially involving sacrum or 3-7 levels, or spinal stiffness with stuck-sitting pelvis.",
+   "after": "Lumbar fusion, especially sacral or 3-7 levels, or a stiff spine with abnormal spinopelvic motion (stuck-standing or stuck-sitting) on standing and sitting laterals."
+  },
+  {
+   "location": "variants[1].match_terms",
+   "severity": "minor",
+   "before": "",
+   "after": "added 'stuck standing'"
+  },
+  {
+   "location": "common.postop.red_flags[1]",
+   "severity": "minor",
+   "before": "Apparent longer operative leg (abductor weakness)",
+   "after": "True limb-length discrepancy on standing films. Early apparent lengthening from pelvic obliquity usually resolves."
+  },
+  {
+   "location": "common.gaps[0]",
+   "severity": "minor",
+   "before": "D66 says dislocation follows the approach direction, but does not state the Hardinge dislocation direction. Confirm precautions with attending.",
+   "after": "Evidence says dislocation follows the approach direction but does not state the Hardinge dislocation direction. Confirm precautions with attending."
+  },
+  {
+   "location": "common.gaps[2]",
+   "severity": "minor",
+   "before": "No outcome numbers for Hardinge dislocation rate in the evidence beyond rank order (F10).",
+   "after": "No outcome numbers for Hardinge dislocation rate in the evidence beyond rank order."
+  }
+ ],
+ "declined": [],
+ "variants_added": [
+  "femoral_neck_fracture"
+ ],
+ "structural": [
+  "Added THA for displaced femoral neck fracture variant (contralateral templating, cemented stem option, lax soft tissues)."
+ ]
+}

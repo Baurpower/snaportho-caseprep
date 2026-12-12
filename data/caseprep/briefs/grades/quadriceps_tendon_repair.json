@@ -1,0 +1,56 @@
+{
+ "slug": "quadriceps_tendon_repair",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "certified",
+ "brief_generated_at": "2026-12-09T04:56:59Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship_after_fixes",
+ "scores": {
+  "accuracy": 4,
+  "safety": 4,
+  "completeness": 4,
+  "variants": 4,
+  "oral_board": 4
+ },
+ "issues": [
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "common.steps[6]",
+   "quote": "Take knee through full range; assess patellar tracking on trochlea, tension, and stability.",
+   "problem": "Taking a fresh quad repair through full flexion can gap or pull out the sutures; the intraop goal is to find the safe flexion arc that guides rehab.",
+   "fix": "Flex gently only until the repair begins to tension or gap (often about 90 degrees); record that safe arc to guide rehab."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "variants[1].decisions[0]",
+   "quote": "Use V-Y advancement if tendon reaches the patella; graft augmentation when tissue is inadequate.",
+   "problem": "Reads backwards: V-Y (Codivilla) lengthening is used because the retracted tendon does not reach the patella.",
+   "fix": "Use V-Y advancement when the retracted tendon cannot reach the patella; add graft augmentation when tissue is inadequate."
+  },
+  {
+   "severity": "minor",
+   "confidence": "low",
+   "location": "common.oral_questions[1]",
+   "quote": "Q: Which nerve is at risk in this approach? A: Infrapatellar branch of the saphenous nerve; identify and protect during the anterior incision.",
+   "problem": "The infrapatellar branch runs below the patella and is mainly at risk distally; a suprapatellar incision mostly meets anterior femoral cutaneous branches. Overstated as the key answer.",
+   "fix": "Q: Which nerve is at risk? A: Anterior cutaneous branches, plus the infrapatellar saphenous branch if the incision extends below the patella."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.must_know[0]",
+   "quote": "Complete rupture: palpable gap, no active extension or straight-leg raise.",
+   "problem": "Leaves out board-classic risk factors: age over 40, CKD, diabetes, steroids, fluoroquinolones. Bilateral ruptures suggest systemic disease.",
+   "fix": "Typical patient is over 40; risk factors are CKD, diabetes, steroids and fluoroquinolones. Bilateral ruptures suggest systemic disease."
+  }
+ ],
+ "missing_variants": [
+  "Midsubstance rupture: end-to-end tendon repair"
+ ],
+ "summary": "Accurate layer anatomy, radiographic findings and fixation teaching. Change the full-ROM intraop check to a safe-arc check and add the risk-factor must-know."
+}

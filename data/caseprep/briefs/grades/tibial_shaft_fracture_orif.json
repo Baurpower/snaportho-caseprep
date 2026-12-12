@@ -1,0 +1,80 @@
+{
+ "slug": "tibial_shaft_fracture_orif",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "certified",
+ "brief_generated_at": "2026-12-09T05:00:01Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "rework",
+ "scores": {
+  "accuracy": 3,
+  "safety": 3,
+  "completeness": 2,
+  "variants": 2,
+  "oral_board": 4
+ },
+ "issues": [
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "variants[0].critical_moments[0]",
+   "quote": "AP: 3 mm medial to crest in line with canal",
+   "problem": "Ambiguous and misleading start point; 'medial to crest' can be read as medial to the tibial crest, which is the medial start that causes valgus. The AP landmark is the medial aspect of the lateral tibial spine.",
+   "fix": "AP: just medial to the lateral tibial spine, in line with the canal; lateral: at the anterior edge of the articular margin."
+  },
+  {
+   "severity": "major",
+   "confidence": "high",
+   "location": "variants[0].plan",
+   "quote": "Reamed intramedullary nail through a semi-extended suprapatellar entry, with reduction and rotation checked before reaming.",
+   "problem": "The nailing variant never covers the ball-tip guidewire centred distally, reaming to chatter, nail sizing, or proximal/distal interlocking (static vs dynamic, perfect circles), nor the screw-related nerve and vessel risks.",
+   "fix": "Ball-tip wire centred in the distal fragment, ream to chatter, nail 1-1.5 mm under the last reamer, lock distally with perfect circles, backslap, then lock proximally."
+  },
+  {
+   "severity": "major",
+   "confidence": "high",
+   "location": "variants[2].match_terms",
+   "quote": "open, open fracture, medial wound, compromised skin, anterolateral, lateral plate, grade iii, contused",
+   "problem": "Routes every typed open tibial shaft fracture to anterolateral plating; the standard for open shaft fractures is I&D plus IM nailing (or staged ex-fix), with plating reserved for selected metaphyseal patterns.",
+   "fix": "Restrict to 'compromised medial skin, distal-third plate' terms; route 'open', 'open fracture' and 'grade iii' to an I&D plus IM nail variant."
+  },
+  {
+   "severity": "major",
+   "confidence": "high",
+   "location": "variants[2].plan",
+   "quote": "Anterolateral window with plate or fixation; antibiotics first; close skin and subcutaneous tissue only, leaving fascia open.",
+   "problem": "An open-fracture variant with no irrigation and debridement step, no tetanus and no wound-management plan omits the core of open fracture care.",
+   "fix": "Antibiotics and tetanus on arrival; formal irrigation and debridement of the wound first; then stabilize (nail preferred, plate or ex-fix per soft tissue); plan wound closure or coverage."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "variants[0].critical_moments[2]",
+   "quote": "Proximal fragment aligned on lateral image; no apex anterior.",
+   "problem": "Proximal-third nailing does not mention blocking (Poller) screws or a provisional unicortical plate, the standard tools against valgus and procurvatum.",
+   "fix": "Proximal fragment aligned on AP and lateral; use lateral and posterior blocking screws or a unicortical plate if valgus or procurvatum persists."
+  },
+  {
+   "severity": "minor",
+   "confidence": "low",
+   "location": "variants[1].critical_moments[1]",
+   "quote": "Fix fibula first if fractured, then tibia.",
+   "problem": "Presented as mandatory; routine fibular fixation in distal tibia fractures is debated and adds wound risk. It helps mainly for simple fibula fractures at the same level.",
+   "fix": "If the fibula fracture is simple, fixing it first can set length and rotation; confirm with the attending."
+  },
+  {
+   "severity": "minor",
+   "confidence": "low",
+   "location": "common.must_know[1]",
+   "quote": "Missed compartment syndrome causes Volkmann contracture and severe disability.",
+   "problem": "Volkmann contracture is a forearm term; in the leg the sequelae are muscle necrosis, equinus and claw-toe contracture, and sensory loss.",
+   "fix": "Missed compartment syndrome causes muscle necrosis, equinus and claw-toe contractures, sensory loss and severe disability."
+  }
+ ],
+ "missing_variants": [
+  "Open tibial shaft fracture: irrigation and debridement plus IM nail (or staged ex-fix)"
+ ],
+ "summary": "Generic brief that duplicates the IM-nail slug as its default yet omits guidewire, reaming and interlocking steps and gives an ambiguous start point. The open-fracture variant routes open shaft fractures to anterolateral plating and never mentions debridement, so the variant structure needs rework."
+}

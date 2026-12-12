@@ -1,0 +1,30 @@
+{
+ "slug": "lisfranc_orif",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "ai_draft",
+ "brief_generated_at": "2026-12-09T05:03:26Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship_after_fixes",
+ "scores": {
+  "accuracy": 5,
+  "safety": 4,
+  "completeness": 4,
+  "variants": 4,
+  "oral_board": 5
+ },
+ "issues": [
+  {
+   "severity": "major",
+   "confidence": "high",
+   "location": "common.postop.red_flags[0]",
+   "quote": "Tense skin or rising compartment pressure: urgent reduction",
+   "problem": "A rising compartment pressure means foot compartment syndrome and needs urgent foot fasciotomy, not just reduction; after ORIF the foot is already reduced. common.decisions[0] has the same gap.",
+   "fix": "Tense foot, pain on passive toe stretch or rising pressures: suspect foot compartment syndrome; call the attending for urgent fasciotomy."
+  }
+ ],
+ "missing_variants": [],
+ "summary": "Accurate Lisfranc brief with correct instability threshold, radiographic alignment checks, medial-versus-lateral column fixation and ORIF-versus-fusion logic. The compartment syndrome red flag wrongly points to reduction instead of fasciotomy."
+}

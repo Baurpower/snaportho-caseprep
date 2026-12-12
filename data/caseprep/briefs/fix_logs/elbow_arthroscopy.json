@@ -1,0 +1,22 @@
+{
+ "slug": "elbow_arthroscopy",
+ "fixed": [
+  {
+   "location": "variants[1].danger[1]",
+   "severity": "major",
+   "before": "{\"structure\": \"Ulnar nerve\", \"when\": \"Posterior MCL release near the posteromedial gutter.\", \"protect\": \"Locate the nerve before release; work gently in the gutter.\"}",
+   "after": "{\"structure\": \"Ulnar nerve\", \"when\": \"Posterior MCL release near the posteromedial gutter.\", \"protect\": \"Decompress the ulnar nerve before posterior MCL release, and routinely when preop flexion is under about 100 degrees, to prevent delayed ulnar neuritis.\"}"
+  },
+  {
+   "location": "variants[2].decisions[1]",
+   "severity": "minor",
+   "before": "{\"title\": \"Marrow stimulation or graft?\", \"text\": \"Both are options for the lesion bed; choice depends on the lesion.\"}",
+   "after": "{\"title\": \"Marrow stimulation or graft?\", \"text\": \"Small contained lesions: marrow stimulation. Large or uncontained lesions involving the lateral capitellar wall: osteochondral autograft (OATS).\"}"
+  }
+ ],
+ "declined": [],
+ "variants_added": [
+  "valgus_extension_overload (Posteromedial impingement / valgus extension overload in throwers (limited olecranon osteophyte resection to protect the UCL))"
+ ],
+ "structural": []
+}

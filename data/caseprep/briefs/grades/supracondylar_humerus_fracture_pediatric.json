@@ -1,0 +1,48 @@
+{
+ "slug": "supracondylar_humerus_fracture_pediatric",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-opus-5-5",
+ "evidence_base": "certified",
+ "brief_generated_at": "2026-12-09T05:02:17Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship_after_fixes",
+ "scores": {
+  "accuracy": 4,
+  "safety": 4,
+  "completeness": 4,
+  "variants": 4,
+  "oral_board": 5
+ },
+ "issues": [
+  {
+   "severity": "major",
+   "confidence": "high",
+   "location": "variants[1].approach_notes[0]",
+   "quote": "Use the interval between brachioradialis and brachialis, or split the brachialis, to reach the brachial artery, median nerve and anterior spike.",
+   "problem": "The brachioradialis-brachialis interval is lateral (radial nerve). The brachial artery and median nerve lie medial to the biceps tendon under the lacertus fibrosus.",
+   "fix": "Transverse or lazy-S antecubital incision extended medially; divide the lacertus fibrosus and find the brachial artery and median nerve medial to the biceps tendon."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "variants[1].postop_notes[0]",
+   "quote": "Admit for frequent vascular and compartment checks. Track analgesic requirement closely.",
+   "problem": "No mention of considering forearm fasciotomy after revascularization or prolonged ischemia.",
+   "fix": "Admit for frequent checks. After revascularization or prolonged ischemia (over about 6 hours), consider forearm fasciotomy at the index operation."
+  },
+  {
+   "severity": "minor",
+   "confidence": "low",
+   "location": "common.decisions[3]",
+   "quote": "Absent pulse with a pink hand, brisk capillary refill or Doppler signal is not an absolute indication for exploration.",
+   "problem": "Omits that a pink pulseless hand with a median nerve deficit or failure to improve suggests artery or nerve entrapment, and many surgeons explore.",
+   "fix": "A pink pulseless hand is not an absolute indication to explore; a median nerve deficit or worsening perfusion raises concern for entrapment, and many explore."
+  }
+ ],
+ "missing_variants": [
+  "Gartland type IV (multidirectionally unstable) fracture"
+ ],
+ "summary": "Strong, accurate brief on reduction, pinning, nerve injury patterns and the dysvascular hand. Fix the anterior exploration interval, which points to the lateral side instead of the medial antecubital fossa."
+}

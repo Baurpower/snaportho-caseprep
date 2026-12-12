@@ -1,0 +1,1656 @@
+{
+ "format_version": 1,
+ "slug": "tibial_plateau_fracture_orif",
+ "status": "ai_brief",
+ "prompt_version": "brief-v1",
+ "model": "claude-opus-5-5",
+ "generated_at": "2026-12-09T04:45:39Z",
+ "evidence_base": "ai_draft",
+ "approach_ids": [
+  "tibia_straight_lateral_proximal_fibula"
+ ],
+ "evidence": {
+  "D1": {
+   "text": "Operative indications: articular step-off >3 mm, condylar widening >5 mm, varus/valgus instability, all medial plateau fractures, all bicondylar fractures; open fractures are also listed.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: tibial-plateau-fractures — Operative indications for a tibial plateau fracture (list of 5)",
+    "Orthobullets: tibial-plateau-fractures — Tibial plateau fracture operative vs nonoperative indications"
+   ]
+  },
+  "D2": {
+   "text": "ORIF is the standard treatment for displaced tibial plateau fractures. Operative fixation has also been suggested for lateral plateau fractures with more than 5 degrees of valgus tilt.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: tibial-plateau-fractures — Tibial plateau fracture operative vs nonoperative indications"
+   ]
+  },
+  "D3": {
+   "text": "Nonoperative candidates: minimally displaced split or depressed fractures, low-energy fractures stable to varus/valgus, and nonambulatory patients.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: tibial-plateau-fractures — Tibial plateau fracture operative vs nonoperative indications"
+   ]
+  },
+  "D4": {
+   "text": "Length-unstable patterns (Schatzker IV-VI) or significant soft tissue injury: temporizing knee-spanning external fixation is often used to restore length and alignment by ligamentotaxis while swelling settles.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: tibial-plateau-fractures — Indications for temporizing external fixation in tibial plateau fractures",
+    "Orthobullets: tibial-plateau-fractures — Temporization with external fixation for unstable tibial plateau fractures"
+   ]
+  },
+  "D5": {
+   "text": "Length-stable fractures with most of the articular surface intact can be immobilized and undergo delayed definitive surgery, without external fixation.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: tibial-plateau-fractures — Tibial plateau fracture operative vs nonoperative indications"
+   ]
+  },
+  "D6": {
+   "text": "High-energy open fractures with a compromised envelope: irrigation and debridement plus spanning external fixation rather than acute internal fixation.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: tibial-plateau-fractures — Indications for temporizing external fixation in tibial plateau fractures",
+    "Orthobullets: tibial-plateau-fractures — Wound complications and infection after tibial plateau surgery"
+   ]
+  },
+  "D7": {
+   "text": "Definitive external fixation may be considered when the patient cannot tolerate definitive surgery, or with severe open fracture, infection or significant bone loss.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: tibial-plateau-fractures — Indications for temporizing external fixation in tibial plateau fractures"
+   ]
+  },
+  "D8": {
+   "text": "Timing of definitive fixation can be set by the patient's medical condition. Infection rate did not differ whether ORIF was done before, at or after fasciotomy closure.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: tibial-plateau-fractures — Timing of definitive ORIF in tibial plateau fractures"
+   ]
+  },
+  "D9": {
+   "text": "General anesthesia, with or without regional block per surgeon and anesthesia preference. Weigh any block against masking of compartment syndrome in high-energy injuries.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D10": {
+   "text": "Supine on a radiolucent table with a bump under the ipsilateral hip for the anterolateral approach. Use a sterile bump or triangle to flex the knee. Pad bony prominences.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D11": {
+   "text": "Thigh tourniquet per surgeon preference. Bring the C-arm in from the contralateral side, and confirm AP and lateral knee views before prepping.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D12": {
+   "text": "Posterior bicondylar or extensive posterior shear patterns may be done prone through a posterior or posteromedial approach.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "Orthobullets: tibial-plateau-fractures — Surgical approach selection for tibial plateau fractures by fracture column",
+    "Orthobullets: tibial-plateau-fractures — Posterior shear tibial plateau fracture: instability and posterior approach"
+   ]
+  },
+  "D13": {
+   "text": "If an external fixator is applied first, obtain the planning CT after it is applied, once the fracture is out to length.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "Orthobullets: tibial-plateau-fractures — Postoperative imaging timing with external fixator in tibial plateau fracture",
+    "Pocket Pimped"
+   ]
+  },
+  "D14": {
+   "text": "A femoral distractor, or the existing ex-fix, can maintain length during reduction; use per surgeon preference.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D15": {
+   "text": "Choose the approach by fracture column. Most lateral patterns go through an anterolateral approach. Medial patterns go through a direct medial or posteromedial approach.",
+   "kind": "draft:approach",
+   "source": [
+    "Orthobullets: tibial-plateau-fractures — Surgical approach selection for tibial plateau fractures by fracture column",
+    "Orthobullets: tibial-plateau-fractures — Three-column classification versus Schatzker for tibial plateau fractures"
+   ]
+  },
+  "D16": {
+   "text": "Anterolateral: curvilinear or hockey-stick incision over Gerdy's tubercle. Incise the IT band/fascia and elevate tibialis anterior off the lateral metaphysis.",
+   "kind": "draft:approach",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D17": {
+   "text": "Submeniscal arthrotomy: incise the coronary ligament beneath the lateral meniscus and tag the meniscus up to see the lateral articular surface and assess meniscal tears.",
+   "kind": "draft:approach",
+   "source": [
+    "Orthobullets: tibial-plateau-fractures — Meniscal tear management at tibial plateau ORIF"
+   ]
+  },
+  "D18": {
+   "text": "Posteromedial: work in the interval between the pes anserinus and the medial head of gastrocnemius. Elevate popliteus subperiosteally to expose the posteromedial plateau.",
+   "kind": "draft:approach",
+   "source": [
+    "Orthobullets: tibial-plateau-fractures — Exposure of the posteromedial tibial plateau fragment",
+    "Orthobullets: tibial-plateau-fractures — Surgical approach selection for tibial plateau fractures by fracture column"
+   ]
+  },
+  "D19": {
+   "text": "Bicondylar fractures needing posterior or posteromedial fixation are often done through dual incisions, which allow direct visualization and reduction of each condyle.",
+   "kind": "draft:approach",
+   "source": [
+    "Orthobullets: tibial-plateau-fractures — Surgical approach selection for tibial plateau fractures by fracture column",
+    "Orthobullets: tibial-plateau-fractures — Exposure of the posteromedial tibial plateau fragment"
+   ]
+  },
+  "D20": {
+   "text": "Posterolateral plus anterolateral patterns: a Lobenhoffer approach reaches the posterolateral plateau and keeps an adequate skin bridge to the anterolateral incision.",
+   "kind": "draft:approach",
+   "source": [
+    "AAOS ROCK: Tibial Plateau Fractures (p.23)"
+   ]
+  },
+  "D21": {
+   "text": "Before incision, perform an examination under anesthesia and stress testing to look for collateral and cruciate injury; repeat it after fixation.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: tibial-plateau-fractures — Soft tissue injury detection in tibial plateau fractures"
+   ]
+  },
+  "D22": {
+   "text": "Restore length and alignment provisionally with traction, distractor or ex-fix before working on the articular surface.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: tibial-plateau-fractures — Temporization with external fixation for unstable tibial plateau fractures"
+   ]
+  },
+  "D23": {
+   "text": "Bicondylar: start with the simpler fracture planes (posteromedial or posterior column), then progress to the comminuted, impacted lateral plateau.",
+   "kind": "draft:key_steps",
+   "source": [
+    "AAOS ROCK: Tibial Plateau Fractures (p.23)"
+   ]
+  },
+  "D24": {
+   "text": "Posteromedial fragment: reduce it directly and fix it with a posteromedial buttress plate placed at the fracture apex to resist shear.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: tibial-plateau-fractures — Plate constructs for a posteromedial tibial plateau fragment",
+    "Orthobullets: tibial-plateau-fractures — Posteromedial fragment in bicondylar tibial plateau fractures: recognition and significance"
+   ]
+  },
+  "D25": {
+   "text": "Posterior condyles in dual-incision posterior bicondylar cases are easiest to reduce with the knee in full extension.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: tibial-plateau-fractures — Surgical approach selection for tibial plateau fractures by fracture column"
+   ]
+  },
+  "D26": {
+   "text": "Lateral split-depression: open the lateral split like a book and elevate the depressed articular fragments with a tamp from below. Reduce directly under arthrotomy view.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: tibial-plateau-fractures — Schatzker II split-depression lateral plateau fixation"
+   ]
+  },
+  "D27": {
+   "text": "Hold the reduction provisionally with K-wires, then place subchondral (raft) screws to support the elevated articular surface.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: tibial-plateau-fractures — Buttress plating indications by tibial plateau fracture pattern"
+   ]
+  },
+  "D28": {
+   "text": "Fill the metaphyseal void under the elevated fragment with bone or a bone substitute, commonly calcium phosphate.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: tibial-plateau-fractures — Metaphyseal void filler selection after elevation of depressed tibial plateau fragment",
+    "Pocket Pimped"
+   ]
+  },
+  "D29": {
+   "text": "Apply the lateral buttress plate. Place the apex screw first to generate compression, then add screws for interfragmentary compression and subchondral support.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: tibial-plateau-fractures — Buttress plating indications by tibial plateau fracture pattern",
+    "AAOS ROCK: Biomechanics of Plates, Screws, Rods, and External Fixation (p.19)"
+   ]
+  },
+  "D30": {
+   "text": "After fracture fixation, address lateral meniscal tears through the submeniscal arthrotomy: repair longitudinal tears, and partially resect radial tears.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: tibial-plateau-fractures — Meniscal tear management at tibial plateau ORIF",
+    "Orthobullets: tibial-plateau-fractures — Lateral meniscal tear management in tibial plateau fixation"
+   ]
+  },
+  "D31": {
+   "text": "Close the coronary ligament/meniscal tags and IT band and fascia in layers. Close skin without tension; drain per surgeon preference.",
+   "kind": "draft:key_steps",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D32": {
+   "text": "Popliteal artery is at high risk with Schatzker IV (medial) fracture-dislocations; spontaneous reduction may mask vascular injury. Document pulses and ABI before surgery.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "Orthobullets: tibial-plateau-fractures — Medial plateau fracture as knee dislocation equivalent",
+    "Orthobullets: tibial-plateau-fractures — Neurovascular and vascular injury screening in tibial plateau injuries"
+   ]
+  },
+  "D33": {
+   "text": "Common peroneal nerve may be stretched in varus/fracture-dislocation injuries; perform and document a neurovascular exam before and after surgery.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "Orthobullets: tibial-plateau-fractures — Medial plateau fracture as knee dislocation equivalent",
+    "Orthobullets: tibial-plateau-fractures — Neurovascular examination in tibial plateau fractures"
+   ]
+  },
+  "D34": {
+   "text": "Saphenous nerve and vein and the posterior tibial recurrent artery are at risk during the posteromedial approach.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "Orthobullets: tibial-plateau-fractures — Lateral and posteromedial approach neurovascular risk",
+    "Orthobullets: tibial-plateau-fractures — Posterior shear tibial plateau fracture: instability and posterior approach"
+   ]
+  },
+  "D35": {
+   "text": "Superficial peroneal nerve may be injured during distal lateral plating; a larger incision with careful dissection down to the plate distally may minimize this.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "Orthobullets: tibial-plateau-fractures — Lateral and posteromedial approach neurovascular risk"
+   ]
+  },
+  "D36": {
+   "text": "Popliteal neurovascular bundle lies posterior to popliteus. Keep posteromedial dissection subperiosteal, and use blunt retractors around the posterior tibia.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D37": {
+   "text": "Lateral meniscus is at risk with the submeniscal arthrotomy: incise the coronary ligament, not the meniscus, and preserve it for repair.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D38": {
+   "text": "Articular fractures need absolute stability constructs to hold anatomic joint reduction.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: tibial-plateau-fractures — Articular stability requirement for intraarticular tibial plateau ORIF"
+   ]
+  },
+  "D39": {
+   "text": "Buttress plates resist axial load by applying force at 90 degrees to the axis of deformity. An undercontoured plate generates compression as the apex screw is tightened.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: tibial-plateau-fractures — Buttress plate biomechanics",
+    "AAOS ROCK: Biomechanics of Plates, Screws, Rods, and External Fixation (p.19)"
+   ]
+  },
+  "D40": {
+   "text": "Split-depression with good bone quality: an undercontoured lateral nonlocking plate in buttress mode gives buttress support plus subchondral screw fixation.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: tibial-plateau-fractures — Buttress plating indications by tibial plateau fracture pattern",
+    "Orthobullets: tibial-plateau-fractures — Schatzker II split-depression lateral plateau fixation"
+   ]
+  },
+  "D41": {
+   "text": "Isolated buttress plating suits simple partial articular patterns (such as Schatzker I). It is not adequate alone for articular depression or for metadiaphyseal fractures.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: tibial-plateau-fractures — Buttress plating indications by tibial plateau fracture pattern"
+   ]
+  },
+  "D42": {
+   "text": "Locking plates in pure locking mode give no buttress effect and add substantial cost.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: tibial-plateau-fractures — Locking plate mode in proximal tibial fixation"
+   ]
+  },
+  "D43": {
+   "text": "Posteromedial fragment: the most common construct is a T small fragment buttress (antiglide) plate. It gave the least subsidence and highest failure load biomechanically.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: tibial-plateau-fractures — Plate constructs for a posteromedial tibial plateau fragment"
+   ]
+  },
+  "D44": {
+   "text": "Bicondylar fractures most often need dual plating with medial and lateral buttress plates, ideally through dual incisions.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: tibial-plateau-fractures — Preferred definitive fixation for bicondylar tibial plateau fractures"
+   ]
+  },
+  "D45": {
+   "text": "Posterolateral fragments should get supplementary fixation such as posterolateral buttress plates or raft screws.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: tibial-plateau-fractures — Posterolateral tibial plateau fragment fixation",
+    "Orthobullets: tibial-plateau-fractures — Posterolateral plateau fragment morphology and CT identification"
+   ]
+  },
+  "D46": {
+   "text": "Vertical medial condyle fractures: medial buttress plates are stronger than lateral locked plates.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: tibial-plateau-fractures — Medial tibial plateau fracture fixation construct choice"
+   ]
+  },
+  "D47": {
+   "text": "Medial plate is not needed when the medial plateau and anteromedial cortex remain intact and connected to the shaft (AO type B pattern).",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: tibial-plateau-fractures — Medial plate fixation indication with intact medial plateau"
+   ]
+  },
+  "D48": {
+   "text": "Calcium phosphate cement has greater compressive strength and less articular subsidence than autogenous iliac crest graft, and has been associated with earlier weightbearing.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: tibial-plateau-fractures — Metaphyseal void filler selection after elevation of depressed tibial plateau fragment"
+   ]
+  },
+  "D49": {
+   "text": "Reduction targets: near-anatomic articular reduction, restored condylar width, mechanical axis, length, rotation, joint line and stability.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "Orthobullets: tibial-plateau-fractures — Goals of ORIF for tibial plateau fractures (limb alignment, length, rotation, articular congruity)",
+    "Orthobullets: tibial-plateau-fractures — Predictors of outcome after tibial plateau fracture fixation (reduction quality, alignment, stability)"
+   ]
+  },
+  "D50": {
+   "text": "Fluoroscopy: AP, lateral and a plateau-tangential AP (beam tilted caudally to match posterior slope) to judge step-off and screws relative to the joint.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D51": {
+   "text": "On the lateral view, confirm restoration of the posterior tibial slope, especially in hyperextension-varus bicondylar (HEVBTP) patterns, where slope is lost or reversed.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "Orthobullets: tibial-plateau-fractures — Bicondylar and hyperextension-varus bicondylar tibial plateau fractures",
+    "Orthobullets: tibial-plateau-fractures — Sagittal deformity not captured by Schatzker classification"
+   ]
+  },
+  "D52": {
+   "text": "Repeat stress testing after fixation: valgus/varus at full extension and 20-30 degrees flexion, plus cruciate tests.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "Orthobullets: tibial-plateau-fractures — Soft tissue injury detection in tibial plateau fractures",
+    "Orthobullets: mcl-knee-injuries — Valgus stress examination for diagnosing medial knee injury"
+   ]
+  },
+  "D53": {
+   "text": "Check limb alignment (for example, a cautery-cord or bovie line hip-to-ankle) and compare rotation with the other side before final fixation.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D54": {
+   "text": "Relying on a single lateral locked plate for a posteromedial fragment: screw purchase is poor and the medial condyle is not buttressed, giving greater late displacement.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: tibial-plateau-fractures — Limits of a single lateral locked plate in bicondylar tibial plateau fractures",
+    "Orthobullets: tibial-plateau-fractures — Plate constructs for a posteromedial tibial plateau fragment"
+   ]
+  },
+  "D55": {
+   "text": "Using a direct medial approach for a posteromedial fragment: it does not directly expose the fracture and may cause malreduction.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: tibial-plateau-fractures — Exposure of the posteromedial tibial plateau fragment"
+   ]
+  },
+  "D56": {
+   "text": "Using lag screws alone for medial plateau fractures is contraindicated; the leg's long lever arm may cause failure.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: tibial-plateau-fractures — Medial tibial plateau fracture fixation construct choice"
+   ]
+  },
+  "D57": {
+   "text": "Missing posteromedial or posterolateral fragments on coronal imaging alone: review CT in all planes. An unaddressed posteromedial fragment has a high failure rate.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: tibial-plateau-fractures — Posteromedial fragment in bicondylar tibial plateau fractures: recognition and significance",
+    "Orthobullets: tibial-plateau-fractures — Posterolateral plateau fragment morphology and CT identification"
+   ]
+  },
+  "D58": {
+   "text": "Acute ORIF of high-energy open fractures substantially raises wound complications and infection. Staged spanning ex-fix followed by delayed fixation lowers them.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: tibial-plateau-fractures — Wound complications and infection after tibial plateau surgery"
+   ]
+  },
+  "D59": {
+   "text": "Operative time approaching 3 hours is associated with surgical site infection. Smoking, pulmonary disease, male sex, higher ASA class and bicondylar patterns are also risk factors.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: tibial-plateau-fractures — Infection risk after ORIF of tibial plateau fractures",
+    "Orthobullets: tibial-plateau-fractures — Wound complications and infection after tibial plateau surgery"
+   ]
+  },
+  "D60": {
+   "text": "Prolonged spanning ex-fix raises arthrofibrosis risk; in one study each extra day raised the odds of MUA or quadricepsplasty about 10%. Arthrofibrosis is the most common early complication.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: tibial-plateau-fractures — Knee-spanning external fixation in tibial plateau and proximal tibia injuries",
+    "Orthobullets: tibial-plateau-fractures — Arthrofibrosis risk after temporizing external fixation and ORIF"
+   ]
+  },
+  "D61": {
+   "text": "Hybrid external fixation for Schatzker V/VI carries high malreduction, malunion and nonunion rates, attributed to lack of rigid fixation.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: tibial-plateau-fractures — Hybrid external fixation as definitive treatment in Schatzker V-VI",
+    "Orthobullets: tibial-plateau-fractures — Hybrid external fixation in tibial plateau fractures: role and limits"
+   ]
+  },
+  "D62": {
+   "text": "Patients older than 60 have a high rate of ORIF implant failure, which may need salvage TKA.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: tibial-plateau-fractures — Conversion to total knee arthroplasty after tibial plateau fixation"
+   ]
+  },
+  "D63": {
+   "text": "Bicondylar ORIF is typically followed by a period of non-weight bearing on the operated limb.",
+   "kind": "draft:postop",
+   "source": [
+    "Orthobullets: tibial-plateau-fractures — Postoperative weight bearing after bicondylar tibial plateau ORIF"
+   ]
+  },
+  "D64": {
+   "text": "Typical course: protected or toe-touch weight bearing for roughly 6-12 weeks, advanced with radiographic healing, per surgeon preference.",
+   "kind": "draft:postop",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D65": {
+   "text": "Start early knee range of motion (hinged brace optional) to limit stiffness. Begin quadriceps activation immediately.",
+   "kind": "draft:postop",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D66": {
+   "text": "Monitor for compartment syndrome postoperatively, particularly in young patients and Schatzker V/VI; treat with emergent fasciotomy.",
+   "kind": "draft:postop",
+   "source": [
+    "Orthobullets: tibial-plateau-fractures — Compartment syndrome after tibial plateau fracture",
+    "Orthobullets: tibial-plateau-fractures — Compartment syndrome risk in Schatzker V-VI and other tibial plateau fractures"
+   ]
+  },
+  "D67": {
+   "text": "Follow-up radiographs at standard intervals (about 2, 6 and 12 weeks) to check for subsidence or loss of alignment. Watch the wound early.",
+   "kind": "draft:postop",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D68": {
+   "text": "Counsel on post-traumatic OA: about 5-10% convert to TKA at 10 years, roughly 5 times the general population. Later TKA has higher complication and stiffness risk.",
+   "kind": "draft:postop",
+   "source": [
+    "Orthobullets: tibial-plateau-fractures — Conversion to total knee arthroplasty after tibial plateau fixation",
+    "Orthobullets: tibial-plateau-fractures — Posttraumatic osteoarthritis predictors after tibial plateau fixation"
+   ]
+  },
+  "D69": {
+   "text": "ORIF is indicated for articular step-off >3 mm, condylar widening >5 mm, varus/valgus instability, and all medial and bicondylar fractures.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D70": {
+   "text": "Schatzker IV fractures are knee dislocation equivalents with high popliteal artery and peroneal nerve injury risk, requiring a documented neurovascular exam and ABI.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D71": {
+   "text": "High-energy and open fractures are staged with spanning external fixation to reduce wound complications, with CT obtained after the fixator is applied.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D72": {
+   "text": "A posteromedial fragment needs its own posteromedial approach and buttress plate, because a single lateral locked plate cannot hold it.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D73": {
+   "text": "Restoring mechanical axis, joint stability, condylar width and near-anatomic articular congruity drives outcome; malalignment >5 degrees triples OA risk.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D74": {
+   "text": "Peripheral lateral meniscus tears are the most common associated injury, especially with Schatzker II, and should generally be repaired at fixation.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D75": {
+   "text": "Elevated depressed fragments need subchondral support and void filling, with calcium phosphate giving the least subsidence.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D76": {
+   "text": "Schatzker V/VI fractures carry high compartment syndrome risk, which requires early recognition and emergent fasciotomy.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D77": {
+   "text": "Q: What are the operative indications for a tibial plateau fracture? A: Articular step-off >3 mm, condylar widening >5 mm, varus/valgus instability, all medial and bicondylar fractures, and open fractures.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D78": {
+   "text": "Q: What artery must you worry about with a Schatzker IV fracture, and why? A: The popliteal artery. Schatzker IV is a knee dislocation equivalent, and temporary dislocation stretches the popliteal artery and peroneal nerve. Obtain an ABI.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D79": {
+   "text": "Q: What is the most common soft tissue injury with a Schatzker II fracture? A: A peripheral lateral meniscus tear at the meniscocapsular junction. Widening >5 mm is associated with lateral meniscal injury in over 80% of cases.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D80": {
+   "text": "Q: How do you manage lateral meniscal tears found at ORIF? A: Generally repair them if possible to reduce post-traumatic arthritis risk. Longitudinal tears are repaired and radial tears can be partially resected, through the submeniscal arthrotomy.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D81": {
+   "text": "Q: Why can't a single lateral locking plate handle a posteromedial fragment? A: Screw purchase in the posteromedial fragment is limited and the plate cannot buttress the medial condyle. It needs a separate posteromedial buttress plate.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D82": {
+   "text": "Q: Which interval do you use for the posteromedial approach? A: Between the pes anserinus and the medial head of gastrocnemius, with popliteus elevated subperiosteally.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D83": {
+   "text": "Q: What structures are at risk in the posteromedial approach? A: The saphenous nerve and vein and the posterior tibial recurrent artery.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D84": {
+   "text": "Q: What void filler would you use, and why? A: Calcium phosphate cement. It has greater compressive strength than cancellous graft and less articular subsidence than iliac crest autograft.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D85": {
+   "text": "Q: How does a buttress plate work? A: It resists axial load by applying force at 90 degrees to the deformity axis. An undercontoured plate compresses as the apex screw is tightened.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D86": {
+   "text": "Q: Do locking screws in the lateral plate add a buttress effect? A: No. Pure locking mode gives no buttress effect and adds cost.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D87": {
+   "text": "Q: Which factor most strongly predicts long-term outcome and arthritis? A: Restoring joint stability is the strongest predictor of long-term function, and mechanical axis maintenance correlates most with satisfactory outcome. Malalignment >5 degrees triples OA risk.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D88": {
+   "text": "Q: Which fracture types carry the highest compartment syndrome risk? A: Schatzker V and VI. Young age, high energy, plateau-shaft combined fractures and fibular fracture are other predictors.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D89": {
+   "text": "Q: When do you get the CT if you place a spanning ex-fix? A: After the fixator is applied, once ligamentotaxis has pulled the fracture out to length, for better planning.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D90": {
+   "text": "Q: Why stage high-energy fractures? A: Acute ORIF increases wound complications and infection. Spanning ex-fix followed by delayed fixation lowers them, but longer ex-fix time raises arthrofibrosis risk.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D91": {
+   "text": "Q: Which plateau is more concave and distal? A: The medial plateau. It is larger, concave and more distal, and bears about 60% of the load. The lateral plateau is convex.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "A1": {
+   "text": "[Straight lateral approach to the proximal fibula] corridor: Longitudinal cut over the fibular head with formal identification, mobilization, and tagging of the common peroneal nerve from behind the biceps around the fibular neck before the proximal fibula is handled",
+   "kind": "approach:corridor",
+   "source": [
+    "Straight lateral approach to the proximal fibula"
+   ]
+  },
+  "A2": {
+   "text": "[Straight lateral approach to the proximal fibula] positioning: Position so the fibular head, biceps tendon, and lateral tibial plateau can be seen.",
+   "kind": "approach:positioning",
+   "source": [
+    "Straight lateral approach to the proximal fibula"
+   ]
+  },
+  "A3": {
+   "text": "[Straight lateral approach to the proximal fibula] incision: Make a longitudinal cut directly over the fibular head. Shift it anteriorly or combine it with a curvilinear anterolateral approach if the lateral plateau must be seen.",
+   "kind": "approach:incision",
+   "source": [
+    "Straight lateral approach to the proximal fibula"
+   ]
+  },
+  "A4": {
+   "text": "[Straight lateral approach to the proximal fibula] superficial interval: Open skin and fat, then open deep fascia carefully with Metzenbaum scissors. Find the common peroneal nerve immediately posterior to the biceps tendon proximally.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Straight lateral approach to the proximal fibula"
+   ]
+  },
+  "A5": {
+   "text": "[Straight lateral approach to the proximal fibula] deep interval: Mobilize the nerve from its fascial constraints around the fibular neck and release the anterior fascial constraints and posterior intermuscular septum as it enters the anterior compartment. Tag the nerve, then handle the proximal fibula and neck.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Straight lateral approach to the proximal fibula"
+   ]
+  },
+  "A6": {
+   "text": "[Straight lateral approach to the proximal fibula] layers: Skin, deep fascia, common peroneal nerve, then the proximal fibula and tibiofibular joint.",
+   "kind": "approach:layers",
+   "source": [
+    "Straight lateral approach to the proximal fibula"
+   ]
+  },
+  "A7": {
+   "text": "[Straight lateral approach to the proximal fibula] structures at risk: The common peroneal nerve at the biceps tendon and fibular neck is the principal structure at risk.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Straight lateral approach to the proximal fibula"
+   ]
+  },
+  "A8": {
+   "text": "[Straight lateral approach to the proximal fibula] danger zones: The fibular neck, where the nerve is constrained by fascia before entering the anterior compartment, is the danger zone.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Straight lateral approach to the proximal fibula"
+   ]
+  },
+  "A9": {
+   "text": "[Straight lateral approach to the proximal fibula] exposure: Shows the proximal fibula and proximal tibiofibular joint with the common peroneal nerve under direct control.",
+   "kind": "approach:exposure",
+   "source": [
+    "Straight lateral approach to the proximal fibula"
+   ]
+  },
+  "A10": {
+   "text": "[Straight lateral approach to the proximal fibula] indications: Preferred for fractures of the proximal fibula and proximal tibiofibular joint when the common peroneal nerve must be seen and mobilized.",
+   "kind": "approach:indications",
+   "source": [
+    "Straight lateral approach to the proximal fibula"
+   ]
+  },
+  "A11": {
+   "text": "[Straight lateral approach to the proximal fibula] closure: Close only skin and subcutaneous tissue so the nerve is not constricted by a fascial repair.",
+   "kind": "approach:closure",
+   "source": [
+    "Straight lateral approach to the proximal fibula"
+   ]
+  },
+  "F1": {
+   "text": "Bicondylar tibial plateau fractures with a posteromedial fragment are best definitively treated with dual plating providing buttress fixation of both medial and lateral sides. (board fact, tested 6x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Bicondylar fractures with posteromedial fragment: dual plating"
+   ]
+  },
+  "F2": {
+   "text": "The interval for reducing a posteromedial tibial plateau fragment lies between the pes anserinus (confluence of sartorius, gracilis, and semitendinosus) and the medial head of the gastrocnemius. (board fact, tested 5x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Posteromedial fragment reduced between pes anserinus and gastrocnemius"
+   ]
+  },
+  "F3": {
+   "text": "Lateral split-depression tibial plateau fractures (Schatzker II) are typically associated with a peripheral lateral meniscus tear as the most common associated soft tissue injury. (board fact, tested 4x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Peripheral lateral meniscus tear is most common with Schatzker II"
+   ]
+  },
+  "F4": {
+   "text": "Posteromedial tibial plateau shear fractures require open reduction and internal fixation through a posteromedial approach with a posteromedial buttress plate. (board fact, tested 4x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Posteromedial fragments need posteromedial approach and buttress plate"
+   ]
+  },
+  "F5": {
+   "text": "Bicondylar tibial plateau fractures with a posteromedial shear fragment are difficult, and sometimes impossible, to stabilize with a single lateral locking plate because of limited screw purchase in the posteromedial fragment. (board fact, tested 4x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Lateral locked plate alone inadequate for posteromedial fragment"
+   ]
+  },
+  "F6": {
+   "text": "Suspected vascular injury after a knee dislocation or fracture-dislocation with a concerning physical exam should be screened initially with ankle-brachial index testing in the emergency department. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: ABI screening for vascular injury after knee dislocation"
+   ]
+  },
+  "F7": {
+   "text": "Schatzker IV tibial plateau fractures may often be associated with medial meniscus and anterior cruciate ligament injuries. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Schatzker IV fractures linked to ACL and medial meniscus tears"
+   ]
+  },
+  "F8": {
+   "text": "Schatzker IV tibial plateau fractures (medial plateau fractures) have a high incidence of popliteal artery and peroneal nerve injury. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Schatzker IV and fracture-dislocation risk popliteal artery injury"
+   ]
+  },
+  "F9": {
+   "text": "Significant articular depression (>10mm) in a lateral tibial plateau fracture is associated with an increased risk of lateral meniscal tear. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Articular depression or joint widening predicts lateral meniscal tear"
+   ]
+  },
+  "F10": {
+   "text": "In tibial plateau fractures with a bony void after elevation of depressed articular fragments, calcium phosphate cement has been shown to produce the least articular surface subsidence on follow-up. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Calcium phosphate cement best for bony voids"
+   ]
+  },
+  "F11": {
+   "text": "Peripheral lateral meniscus tears (tears at the meniscocapsular junction) are the most common soft tissue injury associated with tibial plateau fractures. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Peripheral lateral meniscal tears lead plateau soft-tissue injuries"
+   ]
+  },
+  "F12": {
+   "text": "Buttress plating is appropriate for a Shatzker type I tibial plateau fracture. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Buttress plating indicated for simple partial articular fractures"
+   ]
+  },
+  "F13": {
+   "text": "Arthrofibrosis is the most common complication after tibial plateau fracture fixation within the first 6 months after definitive ORIF. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Arthrofibrosis is most common early complication after ORIF"
+   ]
+  },
+  "F14": {
+   "text": "Temporizing external fixation of complex tibial plateau fractures is associated with an increased risk of arthrofibrosis requiring secondary intervention after definitive ORIF. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Temporizing external fixation raises arthrofibrosis risk"
+   ]
+  },
+  "F15": {
+   "text": "Patients undergoing operative fixation of tibial plateau fractures are approximately five times more likely than the general population to undergo total knee arthroplasty on the affected knee. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Fracture patients have five-fold TKA risk"
+   ]
+  },
+  "F16": {
+   "text": "Primary total knee arthroplasty for periarticular knee fractures in elderly patients allows earlier weight bearing than open reduction internal fixation, which often requires prolonged immobilization and non-weightbearing. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Primary TKA beats ORIF for early weight bearing in elderly fractures"
+   ]
+  },
+  "F17": {
+   "text": "Young patient age is a predictor of acute compartment syndrome after tibial plateau fractures. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Young age predicts acute compartment syndrome"
+   ]
+  },
+  "F18": {
+   "text": "Sutured lateral meniscus tears in tibial plateau fractures are not associated with worse clinical outcomes at one year compared with fractures without meniscal tears. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Sutured lateral meniscus tears do not worsen one-year outcome"
+   ]
+  },
+  "F19": {
+   "text": "After ORIF of tibial plateau fractures, conversion to total knee arthroplasty at 10 years is approximately 5-10% as a counseling estimate for post-traumatic arthritis risk. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Ten-year conversion to TKA about 5-10%"
+   ]
+  },
+  "F20": {
+   "text": "Longitudinal lateral meniscal tears in tibial plateau fractures should be repaired, whereas radial tears can be partially resected. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Longitudinal meniscal tears repaired, radial tears resected"
+   ]
+  },
+  "F21": {
+   "text": "After articular cartilage repair, gentle compressive loading and motion of the joint can benefit chondrocyte nutrition. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Gentle compression benefits cartilage; shear harms it"
+   ]
+  },
+  "F22": {
+   "text": "Meniscal tears associated with tibial plateau fractures are usually peripheral tears. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Plateau fracture meniscal tears are usually peripheral"
+   ]
+  },
+  "F23": {
+   "text": "Lateral meniscal tears in tibial plateau fractures are evaluated by a submeniscal arthrotomy through an anterolateral approach after the fracture is reduced and fixed. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Submeniscal arthrotomy via anterolateral approach evaluates tears"
+   ]
+  },
+  "F24": {
+   "text": "Lateral meniscus tears are the most common meniscal injury in tibial plateau fractures. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Lateral meniscus is most commonly torn in tibial plateau fractures"
+   ]
+  },
+  "F25": {
+   "text": "Lateral locked plating alone allows only indirect reduction of the medial tibial plateau, so medial articular reduction may be inadequate in bicondylar fractures. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Lateral locked plate alone gives only indirect medial reduction"
+   ]
+  },
+  "F26": {
+   "text": "Neutralization plates protect fractures already fixed with a primary lag screw, with the lag screw providing interfragmentary compression and the plate resisting bending and rotational forces. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Neutralization plate protects lag-screw fixation"
+   ]
+  },
+  "F27": {
+   "text": "Lag screw fixation alone is contraindicated for medial tibial plateau fractures because the long lever arm of the leg may lead to implant failure. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Medial plateau needs buttress plate, not lag screw alone"
+   ]
+  },
+  "F28": {
+   "text": "Comminuted bicondylar tibial plateau fractures are best treated with dual plate fixation (medial and lateral plates) rather than a single lateral plate. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Comminuted bicondylar plateau: dual plating over single lateral plate"
+   ]
+  },
+  "F29": {
+   "text": "For vertically oriented medial tibial plateau fractures, medial buttress plates provide greater fixation strength than lateral locked plates in cadaver biomechanical testing. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Medial buttress plates beat lateral locked plates for medial plateau"
+   ]
+  },
+  "F30": {
+   "text": "Figure A is a lateral knee radiograph showing a buttress plate on a posteromedial tibial plateau fracture. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Figure A shows buttress plate on posteromedial fracture"
+   ]
+  },
+  "R1": {
+   "text": "In the posteromedial approach the saphenous nerve and vein and the inferior medial genicular artery are at risk; the popliteal artery and tibial nerve lie behind popliteus and medial gastrocnemius.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "In a bicondylar plateau fracture a lateral locking plate alone is acceptable only for a simple, noncomminuted medial fracture line without a posteromedial fragment that reduces anatomically.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  }
+ },
+ "common": {
+  "plan": "Restore length and alignment, then anatomically reduce and support the articular surface, then buttress-plate each displaced column through a column-specific approach. Repair the lateral meniscus and stress-test the knee.",
+  "indication": [
+   {
+    "text": "ORIF for articular step-off >3 mm, condylar widening >5 mm, varus/valgus instability, all medial plateau fractures, all bicondylar fractures and open fractures.",
+    "cite": [
+     "D1",
+     "D69",
+     "D77"
+    ]
+   },
+   {
+    "text": "High-energy, length-unstable (Schatzker IV-VI) or open fractures with a poor envelope: spanning ex-fix first, then delayed ORIF once swelling settles.",
+    "cite": [
+     "D4",
+     "D6",
+     "D58",
+     "D71"
+    ]
+   },
+   {
+    "text": "Nonoperative care: minimally displaced, low-energy fractures stable to varus/valgus, and nonambulatory patients.",
+    "cite": [
+     "D3"
+    ]
+   }
+  ],
+  "setup": [
+   {
+    "text": "General anesthesia. Discuss any regional block with anesthesia, because a block can mask compartment syndrome in high-energy injuries.",
+    "cite": [
+     "D9"
+    ]
+   },
+   {
+    "text": "Supine on a radiolucent table with a bump under the ipsilateral hip. Use a sterile bump or triangle to flex the knee. Pad bony prominences.",
+    "cite": [
+     "D10"
+    ]
+   },
+   {
+    "text": "Bring the C-arm in from the contralateral side. Confirm AP, lateral and plateau-tangential views before prepping.",
+    "cite": [
+     "D11",
+     "D50"
+    ]
+   },
+   {
+    "text": "Have a femoral distractor available, or prep the existing ex-fix into the field, to hold length during reduction.",
+    "cite": [
+     "D14"
+    ]
+   },
+   {
+    "text": "Have calcium phosphate cement (or graft), K-wires, a tamp set, small fragment buttress plates and meniscal repair sutures in the room.",
+    "cite": [
+     "D27",
+     "D28",
+     "D43",
+     "D30"
+    ]
+   }
+  ],
+  "approach": {
+   "name": "Anterolateral approach with submeniscal arthrotomy",
+   "incision": {
+    "text": "Curvilinear or hockey-stick incision over Gerdy's tubercle, extended distally along the lateral tibial crest as the plate length requires.",
+    "cite": [
+     "D16",
+     "K"
+    ]
+   },
+   "intervals": [
+    {
+     "text": "Incise the IT band and fascia in line with the incision. Elevate tibialis anterior off the lateral metaphysis.",
+     "cite": [
+      "D16"
+     ]
+    },
+    {
+     "text": "Incise the coronary ligament beneath the lateral meniscus, not the meniscus itself. Tag the meniscus upward with stay sutures.",
+     "cite": [
+      "D17",
+      "D37"
+     ]
+    }
+   ],
+   "exposure": [
+    {
+     "text": "With the meniscus tagged up, you see the lateral articular surface directly and can assess meniscal tears.",
+     "cite": [
+      "D17"
+     ]
+    },
+    {
+     "text": "Distally, dissect carefully down to the plate through a larger incision to protect the superficial peroneal nerve.",
+     "cite": [
+      "D35"
+     ]
+    }
+   ]
+  },
+  "steps": [
+   {
+    "title": "EUA",
+    "text": "Before incision, examine under anesthesia and stress-test the collaterals and cruciates. Document the findings.",
+    "cite": [
+     "D21"
+    ]
+   },
+   {
+    "title": "Length and alignment",
+    "text": "Restore length and alignment provisionally with traction, a distractor or the ex-fix before touching the articular surface.",
+    "cite": [
+     "D22",
+     "D14"
+    ]
+   },
+   {
+    "title": "Exposure",
+    "text": "Use a column-specific approach. For the lateral column: anterolateral approach with submeniscal arthrotomy and the meniscus tagged up.",
+    "cite": [
+     "D15",
+     "D16",
+     "D17"
+    ]
+   },
+   {
+    "title": "Articular reduction",
+    "text": "Open the split like a book. Tamp the depressed fragments up from below under direct view, then close the split.",
+    "cite": [
+     "D26"
+    ]
+   },
+   {
+    "title": "Provisional hold and raft",
+    "text": "Hold the reduction with K-wires. Place subchondral raft screws to support the elevated surface.",
+    "cite": [
+     "D27"
+    ]
+   },
+   {
+    "title": "Void fill",
+    "text": "Fill the metaphyseal void under the elevated fragment, commonly with calcium phosphate cement.",
+    "cite": [
+     "D28",
+     "D48"
+    ]
+   },
+   {
+    "title": "Buttress plate",
+    "text": "Apply an undercontoured buttress plate. Place the apex screw first to compress, then add interfragmentary and subchondral screws.",
+    "cite": [
+     "D29",
+     "D39"
+    ]
+   },
+   {
+    "title": "Check and meniscus",
+    "text": "Check AP, lateral and tangential views, alignment, rotation and stress testing. Then repair the meniscus through the arthrotomy.",
+    "cite": [
+     "D50",
+     "D52",
+     "D53",
+     "D30"
+    ]
+   },
+   {
+    "title": "Closure",
+    "text": "Close the coronary ligament and meniscal tags, then IT band and fascia, in layers. Close skin without tension.",
+    "cite": [
+     "D31"
+    ]
+   }
+  ],
+  "decisions": [
+   {
+    "title": "Stage with ex-fix?",
+    "text": "Use a spanning ex-fix first for an open, high-energy or length-unstable fracture with a poor envelope. Get the CT after the frame is on.",
+    "cite": [
+     "D4",
+     "D6",
+     "D13",
+     "D58"
+    ]
+   },
+   {
+    "title": "Locking or nonlocking screws?",
+    "text": "With good bone, use an undercontoured nonlocking plate in buttress mode. Pure locking mode gives no buttress and adds cost.",
+    "cite": [
+     "D40",
+     "D42"
+    ]
+   },
+   {
+    "title": "Void filler",
+    "text": "Calcium phosphate cement has greater compressive strength and less subsidence than iliac crest autograft.",
+    "cite": [
+     "D48",
+     "F10"
+    ]
+   },
+   {
+    "title": "Meniscal tear management",
+    "text": "Repair longitudinal tears. Partially resect radial tears. Address them after fracture fixation.",
+    "cite": [
+     "D30",
+     "F20",
+     "F23"
+    ]
+   },
+   {
+    "title": "Elderly patient",
+    "text": "Over 60, ORIF failure rates are high. Consider whether primary TKA allows earlier weight bearing.",
+    "cite": [
+     "D62",
+     "F16"
+    ]
+   }
+  ],
+  "danger": [
+   {
+    "structure": "Common peroneal nerve",
+    "when": "Already stretched in varus or fracture-dislocation injuries; at risk in any lateral dissection near the fibular head.",
+    "protect": "Document the neurovascular exam before and after surgery. Stay anterior to the fibular head.",
+    "cite": [
+     "D33",
+     "A7"
+    ]
+   },
+   {
+    "structure": "Superficial peroneal nerve",
+    "when": "Distal lateral plating",
+    "protect": "Use a larger incision and dissect carefully down to the plate distally.",
+    "cite": [
+     "D35"
+    ]
+   },
+   {
+    "structure": "Lateral meniscus",
+    "when": "Submeniscal arthrotomy",
+    "protect": "Cut the coronary ligament, not the meniscus. Tag it and preserve it for repair.",
+    "cite": [
+     "D37"
+    ]
+   },
+   {
+    "structure": "Leg compartments",
+    "when": "Pre- and postop, especially in young, high-energy and Schatzker V/VI patients",
+    "protect": "Serial exams. Emergent fasciotomy if suspected.",
+    "cite": [
+     "D66",
+     "D88",
+     "F17"
+    ]
+   }
+  ],
+  "postop": {
+   "immobilization": "Soft dressing. Hinged knee brace is optional; no rigid immobilization.",
+   "weight_bearing": "Toe-touch or protected weight bearing for about 6-12 weeks, advanced with radiographic healing.",
+   "motion": "Early knee ROM from day 1. Begin quadriceps activation immediately.",
+   "dvt": "Pharmacologic prophylaxis; agent and duration not in evidence, so confirm with the attending.",
+   "follow_up": "Wound check early. Radiographs at about 2, 6 and 12 weeks for subsidence or loss of alignment.",
+   "red_flags": [
+    "Pain out of proportion or pain on passive stretch: suspect compartment syndrome and plan emergent fasciotomy",
+    "New foot drop or numbness: peroneal nerve",
+    "Wound drainage or dehiscence",
+    "Loss of ROM progress: arthrofibrosis is the most common early complication"
+   ],
+   "ask_attending": [
+    "TTWB for 6 or 12 weeks?",
+    "Hinged brace or no brace?",
+    "Drain or no drain?",
+    "Tourniquet up for the case?",
+    "Regional block acceptable in this patient?",
+    "DVT agent and duration?"
+   ],
+   "cite": [
+    "D64",
+    "D65",
+    "D66",
+    "D67",
+    "D31",
+    "D60",
+    "F13"
+   ]
+  },
+  "must_know": [
+   {
+    "text": "Operative indications: step-off >3 mm, widening >5 mm, varus/valgus instability, all medial and bicondylar fractures, and open fractures.",
+    "cite": [
+     "D69"
+    ]
+   },
+   {
+    "text": "Schatzker IV is a knee dislocation equivalent with high popliteal artery and peroneal nerve injury risk. Document pulses and ABI.",
+    "cite": [
+     "F8",
+     "F6",
+     "D70"
+    ]
+   },
+   {
+    "text": "A posteromedial fragment needs a posteromedial approach and buttress plate. A single lateral locked plate cannot hold it.",
+    "cite": [
+     "F4",
+     "F5",
+     "D72"
+    ]
+   },
+   {
+    "text": "Peripheral lateral meniscus tear is the most common associated soft tissue injury, especially with Schatzker II.",
+    "cite": [
+     "F3",
+     "F11"
+    ]
+   },
+   {
+    "text": "Calcium phosphate cement gives the least articular subsidence after elevation of depressed fragments.",
+    "cite": [
+     "F10"
+    ]
+   },
+   {
+    "text": "Schatzker V/VI and young age predict compartment syndrome.",
+    "cite": [
+     "D88",
+     "F17"
+    ]
+   },
+   {
+    "text": "Restoring stability and mechanical axis drives outcome. Malalignment >5 degrees triples OA risk.",
+    "cite": [
+     "D73",
+     "D87"
+    ]
+   }
+  ],
+  "oral_questions": [
+   {
+    "q": "What is the posteromedial interval?",
+    "a": "Between the pes anserinus (sartorius, gracilis, semitendinosus) and the medial head of gastrocnemius, with popliteus elevated subperiosteally.",
+    "cite": [
+     "F2",
+     "D18"
+    ]
+   },
+   {
+    "q": "What is at risk in the posteromedial approach?",
+    "a": "Saphenous nerve and vein and the inferior medial genicular artery; the popliteal artery and tibial nerve lie behind popliteus and medial gastrocnemius.",
+    "cite": [
+     "D34",
+     "D36",
+     "R1"
+    ]
+   },
+   {
+    "q": "How does a buttress plate work?",
+    "a": "It applies force at 90 degrees to the deformity axis. An undercontoured plate compresses as the apex screw is tightened.",
+    "cite": [
+     "D39",
+     "D85"
+    ]
+   },
+   {
+    "q": "Do locking screws give a buttress effect?",
+    "a": "No. Pure locking mode gives no buttress effect and adds cost.",
+    "cite": [
+     "D42",
+     "D86"
+    ]
+   },
+   {
+    "q": "How do you handle a lateral meniscal tear found at ORIF?",
+    "a": "Through the submeniscal arthrotomy after fixation: repair longitudinal tears and partially resect radial tears.",
+    "cite": [
+     "F20",
+     "F23",
+     "D30"
+    ]
+   },
+   {
+    "q": "When do you get the CT if you place a spanning ex-fix?",
+    "a": "After the frame is on, once ligamentotaxis has pulled the fracture out to length.",
+    "cite": [
+     "D13",
+     "D89"
+    ]
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "lateral",
+   "label": "Lateral split / split-depression (Schatzker I-III)",
+   "your_case": "Lateral plateau split and/or depression with the medial plateau intact and connected to the shaft.",
+   "match_terms": [
+    "lateral plateau",
+    "lateral tibial plateau",
+    "schatzker i",
+    "schatzker ii",
+    "schatzker iii",
+    "split depression",
+    "pure depression"
+   ],
+   "is_default": true,
+   "plan": "Anterolateral approach, submeniscal arthrotomy, elevate and raft the depression, fill the void, apply a lateral buttress plate, repair the meniscus.",
+   "approach_name": "",
+   "approach_notes": [
+    {
+     "text": "A pure split (Schatzker I) may need only a buttress plate. Depression requires raft support and void filling.",
+     "cite": [
+      "D41",
+      "F12"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Book open the split and tamp the depressed fragments up from below.",
+     "check": "Direct view through the arthrotomy shows a congruent surface; plateau-tangential AP shows no step-off.",
+     "mistake": "Reducing blind or by fluoro alone leaves residual step-off and incongruity, which drives post-traumatic arthritis.",
+     "cite": [
+      "D26",
+      "D50",
+      "D49"
+     ]
+    },
+    {
+     "step": "Place raft screws just beneath the joint and fill the void.",
+     "check": "Tangential AP shows subchondral screws below the joint and out of it; the void is filled.",
+     "mistake": "An unsupported elevation subsides; a screw in the joint damages cartilage.",
+     "cite": [
+      "D27",
+      "D28",
+      "D75",
+      "D50"
+     ]
+    },
+    {
+     "step": "Apply the undercontoured lateral plate with the apex screw first.",
+     "check": "The plate compresses to the cortex and condylar width is restored on AP.",
+     "mistake": "Pure locking screws give no buttress, and residual widening persists.",
+     "cite": [
+      "D29",
+      "D39",
+      "D42",
+      "D49"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Meniscus at risk?",
+     "text": "Expect a peripheral lateral tear, especially with widening >5 mm or depression >10 mm.",
+     "cite": [
+      "F3",
+      "F9",
+      "D79"
+     ]
+    }
+   ],
+   "danger": [],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "A sutured lateral meniscus does not worsen 1-year outcomes; follow the standard protocol.",
+     "cite": [
+      "F18"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "medial",
+   "label": "Medial plateau / posteromedial shear (Schatzker IV)",
+   "your_case": "Medial condyle or posteromedial shear fracture, a fracture-dislocation equivalent.",
+   "match_terms": [
+    "medial plateau",
+    "medial condyle",
+    "medial tibial plateau",
+    "schatzker iv",
+    "schatzker 4",
+    "posteromedial shear"
+   ],
+   "is_default": false,
+   "plan": "Through the posteromedial interval, reduce the posteromedial fragment directly and buttress it at the apex with a T small fragment plate.",
+   "approach_name": "Posteromedial approach (pes anserinus / medial gastrocnemius interval)",
+   "approach_notes": [
+    {
+     "text": "Work between the pes anserinus and the medial head of gastrocnemius. Elevate popliteus subperiosteally.",
+     "cite": [
+      "D18",
+      "F2"
+     ]
+    },
+    {
+     "text": "Supine with the leg externally rotated, or prone for extensive posterior shear patterns.",
+     "cite": [
+      "D12",
+      "K"
+     ]
+    },
+    {
+     "text": "Do not use a direct medial approach for a posteromedial fragment; it does not expose the fracture.",
+     "cite": [
+      "D55"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Reduce the posteromedial fragment directly at its apex.",
+     "check": "The lateral view shows a restored posterior cortex and posterior slope.",
+     "mistake": "Indirect reduction or the wrong approach leads to malreduction and late displacement.",
+     "cite": [
+      "D24",
+      "D55",
+      "D51"
+     ]
+    },
+    {
+     "step": "Apply the T buttress (antiglide) plate centered at the fracture apex.",
+     "check": "The lateral fluoro shows the plate at the apex, as in a posteromedial buttress construct.",
+     "mistake": "Lag screws alone fail under the long lever arm; a lateral locked plate alone has poor purchase.",
+     "cite": [
+      "D43",
+      "D56",
+      "F27",
+      "D54",
+      "F30"
+     ]
+    },
+    {
+     "step": "Repeat stress testing and the neurovascular exam after fixation.",
+     "check": "The knee is stable in extension and at 20-30 degrees of flexion; distal pulses are documented.",
+     "mistake": "A missed ACL or medial meniscus injury, or a masked popliteal injury, goes unrecognized.",
+     "cite": [
+      "D52",
+      "F7",
+      "D32"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Medial or lateral plate?",
+     "text": "For a vertical medial condyle fracture, a medial buttress plate is stronger than a lateral locked plate.",
+     "cite": [
+      "D46",
+      "F29"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Saphenous nerve and vein",
+     "when": "Superficial posteromedial dissection",
+     "protect": "Identify and retract them anteriorly with the skin flap.",
+     "cite": [
+      "D34",
+      "K"
+     ]
+    },
+    {
+     "structure": "Popliteal neurovascular bundle",
+     "when": "Deep dissection posterior to the tibia",
+     "protect": "Stay subperiosteal under popliteus. Use blunt retractors.",
+     "cite": [
+      "D36"
+     ]
+    },
+    {
+     "structure": "Posterior tibial recurrent artery",
+     "when": "Elevating popliteus",
+     "protect": "Stay subperiosteal; cauterize if seen.",
+     "cite": [
+      "D34"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Perform serial neurovascular checks; the popliteal artery and peroneal nerve are at high risk.",
+     "cite": [
+      "F8",
+      "D33"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bicondylar",
+   "label": "Bicondylar (Schatzker V-VI)",
+   "your_case": "Both condyles fractured, often with a posteromedial fragment, usually staged after a spanning ex-fix.",
+   "match_terms": [
+    "bicondylar",
+    "schatzker v",
+    "schatzker vi",
+    "schatzker 5",
+    "schatzker 6",
+    "dual plate",
+    "dual incision",
+    "high energy"
+   ],
+   "is_default": false,
+   "plan": "Dual incisions: buttress the posteromedial column first, then reconstruct the impacted lateral plateau with a lateral plate (dual plating).",
+   "approach_name": "Dual incision: posteromedial plus anterolateral",
+   "approach_notes": [
+    {
+     "text": "Dual incisions allow direct reduction of each condyle. Keep an adequate skin bridge between incisions.",
+     "cite": [
+      "D19",
+      "D20"
+     ]
+    },
+    {
+     "text": "For a posterolateral fragment, add a Lobenhoffer approach with a posterolateral buttress plate or raft screws.",
+     "cite": [
+      "D20",
+      "D45"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Restore length and alignment with the distractor or ex-fix before articular work.",
+     "check": "Fluoro shows restored length; the bovie cord line shows the mechanical axis; rotation matches the other side.",
+     "mistake": "Working on the joint while the limb is short or malaligned produces malunion; malalignment >5 degrees triples OA risk.",
+     "cite": [
+      "D22",
+      "D53",
+      "D73"
+     ]
+    },
+    {
+     "step": "Fix the posteromedial column first with a buttress plate, with the knee extended for posterior condyles.",
+     "check": "The lateral view shows the posterior slope is restored and not reversed.",
+     "mistake": "Lateral locked plating alone reduces the medial side only indirectly, leaving medial malreduction and failure.",
+     "cite": [
+      "D23",
+      "D24",
+      "D25",
+      "D51",
+      "F25"
+     ]
+    },
+    {
+     "step": "Then elevate and raft the lateral plateau and apply the lateral buttress plate.",
+     "check": "Tangential AP shows a congruent joint and restored width; alignment is confirmed before final screws.",
+     "mistake": "Long operative time (approaching 3 hours) raises infection risk, so plan efficiently.",
+     "cite": [
+      "D23",
+      "D44",
+      "D59",
+      "D49"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Medial plate needed?",
+     "text": "Omit it only for a simple, noncomminuted medial line without a posteromedial fragment that reduces anatomically and is held by lateral locking screws.",
+     "cite": [
+      "F1",
+      "F28",
+      "R2"
+     ]
+    },
+    {
+     "title": "Missed posterior fragment?",
+     "text": "Review the CT in all planes. An unaddressed posteromedial fragment has a high failure rate.",
+     "cite": [
+      "D57"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Soft tissue envelope / skin bridge",
+     "when": "Dual incisions in a high-energy injury",
+     "protect": "Stage with an ex-fix, delay until swelling settles, and keep the skin bridge.",
+     "cite": [
+      "D58",
+      "D20"
+     ]
+    }
+   ],
+   "weight_bearing": "Non-weight bearing on the operated limb initially, advanced with radiographic healing.",
+   "postop_notes": [
+    {
+     "text": "Highest compartment syndrome risk: hourly checks early.",
+     "cite": [
+      "D66",
+      "D76"
+     ]
+    },
+    {
+     "text": "Push early ROM; prolonged ex-fix time raises arthrofibrosis and MUA risk.",
+     "cite": [
+      "D60",
+      "F14"
+     ]
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  "No evidence on antibiotic prophylaxis or DVT agent and duration.",
+  "No tourniquet time limits or drain criteria.",
+  "Specific ROM limits and brace settings are not specified.",
+  "A-lines describe the proximal fibula approach, which is not used here; they are cited only for peroneal nerve risk.",
+  "No numbers for weight-bearing progression after calcium phosphate use."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 4
+  }
+ ]
+}

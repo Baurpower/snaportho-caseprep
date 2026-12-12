@@ -1,0 +1,22 @@
+{
+ "slug": "distal_femur_fracture_orif",
+ "fixed": [
+  {
+   "location": "variants[1].match_terms",
+   "severity": "minor",
+   "before": "[\"intra-articular\", \"intercondylar\", \"33c\", \"t-type\", \"bicondylar\", \"articular split\", \"parapatellar\", \"comminuted\"]",
+   "after": "[\"intra-articular\", \"intercondylar\", \"33c\", \"t-type\", \"bicondylar\", \"articular split\", \"parapatellar\", \"articular comminution\"]"
+  },
+  {
+   "location": "variants[0].decisions[0]",
+   "severity": "minor",
+   "before": "title: Bridge or compress? | text: Comminuted metaphyseal or diaphyseal patterns get indirect reduction and locked bridging, especially in osteoporotic bone.",
+   "after": "title: Bridge or compress? | text: Bridge metaphyseal comminution with a long plate, leaving holes empty near the fracture for adequate working length; an overly stiff construct is a known cause of lateral-plate nonunion."
+  }
+ ],
+ "declined": [],
+ "variants_added": [],
+ "structural": [
+  "Match terms with hyphens can never match the normalized prompt; rewrote them with spaces: extra_articular: 'extra-articular' -> 'extra articular'; complete_articular: 'intra-articular' -> 'intra articular'; complete_articular: 't-type' -> 't type'"
+ ]
+}

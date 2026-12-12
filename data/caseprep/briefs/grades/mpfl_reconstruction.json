@@ -1,0 +1,56 @@
+{
+ "slug": "mpfl_reconstruction",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "ai_draft",
+ "brief_generated_at": "2026-12-09T04:54:51Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship_after_fixes",
+ "scores": {
+  "accuracy": 4,
+  "safety": 3,
+  "completeness": 3,
+  "variants": 3,
+  "oral_board": 4
+ },
+ "issues": [
+  {
+   "severity": "major",
+   "confidence": "high",
+   "location": "common.steps[3]",
+   "quote": "Under true lateral fluoroscopy, place the femoral guide pin at Schottle's point.",
+   "problem": "Many MPFL patients are adolescents with open physes; Schottle's point lies just distal to the distal femoral physis, and the brief never mentions protecting it.",
+   "fix": "In open physes, confirm the physis on AP and lateral fluoroscopy; keep the socket distal to it and angle the pin distally and anteriorly."
+  },
+  {
+   "severity": "major",
+   "confidence": "high",
+   "location": "variants[2].danger[1]",
+   "quote": "Tubercle osteotomy site | when: Osteotomy and fixation. | protect: Stable fixation to reduce fracture and nonunion risk.",
+   "problem": "Omits the deep peroneal nerve and anterior tibial artery, at risk where the oblique AMZ cut exits the posterolateral tibia and from overlong posterior screws.",
+   "fix": "Deep peroneal nerve and anterior tibial artery | when: Osteotomy exits posterolateral cortex; screw drilling | protect: Retractor along posterolateral tibia, controlled saw exit, measured screws."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "variants[1].approach_notes[0]",
+   "quote": "Trochleoplasty is added to the medial approach; the groove is deepened under direct visualisation.",
+   "problem": "Trochleoplasty needs a formal arthrotomy (midline incision, lateral or medial parapatellar), not the small medial MPFL incisions.",
+   "fix": "Trochleoplasty needs a midline incision and arthrotomy (lateral or medial parapatellar per surgeon); the MPFL graft is then placed through the same exposure."
+  },
+  {
+   "severity": "minor",
+   "confidence": "low",
+   "location": "variants[2].critical_moments[2]",
+   "quote": "Tubercle shift measured and kept within the intended range, with no more than 1 cm anteriorisation.",
+   "problem": "A hard 1 cm cap is not standard; Fulkerson AMZ commonly anteriorises 10-15 mm, and skin risk is tied to larger Maquet-type elevation.",
+   "fix": "Tubercle shift measured and kept within the planned range; avoid excessive anteriorisation, which risks wound breakdown."
+  }
+ ],
+ "missing_variants": [
+  "Skeletally immature MPFL reconstruction (physeal-respecting femoral fixation)"
+ ],
+ "summary": "Strong on Schottle's point, tensioning and isolated-MPFL criteria. Add physeal protection for adolescents and the neurovascular danger for the tubercle osteotomy."
+}

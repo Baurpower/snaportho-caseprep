@@ -1,0 +1,40 @@
+{
+ "slug": "achilles_tendon_repair",
+ "fixed": [
+  {
+   "location": "variants[2].plan",
+   "severity": "major",
+   "before": "Debride diseased distal tendon, repair with proximal lengthening, and augment with FHL transfer or reconstruction.",
+   "after": "Debride diseased tendon, excise Haglund prominence and bursa, reattach to the calcaneus with suture anchors, and add FHL transfer; V-Y lengthen only if needed."
+  },
+  {
+   "location": "variants[2].critical_moments[1]",
+   "severity": "minor",
+   "before": "{\"step\": \"Proximal lengthening then tension repair.\", \"check\": \"Resting plantarflexion matches contralateral; calf squeeze plantarflexes the ankle.\", \"mistake\": \"Tensioning in maximal plantarflexion risks equinus and recurrent rupture.\"}",
+   "after": "{\"step\": \"Reattach the tendon to the calcaneal footprint with anchors, adding V-Y lengthening only if it will not reach in matched plantarflexion.\", \"check\": \"Resting plantarflexion matches contralateral; calf squeeze plantarflexes the ankle.\", \"mistake\": \"Tensioning in maximal plantarflexion risks equinus and recurrent rupture.\"}"
+  },
+  {
+   "location": "variants[2].approach_notes[0]",
+   "severity": "minor",
+   "before": "{\"text\": \"Primary end-to-end repair alone is not suited. Needs debridement, proximal lengthening and augmentation or reconstruction.\"}",
+   "after": "{\"text\": \"Primary end-to-end repair alone is not suited. Excise bursa and Haglund prominence, reattach with anchors and augment; lengthen only if needed.\"}"
+  },
+  {
+   "location": "variants[0].approach_notes[0]",
+   "severity": "minor",
+   "before": "{\"text\": \"Percutaneous repair is an alternative with fewer wound complications but higher sural nerve risk. Technique not in packet.\"}",
+   "after": "{\"text\": \"Percutaneous repair is an alternative with fewer wound complications but higher sural nerve risk; see the percutaneous variant.\"}"
+  },
+  {
+   "location": "variants[2].critical_moments[0]",
+   "severity": "major",
+   "before": "{\"step\": \"Debride diseased distal tendon back to healthy tissue.\", \"check\": \"Bleeding, viable tendon at the edges; diseased tissue removed.\", \"mistake\": \"Repairing diseased tendon alone leads to failure.\"}",
+   "after": "{\"step\": \"Excise the retrocalcaneal bursa and Haglund prominence, then debride diseased tendon back to healthy tissue.\", \"check\": \"Prominence gone on lateral fluoro; bleeding, viable tendon at the edges.\", \"mistake\": \"Repairing diseased tendon alone leads to failure.\"}"
+  }
+ ],
+ "declined": [],
+ "variants_added": [
+  "percutaneous_acute (Percutaneous / minimally invasive acute repair (jig-assisted))"
+ ],
+ "structural": []
+}

@@ -1,0 +1,72 @@
+{
+ "slug": "humeral_shaft_fracture_orif",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "certified",
+ "brief_generated_at": "2026-12-09T04:53:30Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "rework",
+ "scores": {
+  "accuracy": 3,
+  "safety": 3,
+  "completeness": 2,
+  "variants": 2,
+  "oral_board": 3
+ },
+ "issues": [
+  {
+   "severity": "major",
+   "confidence": "high",
+   "location": "common.decisions[1]",
+   "quote": "Anterolateral for distal fractures and radial nerve exploration. Posterior for direct groove access or posterior plating.",
+   "problem": "This is inverted. The anterolateral approach is standard for proximal and middle-third fractures. Posterior (triceps-split or paratricipital) plating is preferred for distal-third fractures because the flat posterior surface takes a plate down to the olecranon fossa.",
+   "fix": "Anterolateral for proximal and middle-third fractures. Posterior for distal-third and Holstein-Lewis fractures, where the flat posterior surface takes a plate to the olecranon fossa."
+  },
+  {
+   "severity": "major",
+   "confidence": "high",
+   "location": "variants[0].your_case",
+   "quote": "Distal or Holstein-Lewis fracture, radial nerve exploration, or open fracture needing nerve access.",
+   "problem": "The default anterolateral variant is built around distal-third fractures. The usual anterolateral case, a proximal or midshaft fracture, is not represented anywhere.",
+   "fix": "Proximal or middle-third shaft fracture plated anterolaterally through a brachialis split, extensile proximally into the deltopectoral interval."
+  },
+  {
+   "severity": "major",
+   "confidence": "high",
+   "location": "variants[0].match_terms",
+   "quote": "distal, holstein-lewis, distal third",
+   "problem": "These terms send typed distal-third and Holstein-Lewis cases to anterolateral plating. Those cases belong to the posterior variant, whose match_terms lack them.",
+   "fix": "anterolateral, brachialis, proximal third, middle third, midshaft, anterior plate, deltopectoral extension (move distal, distal third, holstein-lewis to the posterior variant)"
+  },
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "common.setup[2]",
+   "quote": "Supine with the arm on a hand table, draped free for full humeral access.",
+   "problem": "Common setup is meant to be true for every variant, but the posterior variant needs lateral decubitus or prone positioning.",
+   "fix": "Anterolateral: supine with the arm on a hand table. Posterior: lateral decubitus or prone with the arm over a bolster. Drape the arm free."
+  },
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "variants[1].danger[0]",
+   "quote": "Radial nerve in spiral groove",
+   "problem": "The posterior approach danger list omits the ulnar nerve, which runs medially and pierces the medial septum distally. It also omits the axillary nerve and posterior circumflex vessels at the proximal limit of the split.",
+   "fix": "Ulnar nerve | when: Medial distal dissection and medial head elevation | protect: Identify it along the medial septum before medial retraction. Proximal limit: axillary nerve."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.indication[5]",
+   "quote": "Brachial plexus injury is an absolute indication for ORIF",
+   "problem": "An ipsilateral brachial plexus injury is usually listed as a relative indication for fixation, not an absolute one.",
+   "fix": "Ipsilateral brachial plexus injury is a relative indication for fixation and a contraindication to functional bracing."
+  }
+ ],
+ "missing_variants": [
+  "Anterolateral plating of a proximal or middle-third shaft fracture (brachialis split, extensile to deltopectoral): the true default case"
+ ],
+ "summary": "The variant structure is inverted: distal-third and Holstein-Lewis fractures are routed to anterolateral plating, and the standard proximal or midshaft anterolateral case is missing. Posterior-approach setup and dangers (ulnar nerve) are incomplete, though the radial nerve teaching is otherwise sound."
+}

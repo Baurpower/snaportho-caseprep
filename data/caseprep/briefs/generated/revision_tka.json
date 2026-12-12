@@ -1,0 +1,1884 @@
+{
+ "format_version": 1,
+ "slug": "revision_tka",
+ "status": "ai_brief",
+ "prompt_version": "brief-v1",
+ "model": "claude-haiku-5-5",
+ "generated_at": "2026-12-09T04:58:02Z",
+ "evidence_base": "ai_draft",
+ "approach_ids": [],
+ "evidence": {
+  "D1": {
+   "text": "Revision TKA should not be done without a confirmed diagnosis such as infection or loosening; a well-positioned, well-fixed cemented TKA on radiographs does not explain persistent pain.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: tka-revision — Revision TKA requires a confirmed diagnosis for painful or failing TKA"
+   ]
+  },
+  "D2": {
+   "text": "Causes of pain after TKA include infection, malalignment, instability, stiffness, component loosening and patellar dysfunction.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: tka-revision — Revision TKA requires a confirmed diagnosis for painful or failing TKA"
+   ]
+  },
+  "D3": {
+   "text": "Timing guides the differential. Early failure (<2 years) is most often infection, then instability and stiffness. Late failure is most often aseptic loosening, then infection and instability.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: tka-revision — Leading causes of revision TKA by timing after index procedure",
+    "Orthobullets: tka-aseptic-loosening — Timing and leading cause of aseptic loosening as a reason for TKA revision"
+   ]
+  },
+  "D4": {
+   "text": "Workup for any painful or failing TKA starts with inflammatory labs plus aspiration with synovial fluid analysis. Revising for instability or osteolysis is reasonable only after infection is ruled out.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: tka-revision — Infection workup before revision TKA",
+    "Orthobullets: tka-revision — Nonoperative management versus revision for instability with osteolysis"
+   ]
+  },
+  "D5": {
+   "text": "Aspirate WBC >2,500 cells/mm3 with 60% PMNs is highly suggestive of infection. If the patient has had antibiotics, stop them and repeat the aspiration before ruling infection out.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: tka-revision — Infection workup before revision TKA"
+   ]
+  },
+  "D6": {
+   "text": "On radiographs, smooth radiolucent lines around the cement mantle suggest aseptic loosening. Irregular marginal erosions suggest chronic infection.",
+   "kind": "draft:indications",
+   "source": [
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.437)"
+   ]
+  },
+  "D7": {
+   "text": "Symptomatic periprosthetic osteolysis with component loosening is treated with revision TKA.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: tka-revision — Revision TKA requires a confirmed diagnosis for painful or failing TKA",
+    "Orthobullets: tka-aseptic-loosening — Polyethylene backside wear and osteolysis leading to aseptic loosening"
+   ]
+  },
+  "D8": {
+   "text": "Femoral-only revision is generally indicated only for isolated femoral aseptic loosening. A monoblock tibia needs complete tibial revision for any problem, because its polyethylene cannot be exchanged alone.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: tka-revision — Femoral component-only revision indication",
+    "Orthobullets: tka-revision — Monoblock tibial component failure management"
+   ]
+  },
+  "D9": {
+   "text": "Flexion instability is a clinical diagnosis. Features: instability without giving way, recurrent (often bloody) effusions, difficulty on stairs or rising, diffuse or anterior pain, and AP translation at 90 degrees.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: tka-instability — Examination and diagnosis of flexion instability after TKA",
+    "Orthobullets: tka-instability — Clinical symptoms of flexion instability after TKA"
+   ]
+  },
+  "D10": {
+   "text": "In periprosthetic fracture, a loose component or inadequate bone stock needs revision. A well-fixed component with adequate bone stock is typically treated with ORIF.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: tka-periprosthetic-fracture — Fixation versus revision arthroplasty for supracondylar periprosthetic femur fracture above TKA",
+    "Orthobullets: tka-periprosthetic-fracture — Distal femur periprosthetic fracture fixation by femoral component stability"
+   ]
+  },
+  "D11": {
+   "text": "Nonoperative care, such as immobilization, is reserved for medically unfit, low-demand patients.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: tka-revision — Nonoperative management versus revision for instability with osteolysis"
+   ]
+  },
+  "D12": {
+   "text": "Distal femoral replacement is a salvage option for severe distal femoral bone loss, instability or very distal fractures. It allows immediate weight bearing but carries high complication and reoperation rates.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: tka-revision — Distal femoral replacement indications in complex or revision TKA"
+   ]
+  },
+  "D13": {
+   "text": "Knee arthrodesis is a salvage option for multiply failed staged infection revisions or recurrent extensor mechanism failure. Above-knee amputation may be reasonable with recurrent infection.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: tka-extensor-mechanism-rupture — Knee arthrodesis as salvage after failed TKA extensor mechanism reconstruction or infection"
+   ]
+  },
+  "D14": {
+   "text": "Plan preoperatively with AORI bone-defect classification and zonal fixation so the needed stems, augments, cones and constraint levels are available in the room.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "AAOS ROCK: Bone Loss Classification: Knee (p.8)",
+    "AAOS ROCK: Revision Total Knee Arthroplasty: Surgical Planning (p.1)"
+   ]
+  },
+  "D15": {
+   "text": "Use general or neuraxial anesthesia, with an adductor canal or other regional block per surgeon and anesthesia preference.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D16": {
+   "text": "Position supine with a foot bump and lateral thigh post so the knee holds at about 90 degrees. Pad bony prominences and allow full flexion for exposure.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D17": {
+   "text": "Apply a well-padded thigh tourniquet; use it per surgeon preference. If infection is a concern, hold prophylactic antibiotics until cultures are taken, per surgeon preference.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D18": {
+   "text": "Reuse the prior incision. If there are several longitudinal scars, choose the most lateral, because the anterior knee's superficial blood supply comes mainly from the medial side.",
+   "kind": "draft:approach",
+   "source": [
+    "Orthobullets: tka-revision — TKA revision exposure strategy (extensile vs standard approach)",
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.437)"
+   ]
+  },
+  "D19": {
+   "text": "Raise full-thickness flaps; thin flaps jeopardize skin blood supply.",
+   "kind": "draft:approach",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Midline longitudinal approach (periprosthetic knee)",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Midline longitudinal approach (periprosthetic knee)"
+   ]
+  },
+  "D20": {
+   "text": "A standard medial parapatellar arthrotomy is usually sufficient. The exposure should still be extensile, because scar, capsular contracture and stemmed implants can demand it.",
+   "kind": "draft:approach",
+   "source": [
+    "Orthobullets: tka-revision — TKA revision exposure strategy (extensile vs standard approach)"
+   ]
+  },
+  "D21": {
+   "text": "Excise scar beneath the extensor mechanism, the most likely cause of failure to sublux or evert the patella. Remove the polyethylene insert early to gain exposure and allow posterolateral debridement.",
+   "kind": "draft:approach",
+   "source": [
+    "Orthobullets: tka-revision — TKA revision exposure strategy (extensile vs standard approach)"
+   ]
+  },
+  "D22": {
+   "text": "Patella baja, for example after prior high tibial osteotomy, may indicate a contracted patellar tendon that limits flexion and exposure.",
+   "kind": "draft:approach",
+   "source": [
+    "Orthobullets: tka-revision — Patella baja and contracted patellar tendon in revision knee exposure"
+   ]
+  },
+  "D23": {
+   "text": "Quadriceps snip: function is similar to a standard approach, it is not thought to cause extensor lag, and flexion may be slightly less.",
+   "kind": "draft:approach",
+   "source": [
+    "Orthobullets: tka-revision — Extensile exposure options and extensor trade-offs in revision TKA",
+    "Orthobullets: tka-extensor-mechanism-rupture — Quadriceps snip in revision TKA: effect on extensor lag and mechanism outcomes"
+   ]
+  },
+  "D24": {
+   "text": "V-Y turndown: the proximal arthrotomy is turned distally and laterally at 45 degrees through the vastus lateralis tendon and can be lengthened at closure. It characteristically leaves some extensor lag.",
+   "kind": "draft:approach",
+   "source": [
+    "Orthobullets: tka-revision — Extensile exposure options and extensor trade-offs in revision TKA"
+   ]
+  },
+  "D25": {
+   "text": "Use a tibial tubercle osteotomy (TTO) when the patella cannot be retracted laterally at 90 degrees of flexion, flexion stays inadequate after gutter release, repeated V-Y is impractical, or a well-fixed long cemented tibial stem must come out.",
+   "kind": "draft:approach",
+   "source": [
+    "Orthobullets: tka-revision — Tibial tubercle osteotomy indications in revision TKA",
+    "Orthobullets: tka-revision — TKA revision exposure strategy (extensile vs standard approach)"
+   ]
+  },
+  "D26": {
+   "text": "A long tibial stem does not preclude TTO: fix the tubercle with diverging angled screws or cerclage wires. Union is reported at or near 100%, even in two-stage infection revisions.",
+   "kind": "draft:approach",
+   "source": [
+    "Orthobullets: tka-revision — Tibial tubercle osteotomy with long tibial stem in revision TKA",
+    "Orthobullets: tka-revision — Tibial tubercle osteotomy union outcome in revision TKA"
+   ]
+  },
+  "D27": {
+   "text": "After arthrotomy, send multiple deep tissue samples for culture (and frozen section per surgeon preference) before giving antibiotics when infection is in question.",
+   "kind": "draft:key_steps",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D28": {
+   "text": "Remove components by disrupting the implant-cement interface with thin osteotomes or saws to preserve host bone, then remove residual cement.",
+   "kind": "draft:key_steps",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D29": {
+   "text": "Most aseptic tibial loosening after cemented TKA occurs at the implant-cement interface, often in a varus collapse pattern.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: tka-aseptic-loosening — Location and pattern of tibial component aseptic loosening after cemented TKA"
+   ]
+  },
+  "D30": {
+   "text": "After removal, classify the femoral and tibial defects with AORI, since metaphyseal bone is often deficient, and choose reconstruction by defect size and containment.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: tka-revision — Reconstruction choice by AORI bone-loss type in revision TKA",
+    "AAOS ROCK: Bone Loss Classification: Knee (p.8)"
+   ]
+  },
+  "D31": {
+   "text": "Reconstruct in sequence: tibial platform first, then the femur to set the flexion gap, then the extension gap and joint line.",
+   "kind": "draft:key_steps",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D32": {
+   "text": "Fill an enlarged flexion gap (common from posterior bone loss and PCL removal) by upsizing the femur, which changes only AP size and tightens only flexion, and by adding posterior femoral augments.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: tka-revision — Flexion and extension gap management in revision TKA",
+    "Orthobullets: tka-instability — Flexion gap filling in revision for flexion instability after TKA"
+   ]
+  },
+  "D33": {
+   "text": "Flexion loose, extension tight: address both gaps, e.g. a thicker insert plus additional distal femoral resection. Extension full, flexion tight: distal femoral augments plus a thinner insert.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: tka-revision — Flexion and extension gap management in revision TKA",
+    "Orthobullets: tka-instability — Flexion gap filling in revision for flexion instability after TKA"
+   ]
+  },
+  "D34": {
+   "text": "For flexion instability, work stepwise: neutralize tibial slope, correct malrotation or sizing, increase posterior condylar offset, then raise the joint line.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: tka-instability — Stepwise revision sequence for flexion instability after TKA",
+    "Orthobullets: tka-revision — Flexion instability after PCR TKA: diagnosis and revision options"
+   ]
+  },
+  "D35": {
+   "text": "Use stems and/or augments with massive osteolysis to restore the joint line and maintain fixation in the canals.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: tka-revision — Stems and augments for massive osteolysis in revision TKA"
+   ]
+  },
+  "D36": {
+   "text": "Choose the least constrained component that achieves stability on trials.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: tka-revision — Constraint level selection in revision TKA",
+    "Orthobullets: tka-revision — When a hinged prosthesis is not indicated because less constrained implants suffice"
+   ]
+  },
+  "D37": {
+   "text": "When cementing, limit lipid contamination, which weakens PMMA. High-viscosity cement gives a longer working time to position components.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: tka-aseptic-loosening — Cementing technique factors affecting cemented TKA fixation"
+   ]
+  },
+  "D38": {
+   "text": "Irrigate. Repair the arthrotomy (and any TTO or extensile release) in layers with the knee checked through range; drain per surgeon preference.",
+   "kind": "draft:key_steps",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D39": {
+   "text": "Patellar tendon insertion: at risk of avulsion with forced eversion in flexion, especially when contracted. Protect it with scar release, quad snip or TTO rather than forced eversion.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "Orthobullets: tka-revision — Patella baja and contracted patellar tendon in revision knee exposure",
+    "Orthobullets: tka-revision — Tibial tubercle osteotomy indications in revision TKA"
+   ]
+  },
+  "D40": {
+   "text": "Anterior skin flaps: at risk of necrosis from a poorly chosen incision or thin flaps. Use the most lateral usable scar and full-thickness flaps.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "Orthobullets: tka-revision — TKA revision exposure strategy (extensile vs standard approach)",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Midline longitudinal approach (periprosthetic knee)"
+   ]
+  },
+  "D41": {
+   "text": "MCL: injury produces coronal instability that a CR or PS insert cannot control. Repair it (sutures or anchors) and/or use an unlinked constrained implant.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "Orthobullets: tka-instability — Intraoperative MCL injury management during TKA"
+   ]
+  },
+  "D42": {
+   "text": "Femoral condyles: intraoperative fractures are more common in the femur (medial condyle most often), mostly during exposure and bone preparation, and more often with box cuts.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "Orthobullets: tka-periprosthetic-fracture — Intra-operative fractures during primary TKA: location and timing",
+    "Orthobullets: tka-periprosthetic-fracture — Intra-operative fracture risk with posterior cruciate-substituting TKA"
+   ]
+  },
+  "D43": {
+   "text": "Popliteal vessels and common peroneal nerve lie just posterior to the capsule. Protect them with a retractor during posterior cuts and posterior scar or cement removal.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D44": {
+   "text": "If the exposure is extended medially up the femur, the femoral vessels in Hunter's canal are at risk.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Medial approach to the distal femur (periprosthetic knee)",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Medial approach to the distal femur (periprosthetic knee)"
+   ]
+  },
+  "D45": {
+   "text": "Constraint ladder: PS for PCL deficiency. Unlinked varus-valgus constrained (tall wide post in deep box) for collateral attenuation, flexion gap laxity, unbalanceable gaps or severe valgus. Rotating hinge when these are insufficient.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: tka-revision — Constrained non-hinged implant selection for collateral ligament insufficiency",
+    "Orthobullets: tka-revision — When a hinged prosthesis is not indicated because less constrained implants suffice"
+   ]
+  },
+  "D46": {
+   "text": "A varus-valgus constrained insert limits varus-valgus angulation to about 2-3 degrees and rotation to about 2 degrees, but does not constrain AP translation.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: tka-instability — Constrained implant indications for coronal laxity or MCL deficiency in TKA"
+   ]
+  },
+  "D47": {
+   "text": "Rotating hinge indications: absent or complete loss of collaterals, hyperextension instability from posterior capsular insufficiency, irreconcilable gap mismatch, collateral origin or insertion bone loss, multiply revised knees with large defects, and AORI 2B/3 femoral defects.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: tka-revision — Rotating hinged knee indications for severe instability, ligament loss, and deformity",
+    "Orthobullets: tka-revision — Rotating hinge indications expanded beyond salvage (oncology, fracture, recurvatum, gap mismatch)"
+   ]
+  },
+  "D48": {
+   "text": "A rotating hinge links femur and tibia with an axle for coronal and sagittal stability while allowing axial rotation. Modern designs have an extension block against recurvatum.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: tka-revision — Rotating hinge design mechanics: linkage, stability planes, and extension control"
+   ]
+  },
+  "D49": {
+   "text": "Avoid a hinge when a lesser implant suffices: a simple collateral rupture, an attenuated collateral, or a large contained condylar defect is not an absolute hinge indication.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: tka-revision — When a hinged prosthesis is not indicated because less constrained implants suffice",
+    "Orthobullets: tka-revision — Constrained non-hinged implant selection for collateral ligament insufficiency"
+   ]
+  },
+  "D50": {
+   "text": "Charcot knees with marked collateral instability: CR, PS, anterior-stabilized and ultra-congruent designs do not compensate.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: tka-revision — Charcot knee implant design failure with marked collateral instability"
+   ]
+  },
+  "D51": {
+   "text": "Bone loss algorithm: cement alone for voids <5 mm. Cement with screws (rebar) for contained 5-10 mm defects. Metal augments for focal 5-20 mm or cortical loss. Cones or sleeves for extensive cancellous loss with an intact cortex.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: tka-revision — Reconstruction choice by AORI bone-loss type in revision TKA",
+    "Orthobullets: tka-revision — Cement with screws (rebar) for contained defects in revision TKA"
+   ]
+  },
+  "D52": {
+   "text": "Cones and sleeves increase metaphyseal contact and allow biologic osseointegration. Porous cones showed better long-term survival than cortical allograft for significant metaphyseal defects.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: tka-revision — Porous metal cones and sleeves for metaphyseal defects in revision TKA",
+    "Orthobullets: tka-revision — Stepped porous-coated metaphyseal sleeve and cone outcomes in revision TKA"
+   ]
+  },
+  "D53": {
+   "text": "Cones can treat uncontained metaphyseal defects and are often cemented to the baseplate. Sleeves need circumferential containment; they are expensive and difficult to remove.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: tka-revision — Metaphyseal cone versus sleeve selection by defect containment in revision TKA",
+    "Orthobullets: tka-revision — Porous metal cones and sleeves for metaphyseal defects in revision TKA"
+   ]
+  },
+  "D54": {
+   "text": "Stems bypass metaphyseal defects to load sound diaphyseal bone and may be cemented or uncemented. Comparative studies show no clear outcome difference; optimal fixation remains controversial.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: tka-revision — Tibial stem fixation choice when diaphyseal bone stock is minimal in revision TKA",
+    "Orthobullets: tka-revision — Tibial stem fixation: cemented vs press-fit and hybrid in revision TKA"
+   ]
+  },
+  "D55": {
+   "text": "A press-fit diaphyseal-engaging stem needs intact diaphysis. When tibial diaphyseal bone stock is minimal, a cemented stem may be needed.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: tka-revision — Tibial stem fixation choice when diaphyseal bone stock is minimal in revision TKA"
+   ]
+  },
+  "D56": {
+   "text": "Epicondylar (collateral-bearing) distal femoral loss may need a distal femoral replacement, since augments, cones and sleeves may not restore coronal stability. DFR always includes a rotating hinge and often needs tibial revision.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: tka-revision — Distal femoral replacement indications in complex or revision TKA",
+    "Orthobullets: tka-revision — Rotating hinged knee use in distal femoral replacement"
+   ]
+  },
+  "D57": {
+   "text": "Antibiotic-loaded cement is indicated in revision arthroplasty for patients at high risk of infection. Routine use in primary TKA is off-label and has not been shown to reduce deep infection.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: tka-revision — Antibiotic-loaded bone cement use in revision arthroplasty"
+   ]
+  },
+  "D58": {
+   "text": "Extensor mechanism disruption: primary repair is unreliable, and reconstruction with synthetic mesh or allograft is standard. Most studies show broadly equivalent outcomes; mesh is cheaper, more available and carries no disease transmission.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: tka-extensor-mechanism-rupture — TKA extensor mechanism rupture: primary repair versus reconstruction",
+    "Orthobullets: tka-extensor-mechanism-rupture — TKA extensor mechanism reconstruction: synthetic mesh versus allograft comparative overall outcomes (mixed evidence)"
+   ]
+  },
+  "D59": {
+   "text": "With trials in, assess coronal stability in full extension and at mid-flexion, and flexion-gap stability and AP translation at 90 degrees. Upgrade constraint only if the gaps cannot be balanced.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D60": {
+   "text": "Confirm full extension without recurvatum and that flexion and extension gaps are symmetric before committing to the final insert thickness.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D61": {
+   "text": "Check that the patella tracks centrally through range without thumb pressure. Lateral subluxation typically reflects an increased Q-angle from component malposition.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "Orthobullets: tka-instability — Lateral patellar subluxation after TKA mechanism",
+    "Orthobullets: tka-extensor-mechanism-rupture — Q-angle and lateral patellar subluxation after TKA"
+   ]
+  },
+  "D62": {
+   "text": "Do not take the knee through range-of-motion or stability testing until the cement has fully cured; earlier testing lowers tibial tray pull-out strength.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "Orthobullets: tka-aseptic-loosening — Cementing technique factors affecting cemented TKA fixation"
+   ]
+  },
+  "D63": {
+   "text": "Over-constraint raises stress at the implant-host interface and the risk of aseptic loosening. Hinges in particular carry high complication rates, so use the least constraint needed.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: tka-aseptic-loosening — Constraint level and aseptic loosening risk in TKA",
+    "Orthobullets: tka-instability — Matching implant constraint to ligament deficiency in TKA"
+   ]
+  },
+  "D64": {
+   "text": "Leaving a flexion-extension gap mismatch without a linked design risks dislocation over the post of a PS implant.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: tka-revision — Flexion instability after PCR TKA: diagnosis and revision options"
+   ]
+  },
+  "D65": {
+   "text": "Isolated polyethylene exchange is not recommended for flexion instability after PS TKA; address gap balance and component position.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: tka-instability — Flexion gap filling in revision for flexion instability after TKA"
+   ]
+  },
+  "D66": {
+   "text": "Hybrid fixation with a press-fit diaphyseal tibial stem is associated with end-of-stem pain (modulus mismatch) and a 3-5% intraoperative fracture rate.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: tka-revision — Tibial stem fixation: cemented vs press-fit and hybrid in revision TKA"
+   ]
+  },
+  "D67": {
+   "text": "Intraoperative fractures usually require a change in technique, e.g. adding stems or fixation.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: tka-periprosthetic-fracture — Management of intra-operative fractures during TKA"
+   ]
+  },
+  "D68": {
+   "text": "Revision TKA and anterior femoral notching are risk factors for later supracondylar periprosthetic femur fracture.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: tka-periprosthetic-fracture — Risk factors for postoperative supracondylar femur fracture after total knee arthroplasty"
+   ]
+  },
+  "D69": {
+   "text": "Putting a hinge into a knee without a functioning extensor mechanism will fail; deal with the extensor mechanism first.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: tka-revision — Extensor mechanism failure and reconstruction prognosis in revision TKA",
+    "Orthobullets: tka-extensor-mechanism-rupture — Hinged TKA indication including extensor mechanism disruption with unstable knee"
+   ]
+  },
+  "D70": {
+   "text": "V-Y turndown lengthens the quadriceps tendon and leaves some extensor lag. Extensor reconstruction typically leaves a residual 10-20 degree lag whether mesh or allograft is used.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: tka-revision — Extensile exposure options and extensor trade-offs in revision TKA",
+    "Orthobullets: tka-revision — Extensor mechanism failure and reconstruction prognosis in revision TKA"
+   ]
+  },
+  "D71": {
+   "text": "Incisional negative pressure wound therapy may reduce wound complications in revision patients at high infection risk.",
+   "kind": "draft:postop",
+   "source": [
+    "Orthobullets: tka-revision — Incisional negative pressure wound therapy in revision arthroplasty"
+   ]
+  },
+  "D72": {
+   "text": "Generally allow weight bearing as tolerated when fixation is stable. Protect weight bearing per surgeon preference after structural graft, fracture fixation or tenuous fixation.",
+   "kind": "draft:postop",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D73": {
+   "text": "Start early ROM and quadriceps rehab. After TTO or extensile release, limit active extension and flexion for several weeks per surgeon preference.",
+   "kind": "draft:postop",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D74": {
+   "text": "Give VTE prophylaxis and perioperative antibiotics per institutional protocol. If infection was in question, tailor therapy to intraoperative cultures.",
+   "kind": "draft:postop",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D75": {
+   "text": "After extensor mechanism reconstruction, expect some residual extensor lag; counsel the patient preoperatively.",
+   "kind": "draft:postop",
+   "source": [
+    "Orthobullets: tka-extensor-mechanism-rupture — TKA extensor lag and function after extensor mechanism reconstruction",
+    "Orthobullets: tka-revision — Extensor mechanism failure and reconstruction prognosis in revision TKA"
+   ]
+  },
+  "D76": {
+   "text": "Never revise without a confirmed diagnosis, and rule out infection first with ESR/CRP and aspiration (WBC >2,500 with 60% PMNs is highly suggestive).",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D77": {
+   "text": "Infection dominates early (<2 years) failures and aseptic loosening dominates late failures.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D78": {
+   "text": "Choose the most lateral usable incision and build an extensile exposure, using a TTO when the patella cannot be retracted or a cemented long stem must come out.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D79": {
+   "text": "Bone loss algorithm: cement for <5 mm, cement-screw for 5-10 mm contained, augments for 5-20 mm focal, cones or sleeves for extensive cancellous loss, and a DFR or hinge when the epicondyles are lost.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D80": {
+   "text": "Use the least constrained implant that gives stability; constraint increases interface stress and aseptic loosening.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D81": {
+   "text": "Rotating hinges are for complete collateral loss, hyperextension instability, irreconcilable gap mismatch or massive bone loss, and they fail without an extensor mechanism.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D82": {
+   "text": "A loose flexion gap is treated with femoral upsizing and posterior augments, not isolated poly exchange.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D83": {
+   "text": "Stems may be cemented or press-fit with no proven difference, but press-fit diaphyseal stems need intact diaphysis and carry end-of-stem pain and fracture risk.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D84": {
+   "text": "Q: What is the most common cause of revision within 2 years of a primary TKA, and late? A: Infection early (<2 years). Aseptic loosening late.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D85": {
+   "text": "Q: What must be done before revising a painful TKA? A: Confirm a diagnosis. Rule out infection with ESR/CRP and aspiration for cell count, differential and culture; stop antibiotics and repeat the aspiration if the patient has had antibiotic exposure.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D86": {
+   "text": "Q: What aspirate values suggest PJI in this setting? A: WBC >2,500 cells/mm3 with 60% PMNs is highly suggestive.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D87": {
+   "text": "Q: How do loosening and infection differ radiographically? A: Smooth radiolucent lines suggest aseptic loosening. Irregular marginal erosions suggest chronic infection.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D88": {
+   "text": "Q: There are two old longitudinal scars. Which do you use and why? A: The most lateral, because the anterior knee's superficial blood supply comes mainly from the medial side.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D89": {
+   "text": "Q: You cannot evert the patella. What do you do? A: Excise scar beneath the extensor mechanism and remove the poly. If still stuck, extend with a quad snip, V-Y turndown or TTO rather than forcing eversion.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D90": {
+   "text": "Q: Quad snip versus V-Y turndown: which causes extensor lag? A: The V-Y turndown characteristically does. The quad snip is not thought to, with similar function and slightly less flexion.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D91": {
+   "text": "Q: How do you fix a TTO when there is a long tibial stem? A: With diverging angled screws or cerclage wires around the stem.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D92": {
+   "text": "Q: How do you manage a 4 mm, an 8 mm contained, and a 15 mm focal tibial defect? A: 4 mm: cement alone. 8 mm contained: cement with screws (rebar). 15 mm focal: metal augment.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D93": {
+   "text": "Q: Cone or sleeve for an uncontained metaphyseal defect? A: A cone. Sleeves need circumferential containment.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D94": {
+   "text": "Q: The knee is balanced in extension but loose in flexion. How do you fix it? A: Tighten the flexion gap by upsizing the femur and adding posterior femoral augments. Upsizing changes only AP size.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D95": {
+   "text": "Q: What does a varus-valgus constrained insert not control, and when do you need a hinge? A: It does not constrain AP translation. Use a hinge for complete collateral loss or epicondylar bone loss, hyperextension instability, irreconcilable gap mismatch, or AORI 2B/3 femoral loss.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D96": {
+   "text": "Q: Why not just use a hinge for everything? A: Extra constraint increases interface stress and aseptic loosening, and hinges carry high complication rates. Use the least constrained implant that works.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D97": {
+   "text": "Q: Cemented or press-fit stems? A: Comparative studies show no clear outcome difference. Press-fit diaphyseal stems need intact diaphysis and, in hybrid constructs, risk end-of-stem pain and intraoperative fracture.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D98": {
+   "text": "Q: What makes a hinged revision fail regardless of fixation? A: An absent or nonfunctioning extensor mechanism.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "F1": {
+   "text": "Periprosthetic infection is the most common cause of early revision total knee arthroplasty (within 2 years). (board fact, tested 2x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Periprosthetic infection leads early revision TKA causes"
+   ]
+  },
+  "F2": {
+   "text": "Tibial tubercle osteotomy protects the extensor mechanism and reduces the risk of inadvertent avulsion of a contracted patellar tendon during exposure. (board fact, tested 2x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Tibial tubercle osteotomy protects extensor mechanism from avulsion"
+   ]
+  },
+  "F3": {
+   "text": "In recurrent infection with highly virulent organisms (such as MRSA or polymicrobial infection) and high MSIS grade C host status, fusion or amputation may be preferable to another revision attempt. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Highly virulent recurrent infection with MSIS C favors fusion or amputation"
+   ]
+  },
+  "F4": {
+   "text": "In revision total knee arthroplasty, bone loss involving the origin or insertion of the collateral ligaments (particularly the medial collateral ligament at the medial epicondyle) requires a rotating hinged implant to provide long-term coronal plane stability. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Collateral ligament origin bone loss requires rotating hinge"
+   ]
+  },
+  "F5": {
+   "text": "Reserve hinged knee implants for cases where less constrained designs cannot provide stability. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Hinged knee only when less constrained systems fail"
+   ]
+  },
+  "F6": {
+   "text": "Greater implant constraint increases stress transmitted to the implant-host interface, which may cause backside polyethylene wear in modular tibial components or early loosening. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Greater constraint raises interface stress and backside wear"
+   ]
+  },
+  "F7": {
+   "text": "Stepped porous-coated metaphyseal sleeves require circumferential containment of the metaphyseal defect for stability, so uncontained metaphyseal defects are a contraindication to their use. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Stepped sleeves contraindicated for uncontained metaphyseal defects"
+   ]
+  },
+  "F8": {
+   "text": "In revision TKA, metaphyseal defects can be managed with uncemented porous sleeves and uncemented stems. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Porous sleeves and stemmed implants for metaphyseal defects"
+   ]
+  },
+  "F9": {
+   "text": "Previous antibiotic use increases the risk of a false-negative joint aspiration result in periprosthetic joint infection, and reaspiration at a later date can improve the test's value in such cases. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Prior antibiotics cause false-negative aspiration; reaspirate, stop antibiotics"
+   ]
+  },
+  "F10": {
+   "text": "Highly porous metaphyseal cones (e.g., tantalum) showed significantly improved long-term survival compared with cortical allografts for significant metaphyseal defects in revision total knee arthroplasty. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Tantalum cones outperform cortical allograft long term"
+   ]
+  },
+  "F11": {
+   "text": "Patients with prior revision TKA or prior ORIF before distal femoral replacement have a substantially higher risk of re-revision than those with only primary implants. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Prior revision or ORIF before DFR raises re-revision risk"
+   ]
+  },
+  "F12": {
+   "text": "Metaphyseal cones and sleeves in revision total knee arthroplasty increase the contact area between implant and metaphyseal bone to provide fixation when bone loss is present. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Metaphyseal cones and sleeves: fixation via bone contact and ingrowth"
+   ]
+  },
+  "F13": {
+   "text": "Metaphyseal cones may be used for uncontained metaphyseal defects, whereas metaphyseal sleeves are generally used for contained cavitary defects. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Cones for uncontained defects; sleeves for contained defects"
+   ]
+  },
+  "F14": {
+   "text": "Hyperextension instability from posterior capsular insufficiency (e.g., post-polio) is an indication for a rotating hinged knee prosthesis in revision TKA. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Posterior capsular insufficiency hyperextension needs rotating hinge"
+   ]
+  },
+  "F15": {
+   "text": "Hybrid tibial revision stem fixation with a press-fit diaphyseal stem is associated with end-of-stem pain and increased periprosthetic fracture risk. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Press-fit diaphyseal tibial stem causes end-of-stem pain and fracture"
+   ]
+  },
+  "F16": {
+   "text": "Tibial tubercle osteotomy in revision total knee arthroplasty typically achieves union at or near 100% in reported series, even when performed in two-stage revisions for periprosthetic joint infection. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Tibial tubercle osteotomy achieves near-100% union"
+   ]
+  },
+  "F17": {
+   "text": "The predominant inflammatory cell in periprosthetic infection is the neutrophil. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Neutrophils predominate in periprosthetic infection"
+   ]
+  },
+  "F18": {
+   "text": "After a second two-stage revision for periprosthetic infection, patients with MSIS host grade C are much less likely to clear the infection. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: MSIS host grade C after second two-stage revision: low eradication"
+   ]
+  },
+  "F19": {
+   "text": "Metal hypersensitivity reactions after total knee arthroplasty are typically Type IV delayed, T-cell mediated reactions. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: TKA metal hypersensitivity is typically type IV, T-cell mediated"
+   ]
+  },
+  "F20": {
+   "text": "Hinged-knee prostheses are indicated in multi-planar instability to supplement incompetent collateral ligaments and avoid worsened deformity or dislocation with less constrained components. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Hinge for multiplanar instability with incompetent collaterals"
+   ]
+  },
+  "F21": {
+   "text": "Tibial tubercle osteotomy is advocated in revision total knee arthroplasty when the patella cannot be retracted laterally with the knee at 90 degrees of flexion. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Tibial tubercle osteotomy when patella will not retract at 90 degrees"
+   ]
+  },
+  "F22": {
+   "text": "In revision total knee arthroplasty, the least constrained component that adequately treats the patient should be selected. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Use least constrained implant that adequately treats the patient"
+   ]
+  },
+  "F23": {
+   "text": "Unlinked constrained (varus-valgus constrained) TKA implants provide more inherent coronal plane stability than standard cruciate-retaining or cruciate-substituting implants, due to a tall tibial post and deep femoral box. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Unlinked constrained implants provide inherent coronal stability"
+   ]
+  },
+  "F24": {
+   "text": "Aseptic loosening is the most common cause of late revision total knee arthroplasty, typically more than 10 years after the index procedure. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Aseptic loosening leads late revision TKA causes"
+   ]
+  },
+  "F25": {
+   "text": "When knee flexion remains inadequate for exposure after lateral gutter release and scar excision in revision total knee arthroplasty, tibial tubercle osteotomy can provide good exposure while protecting the extensor mechanism. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Tibial tubercle osteotomy for exposure when flexion inadequate"
+   ]
+  },
+  "F26": {
+   "text": "With an irreparable MCL injury causing valgus instability after balancing in TKA, an unlinked constrained implant can provide the needed constraint. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Unlinked constrained implant for irreparable MCL valgus instability"
+   ]
+  },
+  "F27": {
+   "text": "Porous tantalum metaphyseal cones are used in revision TKA to reconstruct metaphyseal defects, recreating the cortical rim and providing a stable platform for the final tibial component. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Porous tantalum cones recreate cortical rim for tibial platform"
+   ]
+  },
+  "F28": {
+   "text": "A press-fit diaphyseal engaging stem requires intact diaphyseal bone stock for fixation and is not appropriate when diaphyseal bone stock is minimal. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Press-fit diaphyseal stem needs intact diaphyseal bone"
+   ]
+  },
+  "F29": {
+   "text": "Distal femoral replacement performed after a periprosthetic fracture of primary TKA components has lower re-revision risk than DFR performed after fracture involving revision components or prior ORIF. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: DFR after primary TKA fracture has lower re-revision risk"
+   ]
+  },
+  "F30": {
+   "text": "Patella baja on preoperative radiographs can make surgical exposure much more difficult in revision total knee arthroplasty. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Patella baja makes exposure difficult in revision"
+   ]
+  },
+  "R1": {
+   "text": "ICM 2018 chronic PJI synovial thresholds: WBC over 3,000 cells/uL and PMN over 80%; acute postoperative thresholds are much higher (about 10,000 and 90%). Alpha-defensin or leukocyte esterase helps when equivocal.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "A varus-valgus constrained insert gives coronal and some AP stability through its post and box, but cannot compensate for a large flexion-extension gap mismatch or absent collaterals; its post can dislocate in a loose flexion gap.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R3": {
+   "text": "Second-stage reimplantation follows the antibiotic course once the wound has healed and inflammatory markers are trending down; deep cultures are sent again at reimplantation.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R4": {
+   "text": "DAIR with modular polyethylene exchange suits acute PJI (within about 4 weeks of surgery, or acute hematogenous infection with symptoms under about 3 weeks) with well-fixed components and a healthy soft-tissue envelope.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R5": {
+   "text": "DAIR needs a thorough synovectomy and debridement, high-volume irrigation and modular poly exchange; retained biofilm on unexchanged surfaces is the main cause of failure.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R6": {
+   "text": "Loose components, a sinus tract or chronic infection make DAIR likely to fail; two-stage exchange is preferred.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  }
+ },
+ "common": {
+  "plan": "Confirm failure mode and infection status, then revise through the most lateral usable incision and an extensile medial parapatellar arthrotomy, with AORI-sized bone-loss fixation and the least constraint that balances.",
+  "indication": [
+   {
+    "text": "Revise only for a confirmed cause: infection, loosening, instability, or symptomatic osteolysis. A well-fixed, well-positioned TKA does not explain pain.",
+    "cite": [
+     "D1",
+     "D2",
+     "D7"
+    ]
+   },
+   {
+    "text": "Rule out infection first with ESR/CRP and aspiration. Chronic PJI: synovial WBC over 3,000 cells/uL and PMN over 80% (ICM 2018).",
+    "cite": [
+     "D4",
+     "R1"
+    ]
+   },
+   {
+    "text": "Timing guides the differential: failure under 2 years is mostly infection; late failure is mostly aseptic loosening.",
+    "cite": [
+     "D3",
+     "F1",
+     "F24"
+    ]
+   }
+  ],
+  "setup": [
+   {
+    "text": "Plan with AORI defect classification and zonal fixation so stems, augments, cones, sleeves and constraint levels including hinge are in the room.",
+    "cite": [
+     "D14",
+     "D30"
+    ]
+   },
+   {
+    "text": "General or neuraxial anesthesia; adductor canal or other block per anesthesia and surgeon preference.",
+    "cite": [
+     "D15"
+    ]
+   },
+   {
+    "text": "Supine, foot bump and lateral thigh post so the knee sits near 90 degrees; pad bony prominences and allow full flexion.",
+    "cite": [
+     "D16"
+    ]
+   },
+   {
+    "text": "Well-padded thigh tourniquet per surgeon preference.",
+    "cite": [
+     "D17"
+    ]
+   },
+   {
+    "text": "If infection is a concern, hold prophylactic antibiotics until deep cultures are taken, per surgeon preference.",
+    "cite": [
+     "D17",
+     "D27"
+    ]
+   }
+  ],
+  "approach": {
+   "name": "Most lateral usable prior incision, full-thickness flaps, medial parapatellar arthrotomy, extensile as needed.",
+   "incision": {
+    "text": "Reuse the prior incision. If there are several longitudinal scars, choose the most lateral usable one.",
+    "cite": [
+     "D18",
+     "D88"
+    ]
+   },
+   "intervals": [
+    {
+     "text": "Full-thickness skin flaps; thin flaps jeopardize skin blood supply.",
+     "cite": [
+      "D19",
+      "D40"
+     ]
+    },
+    {
+     "text": "Standard medial parapatellar arthrotomy, which is usually sufficient, but keep the exposure extensile.",
+     "cite": [
+      "D20"
+     ]
+    }
+   ],
+   "exposure": [
+    {
+     "text": "Excise scar beneath the extensor mechanism and remove the poly early to gain exposure and allow posterolateral debridement.",
+     "cite": [
+      "D21"
+     ]
+    },
+    {
+     "text": "If the patella will not evert, extend with a quad snip (similar function, slightly less flexion) rather than forcing eversion.",
+     "cite": [
+      "D23",
+      "D89",
+      "D90"
+     ]
+    },
+    {
+     "text": "V-Y turndown extends the quadriceps but characteristically leaves extensor lag; use it when other options are impractical.",
+     "cite": [
+      "D24",
+      "D70"
+     ]
+    },
+    {
+     "text": "Use TTO when the patella cannot be retracted at 90 degrees, flexion stays inadequate after gutter release, or a well-fixed long cemented tibial stem must come out.",
+     "cite": [
+      "D25",
+      "F21",
+      "F25"
+     ]
+    },
+    {
+     "text": "Patella baja or a contracted patellar tendon: plan for TTO and do not force eversion.",
+     "cite": [
+      "D22",
+      "D30",
+      "F30",
+      "D39"
+     ]
+    }
+   ]
+  },
+  "steps": [
+   {
+    "title": "Cultures before antibiotics",
+    "text": "When infection is in question, send multiple deep tissue cultures (and frozen section per preference) before giving antibiotics.",
+    "cite": [
+     "D27"
+    ]
+   },
+   {
+    "title": "Explant components",
+    "text": "Disrupt the implant-cement interface with thin osteotomes or saws to preserve host bone, then remove residual cement.",
+    "cite": [
+     "D28",
+     "D29"
+    ]
+   },
+   {
+    "title": "Classify defects",
+    "text": "Classify femoral and tibial defects with AORI and choose reconstruction by defect size and containment.",
+    "cite": [
+     "D30",
+     "D51"
+    ]
+   },
+   {
+    "title": "Reconstruct tibia first",
+    "text": "Address the tibial platform first, then the femur to set the flexion gap, then the extension gap and joint line.",
+    "cite": [
+     "D31"
+    ]
+   },
+   {
+    "title": "Trial and assess stability",
+    "text": "With trials in, check coronal stability in extension and mid-flexion, and flexion-gap stability and AP translation at 90 degrees.",
+    "cite": [
+     "D59",
+     "D60"
+    ]
+   },
+   {
+    "title": "Check patellar tracking",
+    "text": "Confirm the patella tracks centrally through range without thumb pressure before committing to the final components.",
+    "cite": [
+     "D61"
+    ]
+   },
+   {
+    "title": "Cement",
+    "text": "Limit lipid contamination of the cement; high-viscosity cement gives longer working time to position components.",
+    "cite": [
+     "D37"
+    ]
+   },
+   {
+    "title": "Wait for cure",
+    "text": "Do not take the knee through motion or stability testing until the cement has fully cured.",
+    "cite": [
+     "D62"
+    ]
+   },
+   {
+    "title": "Irrigate and close",
+    "text": "Irrigate, repair the arthrotomy and any TTO or extensile release in layers, check through range, and drain per preference.",
+    "cite": [
+     "D38"
+    ]
+   }
+  ],
+  "decisions": [
+   {
+    "title": "Bone-loss fixation",
+    "text": "Cement alone for voids under 5 mm. Cement with screws for contained 5-10 mm defects. Metal augments for focal 5-20 mm or cortical loss. Cones or sleeves for extensive cancellous loss with intact cortex.",
+    "cite": [
+     "D51",
+     "D35"
+    ]
+   },
+   {
+    "title": "Constraint choice",
+    "text": "Use the least constrained component that gives stability: PS for PCL deficiency, varus-valgus constrained for collateral attenuation, hinge only when those are insufficient.",
+    "cite": [
+     "D45",
+     "D36",
+     "F22",
+     "D80"
+    ]
+   },
+   {
+    "title": "Stem fixation",
+    "text": "Cemented and press-fit stems show no clear outcome difference; press-fit diaphyseal stems need intact diaphysis, so use cement when diaphysis is minimal.",
+    "cite": [
+     "D54",
+     "D55",
+     "F28"
+    ]
+   },
+   {
+    "title": "Gap imbalance treatment",
+    "text": "Loose flexion gap: upsize the femur and add posterior augments. Flexion loose with extension tight: thicker insert plus distal femoral resection.",
+    "cite": [
+     "D32",
+     "D33",
+     "D82"
+    ]
+   },
+   {
+    "title": "Extensor mechanism before hinge",
+    "text": "A hinge without a functioning extensor mechanism will fail; deal with the extensor mechanism first.",
+    "cite": [
+     "D69",
+     "D81"
+    ]
+   }
+  ],
+  "danger": [
+   {
+    "structure": "Patellar tendon insertion",
+    "when": "Forced eversion in flexion, especially when contracted.",
+    "protect": "Scar release, quad snip or TTO rather than forced eversion.",
+    "cite": [
+     "D39",
+     "F2"
+    ]
+   },
+   {
+    "structure": "Anterior skin flaps",
+    "when": "Poor incision choice or thin flaps.",
+    "protect": "Most lateral usable scar and full-thickness flaps.",
+    "cite": [
+     "D40",
+     "D19"
+    ]
+   },
+   {
+    "structure": "MCL",
+    "when": "Injury produces coronal instability a CR or PS insert cannot control.",
+    "protect": "Repair with sutures or anchors and/or use an unlinked constrained implant.",
+    "cite": [
+     "D41",
+     "F26"
+    ]
+   },
+   {
+    "structure": "Femoral condyles",
+    "when": "Exposure and bone preparation, more often with box cuts.",
+    "protect": "Careful exposure; intraoperative fracture usually requires a change in technique such as stems or added fixation.",
+    "cite": [
+     "D42",
+     "D67"
+    ]
+   },
+   {
+    "structure": "Popliteal vessels and common peroneal nerve",
+    "when": "Posterior cuts and posterior scar or cement removal.",
+    "protect": "Protect with a retractor just posterior to the capsule.",
+    "cite": [
+     "D43"
+    ]
+   },
+   {
+    "structure": "Femoral vessels in Hunter's canal",
+    "when": "Exposure extended medially up the femur.",
+    "protect": "Limit medial extension of the exposure.",
+    "cite": [
+     "D44"
+    ]
+   }
+  ],
+  "postop": {
+   "immobilization": "Brace or immobilizer per surgeon; the evidence here gives no fixed protocol.",
+   "weight_bearing": "Weight bearing as tolerated when fixation is stable; protect after structural graft, fracture fixation or tenuous fixation, per surgeon.",
+   "motion": "Start early ROM and quadriceps rehab. After TTO or extensile release, limit active extension and flexion for several weeks per surgeon.",
+   "dvt": "VTE prophylaxis and perioperative antibiotics per institutional protocol; tailor antibiotics to intraoperative cultures if infection was in question.",
+   "follow_up": "Wound check and radiographs per surgeon; no interval specified in the evidence.",
+   "red_flags": [
+    "Wound drainage, erythema or skin necrosis",
+    "Recurrent effusion or instability symptoms",
+    "Persistent extensor lag beyond expected after extensor reconstruction",
+    "End-of-stem pain after hybrid tibial fixation",
+    "Periprosthetic femur fracture, especially supracondylar"
+   ],
+   "ask_attending": [
+    "Protected weight bearing and duration for this construct?",
+    "Flexion and active extension restriction and duration after TTO or V-Y turndown? (A quad snip usually needs none.)",
+    "Brace or immobilizer and for how long?",
+    "Use incisional negative pressure wound therapy in this high-risk revision?",
+    "VTE prophylaxis duration and antibiotic plan tailored to cultures?"
+   ],
+   "cite": [
+    "D72",
+    "D73",
+    "D74",
+    "D71"
+   ]
+  },
+  "must_know": [
+   {
+    "text": "Never revise without a confirmed diagnosis; rule out infection first with ESR/CRP and aspiration.",
+    "cite": [
+     "D76"
+    ]
+   },
+   {
+    "text": "Infection dominates failures under 2 years; aseptic loosening dominates late failures.",
+    "cite": [
+     "D77",
+     "F1",
+     "F24"
+    ]
+   },
+   {
+    "text": "Choose the most lateral usable incision and build an extensile exposure; TTO when the patella cannot retract at 90 degrees or a cemented long stem must come out.",
+    "cite": [
+     "D78",
+     "F21"
+    ]
+   },
+   {
+    "text": "Bone-loss algorithm: cement under 5 mm, cement-screw for 5-10 mm contained, augments for 5-20 mm focal, cones or sleeves for extensive cancellous loss.",
+    "cite": [
+     "D79",
+     "D51"
+    ]
+   },
+   {
+    "text": "Use the least constrained implant that gives stability; constraint raises interface stress and loosening risk.",
+    "cite": [
+     "D80",
+     "F6"
+    ]
+   },
+   {
+    "text": "Hinges are for complete collateral loss, hyperextension instability, irreconcilable gap mismatch or massive bone loss, and fail without an extensor mechanism.",
+    "cite": [
+     "D81",
+     "F5"
+    ]
+   },
+   {
+    "text": "A loose flexion gap is treated with femoral upsizing and posterior augments, not isolated poly exchange.",
+    "cite": [
+     "D82",
+     "D65"
+    ]
+   }
+  ],
+  "oral_questions": [
+   {
+    "q": "How do you rule out infection before revising a painful TKA?",
+    "a": "ESR/CRP and aspiration for cell count, differential and culture. Chronic PJI: WBC over 3,000 with PMN over 80% (ICM 2018). Stop antibiotics and re-aspirate if exposed.",
+    "cite": [
+     "D85",
+     "R1",
+     "D5",
+     "F9"
+    ]
+   },
+   {
+    "q": "The patella will not evert. What do you do?",
+    "a": "Excise scar under the extensor mechanism and remove the poly. If still stuck, extend with quad snip, V-Y or TTO rather than forcing eversion.",
+    "cite": [
+     "D89"
+    ]
+   },
+   {
+    "q": "Quad snip versus V-Y turndown: which causes extensor lag?",
+    "a": "V-Y turndown characteristically does. Quad snip is not thought to, with similar function and slightly less flexion.",
+    "cite": [
+     "D90"
+    ]
+   },
+   {
+    "q": "How do you fix a TTO when there is a long tibial stem?",
+    "a": "Diverging angled screws or cerclage wires around the stem; union is reported at or near 100%.",
+    "cite": [
+     "D91",
+     "D26",
+     "F16"
+    ]
+   },
+   {
+    "q": "Knee is balanced in extension but loose in flexion. How do you fix it?",
+    "a": "Upsize the femur, which changes only AP size, and add posterior femoral augments. Do not just swap poly.",
+    "cite": [
+     "D94",
+     "D32"
+    ]
+   },
+   {
+    "q": "When do you need a hinge rather than a varus-valgus constrained insert?",
+    "a": "Hinge for complete collateral loss or epicondylar bone loss, hyperextension instability, irreconcilable gap mismatch or AORI 2B/3 femoral loss. A VVC post can dislocate in a loose flexion gap.",
+    "cite": [
+     "D95",
+     "D47",
+     "R2"
+    ]
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "aseptic_loosening",
+   "label": "Aseptic loosening, contained defects (default)",
+   "your_case": "Late failure with smooth radiolucent lines around cement, contained defects, collaterals intact, infection excluded.",
+   "match_terms": [
+    "loosening",
+    "aseptic",
+    "late",
+    "cement lucency",
+    "smooth lucent",
+    "osteolysis",
+    "subsidence"
+   ],
+   "is_default": true,
+   "plan": "Cemented or press-fit revision with bone-loss fixation sized to AORI, using the least constrained implant that balances the gaps.",
+   "approach_name": "",
+   "approach_notes": [
+    {
+     "text": "Quad snip if the patella will not evert after scar excision and poly removal; TTO if a long cemented stem must come out.",
+     "cite": [
+      "D23",
+      "D25",
+      "D26"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Disrupt the implant-cement interface with thin osteotomes to preserve host bone, then remove residual cement.",
+     "check": "Components release without forced levering; no unexpected cortical breakout.",
+     "mistake": "Forceful removal fractures the femoral condyle or tibial plateau, which changes the technique and adds fixation.",
+     "cite": [
+      "D28",
+      "D42",
+      "D67"
+     ]
+    },
+    {
+     "step": "Trial and balance: stability in extension and mid-flexion, flexion-gap AP translation at 90 degrees, then patellar tracking.",
+     "check": "Symmetric gaps, no recurvatum, patella central without thumb pressure.",
+     "mistake": "Accepting a loose flexion gap by swapping poly alone leaves the knee unstable and risks dislocation.",
+     "cite": [
+      "D59",
+      "D60",
+      "D61",
+      "D65"
+     ]
+    },
+    {
+     "step": "Choose cone or sleeve for the metaphyseal defect after assessing containment.",
+     "check": "Cone for uncontained defect; sleeve only with circumferential containment.",
+     "mistake": "A sleeve in an uncontained defect lacks stability and fails to fix.",
+     "cite": [
+      "D53",
+      "F7",
+      "F13"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Hybrid tibial stem?",
+     "text": "A press-fit diaphyseal stem needs intact diaphysis; hybrid constructs carry end-of-stem pain and periprosthetic fracture risk.",
+     "cite": [
+      "D55",
+      "D66",
+      "F15"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Tibial diaphysis",
+     "when": "Press-fit stem in minimal diaphyseal bone.",
+     "protect": "Use cemented fixation when diaphyseal stock is minimal.",
+     "cite": [
+      "D55",
+      "D66"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Watch for end-of-stem pain after hybrid tibial fixation and for periprosthetic fracture in later follow-up.",
+     "cite": [
+      "D66",
+      "D68"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "infection_explant",
+   "label": "Suspected or confirmed periprosthetic infection (explant with spacer)",
+   "your_case": "Positive or suspicious aspirate, erosive radiographic changes or prior infection workup; first-stage explant.",
+   "match_terms": [
+    "infection",
+    "pji",
+    "infected",
+    "culture",
+    "spacer",
+    "stage 1",
+    "two-stage",
+    "positive aspirate",
+    "erosion",
+    "irregular"
+   ],
+   "is_default": false,
+   "plan": "Cultures first, then explant, thorough debridement and an antibiotic-loaded spacer; definitive reconstruction depends on cultures and host status.",
+   "approach_name": "",
+   "approach_notes": [
+    {
+     "text": "Irregular marginal erosions suggest chronic infection; plan for full debridement and extensile exposure.",
+     "cite": [
+      "D6",
+      "D87"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Send multiple deep tissue cultures (and frozen section per preference) before any antibiotic.",
+     "check": "Multiple labeled deep specimens sent before antibiotic is given.",
+     "mistake": "Antibiotics given first sterilize cultures and produce a false-negative result and a wrong antibiotic plan.",
+     "cite": [
+      "D27",
+      "D5",
+      "F9"
+     ]
+    },
+    {
+     "step": "Explant components, remove all cement and debride thoroughly, then irrigate.",
+     "check": "No residual cement or pseudocapsule; bone bleeds.",
+     "mistake": "Retained cement or biofilm leads to reinfection and another revision.",
+     "cite": [
+      "D28",
+      "D38"
+     ]
+    },
+    {
+     "step": "Place an antibiotic-loaded cement spacer and close in layers.",
+     "check": "Spacer seated, knee tracks, layers closed without tension.",
+     "mistake": "Poor spacer seating or tension compromises the second stage and soft tissue.",
+     "cite": [
+      "D57",
+      "D38"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Revision versus fusion or amputation",
+     "text": "With highly virulent organisms, polymicrobial infection or grade C host status, fusion or amputation may beat another revision.",
+     "cite": [
+      "F3",
+      "F18",
+      "D13"
+     ]
+    },
+    {
+     "title": "Antibiotic-loaded cement",
+     "text": "Antibiotic-loaded cement is indicated in revision arthroplasty for patients at high infection risk.",
+     "cite": [
+      "D57"
+     ]
+    },
+    {
+     "title": "Second stage later?",
+     "text": "Reimplant after the antibiotic course, with a healed wound and falling markers. Send deep cultures again at reimplantation.",
+     "cite": [
+      "R3"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Anterior skin flaps",
+     "when": "Prior infection, compromised skin or thin flaps.",
+     "protect": "Full-thickness flaps and the most lateral usable incision.",
+     "cite": [
+      "D19",
+      "D40"
+     ]
+    }
+   ],
+   "weight_bearing": "Protected weight bearing with the spacer per surgeon; confirm the restriction and duration with the attending.",
+   "postop_notes": [
+    {
+     "text": "Tailor antibiotics to intraoperative cultures; route and duration per infectious disease or attending.",
+     "cite": [
+      "D74"
+     ]
+    },
+    {
+     "text": "Incisional negative pressure wound therapy may reduce wound complications in high-infection-risk revision.",
+     "cite": [
+      "D71"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "instability",
+   "label": "Flexion or coronal instability, collaterals partly intact",
+   "your_case": "Instability without giving way, recurrent effusions, difficulty on stairs, AP translation at 90 degrees, infection excluded.",
+   "match_terms": [
+    "instability",
+    "unstable",
+    "giving way",
+    "flexion instability",
+    "mcl",
+    "varus",
+    "valgus",
+    "constrained",
+    "stairs",
+    "effusion"
+   ],
+   "is_default": false,
+   "plan": "Balance gaps stepwise; use an unlinked constrained insert for irreparable coronal laxity and reserve a hinge for when constrained designs fail.",
+   "approach_name": "",
+   "approach_notes": [
+    {
+     "text": "TTO if the patella cannot be retracted laterally at 90 degrees; repair the MCL at exposure when it is injured.",
+     "cite": [
+      "F21",
+      "D41"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Assess gaps with trials: coronal stability in extension and mid-flexion, AP translation at 90 degrees.",
+     "check": "Stable coronal plane, no hyperextension, AP translation controlled.",
+     "mistake": "Upgrading constraint before balancing raises interface stress and loosening risk.",
+     "cite": [
+      "D59",
+      "D63",
+      "D34"
+     ]
+    },
+    {
+     "step": "For flexion instability, neutralize tibial slope, correct malrotation or sizing, increase posterior condylar offset, then raise the joint line.",
+     "check": "Stability at 90 degrees on trial, with the gaps balanced stepwise.",
+     "mistake": "Isolated poly exchange does not fix the mechanism and recurrent instability follows.",
+     "cite": [
+      "D34",
+      "D65"
+     ]
+    },
+    {
+     "step": "Select the unlinked constrained insert when the MCL is irreparable or gaps cannot be balanced; confirm tall post and deep box fit.",
+     "check": "Coronal angulation limited to about 2-3 degrees and rotation about 2 degrees on trial.",
+     "mistake": "A flexion-extension gap mismatch without a linked design risks post dislocation.",
+     "cite": [
+      "D46",
+      "D64",
+      "F26",
+      "F23"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Hinge or not?",
+     "text": "Hinge for absent or complete collateral loss, hyperextension instability, irreconcilable gap mismatch or collateral origin bone loss; not for a simple rupture or attenuated collateral.",
+     "cite": [
+      "D47",
+      "D49",
+      "F4",
+      "F14",
+      "F20"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Patellar tendon",
+     "when": "Exposure with contracted tendon or forced eversion.",
+     "protect": "Scar release, quad snip or TTO.",
+     "cite": [
+      "D39",
+      "F2"
+     ]
+    }
+   ],
+   "weight_bearing": "Weight bearing as tolerated is typical once fixation is stable; protection per attending for constrained or hinged constructs.",
+   "postop_notes": [
+    {
+     "text": "With a hinge, the extensor mechanism must function or the construct will fail; monitor quadriceps control.",
+     "cite": [
+      "D69",
+      "D63"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dfr_salvage",
+   "label": "Severe distal femoral bone loss or epicondyle loss (salvage DFR)",
+   "your_case": "Massive distal femoral loss, lost epicondyles or collateral origin, very distal fracture, or recurrent instability with bone loss.",
+   "match_terms": [
+    "dfr",
+    "distal femoral replacement",
+    "epicondyle",
+    "massive bone loss",
+    "femoral loss",
+    "salvage",
+    "aorI 3",
+    "aori 2b",
+    "collateral origin"
+   ],
+   "is_default": false,
+   "plan": "Salvage distal femoral replacement with a rotating hinge once the extensor mechanism is confirmed to function; tibia is usually revised as well.",
+   "approach_name": "",
+   "approach_notes": [
+    {
+     "text": "Extensile exposure; TTO if the patella cannot be retracted at 90 degrees or a long stem must come out.",
+     "cite": [
+      "D25",
+      "F21"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Confirm the extensor mechanism functions, and repair or reconstruct it before the hinge.",
+     "check": "Active quadriceps control and central patellar tracking.",
+     "mistake": "A hinge placed into a nonfunctioning extensor mechanism fails.",
+     "cite": [
+      "D69",
+      "D81"
+     ]
+    },
+    {
+     "step": "Resect the distal femur to bone, implant the DFR with rotating hinge, and revise the tibia as needed.",
+     "check": "Hinge axle aligned, extension block in place, coronal stability on trial.",
+     "mistake": "Malaligned axle or hinge causes instability and loosening.",
+     "cite": [
+      "D48",
+      "D56"
+     ]
+    },
+    {
+     "step": "Balance the hinge construct without overconstraint.",
+     "check": "Gaps balanced with no excess tension.",
+     "mistake": "Over-constraint raises interface stress and aseptic loosening.",
+     "cite": [
+      "D63",
+      "D80"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "DFR versus fusion or amputation",
+     "text": "DFR is salvage with high complication and reoperation rates but allows immediate weight bearing; fusion or amputation may be preferred in some cases.",
+     "cite": [
+      "D12",
+      "D13",
+      "F3"
+     ]
+    },
+    {
+     "title": "Prior ORIF or revision components",
+     "text": "Prior revision or ORIF before DFR raises re-revision risk substantially compared with primary implants.",
+     "cite": [
+      "F11",
+      "F29"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Popliteal vessels and common peroneal nerve",
+     "when": "Posterior dissection and cuts during DFR.",
+     "protect": "Protect with a retractor just posterior to the capsule.",
+     "cite": [
+      "D43"
+     ]
+    },
+    {
+     "structure": "Femoral condyles",
+     "when": "Exposure and bone preparation with compromised bone.",
+     "protect": "Careful exposure; intraoperative fracture changes technique.",
+     "cite": [
+      "D42",
+      "D67"
+     ]
+    }
+   ],
+   "weight_bearing": "Immediate weight bearing is allowed after DFR, with protection per surgeon given the high complication rate.",
+   "postop_notes": [
+    {
+     "text": "Expect higher re-revision risk; counsel the patient before surgery.",
+     "cite": [
+      "D12",
+      "F11"
+     ]
+    },
+    {
+     "text": "Expect residual extensor lag after extensor reconstruction; watch for supracondylar fracture risk.",
+     "cite": [
+      "D75",
+      "D68"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "acute_pji_dair",
+   "label": "Acute PJI: DAIR with modular poly exchange",
+   "your_case": "Acute PJI within about 4 weeks of surgery, or acute hematogenous infection with symptoms under about 3 weeks; components well fixed and soft tissues healthy.",
+   "match_terms": [
+    "dair",
+    "acute pji",
+    "acute infection",
+    "early infection",
+    "hematogenous",
+    "irrigation and debridement"
+   ],
+   "is_default": false,
+   "plan": "Debridement, antibiotics and implant retention: cultures first, radical synovectomy, high-volume irrigation and modular poly exchange, then culture-directed antibiotics.",
+   "approach_name": "",
+   "approach_notes": [
+    {
+     "text": "Reopen the prior incision and arthrotomy. Remove the poly early to reach the posterior capsule and gutters.",
+     "cite": [
+      "R5"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Send multiple deep tissue cultures before any antibiotic.",
+     "check": "Several labeled deep specimens sent before antibiotics are given.",
+     "mistake": "Antibiotics first give false-negative cultures and the wrong antibiotic plan.",
+     "cite": [
+      "R5"
+     ]
+    },
+    {
+     "step": "Check every component for fixation once the poly is out.",
+     "check": "Femoral and tibial components are solidly fixed.",
+     "mistake": "Retaining a loose component guarantees DAIR failure; convert to explant and spacer.",
+     "cite": [
+      "R6"
+     ]
+    },
+    {
+     "step": "Radical synovectomy, debridement of gutters and posterior capsule, high-volume irrigation, then a new poly.",
+     "check": "All inflamed synovium and fibrin removed; new modular insert placed.",
+     "mistake": "Limited debridement or reusing the old insert leaves biofilm and the infection recurs.",
+     "cite": [
+      "R5"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "DAIR or two-stage?",
+     "text": "DAIR only for acute infection with fixed components and a good soft-tissue envelope. Sinus tract, loose implants or chronic infection: two-stage.",
+     "cite": [
+      "R4",
+      "R6"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Popliteal vessels",
+     "when": "Posterior capsular debridement.",
+     "protect": "Stay on the capsule with a retractor just behind it; debride under direct vision.",
+     "cite": [
+      "R5"
+     ]
+    },
+    {
+     "structure": "Anterior skin flaps",
+     "when": "Reopening a fresh or inflamed wound.",
+     "protect": "Use the existing incision with full-thickness flaps.",
+     "cite": [
+      "R5"
+     ]
+    }
+   ],
+   "weight_bearing": "Weight bearing as tolerated is typical because components are retained; confirm with the attending.",
+   "postop_notes": [
+    {
+     "text": "Culture-directed IV then oral antibiotics, often several months; plan with infectious disease.",
+     "cite": [
+      "R4"
+     ]
+    },
+    {
+     "text": "Recurrent drainage or rising markers mean DAIR failure; plan two-stage exchange.",
+     "cite": [
+      "R6"
+     ]
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  "No evidence on antibiotic duration, spacer type or the definitive reimplantation timing for the infection variant.",
+  "No evidence on exact protected weight bearing durations or brace protocol; ask attending.",
+  "No evidence on follow-up interval or radiographic schedule.",
+  "No evidence on tourniquet time, tranexamic acid, or anticoagulation duration.",
+  "No numeric flexion restriction duration after TTO or quad snip; ask attending.",
+  "No evidence on specific hinge or DFR implant brand, sizing or extension-block details.",
+  "No evidence on drain use or closure specifics beyond per-surgeon preference."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 8
+  }
+ ]
+}

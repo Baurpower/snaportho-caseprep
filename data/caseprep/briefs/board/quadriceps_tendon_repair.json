@@ -1,0 +1,127 @@
+{
+ "slug": "quadriceps_tendon_repair",
+ "topics": [
+  "quadriceps-tendon-rupture"
+ ],
+ "boards_build": "boards-2026-11-08",
+ "facts": [
+  {
+   "id": "0029e479-28d8-42cd-9009-72f9e8741883",
+   "label": "Patella baja on radiographs signals quadriceps tendon rupture",
+   "statement": "The radiographic finding associated with quadriceps tendon rupture is Patella Baja.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "c3c9c9d7-0a6c-46c8-aec0-03a9053ddf57",
+   "label": "Suture anchor beats transosseous in load and gap",
+   "statement": "Suture anchor repair of quadriceps tendon ruptures has a higher ultimate load to failure than transosseous suture repair.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "ca959c2d-04bc-4784-afe1-dee73a0e7b19",
+   "label": "Insall-Salvati <0.8: patella baja",
+   "statement": "An Insall-Salvati ratio below 0.8 indicates patella baja.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "fcf4c1cd-896d-42e9-8a1f-109965db348c",
+   "label": "Normal Insall-Salvati range 0.8 to 1.2",
+   "statement": "Normal Insall-Salvati index on lateral radiographs ranges from 0.8 to 1.2, with values above this range indicating patella alta.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "3784c0d7-f154-4d29-98d4-ac1cf64fe681",
+   "label": "Transosseous and anchor repair give comparable clinical outcomes",
+   "statement": "For quadriceps tendon repair, transosseous tunnel techniques have clinical outcomes comparable to suture anchor repair, with no difference in Lysholm scores reported in a systematic review.",
+   "tier": "standard",
+   "tested": 1
+  }
+ ],
+ "practice": [
+  {
+   "fact_id": "0029e479-28d8-42cd-9009-72f9e8741883",
+   "stem": "A 58-year-old man feels a pop while catching himself from a fall on stairs. He cannot perform a straight-leg raise, and a gap is palpable just above the patella. Which finding is most expected on the lateral knee radiograph?",
+   "choices": [
+    "Patella baja",
+    "Patella alta",
+    "Avulsion fragment from the inferior patellar pole",
+    "Avulsed fragment at the tibial tubercle"
+   ],
+   "answer": 0,
+   "why": "With the quadriceps tendon torn, the intact patellar tendon pulls the patella distally, unopposed. This gives patella baja (Insall-Salvati ratio <0.8).",
+   "trap": 1,
+   "trap_why": "Patella alta occurs when the patellar tendon ruptures; here the gap is above the patella (quadriceps tendon), so the patella is pulled distally into baja.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "fact_id": "c3c9c9d7-0a6c-46c8-aec0-03a9053ddf57",
+   "stem": "A 55-year-old man has an acute complete quadriceps tendon rupture at the superior pole of the patella. In biomechanical cadaver studies, how does suture anchor repair compare with transosseous suture repair?",
+   "choices": [
+    "Suture anchor repair has a higher ultimate load to failure",
+    "Transosseous repair has a higher ultimate load to failure",
+    "Both constructs have equivalent ultimate load to failure",
+    "Suture anchor repair fails earlier by anchor pullout"
+   ],
+   "answer": 0,
+   "why": "Biomechanically, suture anchor fixation into the superior patella withstands greater ultimate load before failure than sutures passed through transosseous patellar tunnels.",
+   "trap": 1,
+   "trap_why": "Transosseous tunnels are the traditional gold standard, so many assume they are stronger. Clinical outcomes are comparable, but anchors are stronger biomechanically.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "fact_id": "ca959c2d-04bc-4784-afe1-dee73a0e7b19",
+   "stem": "A 58-year-old man cannot actively extend his knee after a stumble. On a lateral radiograph the patellar tendon length divided by the patellar length is 0.6. What does this ratio indicate?",
+   "choices": [
+    "Patella baja",
+    "Patella alta",
+    "Normal patellar height",
+    "Patellar subluxation"
+   ],
+   "answer": 0,
+   "why": "An Insall-Salvati ratio below 0.8 means the patella sits low (baja). With the quadriceps tendon torn, the unopposed patellar tendon pulls the patella distally.",
+   "trap": 1,
+   "trap_why": "Patella alta is a ratio above 1.2. That is the pattern seen with a patellar tendon rupture, not a quadriceps tendon rupture.\"",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "fact_id": "fcf4c1cd-896d-42e9-8a1f-109965db348c",
+   "stem": "On a lateral knee radiograph at 30° flexion, the patellar tendon measures 60 mm and the patella's greatest diagonal length is 40 mm. How is patellar height classified?",
+   "choices": [
+    "Patella alta",
+    "Patella baja",
+    "Normal patellar height",
+    "Normal at the upper limit"
+   ],
+   "answer": 0,
+   "why": "Insall-Salvati = tendon length / patellar length = 60/40 = 1.5. The normal range is 0.8 to 1.2, so a ratio above 1.2 indicates patella alta.",
+   "trap": 2,
+   "trap_why": "Normal height requires a ratio between 0.8 and 1.2. Here the ratio is 1.5, which is above that range.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "fact_id": "3784c0d7-f154-4d29-98d4-ac1cf64fe681",
+   "stem": "A 58-year-old man has an acute quadriceps tendon rupture. He asks whether suture anchor fixation will give him a better functional result than transosseous patellar tunnels. What does a systematic review of clinical outcomes show?",
+   "choices": [
+    "Lysholm scores are similar between the two techniques",
+    "Suture anchors give significantly higher Lysholm scores",
+    "Transosseous tunnels give significantly higher Lysholm scores",
+    "Suture anchors give a lower rerupture rate but worse ROM"
+   ],
+   "answer": 0,
+   "why": "Systematic review data show comparable clinical outcomes, with no difference in Lysholm scores between transosseous tunnel and suture anchor repair of the quadriceps tendon.",
+   "trap": 1,
+   "trap_why": "Anchors do outperform tunnels biomechanically (higher load to failure, less gapping), but that advantage does not translate into better clinical scores.",
+   "tier": "standard",
+   "tested": 1
+  }
+ ],
+ "guidance": []
+}

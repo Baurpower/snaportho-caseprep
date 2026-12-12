@@ -1,0 +1,49 @@
+{
+ "slug": "extensor_tendon_repair",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "ai_draft",
+ "brief_generated_at": "2026-12-09T04:51:54Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship_after_fixes",
+ "scores": {
+  "accuracy": 4,
+  "safety": 4,
+  "completeness": 4,
+  "variants": 3,
+  "oral_board": 4
+ },
+ "issues": [
+  {
+   "severity": "major",
+   "confidence": "high",
+   "location": "variants[2].critical_moments[0]",
+   "quote": "MISTAKE: Iatrogenic PIN injury with loss of finger and thumb extension.",
+   "problem": "On the floor of the fourth compartment the PIN is a terminal sensory and articular branch; its motor branches leave in the proximal forearm. Injury here causes no loss of extension, and it is often excised deliberately.",
+   "fix": "MISTAKE: Traction or transection of the terminal PIN causes a painful neuroma; motor function is unaffected at this level."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.oral_questions[5]",
+   "quote": "Eikenella corrodens is the usual organism.",
+   "problem": "Strep and Staph aureus are the most common fight-bite organisms. Eikenella is the characteristic human-bite organism, not the usual one.",
+   "fix": "Strep and Staph are most common; Eikenella corrodens is characteristic, so cover with ampicillin-sulbactam."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "variants[0].plan",
+   "quote": "Retrieve ends through the juncturae, directly repair the tendon, then use a relative motion splint with early protected active motion.",
+   "problem": "Leaves out sagittal band repair. Zone V lacerations often cut the sagittal band, and leaving it unrepaired causes extensor subluxation.",
+   "fix": "Retrieve ends, repair the tendon and any cut sagittal band to keep the tendon centralized, then relative motion splint with early protected active motion."
+  }
+ ],
+ "missing_variants": [
+  "Zone IV (proximal phalanx) laceration",
+  "Thumb extensor (EPL/EPB, zones T-I to T-V) laceration"
+ ],
+ "summary": "Accurate repair thresholds, Elson test, juncturae pitfall and fight-bite management. Correct the claim that terminal PIN injury at the wrist causes extension loss, and consider thumb and zone IV variants."
+}

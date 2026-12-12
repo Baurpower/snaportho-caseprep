@@ -1,0 +1,20 @@
+{
+ "slug": "both_bone_forearm_fracture_orif",
+ "fixed": [
+  {
+   "location": "variants[2].match_terms",
+   "severity": "minor",
+   "before": "[\"proximal\", \"proximal third\", \"proximal radius\", \"thompson\", \"dorsal\", \"supinator\", \"pin\"]",
+   "after": "[\"proximal\", \"proximal third\", \"proximal radius\", \"thompson\", \"dorsal\", \"supinator\", \"posterior interosseous nerve\"]"
+  },
+  {
+   "location": "variants[0].decisions[0]",
+   "severity": "minor",
+   "before": "If it is unstable, K-wire in the most stable position for about 3 weeks. If irreducible, open the DRUJ and repair the capsule.",
+   "after": "If it is unstable, K-wire the DRUJ in its most stable position (usually supination) for about 4-6 weeks; confirm duration with the attending. If irreducible, open the DRUJ and repair the capsule."
+  }
+ ],
+ "declined": [],
+ "variants_added": [],
+ "structural": []
+}

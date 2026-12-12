@@ -1,0 +1,38 @@
+{
+ "slug": "distal_femur_fracture_orif",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-opus-5-5",
+ "evidence_base": "certified",
+ "brief_generated_at": "2026-12-09T05:02:17Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship",
+ "scores": {
+  "accuracy": 5,
+  "safety": 5,
+  "completeness": 4,
+  "variants": 4,
+  "oral_board": 5
+ },
+ "issues": [
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "variants[1].match_terms",
+   "quote": "intra-articular, intercondylar, 33c, t-type, bicondylar, articular split, parapatellar, comminuted",
+   "problem": "'comminuted' alone will pull extra-articular comminuted supracondylar (33A3) fractures into the intra-articular arthrotomy variant.",
+   "fix": "intra-articular, intercondylar, 33c, t-type, bicondylar, articular split, parapatellar, articular comminution"
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "variants[0].decisions[0]",
+   "quote": "Comminuted metaphyseal or diaphyseal patterns get indirect reduction and locked bridging, especially in osteoporotic bone.",
+   "problem": "Omits the key bridge-plating pitfall: an overly stiff lateral locked construct (short working length, screws next to the fracture) suppresses callus and causes nonunion.",
+   "fix": "Bridge comminution with a long plate, leave holes empty near the fracture for adequate working length, and avoid an overly stiff construct, a known cause of lateral-plate nonunion."
+  }
+ ],
+ "missing_variants": [],
+ "summary": "Excellent distal femur brief: correct gastrocnemius deformity, Hoffa, trapezoid screw-length and lag-before-lock teaching, with sensible 33A, 33C and 33B variants. Only minor routing and construct-stiffness gaps."
+}

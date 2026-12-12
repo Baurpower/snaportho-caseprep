@@ -1,0 +1,56 @@
+{
+ "slug": "high_tibial_osteotomy",
+ "fixed": [
+  {
+   "location": "variants[1].approach_notes[1]",
+   "severity": "critical",
+   "before": "{\"text\": \"Fibular osteotomy at the level of the planned wedge allows the lateral wedge to close.\", \"cite\": [\"K\"]}",
+   "after": "{\"text\": \"Release the fibula by a separate shaft osteotomy at the middle-distal third, or by PTFJ release. Never cut at the fibular neck (peroneal nerve).\", \"cite\": [\"R1\"]}"
+  },
+  {
+   "location": "variants[1].danger[1]",
+   "severity": "critical",
+   "before": "{\"structure\": \"Proximal tibiofibular joint\", \"when\": \"Fibular work near the PTFJ.\", \"protect\": \"Avoid unnecessary disruption of the PTFJ during fibular osteotomy.\", \"cite\": [\"D16\"]}",
+   "after": "{\"structure\": \"Proximal tibiofibular joint and fibular neck\", \"when\": \"Fibular release for the closing wedge.\", \"protect\": \"Release the PTFJ deliberately or cut the fibular shaft distally. Never osteotomize at the fibular neck.\", \"cite\": [\"D16\", \"R1\"]}"
+  },
+  {
+   "location": "common.must_know[3]",
+   "severity": "major",
+   "before": "{\"text\": \"Varus over 10 degrees is a contraindication (board fact). Varus thrust and lateral tibial subluxation are also contraindications.\", \"cite\": [\"F17\", \"F16\", \"D11\"]}",
+   "after": "{\"text\": \"Large deformity is a contraindication: required correction over about 15-20 degrees. One tested board answer uses varus over 10 degrees.\", \"cite\": [\"D10\", \"F17\", \"R2\"]}"
+  },
+  {
+   "location": "common.must_know[4] (split out of must_know[3])",
+   "severity": "major",
+   "before": "",
+   "after": "Varus thrust and lateral tibial subluxation over 1 cm are also contraindications."
+  },
+  {
+   "location": "common.oral_questions[1]",
+   "severity": "minor",
+   "before": "{\"a\": \"Lateral, patellofemoral or tricompartmental arthritis; flexion contracture over 15 or flexion under 90; BMI over 35; inflammatory arthritis; lateral tibial subluxation; varus thrust; varus over 10 degrees.\", \"cite\": [\"D57\", \"F14\", \"F3\", \"F17\"]}",
+   "after": "{\"a\": \"Lateral, patellofemoral or tricompartmental arthritis; flexion contracture over 15 or flexion under 90; BMI over 35; inflammatory arthritis; lateral tibial subluxation over 1 cm; varus thrust; correction over 15-20 degrees.\", \"cite\": [\"D57\", \"F14\", \"F3\", \"F16\", \"R2\"]}"
+  },
+  {
+   "location": "common.plan",
+   "severity": "minor",
+   "before": "{'text': 'Valgus-producing HTO for isolated medial compartment OA with varus. Overcorrect to 8-10 degrees of valgus and check the sagittal slope as well.', 'cite': ['D2', 'F7', 'F12']}",
+   "after": "Valgus-producing HTO for isolated medial compartment OA with varus. Overcorrect to 8-10 degrees of valgus and check the sagittal slope as well."
+  },
+  {
+   "location": "gaps[0]",
+   "severity": "minor",
+   "before": "D10 says correction over 20 degrees is a contraindication for opening wedge, but F17 (board fact) says varus over 10 degrees. Plan follows F17; confirm threshold with attending.",
+   "after": "Contraindication threshold differs: required correction over 15-20 degrees in texts versus varus over 10 degrees in one board item. Confirm with attending."
+  },
+  {
+   "location": "gaps[4]",
+   "severity": "minor",
+   "before": "Herman slope threshold (13 degrees with 10 mm more translation) appears only in draft D64; confirm source before relying on it.",
+   "after": "Herman slope threshold (13 degrees with 10 mm more translation) appears only in a draft line; confirm source before relying on it."
+  }
+ ],
+ "declined": [],
+ "variants_added": [],
+ "structural": []
+}

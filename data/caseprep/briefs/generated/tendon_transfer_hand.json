@@ -1,0 +1,1801 @@
+{
+ "format_version": 1,
+ "slug": "tendon_transfer_hand",
+ "status": "ai_brief",
+ "prompt_version": "brief-v1",
+ "model": "claude-haiku-5-5",
+ "generated_at": "2026-12-09T04:59:06Z",
+ "evidence_base": "ai_draft",
+ "approach_ids": [],
+ "evidence": {
+  "D1": {
+   "text": "A tendon transfer requires an intact, adequately innervated donor strong enough to function. It also needs adequate excursion, insertion close to the substituted tendon, a direct line of pull, intact nerve and blood supply, and functional joints.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: tendon-transfer-principles — Donor tendon requirements for tendon transfer"
+   ]
+  },
+  "D2": {
+   "text": "The donor must be expendable and must not be innervated by the injured nerve. EIP is a common donor because the index EDC duplicates its function.",
+   "kind": "draft:indications",
+   "source": [
+    "AAOS ROCK: Physical Examination and Anatomy of the Hand, Forearm, and Wrist (p.11)",
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.584)"
+   ]
+  },
+  "D3": {
+   "text": "For radial nerve palsy present longer than 12 months, tendon transfers remain the best option. Persistent PIN palsy with no recovery after failed primary repair may also be treated with transfers.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: tendon-transfer-principles — Persistent posterior interosseous nerve palsy tendon transfer options"
+   ]
+  },
+  "D4": {
+   "text": "Motor endplates typically remain viable for about 12 months. In high median injuries, reinnervation often arrives too late, so nerve or tendon transfers are typically needed to restore thumb abduction and opposition.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: peripheral-nerve-injury-and-repair — Motor endplate viability window for muscle reinnervation",
+    "Orthobullets: peripheral-nerve-injury-and-repair — High vs low median nerve palsy: functional deficits and prognosis"
+   ]
+  },
+  "D5": {
+   "text": "After high ulnar nerve injury, recovery of intrinsic function with repair alone is poor because endplates degenerate over the long regeneration distance.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: ulnar-nerve — Ulnar nerve repair prognosis by mechanism and repair level"
+   ]
+  },
+  "D6": {
+   "text": "Low median palsy primarily needs restoration of thumb opposition. High median palsy must also address thumb and index IP flexion and index/middle finger flexion.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: peripheral-nerve-injury-and-repair — High vs low median nerve palsy: functional deficits and prognosis",
+    "AAOS ROCK: Nerve Repair and Reconstruction (p.117)"
+   ]
+  },
+  "D7": {
+   "text": "Claw hand, Bouvier test: positive means PIP extension is preserved with MCP blocked (simple claw, intact central slip). Negative means complex claw, which needs transfers into the lateral bands to correct both MCP flexion and PIP extension.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: tendon-transfer-principles — Claw hand Bouvier test interpretation"
+   ]
+  },
+  "D8": {
+   "text": "EPL rupture is treated with EIP-to-EPL transfer.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: tendon-transfer-principles — EPL rupture tendon transfer",
+    "Pocket Pimped"
+   ]
+  },
+  "D9": {
+   "text": "For flexor reconstruction, transfer from an adjacent digit is not indicated when sufficient autograft tendon, such as palmaris longus, is available.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: tendon-transfer-principles — Palmaris longus as autograft and donor for flexor tendon reconstruction"
+   ]
+  },
+  "D10": {
+   "text": "In upper-extremity spasticity, single-event multilevel surgery should be balanced against the weakening effects of releases and transfers, with expectation management.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: tendon-transfer-principles — Multilevel upper extremity spasticity surgery balance"
+   ]
+  },
+  "D11": {
+   "text": "Regional block (e.g., brachial plexus block) or general anesthesia, per surgeon and anesthesia preference.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D12": {
+   "text": "Supine with the arm on a hand table and a well-padded upper-arm pneumatic tourniquet.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D13": {
+   "text": "Prep the whole hand and forearm free so the wrist can be flexed and extended during tensioning.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D14": {
+   "text": "EIP opponensplasty: the EIP is harvested through an incision over the index MCP joint.",
+   "kind": "draft:approach",
+   "source": [
+    "AAOS ROCK: Nerve Repair and Reconstruction (p.115)"
+   ]
+  },
+  "D15": {
+   "text": "At the index MCP, the EIP is typically identified as the more ulnar tendon to the index finger; confirm independent index extension before division.",
+   "kind": "draft:approach",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D16": {
+   "text": "Camitz transfer: harvest palmaris longus in continuity with a strip of palmar aponeurosis to gain length.",
+   "kind": "draft:approach",
+   "source": [
+    "AAOS ROCK: Nerve Repair and Reconstruction (p.116)"
+   ]
+  },
+  "D17": {
+   "text": "Recipient exposure for opponensplasty: a separate incision over the radial (APB) side of the thumb MCP joint.",
+   "kind": "draft:approach",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D18": {
+   "text": "For lateral-band insertion in the finger, mark the midaxial line by joining the dorsal ends of the flexion creases. The digital neurovascular bundle lies palmar to this line.",
+   "kind": "draft:approach",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Midaxial approach to the proximal phalanx"
+   ]
+  },
+  "D19": {
+   "text": "Harvest the donor: ring FDS most commonly for FDS opponensplasty, or EIP over the index MCP joint.",
+   "kind": "draft:key_steps",
+   "source": [
+    "AAOS ROCK: Nerve Repair and Reconstruction (p.115)"
+   ]
+  },
+  "D20": {
+   "text": "Establish the pulley and vector: loop the FDS around the FCU in the distal forearm, or route the EIP around the ulnar forearm. The line of pull should run toward the pisiform.",
+   "kind": "draft:key_steps",
+   "source": [
+    "AAOS ROCK: Nerve Repair and Reconstruction (p.115)",
+    "AAOS ROCK: Nerve Repair and Reconstruction (p.117)"
+   ]
+  },
+  "D21": {
+   "text": "Pass the transfer through a subcutaneous tunnel across the wrist and palm to the thumb.",
+   "kind": "draft:key_steps",
+   "source": [
+    "AAOS ROCK: Nerve Repair and Reconstruction (p.115)"
+   ]
+  },
+  "D22": {
+   "text": "Insert into the APB tendon, or into the APB and EPL.",
+   "kind": "draft:key_steps",
+   "source": [
+    "AAOS ROCK: Nerve Repair and Reconstruction (p.117)"
+   ]
+  },
+  "D23": {
+   "text": "Set tension with the wrist and recipient joint positioned so the transfer is snug at rest, then secure with a tendon-weave repair.",
+   "kind": "draft:key_steps",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D24": {
+   "text": "Repair the donor site, e.g., the extensor hood after EIP harvest, to avoid index extensor lag.",
+   "kind": "draft:key_steps",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D25": {
+   "text": "Release the tourniquet, obtain hemostasis, close the skin, and splint with the transfer relaxed.",
+   "kind": "draft:key_steps",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D26": {
+   "text": "The dorsal branch of the ulnar nerve leaves the ulnar nerve about 6 cm proximal to the ulnar styloid. It is at risk with dorsal-ulnar incisions or tunnels; retract it to avoid a painful neuroma.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "Orthobullets: ulnar-nerve — Dorsal branch of the ulnar nerve: origin, sensory territory, and surgical risk"
+   ]
+  },
+  "D27": {
+   "text": "The digital neurovascular bundle lies palmar to the midaxial line. An incision palmar to that line enters the bundle.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Midaxial approach to the proximal phalanx",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Midaxial approach to the proximal phalanx"
+   ]
+  },
+  "D28": {
+   "text": "The palmar cutaneous branch of the median nerve is near PL/aponeurosis harvest. If transected, it should be primarily repaired to preserve radial palm sensation.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "Orthobullets: peripheral-nerve-injury-and-repair — Acute nerve laceration: indications for timely primary repair"
+   ]
+  },
+  "D29": {
+   "text": "The ulnar nerve and artery lie next to the FCU and are at risk when creating the FCU pulley.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D30": {
+   "text": "The superficial radial nerve branches are at risk with radial-sided forearm and wrist incisions and tunnels.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D31": {
+   "text": "The four common opposition transfers, all to the APB: ring or long FDS, EIP, Camitz palmaris longus, and Huber abductor digiti minimi.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: tendon-transfer-principles — Common opposition tendon transfers",
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.584)"
+   ]
+  },
+  "D32": {
+   "text": "Camitz transfer has no pulley and a suboptimal vector, so it is not ideal for opposition. It often acts as a static transfer that may help position the thumb for pinch.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "AAOS ROCK: Nerve Repair and Reconstruction (p.116)"
+   ]
+  },
+  "D33": {
+   "text": "The ADM (Huber) transfer passes subcutaneously across the base of the palm to the APB insertion and adds thenar muscle bulk.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "AAOS ROCK: Nerve Repair and Reconstruction (p.115)"
+   ]
+  },
+  "D34": {
+   "text": "High radial nerve palsy: pronator teres to ECRB (wrist extension), FCU or FCR to EDC (finger extension), and PL to EPL (thumb extension).",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.584)",
+    "Orthobullets: tendon-transfer-principles — Persistent posterior interosseous nerve palsy tendon transfer options"
+   ]
+  },
+  "D35": {
+   "text": "High median palsy (Burkhalter): EIP to APB, brachioradialis to FPL, and ECRL to index and long FDP.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "AAOS ROCK: Nerve Repair and Reconstruction (p.117)"
+   ]
+  },
+  "D36": {
+   "text": "Low ulnar intrinsic options: ECRL, EIP or FCR plus graft to the lateral bands, or MCP capsulodesis. Thumb adduction: ECRL or brachioradialis plus graft to adductor pollicis. Index abduction: EIP, APL or ECRL to the first dorsal interosseous.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.584)"
+   ]
+  },
+  "D37": {
+   "text": "Tetraplegia with wrist extension: brachioradialis to FPL restores active pinch and pronator teres to FDP restores grasp. Weak finger extensors can be tenodesed to the radius for hand opening.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "AAOS ROCK: Spinal Cord Injuries (p.28)"
+   ]
+  },
+  "D38": {
+   "text": "Tetraplegia without active wrist extension: brachioradialis to ECRB enables passive grasp and pinch via tenodesis. FPL tenodesis to the distal radius can enhance pinch.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "AAOS ROCK: Tetraplegia and Brain Injury (p.13)"
+   ]
+  },
+  "D39": {
+   "text": "Before closure, test the tenodesis effect: wrist extension should flex the fingers and wrist flexion should extend them.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "Orthobullets: tendon-transfer-principles — Wrist tenodesis effect"
+   ]
+  },
+  "D40": {
+   "text": "After tensioning opponensplasty, wrist flexion should let the thumb relax and wrist extension should pull it into abduction and opposition. Retension if the thumb is slack or overpulled.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D41": {
+   "text": "Before planning a Camitz transfer, confirm the palmaris longus is present by opposing the thumb to the little finger with the wrist flexed.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "AAOS ROCK: Nerve Repair and Reconstruction (p.116)"
+   ]
+  },
+  "D42": {
+   "text": "The most common complication is motion-limiting adhesions. Treat with aggressive hand therapy, or secondary tenolysis if improvement is minimal.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.584)"
+   ]
+  },
+  "D43": {
+   "text": "Expect loss of about one motor grade after transfer. Use one tendon for one function and prefer synergistic donors, which are easier to rehabilitate.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.584)"
+   ]
+  },
+  "D44": {
+   "text": "Opposition transfers frequently need a pulley to create the correct vector. Without one, the line of pull is poor.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "AAOS ROCK: Nerve Repair and Reconstruction (p.115)",
+    "AAOS ROCK: Nerve Repair and Reconstruction (p.116)"
+   ]
+  },
+  "D45": {
+   "text": "Anomalous median-ulnar connections can cause electrodiagnostic misdiagnosis and iatrogenic injury. Martin-Gruber (forearm, 15-40%) and Riche-Cannieu (hand; ulnar-innervated thenars) are the key examples.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: ulnar-nerve — Median-ulnar anomalous anastomoses: types, location, and clinical significance",
+    "Orthobullets: peripheral-nerve-injury-and-repair — Riche-Cannieu anastomosis: ulnar-to-median thenar innervation"
+   ]
+  },
+  "D46": {
+   "text": "If a tendon interval is opened for lateral-band access, repair it so the tendon does not sublux.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Midaxial approach to the proximal phalanx"
+   ]
+  },
+  "D47": {
+   "text": "Immobilize in a splint holding the transfer relaxed, typically about 3-4 weeks per surgeon preference. For opponensplasty, the thumb is held in abduction/opposition.",
+   "kind": "draft:postop",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D48": {
+   "text": "Then begin supervised hand therapy with protected active motion and motor re-education of the transfer.",
+   "kind": "draft:postop",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D49": {
+   "text": "Avoid resisted use and strengthening until the transfer junction has healed, commonly around 8-12 weeks per surgeon preference.",
+   "kind": "draft:postop",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D50": {
+   "text": "A transfer needs an expendable, adequately innervated donor of similar strength and excursion, a straight line of pull, and supple functional joints.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D51": {
+   "text": "Expect about one grade of strength loss after transfer, so the donor must be strong preoperatively.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D52": {
+   "text": "Opposition transfers are FDS (ring/long), EIP, Camitz PL and Huber ADM to the APB, with a pulley that directs pull toward the pisiform.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D53": {
+   "text": "High radial palsy is restored with PT to ECRB, FCU/FCR to EDC and PL to EPL; tendon transfers remain the best option after 12 months.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D54": {
+   "text": "Motor endplates typically remain viable about 12 months, which is why high median and ulnar lesions often need transfers to restore intrinsic function.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D55": {
+   "text": "A negative Bouvier test indicates complex claw, requiring transfer insertion into the lateral bands to correct both MCP and PIP.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D56": {
+   "text": "Adhesions are the most common complication, treated with therapy and, if needed, tenolysis.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D57": {
+   "text": "Q: What are the basic tenets of tendon transfer? A: The donor must be expendable, with similar excursion and power. Use one tendon for one function. Synergistic transfers are easier to rehabilitate. The line of pull should match the needed function, and expect to lose one grade of strength. Joints must be functional.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D58": {
+   "text": "Q: What is the Smith 3-5-7 rule? A: Approximate excursion: wrist flexors/extensors 3 cm, finger extensors 5 cm, finger flexors 7 cm.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D59": {
+   "text": "Q: Name the four common opponensplasties. A: Ring or long FDS, EIP, Camitz palmaris longus, and Huber ADM, all to the APB.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D60": {
+   "text": "Q: How do you route the FDS and EIP opponensplasties? A: FDS (usually ring) loops around the FCU in the distal forearm. EIP passes around the ulnar forearm, then subcutaneously across wrist and palm to the APB.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D61": {
+   "text": "Q: What is the downside of the Camitz transfer? A: It has no pulley and a suboptimal vector for opposition, so it is often static and mainly helps thumb positioning for pinch.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D62": {
+   "text": "Q: Standard transfers for high radial nerve palsy? A: PT to ECRB, FCU or FCR to EDC, and PL to EPL.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D63": {
+   "text": "Q: Tendon transfer for EPL rupture? A: EIP to EPL.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D64": {
+   "text": "Q: Describe the Bouvier test and its meaning. A: With the wrist neutral, block MCP extension and watch PIP extension. Preserved PIP extension means simple claw with an intact central slip. Inability means complex claw, needing lateral-band insertion.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D65": {
+   "text": "Q: What is Froment's sign and its mechanism? A: The thumb IP flexes during resisted key pinch. A weak ulnar-innervated adductor pollicis makes the patient recruit the median-innervated FPL.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D66": {
+   "text": "Q: How are ulnar nerve injuries classified as high vs low? A: By whether the lesion is proximal or distal to the motor branches to FCU and to ring/small FDP.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D67": {
+   "text": "Q: Why do high median or ulnar injuries often need transfers rather than waiting? A: Motor endplates typically survive about 12 months. Long regeneration distance at about 1 mm/day means axons may arrive after endplates degenerate.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D68": {
+   "text": "Q: What is the most common complication of tendon transfer and its treatment? A: Motion-limiting adhesions, treated with aggressive therapy or secondary tenolysis.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D69": {
+   "text": "Q: What is the Riche-Cannieu anastomosis and why does it matter? A: A communication between the median recurrent branch and the deep ulnar branch in the hand. It can give ulnar innervation of the thenars, preserving thenar function despite median injury.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D70": {
+   "text": "Q: What is Jeanne's sign? A: Thumb MCP hyperextension during pinch, from denervation of the adductor pollicis in ulnar neuropathy.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "F1": {
+   "text": "Persistent posterior interosseous nerve palsy with no nerve recovery after failed primary repair may be treated with tendon transfers. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: PIN palsy tendon transfers after failed primary repair"
+   ]
+  },
+  "F2": {
+   "text": "For posterior interosseous nerve palsy, the flexor carpi radialis may be transferred to the extensor digitorum to restore finger extension. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: FCR to extensor digitorum restores finger extension in PIN palsy"
+   ]
+  },
+  "F3": {
+   "text": "For posterior interosseous nerve palsy, the palmaris longus may be transferred to the extensor pollicis longus to restore thumb extension. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Palmaris longus to EPL restores thumb extension in PIN palsy"
+   ]
+  },
+  "F4": {
+   "text": "In a complex claw hand with a negative Bouvier test from intrinsic paralysis and an overstretched extensor mechanism, a dynamic tendon transfer such as FDS transfer to the lateral bands can prevent clawing and assist PIPJ extension. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Negative Bouvier with overstretched extensors: FDS transfer to lateral bands"
+   ]
+  },
+  "F5": {
+   "text": "The epineurium is a connective tissue layer around a group of fascicles that cushions the nerve against external pressure. (board fact, tested 2x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Epineurium surrounds fascicles and cushions against pressure"
+   ]
+  },
+  "F6": {
+   "text": "Peripheral nerve defects greater than 5 cm (50 mm) after resection to healthy nerve ends are the threshold at which nerve autograft is the gold-standard repair rather than a type I collagen conduit. (board fact, tested 2x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Autograft is gold standard for long nerve defects over 5 cm"
+   ]
+  },
+  "F7": {
+   "text": "The perineurium is the connective tissue sheath surrounding each fascicle and is the primary source of nerve tensile strength and elasticity. (board fact, tested 2x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Perineurium surrounds fascicles and provides nerve tensile strength"
+   ]
+  },
+  "F8": {
+   "text": "For segmental digital nerve defects in the hand, a collagen conduit can achieve results comparable to autologous nerve grafting. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Collagen conduit comparable to autograft for digital nerve defects"
+   ]
+  },
+  "F9": {
+   "text": "Type of nerve graft (such as sural or saphenous) has not been shown to be a statistically significant prognostic factor for functional recovery after nerve repair. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Graft type is not a significant prognostic factor for recovery"
+   ]
+  },
+  "F10": {
+   "text": "Within half a year after injury, the radial nerve has excellent motor recovery potential after graft repair, among common peripheral nerves. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Radial nerve has excellent graft recovery within six months"
+   ]
+  },
+  "F11": {
+   "text": "In Sunderland second-degree (axonotmesis) nerve injury, the endoneurium remains intact, which permits axon regeneration. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Sunderland second-degree injury keeps endoneurium intact, allowing regeneration"
+   ]
+  },
+  "F12": {
+   "text": "In high median nerve injuries, distal intrinsic muscle function is often limited by reinnervation time exceeding endplate survival, so nerve or tendon transfers are typically needed to restore thumb abduction and opposition. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: High median nerve: endplate loss limits thumb opposition; transfers needed"
+   ]
+  },
+  "F13": {
+   "text": "Type I collagen is the primary collagen found in ligaments. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Type I collagen is the primary collagen in ligaments"
+   ]
+  },
+  "F14": {
+   "text": "Compressive neuropathies are often caused by ischemic nerve dysfunction from microvascular compromise as nerves pass through stenotic soft tissue canals. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Compressive neuropathy mechanism: ischemia from microvascular compromise"
+   ]
+  },
+  "F15": {
+   "text": "In peripheral nerve regeneration, axon regrowth begins with proximal axon budding and sprouting axons that migrate antegradely (distally) to reconnect with the distal nerve segment. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Regenerating axons bud proximally and grow distally to reconnect"
+   ]
+  },
+  "F16": {
+   "text": "Merkel's disk receptors are slowly adapting skin mechanoreceptors that sense sustained pressure, texture, and low-frequency vibration. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Merkel disk receptors sense sustained pressure and texture"
+   ]
+  },
+  "F17": {
+   "text": "After traumatic digital amputation where neurorrhaphy cannot be performed, symptomatic neuroma develops in less than 10% of patients (reported rates about 6.6% to 7.8%). (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Symptomatic neuroma rate after digital amputation without repair"
+   ]
+  },
+  "F18": {
+   "text": "The AIN-to-ulnar motor fascicle SETS procedure preserves ulnar-innervated intrinsic hand musculature until the repaired ulnar nerve recovers, preventing irreversible intrinsic atrophy. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: AIN-to-ulnar SETS preserves intrinsic muscles during ulnar recovery"
+   ]
+  },
+  "F19": {
+   "text": "Decellular nerve allografts can be used without immunosuppressive therapy, unlike non-processed nerve allografts. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Decellular allografts need no immunosuppression, unlike non-processed allografts"
+   ]
+  },
+  "F20": {
+   "text": "The anterior interosseous nerve (AIN) to deep ulnar motor fascicle supercharge end-to-side (SETS) transfer is contraindicated when preoperative CMAPs are absent. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: SETS transfer contraindicated when preoperative CMAPs absent"
+   ]
+  },
+  "F21": {
+   "text": "Avulsion-type mechanisms of traumatic finger injury carry the highest risk of symptomatic digital neuroma formation. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Avulsion injuries carry highest neuroma risk"
+   ]
+  },
+  "F22": {
+   "text": "Increased latency and decreased nerve conduction velocity with preserved amplitude suggest focal demyelination without loss of nerve fibers. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Demyelination shows slowed velocity with preserved amplitude"
+   ]
+  },
+  "F23": {
+   "text": "Compressive peripheral nerve injuries such as cubital tunnel syndrome are typically neurapraxias, with local myelin damage but without disruption of the major nerve components. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Compressive injuries like cubital tunnel are usually neurapraxias"
+   ]
+  },
+  "F24": {
+   "text": "After axonotmesis, Wallerian degeneration affects the distal nerve segment, not the proximal segment. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Wallerian degeneration affects distal, not proximal, nerve segment"
+   ]
+  },
+  "F25": {
+   "text": "Type I collagen conduits can be used for peripheral nerve defects up to about 20 mm, relying on a fibrin clot scaffold for host Schwann cell growth. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Type I collagen conduit suitable for defects up to 20 mm"
+   ]
+  },
+  "F26": {
+   "text": "Among patients who develop a symptomatic neuroma after digital amputation, more than half require revision surgery within one year of the index procedure. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Most symptomatic digital neuromas need revision within a year"
+   ]
+  },
+  "F27": {
+   "text": "Decellular nerve allografts are processed to remove cellular remnants, myelin, and native growth inhibitors while retaining the structural scaffold and extracellular matrix proteins that support axonal regeneration. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Decellular allografts: scaffold retained, host Schwann cells repopulate"
+   ]
+  },
+  "F28": {
+   "text": "Peripheral nerve injury causes loss of distal function in the following order: motor function, proprioception, light touch sensation, temperature sensation, pain sensation, and sympathetic activity. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Order of functional loss after distal nerve injury"
+   ]
+  },
+  "F29": {
+   "text": "In a gunshot wound with a completely transected peripheral nerve, definitive nerve repair is optimally performed 1-3 weeks after injury to allow the zone of injury to declare itself. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Definitive repair of transected nerve 1-3 weeks after gunshot"
+   ]
+  },
+  "F30": {
+   "text": "Recovery of intrinsic hand motor function is poor after high ulnar nerve injury with repair alone, because motor end plates begin to degenerate and regeneration distance is long. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: High ulnar repair alone gives poor intrinsic hand recovery"
+   ]
+  },
+  "R1": {
+   "text": "PIN palsy spares ECRL (and usually ECRB), so the wrist still extends, with radial deviation; PT to ECRB is only for high radial nerve palsy.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "In PIN palsy ECU is paralyzed, so FCR rather than FCU is used for EDC; FCU is kept as the only remaining ulnar wrist deviator.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R3": {
+   "text": "In high median palsy the FDS and palmaris longus are paralyzed and cannot be opposition donors; EIP or Huber ADM is used instead.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R4": {
+   "text": "Claw-correction transfers pass through the lumbrical canal, palmar to the deep transverse metacarpal ligament, so they flex the MCP before inserting into the radial lateral band.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R5": {
+   "text": "PT to ECRB is tensioned with the wrist held in about 30-45 degrees of extension.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R6": {
+   "text": "Simple claw (positive Bouvier) is corrected by blocking MCP hyperextension: an FDS lasso around the A1/A2 pulley (Zancolli) or a volar MCP capsulodesis.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R7": {
+   "text": "Key pinch in ulnar palsy is restored by adductorplasty (ECRB with a tendon graft, or middle FDS, to the adductor pollicis) plus EIP or an APL slip to the first dorsal interosseous.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R8": {
+   "text": "Claw transfers are tensioned with the wrist neutral, MCPs flexed about 45-60 degrees and IPs extended, and splinted in that position.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R9": {
+   "text": "In high ulnar palsy the ring and small FDP are weak, so the ring FDS is not taken; use middle FDS or a wrist extensor with grafts.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R10": {
+   "text": "Attritional EPL rupture usually follows a minimally displaced distal radius fracture or rheumatoid synovitis; frayed ends and a gap make direct repair unreliable.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R11": {
+   "text": "For EIP to EPL, EIP is retrieved proximal to the extensor retinaculum and tunneled subcutaneously in a straight line to the distal EPL stump over the thumb metacarpal.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R12": {
+   "text": "EIP to EPL is tensioned with the wrist neutral and the thumb fully extended; wrist flexion should extend the thumb and wrist extension should let it flex.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R13": {
+   "text": "If EIP is absent or unusable, an intercalary palmaris longus graft is the usual alternative for EPL reconstruction.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R14": {
+   "text": "For PIN palsy transfers, FCR is routed subcutaneously around the radial forearm to EDC proximal to the retinaculum, and EPL is rerouted out of the third compartment for PL to EPL.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R15": {
+   "text": "The donor tendon is divided as far distally as possible to gain length, preserving its gliding bed.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R16": {
+   "text": "Overtension holds the wrist extended and blocks flexion; undertension leaves wrist drop.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R17": {
+   "text": "High median: FDS and PL are paralyzed, so use EIP or Huber ADM; also restore FPL (BR to FPL) and index/long FDP (side-to-side to ring/small FDP).",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  }
+ },
+ "common": {
+  "plan": "Restore lost hand function by transferring an expendable, innervated donor tendon with a straight line of pull to a functional recipient.",
+  "indication": [
+   {
+    "text": "Transfer candidates: nerve palsy persisting over 12 months, or persistent palsy after failed primary repair.",
+    "cite": [
+     "D3",
+     "F1"
+    ]
+   },
+   {
+    "text": "Requires an expendable, innervated donor of similar strength and excursion, functional joints, and supple passive motion.",
+    "cite": [
+     "D1",
+     "D2",
+     "D50"
+    ]
+   }
+  ],
+  "setup": [
+   {
+    "text": "Regional block or general anesthesia, per surgeon and anesthesia preference.",
+    "cite": [
+     "D11"
+    ]
+   },
+   {
+    "text": "Supine with the arm on a hand table and a well-padded upper-arm pneumatic tourniquet.",
+    "cite": [
+     "D12"
+    ]
+   },
+   {
+    "text": "Prep the whole hand and forearm free so the wrist can flex and extend during tensioning.",
+    "cite": [
+     "D13"
+    ]
+   },
+   {
+    "text": "Have loupe magnification, tendon-weave suture, passer and pulley material ready before incising.",
+    "cite": [
+     "K"
+    ]
+   },
+   {
+    "text": "Mark donor and recipient tendons and check excursion and power of the donor before committing.",
+    "cite": [
+     "K",
+     "D1"
+    ]
+   }
+  ],
+  "approach": {
+   "name": "Separate donor and recipient incisions with a subcutaneous tunnel; specifics per variant",
+   "incision": {
+    "text": "Separate donor and recipient incisions; recipient is typically over the radial side of the thumb MCP for opposition.",
+    "cite": [
+     "D17"
+    ]
+   },
+   "intervals": [
+    {
+     "text": "When working on digits, stay on the midaxial line; the digital neurovascular bundle lies palmar to it.",
+     "cite": [
+      "D18",
+      "D27"
+     ]
+    }
+   ],
+   "exposure": [
+    {
+     "text": "Divide the donor as far distally as possible for length, preserving its gliding bed.",
+     "cite": [
+      "R15"
+     ]
+    },
+    {
+     "text": "Tunnel the transfer subcutaneously in a straight line to the recipient, with no tension on the path.",
+     "cite": [
+      "D21",
+      "K"
+     ]
+    }
+   ]
+  },
+  "steps": [
+   {
+    "title": "Harvest donor",
+    "text": "Harvest the donor tendon distally with its insertion, protecting its gliding bed and peritendinous tissue.",
+    "cite": [
+     "D19",
+     "K"
+    ]
+   },
+   {
+    "title": "Pulley and vector",
+    "text": "Create a pulley only where the variant needs one (opponensplasty: toward the pisiform); otherwise keep a straight line of pull.",
+    "cite": [
+     "D20",
+     "D44",
+     "D1"
+    ]
+   },
+   {
+    "title": "Tunnel the transfer",
+    "text": "Pass the transfer through a subcutaneous tunnel along a straight path to the recipient.",
+    "cite": [
+     "D21",
+     "D1"
+    ]
+   },
+   {
+    "title": "Insert into recipient",
+    "text": "Insert into the recipient tendon named for the variant, weaving through the tendon.",
+    "cite": [
+     "D22"
+    ]
+   },
+   {
+    "title": "Set tension",
+    "text": "Tension with the wrist and recipient joint positioned so the transfer is snug at rest, then secure with tendon-weave.",
+    "cite": [
+     "D23",
+     "D39"
+    ]
+   },
+   {
+    "title": "Repair donor site",
+    "text": "Repair the donor site, such as the extensor hood after EIP harvest, to avoid extensor lag.",
+    "cite": [
+     "D24"
+    ]
+   },
+   {
+    "title": "Close and splint",
+    "text": "Release tourniquet, obtain hemostasis, close skin, and splint with the transfer relaxed.",
+    "cite": [
+     "D25"
+    ]
+   }
+  ],
+  "decisions": [
+   {
+    "title": "Donor selection",
+    "text": "Choose the strongest expendable donor with adequate excursion; index EIP duplicates EDC, so it is a common donor.",
+    "cite": [
+     "D2",
+     "D19"
+    ]
+   },
+   {
+    "title": "One tendon, one function",
+    "text": "Use one tendon for one function and prefer synergistic donors, which are easier to rehabilitate.",
+    "cite": [
+     "D43"
+    ]
+   },
+   {
+    "title": "Tension at the table",
+    "text": "Retension if the transfer is slack or overpulled; check it with the wrist moved before closure.",
+    "cite": [
+     "D40",
+     "D39"
+    ]
+   },
+   {
+    "title": "Pulley needed?",
+    "text": "Opposition-type transfers frequently need a pulley to create the correct vector; without one the line of pull is poor.",
+    "cite": [
+     "D44"
+    ]
+   }
+  ],
+  "danger": [
+   {
+    "structure": "Motion (tendon gliding)",
+    "when": "Any tendon harvest, tunnel or repair in the hand",
+    "protect": "Gentle handling and protected motion; aggressive therapy if adhesions develop.",
+    "cite": [
+     "D42",
+     "D56"
+    ]
+   },
+   {
+    "structure": "Transfer tension",
+    "when": "Tensioning with the wrist and recipient joint positioned",
+    "protect": "Test the effect through a full wrist arc; retension if slack or overpulled.",
+    "cite": [
+     "D40",
+     "D23"
+    ]
+   },
+   {
+    "structure": "Donor strength",
+    "when": "Selecting a donor that is not strong preoperatively",
+    "protect": "Expect about one grade of loss; confirm donor power before harvest.",
+    "cite": [
+     "D43",
+     "D51"
+    ]
+   }
+  ],
+  "postop": {
+   "immobilization": "Splint holds the transfer relaxed, typically about 3-4 weeks per surgeon preference.",
+   "weight_bearing": "Not applicable (upper extremity); avoid resisted use during healing.",
+   "motion": "Then supervised hand therapy with protected active motion and motor re-education of the transfer.",
+   "dvt": "Per institutional protocol; upper-extremity transfers are not addressed in the evidence packet.",
+   "follow_up": "Clinic review for splint removal, transfer function and therapy progression.",
+   "red_flags": [
+    "Loss of transfer tension or new slackness of the transferred function",
+    "Motion-limiting adhesions not improving with therapy",
+    "Numbness, color change or swelling in the hand or fingers",
+    "Donor site extensor lag or tendon rupture"
+   ],
+   "ask_attending": [
+    "Splint duration: 3 or 4 weeks?",
+    "When do you start resisted use: 8 or 12 weeks?",
+    "When is tenolysis considered for adhesions?"
+   ],
+   "cite": [
+    "D47",
+    "D48",
+    "D49"
+   ]
+  },
+  "must_know": [
+   {
+    "text": "A transfer needs an expendable, adequately innervated donor of similar strength and excursion, a straight line of pull and supple joints.",
+    "cite": [
+     "D50"
+    ]
+   },
+   {
+    "text": "Expect about one grade of strength loss after transfer, so the donor must be strong preoperatively.",
+    "cite": [
+     "D51"
+    ]
+   },
+   {
+    "text": "Opposition transfers are FDS ring or long, EIP, Camitz PL and Huber ADM to the APB; FDS and EIP use a pisiform pulley, Camitz and Huber do not.",
+    "cite": [
+     "D31",
+     "D20",
+     "D32",
+     "D33"
+    ]
+   },
+   {
+    "text": "High radial palsy is restored with PT to ECRB, FCU/FCR to EDC and PL to EPL; transfers are the best option after 12 months.",
+    "cite": [
+     "D53",
+     "D3"
+    ]
+   },
+   {
+    "text": "Motor endplates survive about 12 months, so high median and ulnar lesions often need transfers to restore intrinsic function.",
+    "cite": [
+     "D54",
+     "F12"
+    ]
+   },
+   {
+    "text": "Motion-limiting adhesions are the most common complication, treated with therapy and tenolysis if needed.",
+    "cite": [
+     "D56",
+     "D42"
+    ]
+   },
+   {
+    "text": "A negative Bouvier test means complex claw, requiring transfer insertion into the lateral bands.",
+    "cite": [
+     "D55",
+     "F4"
+    ]
+   }
+  ],
+  "oral_questions": [
+   {
+    "q": "What are the basic tenets of tendon transfer?",
+    "a": "Expendable donor with similar excursion and power; one tendon for one function; synergistic donor; line of pull matches function; expect one grade loss; functional joints.",
+    "cite": [
+     "D57"
+    ]
+   },
+   {
+    "q": "What is the Smith 3-5-7 rule?",
+    "a": "Approximate excursion: wrist flexors and extensors 3 cm, finger extensors 5 cm, finger flexors 7 cm.",
+    "cite": [
+     "D58"
+    ]
+   },
+   {
+    "q": "Name the four common opponensplasties.",
+    "a": "Ring or long FDS, EIP, Camitz palmaris longus, and Huber ADM, all inserted into the APB.",
+    "cite": [
+     "D59"
+    ]
+   },
+   {
+    "q": "How do you route the FDS and EIP opponensplasties?",
+    "a": "FDS (usually ring) loops around the FCU in the distal forearm. EIP passes around the ulnar forearm, then subcutaneously across the wrist and palm to the APB.",
+    "cite": [
+     "D60"
+    ]
+   },
+   {
+    "q": "What is the downside of the Camitz transfer?",
+    "a": "It has no pulley and a suboptimal vector, so it is often static and mainly helps thumb positioning for pinch.",
+    "cite": [
+     "D61"
+    ]
+   },
+   {
+    "q": "Describe the Bouvier test and its meaning.",
+    "a": "With the wrist neutral, block MCP extension and watch PIP extension. Preserved PIP extension means simple claw; inability means complex claw needing lateral-band insertion.",
+    "cite": [
+     "D64"
+    ]
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "eip_to_epl",
+   "label": "EPL rupture: EIP to EPL transfer",
+   "your_case": "Attritional EPL rupture, usually weeks after a minimally displaced distal radius fracture or from rheumatoid synovitis; thumb IP extension lost.",
+   "match_terms": [
+    "epl rupture",
+    "epl",
+    "eip to epl",
+    "extensor pollicis longus",
+    "thumb extension",
+    "rheumatoid"
+   ],
+   "is_default": true,
+   "plan": "Transfer EIP to the distal EPL stump through a straight subcutaneous tunnel, tensioned snug, rather than repairing the frayed ends.",
+   "approach_name": "Index MCP harvest, dorsal wrist retrieval and thumb metacarpal recipient incisions",
+   "approach_notes": [
+    {
+     "text": "Harvest EIP over the index MCP: the more ulnar index tendon; confirm independent index extension before dividing.",
+     "cite": [
+      "D14",
+      "D15"
+     ]
+    },
+    {
+     "text": "Retrieve EIP through a small dorsal wrist incision proximal to the extensor retinaculum.",
+     "cite": [
+      "R11"
+     ]
+    },
+    {
+     "text": "Find the distal EPL stump over the thumb metacarpal and tunnel EIP subcutaneously in a straight line to it.",
+     "cite": [
+      "R11"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Divide EIP just proximal to the index sagittal band, then repair the hood.",
+     "check": "Index still extends fully through EDC after EIP division.",
+     "mistake": "Taking the EDC, or leaving the hood open, causes index extensor lag.",
+     "cite": [
+      "D15",
+      "D24"
+     ]
+    },
+    {
+     "step": "Weave EIP into distal EPL with the wrist neutral and the thumb fully extended.",
+     "check": "Tenodesis: wrist flexion extends the thumb; wrist extension lets it flex.",
+     "mistake": "A slack transfer leaves an IP extension lag.",
+     "cite": [
+      "R12",
+      "D23",
+      "D39"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Repair or transfer?",
+     "text": "Attritional ruptures have frayed ends and a gap; transfer EIP rather than repair the ends.",
+     "cite": [
+      "D8",
+      "D63",
+      "R10"
+     ]
+    },
+    {
+     "title": "EIP absent or unusable?",
+     "text": "Intercalary palmaris longus graft is the usual alternative; confirm with the attending.",
+     "cite": [
+      "R13"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Superficial radial nerve branches",
+     "when": "Dorsal-radial wrist and thumb incisions",
+     "protect": "Identify and retract them.",
+     "cite": [
+      "D30"
+     ]
+    },
+    {
+     "structure": "Index extensor hood",
+     "when": "EIP harvest over the index MCP",
+     "protect": "Repair the hood to avoid index extensor lag.",
+     "cite": [
+      "D24"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Splint the wrist and thumb extended so the transfer stays relaxed, about 3-4 weeks per surgeon.",
+     "cite": [
+      "D47"
+     ]
+    },
+    {
+     "text": "Then protected active motion with therapy; no resisted use until about 8-12 weeks.",
+     "cite": [
+      "D48",
+      "D49"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "opponensplasty",
+   "label": "Opponensplasty for median palsy (APB recipient)",
+   "your_case": "Thumb abduction and opposition lost from median palsy; donor FDS ring or EIP routed to the APB.",
+   "match_terms": [
+    "opponensplasty",
+    "median palsy",
+    "thumb opposition",
+    "apb",
+    "low median",
+    "high median",
+    "thenar",
+    "opposition transfer",
+    "abduction thumb"
+   ],
+   "is_default": false,
+   "plan": "Restore thumb opposition by routing a pulley-directed donor (FDS ring or EIP) to the APB insertion.",
+   "approach_name": "Donor incision (index MCP for EIP) plus radial thumb recipient incision with subcutaneous tunnel",
+   "approach_notes": [
+    {
+     "text": "EIP donor: incision over the index MCP; identify the more ulnar tendon and confirm independent index extension before division.",
+     "cite": [
+      "D14",
+      "D15"
+     ]
+    },
+    {
+     "text": "Recipient: separate incision over the radial (APB) side of the thumb MCP joint.",
+     "cite": [
+      "D17"
+     ]
+    },
+    {
+     "text": "Tunnel subcutaneously across the wrist and palm to the thumb, then insert into the APB.",
+     "cite": [
+      "D21",
+      "D22"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Create FCU pulley (FDS) or ulnar forearm route (EIP), aiming the line of pull toward the pisiform.",
+     "check": "Transfer runs straight from the pulley toward the pisiform with no sharp angle or friction.",
+     "mistake": "Poor vector gives weak, non-functional opposition.",
+     "cite": [
+      "D20",
+      "D44",
+      "K"
+     ]
+    },
+    {
+     "step": "Insert into the APB and tension with the wrist and thumb positioned.",
+     "check": "Wrist flexion lets the thumb relax; wrist extension pulls it into abduction and opposition.",
+     "mistake": "Overtensioning pulls the thumb into fixed flexion; a slack transfer gives no opposition.",
+     "cite": [
+      "D40",
+      "D23"
+     ]
+    },
+    {
+     "step": "Harvest the donor preserving independent extension, then repair the donor site.",
+     "check": "Index extends independently after EIP harvest with no extensor lag.",
+     "mistake": "Unrepaired extensor hood causes index extensor lag.",
+     "cite": [
+      "D15",
+      "D24"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Donor by level",
+     "text": "Low median: FDS ring, EIP or Camitz PL. High median: FDS and PL are paralyzed, so use EIP or Huber ADM; also restore FPL (BR to FPL) and index/long FDP (side-to-side to ring/small FDP).",
+     "cite": [
+      "D19",
+      "D2",
+      "D35",
+      "R3",
+      "R17"
+     ]
+    },
+    {
+     "title": "Camitz only if PL present",
+     "text": "Confirm palmaris longus by opposing thumb to little finger with wrist flexed before planning Camitz.",
+     "cite": [
+      "D41",
+      "D32"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Ulnar nerve and artery at FCU",
+     "when": "Creating the FCU pulley in the distal forearm",
+     "protect": "Identify and retract the ulnar nerve and artery before looping the FDS.",
+     "cite": [
+      "D29"
+     ]
+    },
+    {
+     "structure": "Palmar cutaneous branch of median nerve",
+     "when": "Palmaris longus or palmar aponeurosis harvest (Camitz)",
+     "protect": "Identify it; primarily repair if transected to preserve radial palm sensation.",
+     "cite": [
+      "D28"
+     ]
+    },
+    {
+     "structure": "Index extensor donor site",
+     "when": "EIP harvest over the index MCP",
+     "protect": "Repair the extensor hood to avoid index extensor lag.",
+     "cite": [
+      "D24"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Splint holds the thumb in abduction and opposition for the immobilization period.",
+     "cite": [
+      "D47"
+     ]
+    },
+    {
+     "text": "Start hand therapy with motor re-education of the transfer after the splint period.",
+     "cite": [
+      "D48"
+     ]
+    },
+    {
+     "text": "Resisted pinch and grip after the junction heals, typically 8-12 weeks per surgeon preference.",
+     "cite": [
+      "D49"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "high_radial",
+   "label": "High radial palsy: wrist, finger and thumb extension",
+   "your_case": "Persistent high radial nerve palsy over 12 months or after failed repair, with wrist, finger and thumb drop.",
+   "match_terms": [
+    "radial nerve",
+    "high radial",
+    "radial palsy",
+    "radial nerve palsy",
+    "wrist drop",
+    "humeral shaft"
+   ],
+   "is_default": false,
+   "plan": "Restore wrist, finger and thumb extension with PT to ECRB, FCR to EDC and PL to EPL.",
+   "approach_name": "Volar wrist and forearm donors with dorsal recipient exposure for ECRB, EDC and EPL",
+   "approach_notes": [
+    {
+     "text": "Pronator teres to ECRB: volar-radial forearm donor, dorsal radial recipient.",
+     "cite": [
+      "D34",
+      "K"
+     ]
+    },
+    {
+     "text": "FCR to EDC: volar wrist donor, routed to the dorsal forearm and tunneled to the extensor digitorum.",
+     "cite": [
+      "F2",
+      "K"
+     ]
+    },
+    {
+     "text": "PL to EPL: palmar wrist donor, dorsal thumb recipient over the EPL.",
+     "cite": [
+      "F3",
+      "K"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Tension the PT to ECRB transfer with the wrist held in about 30-45 degrees of extension.",
+     "check": "Wrist extends actively; with wrist extended the fingers flex (tenodesis check before closure).",
+     "mistake": "Overtension holds the wrist extended and blocks flexion; undertension leaves wrist drop.",
+     "cite": [
+      "D39",
+      "D23",
+      "R5",
+      "R16"
+     ]
+    },
+    {
+     "step": "Route FCR to the dorsal forearm and insert into EDC.",
+     "check": "Fingers extend through full range with no bowstringing across the forearm.",
+     "mistake": "Excess tension or adhesions limit finger extension.",
+     "cite": [
+      "F2",
+      "D34",
+      "K"
+     ]
+    },
+    {
+     "step": "Route PL to EPL and insert with the wrist neutral.",
+     "check": "Thumb extends with the wrist neutral and the transfer runs straight to EPL.",
+     "mistake": "A short PL leaves the thumb unable to extend.",
+     "cite": [
+      "F3",
+      "D62"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "FCR or FCU to EDC?",
+     "text": "FCR to EDC is the board-tested choice; FCU is also listed as a donor option.",
+     "cite": [
+      "F2",
+      "D34"
+     ]
+    },
+    {
+     "title": "PL present for EPL?",
+     "text": "Confirm palmaris longus before planning PL to EPL; an absent PL needs another donor.",
+     "cite": [
+      "F3",
+      "D41"
+     ]
+    },
+    {
+     "title": "Transfer timing",
+     "text": "Transfers are the best option for radial palsy persisting beyond 12 months.",
+     "cite": [
+      "D3",
+      "D53"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Superficial radial nerve",
+     "when": "Radial-sided forearm and wrist incisions and tunnels",
+     "protect": "Identify and protect its branches; avoid radial-side tunnels.",
+     "cite": [
+      "D30"
+     ]
+    },
+    {
+     "structure": "Dorsal branch of ulnar nerve",
+     "when": "FCU harvest or a dorsal-ulnar tunnel",
+     "protect": "Retract it to avoid a painful neuroma.",
+     "cite": [
+      "D26"
+     ]
+    },
+    {
+     "structure": "Palmar cutaneous branch of median nerve",
+     "when": "PL harvest",
+     "protect": "Primarily repair if transected.",
+     "cite": [
+      "D28"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Splint holds the transfers relaxed for the typical immobilization period.",
+     "cite": [
+      "D47"
+     ]
+    },
+    {
+     "text": "Expect about one motor grade of loss; donors must be strong preoperatively.",
+     "cite": [
+      "D51",
+      "D43"
+     ]
+    },
+    {
+     "text": "Begin active finger and thumb extension retraining with motor re-education once the splint is off.",
+     "cite": [
+      "D48"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pin_palsy",
+   "label": "PIN palsy: finger and thumb extension only",
+   "your_case": "PIN palsy over 12 months or after failed repair: fingers and thumb drop, wrist still extends with radial deviation.",
+   "match_terms": [
+    "pin",
+    "pin palsy",
+    "posterior interosseous",
+    "finger drop",
+    "radial deviation"
+   ],
+   "is_default": false,
+   "plan": "Restore finger and thumb extension with FCR to EDC and PL to EPL; no PT to ECRB, because wrist extension is preserved.",
+   "approach_name": "Volar wrist donors (FCR, PL) with dorsal forearm and thumb recipient exposure",
+   "approach_notes": [
+    {
+     "text": "Route FCR subcutaneously around the radial forearm to the EDC tendons, proximal to the retinaculum.",
+     "cite": [
+      "R14",
+      "F2"
+     ]
+    },
+    {
+     "text": "Reroute EPL out of the third compartment and weave PL into it.",
+     "cite": [
+      "R14",
+      "F3"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Confirm the level before planning: test active wrist extension.",
+     "check": "Wrist extends with radial deviation, so ECRL works and this is PIN palsy.",
+     "mistake": "Adding PT to ECRB in PIN palsy is an unnecessary transfer.",
+     "cite": [
+      "R1",
+      "F1",
+      "D3"
+     ]
+    },
+    {
+     "step": "Weave FCR into all four EDC tendons with the wrist neutral and MCPs extended.",
+     "check": "Tenodesis: wrist extension lets the fingers flex fully; wrist flexion extends the MCPs.",
+     "mistake": "Overtension blocks a full fist; undertension leaves an extensor lag.",
+     "cite": [
+      "F2",
+      "D39",
+      "D23"
+     ]
+    },
+    {
+     "step": "Weave PL into the rerouted EPL with the wrist neutral.",
+     "check": "Thumb extends and lifts off the palm with the wrist neutral.",
+     "mistake": "A slack PL to EPL leaves thumb extension weak.",
+     "cite": [
+      "F3",
+      "R14",
+      "D23"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "FCR or FCU to EDC?",
+     "text": "Use FCR. FCU is the only remaining ulnar deviator once ECU is paralyzed; taking it worsens radial deviation.",
+     "cite": [
+      "F2",
+      "R2"
+     ]
+    },
+    {
+     "title": "Transfer timing",
+     "text": "Transfer for PIN palsy with no recovery after failed repair or beyond about 12 months.",
+     "cite": [
+      "F1",
+      "D3"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Superficial radial nerve",
+     "when": "Radial forearm tunnel for FCR",
+     "protect": "Identify and protect its branches along the tunnel.",
+     "cite": [
+      "D30"
+     ]
+    },
+    {
+     "structure": "Palmar cutaneous branch of median nerve",
+     "when": "PL harvest",
+     "protect": "Identify it; primarily repair if transected.",
+     "cite": [
+      "D28"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Splint with the wrist extended and MCPs and thumb extended so the transfers stay relaxed.",
+     "cite": [
+      "D47"
+     ]
+    },
+    {
+     "text": "Then protected active motion and motor re-education; no resisted use until about 8-12 weeks.",
+     "cite": [
+      "D48",
+      "D49"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ulnar_palsy",
+   "label": "Ulnar palsy: claw correction, with or without key pinch transfer",
+   "your_case": "Ulnar or intrinsic palsy with ring and small finger clawing, often with weak key pinch (Froment sign).",
+   "match_terms": [
+    "claw",
+    "clawing",
+    "complex claw",
+    "simple claw",
+    "bouvier",
+    "intrinsic paralysis",
+    "lateral band",
+    "ulnar claw",
+    "ulnar palsy",
+    "ulnar nerve palsy",
+    "key pinch",
+    "adductorplasty",
+    "froment",
+    "first dorsal interosseous",
+    "zancolli",
+    "lasso",
+    "capsulodesis"
+   ],
+   "is_default": false,
+   "plan": "Block MCP hyperextension for a simple claw, or add PIP extension through the lateral bands for a complex claw; add adductorplasty for weak key pinch.",
+   "approach_name": "Palmar donor harvest, lumbrical-canal routing and midaxial lateral-band incisions",
+   "approach_notes": [
+    {
+     "text": "Access lateral bands through midaxial incisions; dorsal ends of flexion creases mark the midaxial line.",
+     "cite": [
+      "D18",
+      "D27"
+     ]
+    },
+    {
+     "text": "If the tendon interval is opened for lateral-band access, repair it so the tendon does not sublux.",
+     "cite": [
+      "D46"
+     ]
+    },
+    {
+     "text": "Route each FDS slip through the lumbrical canal, palmar to the deep transverse metacarpal ligament, into the radial lateral band.",
+     "cite": [
+      "R4",
+      "F4"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Do the Bouvier test before choosing the transfer.",
+     "check": "With MCP hyperextension blocked, the PIP extends (simple claw) or does not (complex claw).",
+     "mistake": "A lateral-band transfer for a simple claw is unnecessary; a lasso or capsulodesis is enough.",
+     "cite": [
+      "D64",
+      "D7",
+      "R6"
+     ]
+    },
+    {
+     "step": "Pass each FDS slip through the lumbrical canal, palmar to the deep transverse metacarpal ligament.",
+     "check": "Pulling the slip flexes the MCP first, then extends the PIP.",
+     "mistake": "Routing dorsal to the ligament extends the MCP and worsens the claw.",
+     "cite": [
+      "R4",
+      "F4"
+     ]
+    },
+    {
+     "step": "Tension with the wrist neutral, MCPs flexed about 45-60 degrees and IPs extended.",
+     "check": "At rest the MCPs sit out of hyperextension and the PIPs extend fully.",
+     "mistake": "Overtension pulls the PIP into hyperextension; undertension leaves the claw.",
+     "cite": [
+      "R8",
+      "D23"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Simple vs complex claw",
+     "text": "Positive Bouvier (simple): FDS lasso around A1/A2 or volar MCP capsulodesis. Negative (complex): FDS slips into the lateral bands.",
+     "cite": [
+      "D7",
+      "D55",
+      "D36",
+      "R6"
+     ]
+    },
+    {
+     "title": "Donor FDS strength",
+     "text": "Low ulnar: middle or ring FDS. High ulnar: ring FDP is weak, so use middle FDS or a wrist extensor with grafts.",
+     "cite": [
+      "D1",
+      "D36",
+      "R9"
+     ]
+    },
+    {
+     "title": "Weak key pinch?",
+     "text": "Add adductorplasty (ECRB with graft, or middle FDS, to adductor pollicis) and EIP or an APL slip to the first dorsal interosseous.",
+     "cite": [
+      "D36",
+      "D65",
+      "R7"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Digital neurovascular bundle",
+     "when": "Lateral-band access incision palmar to the midaxial line",
+     "protect": "Keep the incision on the midaxial line and retract the bundle palmarly.",
+     "cite": [
+      "D27",
+      "D18"
+     ]
+    },
+    {
+     "structure": "Lateral band tendon interval",
+     "when": "Opening the interval for insertion",
+     "protect": "Repair the interval to prevent subluxation.",
+     "cite": [
+      "D46"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Splint with the wrist neutral, MCPs flexed and IPs extended so the transfer stays relaxed.",
+     "cite": [
+      "D47",
+      "R8"
+     ]
+    },
+    {
+     "text": "Protected active motion and motor re-education of the transfer after the splint period.",
+     "cite": [
+      "D48"
+     ]
+    },
+    {
+     "text": "Avoid resisted gripping until the junction heals, about 8-12 weeks.",
+     "cite": [
+      "D49"
+     ]
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  "Splint position and immobilization duration are per surgeon preference (3-4 weeks in D47; 8-12 weeks resisted use in D49); not standardized in the packet.",
+  "No DVT prophylaxis guidance for upper-extremity transfers in the packet.",
+  "No specific tension targets or donor excursion measurements beyond the Smith 3-5-7 rule.",
+  "No alternative donor for EPL when palmaris longus is absent.",
+  "No outcome or complication-rate data for individual transfers; only qualitative statements.",
+  "Nerve-repair board facts (F5-F30) concern nerve grafting and are not applicable to tendon transfer; omitted."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 30
+  },
+  {
+   "at": "2026-12-11",
+   "by": "claude regrade fixes, needs surgeon confirmation",
+   "changes": 2
+  }
+ ]
+}

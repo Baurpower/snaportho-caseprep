@@ -1,0 +1,73 @@
+{
+ "slug": "hip_disarticulation",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "ai_draft",
+ "brief_generated_at": "2026-12-09T04:53:29Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship_after_fixes",
+ "scores": {
+  "accuracy": 3,
+  "safety": 3,
+  "completeness": 3,
+  "variants": 3,
+  "oral_board": 4
+ },
+ "issues": [
+  {
+   "severity": "major",
+   "confidence": "high",
+   "location": "common.indication[0]",
+   "quote": "Last-resort salvage for recurrent hip periprosthetic infection that repeatedly fails treatment, after options such as arthrodesis.",
+   "problem": "Hip arthrodesis is not a realistic salvage for recurrent hip PJI. The standard step before disarticulation is resection arthroplasty (Girdlestone). The same error repeats in variants[1].your_case and decisions[0].",
+   "fix": "Last-resort salvage for recurrent hip PJI that fails repeated debridement, staged revision and resection arthroplasty (Girdlestone), or with life-threatening sepsis."
+  },
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "common.danger[2]",
+   "quote": "Lateral femoral cutaneous nerve | when: Near anterior incision, about 10-15 mm medial to ASIS. | protect: Identify early and retract; avoid sectioning during flap raise.",
+   "problem": "In a hip disarticulation the LFCN territory is removed. The nerve should be identified, put under traction and cut sharply so it retracts, as with the other nerves, not preserved; preserving it leaves a superficial neuroma risk.",
+   "fix": "Lateral femoral cutaneous nerve | when: anterior limb of the incision near the ASIS | protect: identify, place under gentle traction and transect sharply so the end retracts away from the scar."
+  },
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "variants[0].plan",
+   "quote": "Disarticulate through damaged tissue with early proximal femoral control and a flap viability check before closure.",
+   "problem": "Implies primary closure. Traumatic disarticulations through a contaminated zone of injury are usually debrided and left open or temporarily closed (NPWT), with planned second look and delayed closure. Atypical flaps are often needed.",
+   "fix": "Disarticulate with early proximal femoral control, debride to viable tissue, and leave open or under NPWT for planned second-look debridement and delayed closure with the best available flap."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.indication[1]",
+   "quote": "warm ischemia over 8 hours",
+   "problem": "The commonly taught warm ischemia threshold for amputation in the mangled limb is over 6 hours.",
+   "fix": "warm ischemia over 6 hours"
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.approach.exposure[0]",
+   "quote": "identify the lateral femoral cutaneous nerve about 10-15 mm medial to the ASIS and protect it.",
+   "problem": "Same issue as danger[2]: the nerve should be identified and transected under traction, not protected.",
+   "fix": "identify the lateral femoral cutaneous nerve near the ASIS and transect it sharply under gentle traction."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "variants[2].critical_moments[1]",
+   "quote": "STEP: Dissect in tumor-free planes and avoid spilling tumor during removal.",
+   "problem": "Leaves out en bloc excision of the biopsy tract, a standard oncologic must-do that changes flap design.",
+   "fix": "STEP: Excise the biopsy tract en bloc with the specimen and dissect in tumor-free planes, designing flaps around the tract and tumor."
+  }
+ ],
+ "missing_variants": [
+  "Necrotizing soft-tissue infection or sepsis: emergent open (guillotine-style) disarticulation with staged closure",
+  "Paraplegic patient with nonhealing ischial or trochanteric pressure ulcers and femoral osteomyelitis (often a total-thigh flap)"
+ ],
+ "summary": "Sound vascular, nerve and muscle sequence with correct MFCA and gluteal flap teaching. The PJI salvage pathway (arthrodesis instead of Girdlestone), LFCN handling and the trauma closure plan need correcting."
+}

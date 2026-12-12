@@ -1,0 +1,40 @@
+{
+ "slug": "acetabulum_fracture_orif_posterior",
+ "fixed": [
+  {
+   "location": "common.steps[3]",
+   "severity": "major",
+   "before": "title: Assess the fragment | text: Confirm the fracture fragments and articular surface, using palpation of the quadrilateral surface to guide posterior column reduction.",
+   "after": "title: Clear the joint and impaction | text: Distract the head (traction or femoral Schanz pin) and clear loose bodies. Elevate marginal impaction against the head as a template and back-fill with graft before reducing the wall."
+  },
+  {
+   "location": "common.steps[4]",
+   "severity": "minor",
+   "before": "title: Reduce and fix | text: Reduce the articular surface anatomically and fix the posterior wall with plate and screws, checking position on fluoroscopy.",
+   "after": "title: Reduce and fix | text: Reduce the wall anatomically; lag screws, then an undercontoured buttress plate (spring plates for small peripheral fragments). Confirm screws are extra-articular on AP and both Judet views."
+  },
+  {
+   "location": "common.postop.motion",
+   "severity": "minor",
+   "before": "Avoid sustained hip flexion with the knee extended in the early period to limit sciatic tension.",
+   "after": "Posterior hip precautions early (avoid deep flexion, adduction and internal rotation); confirm duration with attending."
+  },
+  {
+   "location": "common.postop.cite",
+   "severity": "minor",
+   "before": "[\"F10\", \"F16\", \"F20\"]",
+   "after": "[\"F10\", \"F16\", \"F20\", \"R3\"]"
+  },
+  {
+   "location": "common.approach.incision",
+   "severity": "minor",
+   "before": "text: Posterior curved incision from the PSIS or behind the greater trochanter, curving distally along the lateral femoral shaft.",
+   "after": "text: Incision from just distal-lateral to the PSIS to the greater trochanter tip, then distally along the femoral shaft about 10-15 cm."
+  }
+ ],
+ "declined": [],
+ "variants_added": [],
+ "structural": [
+  "Match terms with hyphens can never match the normalized prompt; rewrote them with spaces: posterior_column: 't-type' -> 't type'"
+ ]
+}

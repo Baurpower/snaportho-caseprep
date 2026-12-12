@@ -1,0 +1,1458 @@
+{
+ "format_version": 1,
+ "slug": "hip_hemiarthroplasty",
+ "status": "ai_brief",
+ "prompt_version": "brief-v1",
+ "model": "claude-opus-5-5",
+ "generated_at": "2026-12-09T05:02:18Z",
+ "evidence_base": "certified",
+ "approach_ids": [
+  "lateral_hardinge_hip",
+  "hip_anterior_smith_petersen",
+  "hip_anterolateral_watson_jones"
+ ],
+ "evidence": {
+  "D1": {
+   "text": "Displaced or unstable femoral-neck fracture in an older adult when arthroplasty is preferred over fixation and total hip arthroplasty is not the better individualized option. Performed via the Lateral (Hardinge) approach; the superior gluteal nerve is the key structure to protect.",
+   "kind": "certified:overview",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D2": {
+   "text": "Direct lateral (Hardinge): split IT band, split gluteus medius/vastus lateralis (limit proximal split to 3-5 cm above greater trochanter to protect superior gluteal nerve).",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D3": {
+   "text": "Greater trochanter is the key landmark. Detach anterior portion of gluteus medius/minimus and vastus lateralis from the GT for anterior exposure of femoral neck and head.",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D4": {
+   "text": "Superior gluteal nerve at risk if split extends >3-5 cm proximal to GT; runs within gluteus medius approximately 5 cm above the trochanter.",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D5": {
+   "text": "Short external rotators (piriformis, obturator internus) lie posterior; for hemi they may be preserved or partially released depending on exposure needs. Sciatic nerve lies posterior and is protected by limited posterior dissection.",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D6": {
+   "text": "Abductor repair at closure: suture the anterior gluteus medius/minimus and vastus lateralis flap back to the greater trochanter (bone tunnels or anchors) to restore abductor mechanism and prevent Trendelenburg gait.",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D7": {
+   "text": "Femoral neck cut and head removal: trial head sizing to restore offset and leg length. The acetabulum is not reamed; size the head to the native acetabulum. Poor acetabular cartilage favors THA. No full posterior capsule repair required for hemi.",
+   "kind": "certified:must_know_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D8": {
+   "text": "Incision centered over greater trochanter. Split IT band in line with fibers. Split gluteus medius and vastus lateralis anteriorly from the trochanter, limiting the proximal extent to 3-5 cm above the GT to protect the superior gluteal nerve.",
+   "kind": "certified:surgical_approach_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D9": {
+   "text": "Detach the anterior gluteus medius/minimus and anterior vastus lateralis from the greater trochanter as a flap. Expose the anterior capsule and femoral neck for head removal.",
+   "kind": "certified:surgical_approach_anatomy",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D10": {
+   "text": "Superior gluteal nerve",
+   "kind": "certified:structures_at_risk",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D11": {
+   "text": "Sciatic nerve",
+   "kind": "certified:structures_at_risk",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D12": {
+   "text": "Abductor mechanism (gluteus medius/minimus)",
+   "kind": "certified:structures_at_risk",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D13": {
+   "text": "Greater trochanter and abductor insertion",
+   "kind": "certified:structures_at_risk",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D14": {
+   "text": "Greater trochanter: incision center and abductor detachment/repair site for Hardinge hemi.",
+   "kind": "certified:key_landmarks",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D15": {
+   "text": "Femoral neck and head: primary working landmarks after anterior abductor flap elevation.",
+   "kind": "certified:key_landmarks",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D16": {
+   "text": "IT band: split in line with fibers as superficial interval to gluteus medius split.",
+   "kind": "certified:key_landmarks",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D17": {
+   "text": "Extending the gluteus medius split too far proximal (>5 cm above GT), injuring superior gluteal nerve and causing permanent abductor weakness.",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D18": {
+   "text": "Inadequate repair of anterior abductors to the greater trochanter, leading to Trendelenburg gait and poor function.",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D19": {
+   "text": "Over-retraction posteriorly during femoral broaching, risking sciatic nerve injury.",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D20": {
+   "text": "Poor head sizing or version leading to instability or leg length discrepancy in hemiarthroplasty.",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D21": {
+   "text": "Failure to protect the abductor repair postoperatively with appropriate precautions.",
+   "kind": "certified:common_mistakes",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D22": {
+   "text": "{\"layer_name\": \"Superficial (skin to IT band and gluteus medius split)\", \"what_user_should_know\": \"Incision centered over greater trochanter. Split IT band in line with fibers. Split gluteus medius and vastus lateralis anteriorly from the trochanter, limiting the proximal extent to 3-5 cm above the GT to protect the superior gluteal nerve.\", \"key_structures\": [\"Greater trochanter\", \"IT band\", \"Gluteus medius (anterio",
+   "kind": "certified:surgical_layers",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D23": {
+   "text": "{\"layer_name\": \"Deep (abductor detachment and femoral neck exposure)\", \"what_user_should_know\": \"Detach the anterior gluteus medius/minimus and anterior vastus lateralis from the greater trochanter as a flap. Expose the anterior capsule and femoral neck. Release capsule as needed for head dislocation. Protect sciatic nerve with limited posterior retraction.\", \"key_structures\": [\"Anterior abductors (detached flap)\", \"",
+   "kind": "certified:surgical_layers",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D24": {
+   "text": "{\"layer_name\": \"Closure and abductor repair\", \"what_user_should_know\": \"After stem and head implantation and reduction, repair the anterior gluteus medius/minimus and vastus lateralis flap securely to the greater trochanter using heavy suture through bone tunnels or anchors. Close IT band and skin in layers. Abductor repair is critical for hemi outcome.\", \"key_structures\": [\"Anterior abductor flap\", \"Greater trochant",
+   "kind": "certified:surgical_layers",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D25": {
+   "text": "Superior gluteal nerve: limit Hardinge split to 3-5 cm above GT; injury causes permanent abductor weakness and Trendelenburg gait.",
+   "kind": "certified:danger_zones",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D26": {
+   "text": "Abductor repair: secure reattachment of anterior flap to GT is essential; failure leads to abductor insufficiency and poor function.",
+   "kind": "certified:danger_zones",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D27": {
+   "text": "Sciatic nerve: protect with limited posterior retraction during femoral work; injury causes foot drop.",
+   "kind": "certified:danger_zones",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D28": {
+   "text": "Greater trochanter: avoid fracture during exposure or stem insertion; poor abductor reattachment site compromises outcome.",
+   "kind": "certified:danger_zones",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D29": {
+   "text": "Review linked modules and source URLs",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D30": {
+   "text": "Memorize key SAR and landmarks",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D31": {
+   "text": "Practice the 10+ pimp questions",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D32": {
+   "text": "Walk through the night-before checklist",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "D33": {
+   "text": "Confirm any case-specific fluoroscopy or approach details",
+   "kind": "certified:night_before_review_checklist",
+   "source": [
+    "reviewed CasePrep payload"
+   ]
+  },
+  "A1": {
+   "text": "[Direct lateral hip approach (Hardinge/transgluteal)] corridor: Transgluteal split through the anterior gluteus medius and minimus, continued distally through vastus lateralis",
+   "kind": "approach:corridor",
+   "source": [
+    "Direct lateral hip approach (Hardinge/transgluteal)"
+   ]
+  },
+  "A2": {
+   "text": "[Direct lateral hip approach (Hardinge/transgluteal)] positioning: Position the patient supine or lateral with the greater trochanter accessible and the leg free for manipulation.",
+   "kind": "approach:positioning",
+   "source": [
+    "Direct lateral hip approach (Hardinge/transgluteal)"
+   ]
+  },
+  "A3": {
+   "text": "[Direct lateral hip approach (Hardinge/transgluteal)] incision: Center a longitudinal incision over the greater trochanter and extend distally along the lateral femoral shaft as required.",
+   "kind": "approach:incision",
+   "source": [
+    "Direct lateral hip approach (Hardinge/transgluteal)"
+   ]
+  },
+  "A4": {
+   "text": "[Direct lateral hip approach (Hardinge/transgluteal)] superficial interval: Incise fascia lata in line with the skin incision and expose the gluteus medius insertion and proximal vastus lateralis.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Direct lateral hip approach (Hardinge/transgluteal)"
+   ]
+  },
+  "A5": {
+   "text": "[Direct lateral hip approach (Hardinge/transgluteal)] deep interval: Split the anterior portion of gluteus medius in line with its fibers, continue through gluteus minimus, and carry the sleeve distally into vastus lateralis.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Direct lateral hip approach (Hardinge/transgluteal)"
+   ]
+  },
+  "A6": {
+   "text": "[Direct lateral hip approach (Hardinge/transgluteal)] layers: Skin, subcutaneous tissue, fascia lata, anterior gluteus medius, gluteus minimus, and hip capsule; the distal exposure continues through vastus lateralis.",
+   "kind": "approach:layers",
+   "source": [
+    "Direct lateral hip approach (Hardinge/transgluteal)"
+   ]
+  },
+  "A7": {
+   "text": "[Direct lateral hip approach (Hardinge/transgluteal)] structures at risk: The superior gluteal nerve is endangered by excessive proximal splitting of gluteus medius.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Direct lateral hip approach (Hardinge/transgluteal)"
+   ]
+  },
+  "A8": {
+   "text": "[Direct lateral hip approach (Hardinge/transgluteal)] structures at risk: The abductor mechanism is at risk if the anterior sleeve is damaged or inadequately repaired.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Direct lateral hip approach (Hardinge/transgluteal)"
+   ]
+  },
+  "A9": {
+   "text": "[Direct lateral hip approach (Hardinge/transgluteal)] danger zones: Limit the proximal gluteus medius split to the safe distance described for the exposure and do not extend blindly toward the superior gluteal neurovascular bundle.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Direct lateral hip approach (Hardinge/transgluteal)"
+   ]
+  },
+  "A10": {
+   "text": "[Direct lateral hip approach (Hardinge/transgluteal)] exposure: Provides broad access to the lateral proximal femur, femoral neck, and hip joint for arthroplasty and selected proximal-femoral procedures.",
+   "kind": "approach:exposure",
+   "source": [
+    "Direct lateral hip approach (Hardinge/transgluteal)"
+   ]
+  },
+  "A11": {
+   "text": "[Direct lateral hip approach (Hardinge/transgluteal)] indications: Commonly used for hip hemiarthroplasty and total hip arthroplasty and adaptable to procedures requiring lateral proximal-femoral exposure.",
+   "kind": "approach:indications",
+   "source": [
+    "Direct lateral hip approach (Hardinge/transgluteal)"
+   ]
+  },
+  "A12": {
+   "text": "[Direct lateral hip approach (Hardinge/transgluteal)] closure: Repair capsule as indicated and securely reattach the anterior gluteus medius–minimus–vastus sleeve before closing fascia lata, subcutaneous tissue, and skin.",
+   "kind": "approach:closure",
+   "source": [
+    "Direct lateral hip approach (Hardinge/transgluteal)"
+   ]
+  },
+  "A13": {
+   "text": "[Anterior hip approach (Smith-Petersen)] corridor: Superficial interval between sartorius and tensor fasciae latae; deep interval between rectus femoris and gluteus medius",
+   "kind": "approach:corridor",
+   "source": [
+    "Anterior hip approach (Smith-Petersen)"
+   ]
+  },
+  "A14": {
+   "text": "[Anterior hip approach (Smith-Petersen)] positioning: Position the patient supine on a radiolucent table; the setup should permit imaging and manipulation of the operative leg.",
+   "kind": "approach:positioning",
+   "source": [
+    "Anterior hip approach (Smith-Petersen)"
+   ]
+  },
+  "A15": {
+   "text": "[Anterior hip approach (Smith-Petersen)] incision: Begin just distal and lateral to the anterior superior iliac spine and extend distally in line with the tensor fasciae latae.",
+   "kind": "approach:incision",
+   "source": [
+    "Anterior hip approach (Smith-Petersen)"
+   ]
+  },
+  "A16": {
+   "text": "[Anterior hip approach (Smith-Petersen)] superficial interval: Develop the internervous interval between sartorius (femoral nerve) medially and tensor fasciae latae (superior gluteal nerve) laterally.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Anterior hip approach (Smith-Petersen)"
+   ]
+  },
+  "A17": {
+   "text": "[Anterior hip approach (Smith-Petersen)] deep interval: Continue between rectus femoris medially and gluteus medius laterally to reach the anterior capsule.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Anterior hip approach (Smith-Petersen)"
+   ]
+  },
+  "A18": {
+   "text": "[Anterior hip approach (Smith-Petersen)] layers: Skin and subcutaneous tissue, tensor fascia, sartorius–tensor interval, rectus–gluteus interval, then anterior hip capsule.",
+   "kind": "approach:layers",
+   "source": [
+    "Anterior hip approach (Smith-Petersen)"
+   ]
+  },
+  "A19": {
+   "text": "[Anterior hip approach (Smith-Petersen)] structures at risk: The lateral femoral cutaneous nerve is vulnerable near the anterior superior iliac spine and medial edge of the tensor fasciae latae.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Anterior hip approach (Smith-Petersen)"
+   ]
+  },
+  "A20": {
+   "text": "[Anterior hip approach (Smith-Petersen)] structures at risk: The femoral nerve and vessels are endangered by deep or medially directed instrumentation and retractors.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Anterior hip approach (Smith-Petersen)"
+   ]
+  },
+  "A21": {
+   "text": "[Anterior hip approach (Smith-Petersen)] danger zones: Keep the initial fascial opening lateral and protect the lateral femoral cutaneous nerve by avoiding aggressive medial subcutaneous dissection.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Anterior hip approach (Smith-Petersen)"
+   ]
+  },
+  "A22": {
+   "text": "[Anterior hip approach (Smith-Petersen)] exposure: Provides direct anterior access to the hip capsule, femoral head and neck, and adjacent ilium; distal extension can increase access to the proximal femur.",
+   "kind": "approach:exposure",
+   "source": [
+    "Anterior hip approach (Smith-Petersen)"
+   ]
+  },
+  "A23": {
+   "text": "[Anterior hip approach (Smith-Petersen)] indications: Useful for anterior hip arthroplasty, open reduction requiring anterior capsular access, biopsy, drainage, and selected reconstructive procedures.",
+   "kind": "approach:indications",
+   "source": [
+    "Anterior hip approach (Smith-Petersen)"
+   ]
+  },
+  "A24": {
+   "text": "[Anterior hip approach (Smith-Petersen)] closure: Repair the capsule when indicated, restore any released rectus origin, and close tensor fascia without entrapping the lateral femoral cutaneous nerve.",
+   "kind": "approach:closure",
+   "source": [
+    "Anterior hip approach (Smith-Petersen)"
+   ]
+  },
+  "A25": {
+   "text": "[Anterolateral hip approach (Watson-Jones)] corridor: Interval between tensor fasciae latae anteriorly and gluteus medius posteriorly",
+   "kind": "approach:corridor",
+   "source": [
+    "Anterolateral hip approach (Watson-Jones)"
+   ]
+  },
+  "A26": {
+   "text": "[Anterolateral hip approach (Watson-Jones)] positioning: Position supine or lateral according to the planned procedure, with the greater trochanter and anterior superior iliac spine accessible.",
+   "kind": "approach:positioning",
+   "source": [
+    "Anterolateral hip approach (Watson-Jones)"
+   ]
+  },
+  "A27": {
+   "text": "[Anterolateral hip approach (Watson-Jones)] incision: Center the incision over the anterolateral greater trochanter, extending proximally toward the anterior superior iliac spine and distally along the femur as needed.",
+   "kind": "approach:incision",
+   "source": [
+    "Anterolateral hip approach (Watson-Jones)"
+   ]
+  },
+  "A28": {
+   "text": "[Anterolateral hip approach (Watson-Jones)] superficial interval: Open fascia lata and develop the interval between tensor fasciae latae anteriorly and gluteus medius posteriorly.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Anterolateral hip approach (Watson-Jones)"
+   ]
+  },
+  "A29": {
+   "text": "[Anterolateral hip approach (Watson-Jones)] deep interval: Expose the anterior capsule while protecting the abductors; limited release of anterior vastus lateralis or abductor insertion may be required by the procedure.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Anterolateral hip approach (Watson-Jones)"
+   ]
+  },
+  "A30": {
+   "text": "[Anterolateral hip approach (Watson-Jones)] layers: Skin, subcutaneous tissue, fascia lata, tensor–gluteus medius interval, pericapsular tissue, then anterior hip capsule.",
+   "kind": "approach:layers",
+   "source": [
+    "Anterolateral hip approach (Watson-Jones)"
+   ]
+  },
+  "A31": {
+   "text": "[Anterolateral hip approach (Watson-Jones)] structures at risk: The superior gluteal nerve and vessels limit proximal dissection, and femoral neurovascular structures are at risk from anterior retractor placement.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Anterolateral hip approach (Watson-Jones)"
+   ]
+  },
+  "A32": {
+   "text": "[Anterolateral hip approach (Watson-Jones)] danger zones: Do not extend the gluteus medius dissection proximally without accounting for the superior gluteal neurovascular bundle.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Anterolateral hip approach (Watson-Jones)"
+   ]
+  },
+  "A33": {
+   "text": "[Anterolateral hip approach (Watson-Jones)] exposure: Provides access to the anterior hip capsule, acetabular rim, femoral neck, and lateral proximal femur.",
+   "kind": "approach:exposure",
+   "source": [
+    "Anterolateral hip approach (Watson-Jones)"
+   ]
+  },
+  "A34": {
+   "text": "[Anterolateral hip approach (Watson-Jones)] indications: Applicable to total hip arthroplasty, hemiarthroplasty, selected femoral-neck fracture procedures, and proximal-femoral exposure.",
+   "kind": "approach:indications",
+   "source": [
+    "Anterolateral hip approach (Watson-Jones)"
+   ]
+  },
+  "A35": {
+   "text": "[Anterolateral hip approach (Watson-Jones)] closure: Repair the capsule and any released abductor or vastus lateralis attachment, then close fascia lata securely.",
+   "kind": "approach:closure",
+   "source": [
+    "Anterolateral hip approach (Watson-Jones)"
+   ]
+  },
+  "F1": {
+   "text": "Displaced femoral neck fractures in elderly patients are best treated with arthroplasty rather than internal fixation because of the high rate of nonunion and revision after fixation. (board fact, tested 7x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Elderly displaced FNF: arthroplasty over internal fixation"
+   ]
+  },
+  "F2": {
+   "text": "Active older patients with displaced femoral neck fractures should be treated with total hip arthroplasty (THA). (board fact, tested 6x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Active elderly displaced FNF: THA over hemiarthroplasty"
+   ]
+  },
+  "F3": {
+   "text": "Total hip arthroplasty (THA) has a higher dislocation rate than hemiarthroplasty (HA) for displaced femoral neck fractures. (board fact, tested 4x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: THA has higher dislocation risk than hemiarthroplasty"
+   ]
+  },
+  "F4": {
+   "text": "Femoral neck nonunion after fixation is treated with valgus intertrochanteric osteotomy, which converts shear force of a vertical fracture line into horizontal compressive force. (board fact, tested 4x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Valgus osteotomy treats young nonunion by converting shear to compression"
+   ]
+  },
+  "F5": {
+   "text": "Quality of reduction, particularly anatomic reduction, is the most important predictor of healing after internal fixation of femoral neck fractures. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Reduction quality, especially anatomic, drives young ORIF outcomes"
+   ]
+  },
+  "F6": {
+   "text": "Cemented femoral stem fixation is associated with a reduced incidence of short-term postoperative periprosthetic femur fracture compared with uncemented fixation. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Cemented stems lower periprosthetic fracture than uncemented"
+   ]
+  },
+  "F7": {
+   "text": "In young patients with displaced femoral neck fractures, osteonecrosis is the most common complication, with a reported rate near 27% versus about 10% for nonunion. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Young FNF: osteonecrosis is most common complication"
+   ]
+  },
+  "F8": {
+   "text": "A Timed Up and Go score measured about 3 weeks after hemiarthroplasty for hip fracture can predict ambulatory aid use two years after fracture. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Timed Up and Go predicts walking aid need"
+   ]
+  },
+  "F9": {
+   "text": "Hemiarthroplasty is generally favored for non-ambulatory, multiple-comorbidity patients with short life expectancy, whereas healthy, functionally independent community ambulators are generally treated with total hip arthroplasty. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Hemiarthroplasty for non-ambulatory or minimally ambulatory elderly"
+   ]
+  },
+  "F10": {
+   "text": "Femoral neck fracture carries an estimated one-year mortality of 20% or more and an estimated 50% rate of loss of independence in older adults. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: One-year mortality after hip fracture about 20-30%"
+   ]
+  },
+  "F11": {
+   "text": "Surgical treatment of hip fractures within 24 hours of admission is associated with decreased mortality and complication rates. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Surgery within 24 hours of admission lowers mortality"
+   ]
+  },
+  "F12": {
+   "text": "Preoperative ambulation without an assistive device is associated with independent living at 1 year after femoral neck fracture treatment. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Preoperative ambulation predicts independent living at one year"
+   ]
+  },
+  "F13": {
+   "text": "In femoral neck fractures treated with internal fixation, the FAITH randomized trial found a higher rate of femoral head avascular necrosis with sliding hip screws than with cannulated screws. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: FAITH trial: sliding hip screw more AVN than cannulated screws"
+   ]
+  },
+  "F14": {
+   "text": "Total hip arthroplasty may provide improved hip function, pain relief, and outcome scores compared with hemiarthroplasty for displaced femoral neck fractures in elderly patients without dementia. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: THA may outperform hemiarthroplasty in elderly without dementia"
+   ]
+  },
+  "F15": {
+   "text": "Cemented hemiarthroplasty is associated with improved short- and medium-term mobility compared with uncemented hemiarthroplasty for displaced femoral neck fractures in elderly patients. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Cemented hemiarthroplasty improves short-term mobility"
+   ]
+  },
+  "F16": {
+   "text": "In patients on direct oral anticoagulants with hip fractures, expeditious surgery within 24-48 hours of injury is associated with shorter length of stay, reduced mortality risk, and fewer perioperative medical complications. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: DOAC patients: surgery within 24-48 hours"
+   ]
+  },
+  "F17": {
+   "text": "The posterior approach to hemiarthroplasty for femoral neck fracture is associated with increased rates of postoperative dislocation. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Posterior approach increases hemiarthroplasty dislocation"
+   ]
+  },
+  "F18": {
+   "text": "In femoral neck fractures, sliding hip screw fixation has lower reoperation rates than multiple cannulated screw fixation in displaced, basicervical, and current-smoker subgroups. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Sliding hip screw has lower reoperation in subgroups"
+   ]
+  },
+  "F19": {
+   "text": "In suspected occult hip fracture with negative initial radiographs, MRI is the advanced imaging of choice for diagnosis. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: MRI is most sensitive for occult hip fracture"
+   ]
+  },
+  "F20": {
+   "text": "After a femoral neck fracture, the position of flexion, abduction, and external rotation produces the lowest intracapsular hip pressure. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Hip flexion, abduction, external rotation gives lowest intracapsular pressure"
+   ]
+  },
+  "F21": {
+   "text": "In geriatric hip fracture patients, postoperative delirium is associated with longer hospital length of stay. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Postoperative delirium prolongs hospital stay"
+   ]
+  },
+  "F22": {
+   "text": "In hip fracture surgery, delaying fixation more than 4 days is associated with significantly increased mortality compared with earlier surgery. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Delay beyond four days raises mortality"
+   ]
+  },
+  "F23": {
+   "text": "In hip fracture patients, poor pre-injury cognitive function is associated with increased mortality. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Pre-injury cognitive impairment increases mortality"
+   ]
+  },
+  "F24": {
+   "text": "In hip fracture patients, ASA physical status class predicts mortality after surgery. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: ASA class predicts post-surgical mortality"
+   ]
+  },
+  "F25": {
+   "text": "Femoral neck fractures in elderly patients carry substantial mortality, with in-hospital mortality of approximately 6% in current practice. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: In-hospital mortality about 6% for elderly femoral neck fractures"
+   ]
+  },
+  "F26": {
+   "text": "In a randomized trial of patients older than 60 with intracapsular femoral neck fractures, cemented hemiarthroplasty produced higher health-related quality of life at 4 months postoperatively than cementless hemiarthroplasty. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Cemented hemiarthroplasty improves quality of life"
+   ]
+  },
+  "F27": {
+   "text": "For displaced femoral neck fractures in patients over 50, THA gives modestly better function scores than hemiarthroplasty. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: THA modestly beats hemi for displaced neck fracture"
+   ]
+  },
+  "F28": {
+   "text": "Cemented femoral stem fixation is associated with lower aseptic revision rates than uncemented fixation after hemiarthroplasty for femoral neck fracture. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Cemented stems lower aseptic revision than uncemented"
+   ]
+  },
+  "F29": {
+   "text": "Posterior acetabular wall insufficiency is a structural risk factor for dislocation after hemiarthroplasty performed through the posterior approach. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Posterior acetabular wall insufficiency predisposes to dislocation"
+   ]
+  },
+  "F30": {
+   "text": "Said et al. recommended valgus intertrochanteric osteotomy for relatively young patients with femoral neck nonunion. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Said et al: valgus intertrochanteric osteotomy for young neck nonunion"
+   ]
+  },
+  "R1": {
+   "text": "The superior gluteal nerve runs in the plane between gluteus medius and minimus about 5 cm above the greater trochanter tip.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "In the direct lateral approach the femoral nerve is at risk from retractors levered over the anterior acetabular rim; keep the anterior retractor on bone at the rim, not deep into psoas.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R3": {
+   "text": "In the posterior approach gluteus maximus is split, the leg internally rotated, piriformis and the short external rotators released with the capsule as a tagged flap that shields the sciatic nerve, and the hip dislocated in flexion, adduction and internal rotation.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R4": {
+   "text": "After a posterior approach, repair of the capsule and short rotators to the trochanter through drill holes and posterior hip precautions (no flexion past 90 degrees, adduction or internal rotation) reduce dislocation.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  }
+ },
+ "common": {
+  "plan": "Hemiarthroplasty for a displaced femoral neck fracture in an older patient, via Hardinge or posterior approach: remove the head, implant the stem, match head size, and repair the soft tissues.",
+  "indication": [
+   {
+    "text": "Displaced or unstable femoral neck fracture in an older adult where arthroplasty beats fixation because fixation carries high nonunion and revision rates.",
+    "cite": [
+     "D1",
+     "F1"
+    ]
+   },
+   {
+    "text": "Hemi suits non-ambulatory, multimorbid patients with short life expectancy. Healthy, independent community ambulators generally get THA.",
+    "cite": [
+     "F9",
+     "F2"
+    ]
+   },
+   {
+    "text": "Poor acetabular cartilage favors THA over hemi.",
+    "cite": [
+     "D7"
+    ]
+   }
+  ],
+  "setup": [
+   {
+    "text": "Lateral decubitus on pegboard or positioner, pelvis square, operative leg prepped free for dislocation and trial reduction.",
+    "cite": [
+     "A2",
+     "K"
+    ]
+   },
+   {
+    "text": "A sterile leg bag on the anterior side of the table receives the leg for dislocation and femoral prep.",
+    "cite": [
+     "K"
+    ]
+   },
+   {
+    "text": "Mark the greater trochanter; it is the incision center and the abductor repair site.",
+    "cite": [
+     "D14"
+    ]
+   },
+   {
+    "text": "Have the hemi system with head trials, a head caliper, cement setup or broaches, and heavy suture for bone tunnels or anchors.",
+    "cite": [
+     "D7",
+     "D24",
+     "K"
+    ]
+   },
+   {
+    "text": "Aim to operate within 24 hours of admission; delay beyond 4 days raises mortality.",
+    "cite": [
+     "F11",
+     "F22"
+    ]
+   }
+  ],
+  "approach": {
+   "name": "Direct lateral (Hardinge/transgluteal) by default; posterior approach in its own variant",
+   "incision": {
+    "text": "Longitudinal incision centered over the greater trochanter, extended distally along the femur as needed; curve it posteriorly above the trochanter for the posterior approach.",
+    "cite": [
+     "A3",
+     "D8",
+     "R3"
+    ]
+   },
+   "intervals": [
+    {
+     "text": "Superficial: split the IT band/fascia lata in line with its fibers and the skin incision.",
+     "cite": [
+      "D16",
+      "A4"
+     ]
+    },
+    {
+     "text": "Hardinge deep: split the anterior gluteus medius in line with its fibers through gluteus minimus, carried distally into vastus lateralis as one sleeve.",
+     "cite": [
+      "A5",
+      "A1"
+     ]
+    },
+    {
+     "text": "Hardinge: limit the proximal gluteus medius split to 3-5 cm above the GT.",
+     "cite": [
+      "D2",
+      "D8"
+     ]
+    },
+    {
+     "text": "Hardinge has no internervous plane; it is a transgluteal split.",
+     "cite": [
+      "A1"
+     ]
+    },
+    {
+     "text": "Posterior: split gluteus maximus in line with its fibers; release the short rotators and capsule as a tagged flap.",
+     "cite": [
+      "R3"
+     ]
+    }
+   ],
+   "exposure": [
+    {
+     "text": "Hardinge: elevate the anterior gluteus medius/minimus and anterior vastus lateralis off the GT as a continuous flap.",
+     "cite": [
+      "D3",
+      "D9"
+     ]
+    },
+    {
+     "text": "Expose the anterior capsule and femoral neck, then release the capsule as needed to deliver the head.",
+     "cite": [
+      "D23"
+     ]
+    },
+    {
+     "text": "Dislocate into the leg bag: anteriorly with flexion, adduction and external rotation for Hardinge; posteriorly with flexion, adduction and internal rotation for posterior.",
+     "cite": [
+      "K",
+      "R3"
+     ]
+    },
+    {
+     "text": "Hardinge: keep posterior dissection limited; the short external rotators can usually be preserved.",
+     "cite": [
+      "D5"
+     ]
+    }
+   ]
+  },
+  "steps": [
+   {
+    "title": "Superficial exposure",
+    "text": "Incise over the GT, split the IT band in line with its fibers, place a Charnley retractor, and identify the gluteus medius insertion and the vastus ridge.",
+    "cite": [
+     "D8",
+     "A4",
+     "K"
+    ]
+   },
+   {
+    "title": "Deep exposure",
+    "text": "Hardinge: split anterior medius and vastus no more than 3-5 cm above the GT and elevate one tagged flap. Posterior: tag and release rotators and capsule.",
+    "cite": [
+     "D2",
+     "D9",
+     "R3",
+     "K"
+    ]
+   },
+   {
+    "title": "Capsulotomy and head removal",
+    "text": "Open the capsule, dislocate into the bag (anterior for Hardinge, posterior for posterior approach), and extract the head with a corkscrew. Clear ligamentum teres remnants and fragments.",
+    "cite": [
+     "D23",
+     "R3",
+     "K"
+    ]
+   },
+   {
+    "title": "Size the head",
+    "text": "Measure the extracted head with the caliper and trial it in the native acetabulum. Do not ream.",
+    "cite": [
+     "D7"
+    ]
+   },
+   {
+    "title": "Neck cut",
+    "text": "Recut the neck to the templated height above the lesser trochanter using the stem trial as a guide.",
+    "cite": [
+     "D7",
+     "K"
+    ]
+   },
+   {
+    "title": "Femoral preparation",
+    "text": "Use a box chisel, then a lateralizing canal finder, then broach up in sizes with correct anteversion. Keep posterior retraction gentle.",
+    "cite": [
+     "D19",
+     "K"
+    ]
+   },
+   {
+    "title": "Trial reduction",
+    "text": "Reduce with the trial head and neck. Check leg length against the other knee, check offset, and check stability in extension-external rotation and flexion-internal rotation.",
+    "cite": [
+     "D7",
+     "D20",
+     "K"
+    ]
+   },
+   {
+    "title": "Final implants",
+    "text": "Implant the definitive stem (cemented or press-fit per variant), impact the head, reduce, and confirm stability again.",
+    "cite": [
+     "D24",
+     "K"
+    ]
+   },
+   {
+    "title": "Soft-tissue repair and closure",
+    "text": "Hardinge: repair the anterior sleeve to the GT through bone tunnels or anchors. Posterior: repair capsule and rotators through trochanteric drill holes. Then close in layers.",
+    "cite": [
+     "D6",
+     "D24",
+     "A12",
+     "R4"
+    ]
+   }
+  ],
+  "decisions": [
+   {
+    "title": "Hemi or THA?",
+    "text": "For an active, independent, cognitively intact patient, consider THA for better function. Hemi has the lower dislocation rate.",
+    "cite": [
+     "F2",
+     "F14",
+     "F3",
+     "F27"
+    ]
+   },
+   {
+    "title": "Cemented or uncemented?",
+    "text": "Cemented gives fewer early periprosthetic fractures, better mobility and quality of life, and fewer aseptic revisions.",
+    "cite": [
+     "F6",
+     "F15",
+     "F26",
+     "F28"
+    ]
+   },
+   {
+    "title": "Which approach?",
+    "text": "Hardinge has fewer dislocations after hemi; the posterior approach spares the abductors but needs a capsule-rotator repair and posterior precautions.",
+    "cite": [
+     "D1",
+     "F17",
+     "R4"
+    ]
+   },
+   {
+    "title": "Head size",
+    "text": "Match the native head and acetabulum. Too small or too large a head risks instability and poor function.",
+    "cite": [
+     "D7",
+     "D20"
+    ]
+   },
+   {
+    "title": "Release rotators in Hardinge?",
+    "text": "Preserve the short external rotators unless exposure for femoral prep demands partial release.",
+    "cite": [
+     "D5"
+    ]
+   },
+   {
+    "title": "Repair fixation",
+    "text": "Use bone tunnels or anchors for the Hardinge abductor sleeve, especially in osteoporotic trochanteric bone.",
+    "cite": [
+     "D6",
+     "D24"
+    ]
+   }
+  ],
+  "danger": [
+   {
+    "structure": "Superior gluteal nerve (Hardinge)",
+    "when": "Proximal gluteus medius split; it runs between medius and minimus about 5 cm above the GT.",
+    "protect": "Stop the split 3-5 cm above the GT. Consider a stay suture at the apex to prevent the split propagating.",
+    "cite": [
+     "R1",
+     "D25",
+     "D17",
+     "K"
+    ]
+   },
+   {
+    "structure": "Abductor mechanism (Hardinge)",
+    "when": "Flap elevation and closure",
+    "protect": "Elevate as a thick continuous sleeve and repair securely to bone. Failure causes Trendelenburg gait.",
+    "cite": [
+     "D12",
+     "D18",
+     "D26",
+     "A8"
+    ]
+   },
+   {
+    "structure": "Sciatic nerve",
+    "when": "Posterior approach rotator release, or posterior retraction during broaching in any approach.",
+    "protect": "Keep posterior dissection limited and retraction gentle. Injury causes foot drop.",
+    "cite": [
+     "D11",
+     "D19",
+     "D27",
+     "R3"
+    ]
+   },
+   {
+    "structure": "Greater trochanter",
+    "when": "Exposure, broaching and stem insertion",
+    "protect": "Lateralize the canal entry, avoid varus, and handle osteoporotic bone gently. Fracture also ruins the repair site.",
+    "cite": [
+     "D13",
+     "D28",
+     "K"
+    ]
+   },
+   {
+    "structure": "Femoral nerve",
+    "when": "Hardinge: retractor levered over the anterior acetabular rim.",
+    "protect": "Keep the anterior retractor on bone inside the capsule at the rim, not deep into psoas.",
+    "cite": [
+     "R2"
+    ]
+   }
+  ],
+  "postop": {
+   "immobilization": "No brace. Use an abduction pillow in bed if the attending wants it.",
+   "weight_bearing": "Weight bearing as tolerated with walker from post-op day 0-1.",
+   "motion": "Hardinge: no active abduction and no extension plus external rotation for 6 weeks. Posterior: avoid flexion past 90 degrees, adduction and internal rotation.",
+   "dvt": "Chemoprophylaxis per institutional hip fracture protocol (LMWH or aspirin), started post-op day 1, plus mechanical compression.",
+   "follow_up": "Wound check at 2 weeks. AP pelvis and lateral hip X-rays at 6 weeks.",
+   "red_flags": [
+    "Leg shortened and rotated (internally after posterior, externally after Hardinge), or new pain on movement: suspect dislocation, get X-ray",
+    "New foot drop: suspect sciatic injury",
+    "Wound drainage beyond 5 days or fever: suspect infection",
+    "Delirium or acute confusion: start medical work-up",
+    "Calf swelling or dyspnea: suspect DVT/PE"
+   ],
+   "ask_attending": [
+    "Abductor-repair precautions for 6 weeks or none?",
+    "Aspirin or LMWH, and for how long?",
+    "Bone tunnels or anchors for the repair?",
+    "Drain or no drain?"
+   ],
+   "cite": [
+    "D21",
+    "F21",
+    "F8",
+    "K",
+    "R4"
+   ]
+  },
+  "must_know": [
+   {
+    "text": "Hardinge split must stop 3-5 cm above the GT to protect the superior gluteal nerve.",
+    "cite": [
+     "D2",
+     "D4",
+     "D25"
+    ]
+   },
+   {
+    "text": "Hardinge: secure abductor repair to the GT prevents Trendelenburg gait. Posterior: capsule-rotator repair lowers dislocation.",
+    "cite": [
+     "D6",
+     "D18",
+     "R4"
+    ]
+   },
+   {
+    "text": "Acetabulum is not reamed. Size the head to the native acetabulum.",
+    "cite": [
+     "D7"
+    ]
+   },
+   {
+    "text": "Cemented stems: fewer early periprosthetic fractures, better mobility, fewer aseptic revisions.",
+    "cite": [
+     "F6",
+     "F15",
+     "F28"
+    ]
+   },
+   {
+    "text": "Active independent patients get THA. THA has more dislocations than hemi.",
+    "cite": [
+     "F2",
+     "F3",
+     "F9"
+    ]
+   },
+   {
+    "text": "Surgery within 24 hours reduces mortality. One-year mortality is 20% or more.",
+    "cite": [
+     "F11",
+     "F10"
+    ]
+   },
+   {
+    "text": "Posterior approach raises hemi dislocation rates.",
+    "cite": [
+     "F17"
+    ]
+   }
+  ],
+  "oral_questions": [
+   {
+    "q": "Where is the superior gluteal nerve and how far can you split medius?",
+    "a": "It runs between gluteus medius and minimus about 5 cm above the GT tip. Split no more than 3-5 cm proximal to the tip.",
+    "cite": [
+     "R1",
+     "D2"
+    ]
+   },
+   {
+    "q": "Why hemi and not fixation in this patient?",
+    "a": "Displaced neck fractures in the elderly have high nonunion and revision rates after fixation.",
+    "cite": [
+     "F1"
+    ]
+   },
+   {
+    "q": "Who should get a THA instead?",
+    "a": "Active, healthy, independent community ambulators, especially without dementia; they get better function scores.",
+    "cite": [
+     "F2",
+     "F9",
+     "F14"
+    ]
+   },
+   {
+    "q": "Why cement the stem?",
+    "a": "Fewer early periprosthetic fractures, better short-term mobility and quality of life, and fewer aseptic revisions.",
+    "cite": [
+     "F6",
+     "F15",
+     "F26",
+     "F28"
+    ]
+   },
+   {
+    "q": "What happens if the abductor repair fails or the nerve is cut?",
+    "a": "Abductor insufficiency with Trendelenburg gait and poor function.",
+    "cite": [
+     "D18",
+     "D25"
+    ]
+   },
+   {
+    "q": "What predicts walking aid use at 2 years?",
+    "a": "Timed Up and Go score at about 3 weeks post-op.",
+    "cite": [
+     "F8"
+    ]
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "cemented",
+   "label": "Cemented hemiarthroplasty (Hardinge)",
+   "your_case": "Elderly displaced femoral neck fracture, cemented stem with unipolar or bipolar head.",
+   "match_terms": [
+    "cemented",
+    "cement",
+    "bipolar",
+    "unipolar",
+    "hardinge",
+    "direct lateral"
+   ],
+   "is_default": true,
+   "plan": "Hardinge approach with a cemented stem for the fixation and mobility advantages in osteoporotic bone.",
+   "approach_name": "Direct lateral (Hardinge)",
+   "approach_notes": [],
+   "critical_moments": [
+    {
+     "step": "Prepare the canal and pressurize the cement: lavage and dry the canal, place a restrictor, deliver cement retrograde with a gun, then pressurize.",
+     "check": "Mantle is continuous without voids. Anesthesia is warned before cement and monitors blood pressure and saturation.",
+     "mistake": "A wet canal or poor pressurization gives a thin, voided mantle and early loosening.",
+     "cite": [
+      "F28",
+      "K"
+     ]
+    },
+    {
+     "step": "Insert the stem at the trialed height and anteversion and hold it still until the cement cures.",
+     "check": "Stem shoulder sits at the trialed height, version matches the trial, and leg length matches the trial.",
+     "mistake": "Malposition or varus stem causes instability or leg length discrepancy.",
+     "cite": [
+      "D20",
+      "K"
+     ]
+    },
+    {
+     "step": "Repair the abductor sleeve to the GT through bone tunnels or anchors.",
+     "check": "Flap sits flush on the trochanter and holds with gentle passive adduction.",
+     "mistake": "A loose repair causes Trendelenburg gait.",
+     "cite": [
+      "D6",
+      "D18",
+      "D24"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Unipolar or bipolar head?",
+     "text": "Ask the attending which head they use. Size it to the native acetabulum either way.",
+     "cite": [
+      "D7",
+      "K"
+     ]
+    }
+   ],
+   "danger": [],
+   "weight_bearing": "",
+   "postop_notes": []
+  },
+  {
+   "id": "uncemented",
+   "label": "Uncemented press-fit hemiarthroplasty (Hardinge)",
+   "your_case": "Good bone stock or a cardiopulmonary concern with cement, press-fit stem.",
+   "match_terms": [
+    "uncemented",
+    "press fit",
+    "cementless",
+    "porous"
+   ],
+   "is_default": false,
+   "plan": "Hardinge approach with a press-fit stem, accepting a higher early periprosthetic fracture risk.",
+   "approach_name": "Direct lateral (Hardinge)",
+   "approach_notes": [],
+   "critical_moments": [
+    {
+     "step": "Broach up sequentially to a stable fit, seating each broach with controlled mallet blows.",
+     "check": "Broach stops advancing and is rotationally stable. Calcar and trochanter are intact.",
+     "mistake": "Over-broaching or a forceful varus path causes calcar or GT fracture. Cemented stems carry less early fracture risk.",
+     "cite": [
+      "F6",
+      "D28",
+      "K"
+     ]
+    },
+    {
+     "step": "Impact the final stem to the broach height.",
+     "check": "Stem seats at the broach level. Leg length and stability match the trial.",
+     "mistake": "An undersized or proud stem subsides, leaving instability or a leg length discrepancy.",
+     "cite": [
+      "D20",
+      "K"
+     ]
+    },
+    {
+     "step": "Repair the abductor sleeve to the GT.",
+     "check": "Secure flush repair.",
+     "mistake": "A failed repair causes abductor insufficiency.",
+     "cite": [
+      "D6",
+      "D26"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Convert to cement?",
+     "text": "If the calcar cracks or press-fit stability is poor, consider cerclage and switching to a cemented stem.",
+     "cite": [
+      "F6",
+      "K"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Calcar/proximal femur",
+     "when": "Broaching and final impaction",
+     "protect": "Lateralize the entry and stop when the broach is stable. Check fluoro if in doubt.",
+     "cite": [
+      "F6",
+      "D28",
+      "K"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Obtain a post-op X-ray to rule out an occult periprosthetic fracture.",
+     "cite": [
+      "F6",
+      "K"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "posterior_approach",
+   "label": "Posterior approach hemiarthroplasty (cemented or press-fit)",
+   "your_case": "Hemiarthroplasty through the posterior (Southern/Moore) approach: short external rotators and capsule released and repaired; cemented or press-fit stem.",
+   "match_terms": [
+    "posterior",
+    "posterior approach",
+    "posterolateral",
+    "southern",
+    "moore",
+    "short external rotators",
+    "rotator repair",
+    "capsular repair"
+   ],
+   "is_default": false,
+   "plan": "Through a posterior approach, tag and release the short rotators and capsule, dislocate posteriorly, implant the stem, then repair capsule and rotators to the trochanter.",
+   "approach_name": "Posterior (Southern/Moore) approach",
+   "approach_notes": [
+    {
+     "text": "Incision curved over the posterior trochanter; split fascia lata and gluteus maximus in line with their fibers.",
+     "cite": [
+      "R3"
+     ]
+    },
+    {
+     "text": "Internally rotate; tag piriformis and the short rotators and release them with the posterior capsule off the trochanter as a flap that covers the sciatic nerve.",
+     "cite": [
+      "R3",
+      "D5"
+     ]
+    },
+    {
+     "text": "Dislocate posteriorly with flexion, adduction and internal rotation.",
+     "cite": [
+      "R3"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Release the short rotators close to the trochanter with the leg internally rotated.",
+     "check": "Rotator flap tagged and reflected over the sciatic nerve; no retractor levered onto the nerve.",
+     "mistake": "Sciatic nerve stretched or compressed by posterior retractors, causing foot drop.",
+     "cite": [
+      "R3",
+      "D27",
+      "D19"
+     ]
+    },
+    {
+     "step": "Trial with posterior stability checks.",
+     "check": "Stable at 90 degrees flexion with adduction and internal rotation, and in extension-external rotation; leg length matches.",
+     "mistake": "Retroverted stem or undersized head causes posterior dislocation.",
+     "cite": [
+      "F17",
+      "D7",
+      "D20",
+      "R4"
+     ]
+    },
+    {
+     "step": "Repair the posterior capsule and short rotators to the trochanter through drill holes.",
+     "check": "Repair holds with gentle internal rotation.",
+     "mistake": "Skipping the posterior repair raises dislocation risk.",
+     "cite": [
+      "R4"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Cemented or press-fit?",
+     "text": "Same choice as the Hardinge variants; cement gives fewer early periprosthetic fractures in osteoporotic bone.",
+     "cite": [
+      "F6",
+      "F15"
+     ]
+    },
+    {
+     "title": "Posterior wall deficiency?",
+     "text": "Posterior acetabular wall insufficiency raises dislocation risk through this approach; discuss approach or THA with the attending.",
+     "cite": [
+      "F29"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Sciatic nerve",
+     "when": "Rotator release and posterior retraction.",
+     "protect": "Release rotators at the trochanter with the leg internally rotated; use the rotator flap as a cushion.",
+     "cite": [
+      "D11",
+      "D27",
+      "R3"
+     ]
+    },
+    {
+     "structure": "Posterior soft-tissue repair",
+     "when": "Release and closure.",
+     "protect": "Release as a tagged flap and repair through trochanteric drill holes.",
+     "cite": [
+      "R4"
+     ]
+    }
+   ],
+   "weight_bearing": "Weight bearing as tolerated with walker from post-op day 0-1.",
+   "postop_notes": [
+    {
+     "text": "Posterior hip precautions (no flexion past 90 degrees, adduction or internal rotation) for about 6 weeks, per attending.",
+     "cite": [
+      "R4"
+     ]
+    },
+    {
+     "text": "Posterior dislocation presents with a short, internally rotated leg.",
+     "cite": [
+      "R4"
+     ]
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  "No evidence on bone cement implantation syndrome; review it and confirm the cementing protocol with anesthesia.",
+  "Weight bearing, DVT regimen and hip precautions are not in the evidence; values given are typical practice.",
+  "No evidence on unipolar vs bipolar head outcomes.",
+  "No evidence on neck-cut height, femoral version targets or templating specifics.",
+  "Posterior approach is built as a variant from F17, F29 and reviewer lines; the anterolateral approach is not built as a variant."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 34
+  }
+ ]
+}

@@ -1,0 +1,1791 @@
+{
+ "format_version": 1,
+ "slug": "radial_head_fracture_orif",
+ "status": "ai_brief",
+ "prompt_version": "brief-v1",
+ "model": "claude-haiku-5-5",
+ "generated_at": "2026-12-09T04:57:11Z",
+ "evidence_base": "ai_draft",
+ "approach_ids": [
+  "forearm_lateral_proximal_radius",
+  "proximal_forearm_anterior",
+  "proximal_forearm_lateral_kocher_kaplan"
+ ],
+ "evidence": {
+  "D1": {
+   "text": "Operative treatment is indicated for a displaced fracture, a mechanical block to motion, or elbow or forearm instability. Minimally displaced fractures without a block are not ORIF candidates.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: radial-head-fractures — Operative indications for ORIF in displaced radial head fractures"
+   ]
+  },
+  "D2": {
+   "text": "Displaced partial articular (Mason II) fractures with a mechanical block to forearm rotation or displacement >2 mm are indicated for ORIF. A true mechanical block warrants surgery regardless of fragment size.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: radial-head-fractures — Displaced partial articular radial head fracture (Mason II): indication for ORIF",
+    "AAOS ROCK: Radial Head and Neck Fractures (p.11)"
+   ]
+  },
+  "D3": {
+   "text": "ORIF is reasonable for minimally comminuted fractures with 3 or fewer articular fragments. Outcomes are worse with more than 3 fragments, where arthroplasty is generally preferred.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: radial-head-fractures — Fragment-count threshold for ORIF versus radial head arthroplasty"
+   ]
+  },
+  "D4": {
+   "text": "Decision-making weighs fragment number, displacement, comminution, stability, osteopenia and radiocapitellar malalignment.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: radial-head-fractures — Factors guiding surgical decision-making in radial head fractures"
+   ]
+  },
+  "D5": {
+   "text": "With a concomitant elbow dislocation or terrible triad, the radial head must be fixed or replaced because it is an important stabilizer of the elbow.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: terrible-triad-injury-elbow — Radial head ORIF versus arthroplasty selection in terrible triad injuries",
+    "AAOS ROCK: Radial Head and Neck Fractures (p.11)"
+   ]
+  },
+  "D6": {
+   "text": "In Essex-Lopresti injury (radial head fracture + DRUJ injury + interosseous membrane disruption), the head should be fixed or replaced to prevent proximal radial migration.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: radial-head-fractures — Essex-Lopresti radial head management: fixation or replacement rather than excision",
+    "Orthobullets: radial-head-fractures — Essex-Lopresti injury definition and required components"
+   ]
+  },
+  "D7": {
+   "text": "Excision is contraindicated with elbow instability (dislocation or ligamentous injury) or longitudinal forearm instability.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: terrible-triad-injury-elbow — Radial head excision contraindication in elbow instability",
+    "Orthobullets: radial-head-fractures — Radial head excision: when it is contraindicated versus acceptable"
+   ]
+  },
+  "D8": {
+   "text": "In Mason type III fractures, ORIF has been associated with better pain and functional outcomes than resection.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: radial-head-fractures — Mason type III radial head fractures: resection versus arthroplasty versus ORIF"
+   ]
+  },
+  "D9": {
+   "text": "Contraindication: medical comorbidities that prevent safe surgical management.",
+   "kind": "draft:indications",
+   "source": [
+    "AAOS ROCK: Radial Head and Neck Fractures (p.11)"
+   ]
+  },
+  "D10": {
+   "text": "Position supine, lateral or prone with a tourniquet. The choice depends on concomitant injuries and the need for other procedures.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "AAOS ROCK: Radial Head and Neck Fractures (p.11)"
+   ]
+  },
+  "D11": {
+   "text": "For an isolated lateral approach, position supine with the arm on a hand table or across the chest and the forearm pronated.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Lateral approach to the proximal radius"
+   ]
+  },
+  "D12": {
+   "text": "Use general anesthesia and/or a regional brachial plexus block, per anesthesia and surgeon preference.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D13": {
+   "text": "Pad pressure points, apply a tourniquet high on the upper arm, and give prophylactic antibiotics before inflation.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D14": {
+   "text": "Place fluoroscopy at the head or foot per surgeon preference. Confirm AP and lateral elbow views are obtainable before prepping.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "AAOS ROCK: Radial Head and Neck Fractures (p.11)"
+   ]
+  },
+  "D15": {
+   "text": "Mark the lateral epicondyle, the radial head and the elbow joint line.",
+   "kind": "draft:approach",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Lateral approach to the proximal radius"
+   ]
+  },
+  "D16": {
+   "text": "Incision: start about 2 cm proximal to the lateral epicondyle and continue over the radial head to about 5 cm distal to the joint.",
+   "kind": "draft:approach",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Lateral approach to the proximal radius"
+   ]
+  },
+  "D17": {
+   "text": "Kocher interval: between anconeus and ECU. A fat stripe under the fascia helps identify the plane. This interval is posterior and places the LUCL at greater risk.",
+   "kind": "draft:approach",
+   "source": [
+    "Orthobullets: radial-head-lateral-approach — Kaplan versus Kocher interval and lateral ulnar collateral ligament risk",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Lateral approach to the proximal radius"
+   ]
+  },
+  "D18": {
+   "text": "Kaplan interval: between ED and ECRB. It is more anterior and lowers LUCL risk, but the PIN is at risk.",
+   "kind": "draft:approach",
+   "source": [
+    "Orthobullets: radial-head-lateral-approach — Kaplan versus Kocher interval and lateral ulnar collateral ligament risk",
+    "Orthobullets: radial-head-lateral-approach — PIN injury risk by lateral elbow approach"
+   ]
+  },
+  "D19": {
+   "text": "Deep: elevate the muscles off the capsule, then incise the capsule and annular ligament anterior to the equator of the radial head to spare the LUCL.",
+   "kind": "draft:approach",
+   "source": [
+    "Orthobullets: radial-head-lateral-approach — Kaplan versus Kocher interval and lateral ulnar collateral ligament risk",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Lateral approach to the proximal radius"
+   ]
+  },
+  "D20": {
+   "text": "If the fracture extends through the bicipital tuberosity, the Kocher interval would need excessive dissection. The Kaplan approach exposes the head, neck and proximal shaft.",
+   "kind": "draft:approach",
+   "source": [
+    "Orthobullets: radial-head-fractures — Radial head approach selection when fracture extends through bicipital tuberosity"
+   ]
+  },
+  "D21": {
+   "text": "A lateral epicondyle osteotomy variant preserves the collateral ligaments and common extensor origin but requires fixation of the fragment at closure.",
+   "kind": "draft:approach",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Lateral approach to the proximal radius"
+   ]
+  },
+  "D22": {
+   "text": "After the examination under anesthesia, exsanguinate and inflate the tourniquet. Expose the joint with the forearm pronated.",
+   "kind": "draft:key_steps",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D23": {
+   "text": "If the LCL complex is already avulsed from the lateral epicondyle, use the traumatic window and tag the ligament for later repair.",
+   "kind": "draft:key_steps",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D24": {
+   "text": "Evacuate the hematoma, irrigate, inspect the capitellum, and account for all fragments, including any displaced into the joint.",
+   "kind": "draft:key_steps",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D25": {
+   "text": "Reduce the fragments anatomically and hold them provisionally with Kirschner wires.",
+   "kind": "draft:key_steps",
+   "source": [
+    "AAOS ROCK: Radial Head and Neck Fractures (p.16)"
+   ]
+  },
+  "D26": {
+   "text": "Fix with compression screws: parallel to the joint for partial articular fractures, or aimed off-axis into the medullary canal for complete articular fractures.",
+   "kind": "draft:key_steps",
+   "source": [
+    "AAOS ROCK: Radial Head and Neck Fractures (p.16)",
+    "Orthobullets: radial-head-fractures — Operative technique for fixing radial head fractures via Kocher approach"
+   ]
+  },
+  "D27": {
+   "text": "If a plate is needed for neck involvement, contour a low-profile mini-fragment plate and apply it in the safe zone with the forearm in neutral rotation.",
+   "kind": "draft:key_steps",
+   "source": [
+    "AAOS ROCK: Radial Head and Neck Fractures (p.16)",
+    "Orthobullets: radial-head-lateral-approach — Forearm rotation during radial head plate application"
+   ]
+  },
+  "D28": {
+   "text": "If stable fixation cannot be ensured or comminution exceeds 3 fragments, convert to radial head arthroplasty.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: radial-head-fractures — Fragment-count threshold for ORIF versus radial head arthroplasty",
+    "Orthobullets: radial-head-fractures — Radial head arthroplasty for unreconstructable comminuted fractures"
+   ]
+  },
+  "D29": {
+   "text": "With a fracture-dislocation, repair the LUCL to its humeral origin with bone tunnels or suture anchors, tensioned at 90° flexion with forearm pronation.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: lateral-ulnar-collateral-ligament-injury-plri — Valgus posterolateral rotatory dislocation lateral ligament repair technique",
+    "Orthobullets: lateral-ulnar-collateral-ligament-injury-plri — LUCL repair in terrible triad and radial head fracture-dislocations"
+   ]
+  },
+  "D30": {
+   "text": "Repair the annular ligament and lateral capsule, protect the LUCL, and close fascia, subcutaneous tissue and skin in layers.",
+   "kind": "draft:key_steps",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Lateral approach to the proximal forearm (Kocher/Kaplan)",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Lateral approach to the proximal radius"
+   ]
+  },
+  "D31": {
+   "text": "Posterior interosseous nerve (PIN): a branch of the radial nerve that wraps around the radial neck within the supinator. It is at risk with both the Kocher and Kaplan approaches.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "Orthobullets: radial-head-fractures — Posterior interosseous nerve risk in radial head posterolateral approach",
+    "Orthobullets: radial-head-lateral-approach — PIN injury risk by lateral elbow approach"
+   ]
+  },
+  "D32": {
+   "text": "Protect the PIN with full forearm pronation, which moves the nerve away from the operative field.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "Orthobullets: radial-head-lateral-approach — Forearm position to protect the PIN during lateral and posterolateral elbow approaches"
+   ]
+  },
+  "D33": {
+   "text": "The PIN is endangered by dissection distal to the annular ligament, distal or anterior extension, and aberrant retractors. Dissect the supinator off the radius and minimize radial-sided retraction.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "Orthobullets: radial-head-lateral-approach — Intraoperative measures that reduce PIN injury during proximal forearm exposure",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Lateral approach to the proximal radius"
+   ]
+  },
+  "D34": {
+   "text": "LUCL: lies posterior, running from the lateral epicondyle to the supinator crest. Over-dissection posterior to the radial head equator can injure it.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "Orthobullets: radial-head-lateral-approach — Kaplan versus Kocher interval and lateral ulnar collateral ligament risk",
+    "Orthobullets: lateral-ulnar-collateral-ligament-injury-plri — Iatrogenic LUCL injury during lateral epicondylitis debridement"
+   ]
+  },
+  "D35": {
+   "text": "Radial nerve: lies over the anterolateral capsule and is endangered by excessive anterior capsular incision.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Lateral approach to the proximal radius",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Lateral approach to the proximal radius"
+   ]
+  },
+  "D36": {
+   "text": "Most fractures can be fixed through the Kocher approach with headless compression screws or a short mini-fragment plate.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: radial-head-fractures — Operative technique for fixing radial head fractures via Kocher approach"
+   ]
+  },
+  "D37": {
+   "text": "Screws are preferred over plates to minimize impingement in the proximal radioulnar joint (PRUJ).",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "AAOS ROCK: Radial Head and Neck Fractures (p.16)"
+   ]
+  },
+  "D38": {
+   "text": "Safe zone: the nonarticulating arc between the radial styloid and Lister's tubercle (about 90°). Hardware placed there avoids impingement on the proximal ulna.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: radial-head-lateral-approach — Radial head safe zone for plate placement between radial styloid and Lister's tubercle",
+    "Orthobullets: radial-head-fractures — Radial head fixation hardware: nonarticulating safe zone"
+   ]
+  },
+  "D39": {
+   "text": "Radial head arthroplasty, usually a metal implant, is a reasonable option for severely comminuted, unreconstructable fractures, especially with elbow instability.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: radial-head-fractures — Radial head arthroplasty for unreconstructable comminuted fractures",
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.743)"
+   ]
+  },
+  "D40": {
+   "text": "Bipolar prostheses with press-fit stems are associated with increased dislocation rates, especially in terrible triad injuries.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: terrible-triad-injury-elbow — Bipolar radial head prosthesis dislocation risk in terrible triad injuries"
+   ]
+  },
+  "D41": {
+   "text": "Excision is uncommon and best considered salvage. It increases the carrying angle and allows proximal radial migration.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "AAOS ROCK: Radial Head and Neck Fractures (p.16)",
+    "Orthobullets: radial-head-fractures — Radial head excision and resection indications and outcomes"
+   ]
+  },
+  "D42": {
+   "text": "Examination under anesthesia: lateral pivot shift. Supine, arm overhead, forearm supinated; flex from extension with valgus and axial load. A positive test suggests a torn LUCL.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "Orthobullets: lateral-ulnar-collateral-ligament-injury-plri — Lateral pivot shift test performance and interpretation",
+    "Orthobullets: lateral-ulnar-collateral-ligament-injury-plri — PLRI clinical diagnostic tests and examination context"
+   ]
+  },
+  "D43": {
+   "text": "Take the forearm through full rotation to confirm there is no mechanical block and the hardware does not articulate with the PRUJ.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "AAOS ROCK: Radial Head and Neck Fractures (p.16)"
+   ]
+  },
+  "D44": {
+   "text": "Fluoroscopy: confirm articular reduction and that screws do not penetrate the joint on AP, lateral and rotational radial head views.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D45": {
+   "text": "If interosseous membrane injury is suspected, perform the radius pull test. Proximal translation >3 mm is abnormal.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "Orthobullets: radial-head-fractures — Essex-Lopresti radial head management: fixation or replacement rather than excision",
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.744)"
+   ]
+  },
+  "D46": {
+   "text": "With arthroplasty, check overstuffing by direct visualization of the lateral ulnohumeral joint with and without the trial. Medial radiographic gapping appears only with about 6 mm or more of overlengthening.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "Orthobullets: radial-head-fractures — Radial head arthroplasty overstuffing detection"
+   ]
+  },
+  "D47": {
+   "text": "In fracture-dislocations, perform a final range-of-motion stability test before closure.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "Orthobullets: terrible-triad-injury-elbow — Intraoperative final stability testing before closure"
+   ]
+  },
+  "D48": {
+   "text": "Fixation has a higher failure rate with elbow instability, and associated dislocation makes fixation less likely to succeed. Have arthroplasty available.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "AAOS ROCK: Radial Head and Neck Fractures (p.16)",
+    "Orthobullets: radial-head-fractures — Fragment-count threshold for ORIF versus radial head arthroplasty"
+   ]
+  },
+  "D49": {
+   "text": "Hardware placed outside the safe zone impinges on the ulna and blocks forearm rotation.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: radial-head-fractures — Radial head fixation hardware: nonarticulating safe zone",
+    "Orthobullets: radial-head-lateral-approach — Radial head safe zone for plate placement between radial styloid and Lister's tubercle"
+   ]
+  },
+  "D50": {
+   "text": "Essex-Lopresti injuries are frequently missed. Check for wrist tenderness, obtain forearm/wrist films, and compare ulnar variance with the contralateral side.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: radial-head-fractures — Essex-Lopresti injury recognition and diagnosis"
+   ]
+  },
+  "D51": {
+   "text": "Excising the head in an unstable elbow leaves persistent posterolateral laxity even with an intact LUCL.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: terrible-triad-injury-elbow — Radial head excision contraindication in elbow instability"
+   ]
+  },
+  "D52": {
+   "text": "Iatrogenic LUCL injury from overly posterior dissection can cause posterolateral rotatory instability (PLRI).",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: lateral-ulnar-collateral-ligament-injury-plri — PLRI non-traumatic causes: iatrogenic debridement and other causes",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Lateral approach to the proximal radius"
+   ]
+  },
+  "D53": {
+   "text": "PIN palsy presents as inability to extend the thumb. The Kaplan approach allows exploration and neurolysis.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: radial-head-lateral-approach — PIN palsy after lateral elbow approach: recognition and Kaplan exploration"
+   ]
+  },
+  "D54": {
+   "text": "Extensive radial neck dissection risks radioulnar synostosis and radial head AVN.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Pocket Pimped"
+   ]
+  },
+  "D55": {
+   "text": "Post-traumatic stiffness is the most common complication requiring reoperation after terrible triad fixation. Heterotopic ossification, arthritis, fixation failure and instability also occur.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: terrible-triad-injury-elbow — Terrible triad complications after ORIF"
+   ]
+  },
+  "D56": {
+   "text": "The goal is fixation stable enough for early range of motion. Casting does not allow reliable assessment of the wound and stability.",
+   "kind": "draft:postop",
+   "source": [
+    "Orthobullets: radial-head-fractures — Operative indications for ORIF in displaced radial head fractures",
+    "Orthobullets: terrible-triad-injury-elbow — Postoperative immobilization and goals after terrible triad fixation"
+   ]
+  },
+  "D57": {
+   "text": "Apply a well-padded splint briefly for soft-tissue rest, then start motion early, per surgeon preference.",
+   "kind": "draft:postop",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D58": {
+   "text": "Position the forearm in pronation if the LUCL was repaired with an intact MCL, and in neutral when both lateral and medial ligaments are injured.",
+   "kind": "draft:postop",
+   "source": [
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.617)",
+    "Orthobullets: lateral-ulnar-collateral-ligament-injury-plri — Post-reduction splint position after isolated versus combined lateral and medial ligament injury"
+   ]
+  },
+  "D59": {
+   "text": "After LUCL repair, emphasize active over passive motion; pronation and overhead positioning enhance stability.",
+   "kind": "draft:postop",
+   "source": [
+    "Orthobullets: lateral-ulnar-collateral-ligament-injury-plri — Active versus passive mobilization emphasis in the LUCL-deficient elbow",
+    "Orthobullets: lateral-ulnar-collateral-ligament-injury-plri — Forearm position during rehabilitation of the LUCL-deficient elbow"
+   ]
+  },
+  "D60": {
+   "text": "Avoid shoulder abduction and gravity-loaded varus positions for about 6-12 weeks after LUCL repair.",
+   "kind": "draft:postop",
+   "source": [
+    "Orthobullets: lateral-ulnar-collateral-ligament-injury-plri — Positions to avoid after LUCL repair or reconstruction"
+   ]
+  },
+  "D61": {
+   "text": "After terrible triad surgery, range of motion is typically begun by 48 hours.",
+   "kind": "draft:postop",
+   "source": [
+    "Orthobullets: terrible-triad-injury-elbow — Terrible triad surgical stabilization outcomes with early rehabilitation"
+   ]
+  },
+  "D62": {
+   "text": "Check the wound and remove sutures at about 10-14 days. Obtain serial radiographs to confirm maintained reduction; begin strengthening once healing is evident.",
+   "kind": "draft:postop",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D63": {
+   "text": "ORIF is indicated for displacement >2 mm, a mechanical block to motion, or instability.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D64": {
+   "text": "ORIF is reasonable for 3 or fewer articular fragments; with more than 3 fragments outcomes are worse and arthroplasty is generally preferred.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D65": {
+   "text": "Hardware belongs in the nonarticulating safe zone between the radial styloid and Lister's tubercle to avoid PRUJ impingement.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D66": {
+   "text": "The PIN wraps around the radial neck and is protected by full forearm pronation and by avoiding distal dissection and retraction.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D67": {
+   "text": "Stay anterior to the equator of the radial head to avoid iatrogenic LUCL injury and PLRI.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D68": {
+   "text": "Radial head fractures are osteoligamentous injuries; with a fracture-dislocation, a fixed or replaced head should be paired with LUCL repair.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D69": {
+   "text": "Never excise the radial head in an unstable elbow or an Essex-Lopresti injury.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D70": {
+   "text": "Radiocapitellar contact is critical for ulnohumeral stability, and the radial head is an important secondary stabilizer.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D71": {
+   "text": "Q: Describe the Mason classification. A: Type I: displaced <2 mm, no block. Type II: displaced >2 mm, possible block to rotation. Type III: comminuted and displaced, with block. Type IV: radial head fracture with elbow dislocation.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D72": {
+   "text": "Q: What are the indications for radial head ORIF? A: Displacement >2 mm, a mechanical block to motion, or elbow/forearm instability. A true block warrants surgery regardless of size.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D73": {
+   "text": "Q: When do you choose arthroplasty over ORIF? A: ORIF is reasonable for 3 or fewer articular fragments. With more than 3 fragments, or when stable fixation cannot be ensured, arthroplasty is generally preferred.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D74": {
+   "text": "Q: Where is the safe zone and how do you find it? A: The nonarticulating arc (about 90°) between the radial styloid and Lister's tubercle, localized by palpating those landmarks.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D75": {
+   "text": "Q: How do you position the forearm during exposure and during plating? A: Pronate during exposure to move the PIN away. Hold neutral during plate application so the plate sits on the bare area.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D76": {
+   "text": "Q: Compare the Kocher and Kaplan intervals. A: Kocher (anconeus-ECU) is posterior and risks the LUCL. Kaplan (ED-ECRB) is more anterior with lower LUCL risk. Both risk the PIN.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D77": {
+   "text": "Q: Most common associated injury, and where does it fail? A: The LCL complex, which usually avulses from its humeral origin on the lateral epicondyle.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D78": {
+   "text": "Q: What is an Essex-Lopresti injury, and why not excise the head? A: Radial head fracture plus DRUJ injury plus interosseous membrane disruption. Excision allows proximal radial migration and ulnocarpal impaction.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D79": {
+   "text": "Q: In a terrible triad, what is the repair sequence? A: Coronoid fixation if required, then radial head fixation or replacement, then LUCL repair. Repair the MCL or apply a hinged fixator only if instability persists.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D80": {
+   "text": "Q: How do you detect implant overstuffing? A: By direct visualization of the lateral ulnohumeral joint with and without the trial. Medial radiographic gapping appears only with about 6 mm or more of overlengthening.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D81": {
+   "text": "Q: How does PIN palsy present after a lateral approach? A: Inability to extend the thumb.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D82": {
+   "text": "Q: How is the lateral pivot shift test performed? A: Supine, arm overhead, forearm supinated; flex from extension with valgus and axial compression. It is most accurate under anesthesia.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D83": {
+   "text": "Q: Which quadrant of the radial head most commonly fractures? A: Anterolateral.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D84": {
+   "text": "Q: Complications of extensive radial neck dissection? A: Radioulnar synostosis and AVN of the radial head.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D85": {
+   "text": "Q: Postoperative forearm position after LUCL repair? A: Pronation, which places the least stress on the repair. Avoid supination, varus and shoulder abduction early.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "A1": {
+   "text": "[Lateral approach to the proximal radius] corridor: Lateral elbow interval between anconeus and extensor carpi ulnaris, through the lateral capsule to the radial head, neck, and annular ligament",
+   "kind": "approach:corridor",
+   "source": [
+    "Lateral approach to the proximal radius"
+   ]
+  },
+  "A2": {
+   "text": "[Lateral approach to the proximal radius] positioning: Position supine with the arm across the chest or on a hand table with the forearm pronated, since pronation carries the posterior interosseous nerve away from the operative field.",
+   "kind": "approach:positioning",
+   "source": [
+    "Lateral approach to the proximal radius"
+   ]
+  },
+  "A3": {
+   "text": "[Lateral approach to the proximal radius] incision: Begin about 2 cm proximal to the lateral epicondyle and carry the incision across the elbow joint over the radial head to approximately 5 cm distal to the joint.",
+   "kind": "approach:incision",
+   "source": [
+    "Lateral approach to the proximal radius"
+   ]
+  },
+  "A4": {
+   "text": "[Lateral approach to the proximal radius] superficial interval: Incise the subcutaneous tissue and deep fascia and develop the interval between the anterior border of anconeus and the extensor carpi ulnaris, using the fat stripe under the fascia to identify the plane.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Lateral approach to the proximal radius"
+   ]
+  },
+  "A5": {
+   "text": "[Lateral approach to the proximal radius] deep interval: Separate anconeus from extensor carpi ulnaris, elevate the muscles from the joint capsule, and incise the capsule to expose the radial head and annular ligament, keeping the forearm pronated.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Lateral approach to the proximal radius"
+   ]
+  },
+  "A6": {
+   "text": "[Lateral approach to the proximal radius] layers: Skin, subcutaneous tissue, deep fascia, the anconeus and extensor carpi ulnaris interval, the lateral elbow capsule, and the radial head.",
+   "kind": "approach:layers",
+   "source": [
+    "Lateral approach to the proximal radius"
+   ]
+  },
+  "A7": {
+   "text": "[Lateral approach to the proximal radius] structures at risk: The posterior interosseous nerve within the supinator (roughly three finger-breadths distal to the radial head, with a safe zone near 48 mm from the radiocapitellar joint), the radial nerve over the anterolateral capsule, and the lateral ulnar collateral ligament are at risk.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Lateral approach to the proximal radius"
+   ]
+  },
+  "A8": {
+   "text": "[Lateral approach to the proximal radius] danger zones: Dissection distal to the annular ligament and excessive anterior capsular incision are the danger zones for the posterior interosseous and radial nerves.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Lateral approach to the proximal radius"
+   ]
+  },
+  "A9": {
+   "text": "[Lateral approach to the proximal radius] exposure: Exposes the radial head, neck, and annular ligament for fixation or arthroplasty.",
+   "kind": "approach:exposure",
+   "source": [
+    "Lateral approach to the proximal radius"
+   ]
+  },
+  "A10": {
+   "text": "[Lateral approach to the proximal radius] indications: Indicated for open reduction and internal fixation or replacement of radial head and neck fractures.",
+   "kind": "approach:indications",
+   "source": [
+    "Lateral approach to the proximal radius"
+   ]
+  },
+  "A11": {
+   "text": "[Lateral approach to the proximal radius] closure: Repair the lateral capsule, protect the lateral ulnar collateral ligament, fix any epicondylar osteotomy, and close fascia, subcutaneous tissue, and skin in layers.",
+   "kind": "approach:closure",
+   "source": [
+    "Lateral approach to the proximal radius"
+   ]
+  },
+  "A12": {
+   "text": "[Anterior approach to the proximal forearm] corridor: Curved anterior cubital incision developing the plane at the lateral margin of brachialis, protecting the posterior interosseous nerve and ligating the recurrent radial artery, to the bicipital tuberosity and radial neck",
+   "kind": "approach:corridor",
+   "source": [
+    "Anterior approach to the proximal forearm"
+   ]
+  },
+  "A13": {
+   "text": "[Anterior approach to the proximal forearm] positioning: Position supine with the arm on a hand table and the elbow extendable for anterior access.",
+   "kind": "approach:positioning",
+   "source": [
+    "Anterior approach to the proximal forearm"
+   ]
+  },
+  "A14": {
+   "text": "[Anterior approach to the proximal forearm] incision: Start a curved incision about 5 cm above the flexion crease on the lateral side of biceps, curve it over the front of the elbow, and end along the medial border of brachioradialis.",
+   "kind": "approach:incision",
+   "source": [
+    "Anterior approach to the proximal forearm"
+   ]
+  },
+  "A15": {
+   "text": "[Anterior approach to the proximal forearm] superficial interval: Split the fascia and ligate the recurrent radial artery, then identify and protect the posterior interosseous nerve at the lateral margin of the brachialis and trace it into the supinator.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Anterior approach to the proximal forearm"
+   ]
+  },
+  "A16": {
+   "text": "[Anterior approach to the proximal forearm] deep interval: Expose the bicipital tuberosity or radial neck, and for a biceps reattachment release and reflect the supinator while protecting the PIN, displaying the tuberosity with full supination.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Anterior approach to the proximal forearm"
+   ]
+  },
+  "A17": {
+   "text": "[Anterior approach to the proximal forearm] layers: Skin, subcutaneous tissue, antebrachial fascia, the recurrent radial vessels, the posterior interosseous nerve and supinator, and the anterior proximal radius.",
+   "kind": "approach:layers",
+   "source": [
+    "Anterior approach to the proximal forearm"
+   ]
+  },
+  "A18": {
+   "text": "[Anterior approach to the proximal forearm] structures at risk: The posterior interosseous nerve at the lateral brachialis and within the supinator and the recurrent radial vessels are at risk.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Anterior approach to the proximal forearm"
+   ]
+  },
+  "A19": {
+   "text": "[Anterior approach to the proximal forearm] danger zones: The supinator mass over the proximal radius is the danger zone for the posterior interosseous nerve.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Anterior approach to the proximal forearm"
+   ]
+  },
+  "A20": {
+   "text": "[Anterior approach to the proximal forearm] exposure: Exposes the bicipital tuberosity and radial neck through an anterior corridor.",
+   "kind": "approach:exposure",
+   "source": [
+    "Anterior approach to the proximal forearm"
+   ]
+  },
+  "A21": {
+   "text": "[Anterior approach to the proximal forearm] indications: Indicated for anterior access to the radial neck and bicipital tuberosity, including distal biceps reattachment.",
+   "kind": "approach:indications",
+   "source": [
+    "Anterior approach to the proximal forearm"
+   ]
+  },
+  "A22": {
+   "text": "[Anterior approach to the proximal forearm] closure: Close the wound in layers.",
+   "kind": "approach:closure",
+   "source": [
+    "Anterior approach to the proximal forearm"
+   ]
+  },
+  "A23": {
+   "text": "[Lateral approach to the proximal forearm (Kocher/Kaplan)] corridor: Lateral elbow interval, Kocher between anconeus and ECU or Kaplan between ECRB and EDC, dividing the annular ligament with the forearm pronated to protect the posterior interosseous nerve and reach the radial head",
+   "kind": "approach:corridor",
+   "source": [
+    "Lateral approach to the proximal forearm (Kocher/Kaplan)"
+   ]
+  },
+  "A24": {
+   "text": "[Lateral approach to the proximal forearm (Kocher/Kaplan)] positioning: Position with the elbow at 90 degrees and palpate the lateral condyle to orient the approach.",
+   "kind": "approach:positioning",
+   "source": [
+    "Lateral approach to the proximal forearm (Kocher/Kaplan)"
+   ]
+  },
+  "A25": {
+   "text": "[Lateral approach to the proximal forearm (Kocher/Kaplan)] incision: Make a 6 to 8 cm straight incision directly over the middle of the lateral condyle.",
+   "kind": "approach:incision",
+   "source": [
+    "Lateral approach to the proximal forearm (Kocher/Kaplan)"
+   ]
+  },
+  "A26": {
+   "text": "[Lateral approach to the proximal forearm (Kocher/Kaplan)] superficial interval: Use the Kaplan interval between extensor carpi radialis brevis and extensor digitorum communis, or the more posterior Kocher interval between anconeus and extensor carpi ulnaris, which risks the lateral collateral ligament.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Lateral approach to the proximal forearm (Kocher/Kaplan)"
+   ]
+  },
+  "A27": {
+   "text": "[Lateral approach to the proximal forearm (Kocher/Kaplan)] deep interval: Fully pronate the forearm to move the posterior interosseous nerve (which lies about three finger-breadths distal to the radial head in the supinator) away from the field, then divide the annular ligament along the interval to expose the radial head.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Lateral approach to the proximal forearm (Kocher/Kaplan)"
+   ]
+  },
+  "A28": {
+   "text": "[Lateral approach to the proximal forearm (Kocher/Kaplan)] layers: Skin, subcutaneous tissue, the extensor interval, the annular ligament and lateral capsule, and the radial head.",
+   "kind": "approach:layers",
+   "source": [
+    "Lateral approach to the proximal forearm (Kocher/Kaplan)"
+   ]
+  },
+  "A29": {
+   "text": "[Lateral approach to the proximal forearm (Kocher/Kaplan)] structures at risk: The posterior interosseous nerve in the supinator and the lateral collateral ligament (especially with the Kocher interval) are at risk.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Lateral approach to the proximal forearm (Kocher/Kaplan)"
+   ]
+  },
+  "A30": {
+   "text": "[Lateral approach to the proximal forearm (Kocher/Kaplan)] danger zones: Dissection distal to the annular ligament is the danger zone for the posterior interosseous nerve, and the posterior Kocher interval endangers the lateral collateral ligament.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Lateral approach to the proximal forearm (Kocher/Kaplan)"
+   ]
+  },
+  "A31": {
+   "text": "[Lateral approach to the proximal forearm (Kocher/Kaplan)] exposure: Exposes the radial head and neck; a lateral epicondyle osteotomy can improve exposure if the collateral ligament is intact.",
+   "kind": "approach:exposure",
+   "source": [
+    "Lateral approach to the proximal forearm (Kocher/Kaplan)"
+   ]
+  },
+  "A32": {
+   "text": "[Lateral approach to the proximal forearm (Kocher/Kaplan)] indications: Indicated for open reduction and fixation or replacement of radial head and neck fractures.",
+   "kind": "approach:indications",
+   "source": [
+    "Lateral approach to the proximal forearm (Kocher/Kaplan)"
+   ]
+  },
+  "A33": {
+   "text": "[Lateral approach to the proximal forearm (Kocher/Kaplan)] closure: Repair the annular ligament and lateral capsule, fix any epicondylar osteotomy, and close the wound in layers.",
+   "kind": "approach:closure",
+   "source": [
+    "Lateral approach to the proximal forearm (Kocher/Kaplan)"
+   ]
+  },
+  "F1": {
+   "text": "Comminuted radial head fractures with greater than three articular fragments are optimally treated with radial head arthroplasty rather than ORIF. (board fact, tested 4x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Radial head fragment count: ORIF at 3 or fewer, arthroplasty above"
+   ]
+  },
+  "F2": {
+   "text": "For radial head fractures, operative treatment is indicated when there is displacement, a mechanical block to motion, or elbow/forearm instability. (board fact, tested 4x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Operative treatment for displacement, mechanical block, or instability"
+   ]
+  },
+  "F3": {
+   "text": "Radial head fracture + DRUJ injury + intraosseous membrane disruption = Essex-Lopresti injury. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Essex-Lopresti: radial head fracture, DRUJ and membrane injury"
+   ]
+  },
+  "F4": {
+   "text": "Radial head excision is contraindicated in Essex-Lopresti injuries (radial head fracture with DRUJ injury and interosseous membrane disruption) because it removes a secondary stabilizer and allows proximal migration of the radius. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Radial head excision contraindicated with forearm longitudinal instability"
+   ]
+  },
+  "F5": {
+   "text": "Non-displaced or minimally displaced radial head fractures without a mechanical block to rotation can be managed nonoperatively. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Nondisplaced radial head fracture without block: nonoperative care"
+   ]
+  },
+  "F6": {
+   "text": "In Essex-Lopresti injuries, the radial head should be fixed or replaced (preserved by ORIF or arthroplasty) to maintain the interosseous membrane's secondary stabilizer function and prevent proximal radial migration. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Suspected membrane disruption: replace or fix radial head, not resect"
+   ]
+  },
+  "F7": {
+   "text": "A positive radius pull test (proximal migration of the radius greater than or equal to 3 mm, normal is less than 3 mm) suggests interosseous membrane disruption. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Radius pull test >=3 mm signals membrane disruption"
+   ]
+  },
+  "F8": {
+   "text": "The posterior interosseous nerve is the structure at risk during the posterolateral approach to the radial head. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Posterolateral approach risks posterior interosseous nerve"
+   ]
+  },
+  "F9": {
+   "text": "In terrible triad elbow injuries, radial head fracture and coronoid fracture must both be addressed surgically to restore elbow stability. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Terrible triad requires addressing radial head and coronoid"
+   ]
+  },
+  "F10": {
+   "text": "In a comminuted radial head fracture nonunion without DRUJ or elbow instability, radial head resection is the best treatment option. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Comminuted nonunion: resection preferred over ORIF"
+   ]
+  },
+  "F11": {
+   "text": "A positive Ballottement test indicates distal radioulnar joint instability and is a clinical sign pointing toward Essex-Lopresti injury when paired with a radial head fracture. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Positive Ballottement test signals DRUJ instability"
+   ]
+  },
+  "F12": {
+   "text": "The posterior interosseous nerve (PIN) is at risk during exposure of the elbow and proximal forearm, including the posterolateral (Kocher) approach through the ECU-anconeus interval. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: PIN at risk in posterolateral elbow approach"
+   ]
+  },
+  "F13": {
+   "text": "Radial head replacement is an appropriate option for unreconstructable, comminuted radial head fractures in the setting of elbow instability, restoring articular congruity. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Unreconstructable comminuted fracture with instability: replace, not excise"
+   ]
+  },
+  "F14": {
+   "text": "The Kaplan approach to the elbow uses the interval between the extensor digitorum communis and extensor carpi radialis brevis, which is more anterior and lowers the risk of injury to the lateral ulnar collateral ligament. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Kaplan approach interval is anterior, protects LUCL"
+   ]
+  },
+  "F15": {
+   "text": "For lateral approach ORIF of a radial head fracture, the forearm is held in neutral rotation during plate application so the plate can sit on the bare area of the proximal radius. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Plate on radial head: hold forearm in neutral rotation"
+   ]
+  },
+  "F16": {
+   "text": "Intraoperative direct visualization comparing the lateral ulnohumeral joint with and without the trial radial head reduced is the most sensitive method to assess for implant overstuffing. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Implant overstuffing best assessed by direct intraoperative comparison"
+   ]
+  },
+  "F17": {
+   "text": "The radial head is the most important stabilizer preventing proximal migration of the radius and maintaining longitudinal forearm stability. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Radial head prevents proximal radial migration, a longitudinal stabilizer"
+   ]
+  },
+  "F18": {
+   "text": "All three components of an Essex-Lopresti injury (radial head fracture, interosseous membrane disruption, and DRUJ disruption) are necessary to create longitudinal instability of the forearm. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: All three Essex-Lopresti components needed for instability"
+   ]
+  },
+  "F19": {
+   "text": "A radial head fracture with an ulnar styloid base fracture should raise suspicion for a distal radioulnar joint injury, and ORIF or replacement is indicated to prevent proximal migration of the radius. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Radial head plus ulnar styloid base fracture: suspect DRUJ injury"
+   ]
+  },
+  "F20": {
+   "text": "When a radial head fracture extends distally through the bicipital tuberosity, the Kocher approach requires more extensive dissection than can reasonably be done through the typical Kocher interval. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Radial head fracture into bicipital tuberosity exceeds Kocher interval"
+   ]
+  },
+  "F21": {
+   "text": "Mason Type III radial head fractures, which are displaced or comminuted, are treated with resection or arthroplasty rather than ORIF. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Mason III radial head fracture: resection or arthroplasty, not ORIF"
+   ]
+  },
+  "F22": {
+   "text": "The Kaplan approach is an alternative option for radial neck fractures extending distally through the bicipital tuberosity, providing exposure of the radial head, neck, and proximal shaft. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Extension through bicipital tuberosity: use Kaplan approach"
+   ]
+  },
+  "F23": {
+   "text": "In a terrible triad elbow injury, persistent posteromedial instability after radial head fixation or replacement and LCL repair or reconstruction is best treated by MCL repair or reconstruction. (board fact, tested 5x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: MCL repair if instability persists after radial head and LCL"
+   ]
+  },
+  "F24": {
+   "text": "A terrible triad elbow injury consists of elbow dislocation with radial head/neck fracture and coronoid fracture. (board fact, tested 4x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Terrible triad: dislocation with radial head and coronoid fractures"
+   ]
+  },
+  "F25": {
+   "text": "Lateral ulnar collateral ligament repair to its humeral insertion is required in most terrible triad injuries. (board fact, tested 4x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: LUCL repair to humeral origin is required in most cases"
+   ]
+  },
+  "F26": {
+   "text": "Radial head excision is contraindicated when there is associated elbow dislocation or ligamentous instability. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Radial head excision contraindicated in elbow instability"
+   ]
+  },
+  "F27": {
+   "text": "Regan-Morrey Type I (isolated tip) and Type II (less than 50% of coronoid height) coronoid fractures can be managed without coronoid fixation by repairing or reconstructing the MCL complex first when stability is restored after radial head and LCL treatment. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Small coronoid tip fractures (<50%) often need no fixation"
+   ]
+  },
+  "F28": {
+   "text": "In terrible triad injuries, fix non-comminuted radial head fractures with <40% articular involvement (ORIF); replace comminuted ones with >3 fragments (arthroplasty). (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Comminuted radial head fractures: arthroplasty; non-comminuted: ORIF"
+   ]
+  },
+  "F29": {
+   "text": "In a terrible triad elbow injury, the radial head must be fixed or replaced because it is a primary restraint to posterolateral rotatory instability. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Radial head must be fixed or replaced to restore stability"
+   ]
+  },
+  "F30": {
+   "text": "Terrible triad elbow injuries can result from axial, valgus, and posterolateral rotatory forces applied with the forearm in supination. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Terrible triad mechanism: axial load, supination, valgus, rotation"
+   ]
+  },
+  "R1": {
+   "text": "Radial head ORIF is indicated for a mechanical block, elbow or forearm instability, or a displaced (>2 mm) large articular fragment in an active patient; isolated displaced fractures without a block may be treated nonoperatively.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "Mason III: fix if there are 3 or fewer reconstructable fragments, otherwise replace; resect only in a low-demand patient with a stable elbow and intact interosseous membrane and DRUJ.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R3": {
+   "text": "Terrible triad repair goes deep to superficial: coronoid or anterior capsule first (often through the radial head defect), then radial head fixation or replacement, then LCL repair to the humerus, then MCL repair only for residual instability.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R4": {
+   "text": "Small Regan-Morrey type I coronoid tip fragments may be left or lassoed with the anterior capsule if the elbow is stable after radial head and LCL treatment; larger fragments are fixed first.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  }
+ },
+ "common": {
+  "plan": "Anatomic open reduction and internal fixation of a displaced radial head fracture through a lateral approach, using headless screws or a safe-zone mini-plate. Convert to arthroplasty if fixation is unreliable or fragments exceed three.",
+  "indication": [
+   {
+    "text": "Operate for a mechanical block, elbow or forearm instability, or a displaced (>2 mm) large articular fragment in an active patient. Isolated displaced fractures without a block may be treated nonoperatively.",
+    "cite": [
+     "D1",
+     "F2",
+     "R1"
+    ]
+   },
+   {
+    "text": "ORIF is reasonable for minimally comminuted fractures with 3 or fewer articular fragments. More than 3 fragments favors arthroplasty.",
+    "cite": [
+     "D3",
+     "F1"
+    ]
+   },
+   {
+    "text": "Minimally displaced fractures without a mechanical block are managed nonoperatively.",
+    "cite": [
+     "D1",
+     "F5"
+    ]
+   }
+  ],
+  "setup": [
+   {
+    "text": "Position supine with the arm across the chest or on a hand table, forearm pronated.",
+    "cite": [
+     "D11",
+     "A2"
+    ]
+   },
+   {
+    "text": "Use general anesthesia and/or a regional block per anesthesia preference.",
+    "cite": [
+     "D12"
+    ]
+   },
+   {
+    "text": "Place a tourniquet high on the arm, pad pressure points, and give prophylactic antibiotics before inflation.",
+    "cite": [
+     "D13"
+    ]
+   },
+   {
+    "text": "Mark the lateral epicondyle, radial head and joint line. Place fluoroscopy at the head or foot and confirm AP and lateral elbow views before prepping.",
+    "cite": [
+     "D15",
+     "D14"
+    ]
+   }
+  ],
+  "approach": {
+   "name": "Lateral (Kocher or Kaplan) approach to the radial head",
+   "incision": {
+    "text": "Start about 2 cm proximal to the lateral epicondyle and carry the incision over the radial head to about 5 cm distal to the joint.",
+    "cite": [
+     "D16",
+     "A3"
+    ]
+   },
+   "intervals": [
+    {
+     "text": "Kocher: anconeus and ECU. Posterior, lower exposure risk, but higher LUCL risk.",
+     "cite": [
+      "D17",
+      "F12"
+     ]
+    },
+    {
+     "text": "Kaplan: between EDC and ECRB. More anterior, lower LUCL risk, PIN still at risk.",
+     "cite": [
+      "D18",
+      "F14"
+     ]
+    },
+    {
+     "text": "Use Kaplan if the fracture extends distally through the bicipital tuberosity, since Kocher would need excessive dissection.",
+     "cite": [
+      "D20",
+      "F20",
+      "F22"
+     ]
+    }
+   ],
+   "exposure": [
+    {
+     "text": "Elevate muscles off the capsule, then incise the capsule and annular ligament anterior to the equator of the radial head.",
+     "cite": [
+      "D19",
+      "A5"
+     ]
+    },
+    {
+     "text": "Exposure gives the radial head, neck and annular ligament for fixation or replacement.",
+     "cite": [
+      "A9"
+     ]
+    }
+   ]
+  },
+  "steps": [
+   {
+    "title": "Examination under anesthesia",
+    "text": "Perform lateral pivot shift and full forearm rotation to check for mechanical block and instability before incising.",
+    "cite": [
+     "D42",
+     "D43"
+    ]
+   },
+   {
+    "title": "Tourniquet and pronation",
+    "text": "Exsanguinate, inflate the tourniquet and expose with the forearm pronated to protect the PIN.",
+    "cite": [
+     "D22",
+     "D32"
+    ]
+   },
+   {
+    "title": "Clear the field",
+    "text": "Evacuate hematoma, irrigate, inspect the capitellum and account for all fragments, including any in the joint.",
+    "cite": [
+     "D24"
+    ]
+   },
+   {
+    "title": "Reduce and hold",
+    "text": "Reduce fragments anatomically and hold provisionally with K-wires.",
+    "cite": [
+     "D25"
+    ]
+   },
+   {
+    "title": "Screw fixation",
+    "text": "Use screws parallel to the joint for partial articular fractures, or off-axis into the canal for complete articular fractures.",
+    "cite": [
+     "D26"
+    ]
+   },
+   {
+    "title": "Plate if neck involved",
+    "text": "If neck involvement needs a plate, contour a low-profile mini-fragment plate and apply it in the safe zone with forearm neutral.",
+    "cite": [
+     "D27",
+     "F15",
+     "D38"
+    ]
+   },
+   {
+    "title": "Fluoroscopic check",
+    "text": "Confirm articular reduction and no intra-articular screw penetration on AP, lateral and rotational radial head views.",
+    "cite": [
+     "D44"
+    ]
+   },
+   {
+    "title": "Motion and hardware check",
+    "text": "Take the forearm through full rotation to confirm no block and no hardware contact with the PRUJ.",
+    "cite": [
+     "D43"
+    ]
+   },
+   {
+    "title": "Closure",
+    "text": "Repair the annular ligament and lateral capsule, then close fascia, subcutaneous tissue and skin in layers.",
+    "cite": [
+     "D30",
+     "A11"
+    ]
+   }
+  ],
+  "decisions": [
+   {
+    "title": "ORIF or arthroplasty?",
+    "text": "Convert to radial head arthroplasty if stable fixation cannot be ensured or comminution exceeds 3 fragments.",
+    "cite": [
+     "D28",
+     "F1",
+     "D73"
+    ]
+   },
+   {
+    "title": "Screws or plate?",
+    "text": "Prefer screws to minimize PRUJ impingement. Add a safe-zone plate only when the neck is involved.",
+    "cite": [
+     "D37",
+     "D27"
+    ]
+   },
+   {
+    "title": "Mason III fracture",
+    "text": "Fix if 3 or fewer reconstructable fragments, otherwise replace. Resect only in a low-demand patient with a stable elbow and intact IOM and DRUJ.",
+    "cite": [
+     "D3",
+     "D8",
+     "R2"
+    ]
+   },
+   {
+    "title": "Excision?",
+    "text": "Never excise in an unstable elbow or Essex-Lopresti injury.",
+    "cite": [
+     "F26",
+     "D69",
+     "D7"
+    ]
+   }
+  ],
+  "danger": [
+   {
+    "structure": "Posterior interosseous nerve",
+    "when": "Dissection distal to the annular ligament, distal or anterior extension, aberrant retractors, radial-sided retraction.",
+    "protect": "Full pronation, dissect supinator off radius, minimize radial retraction.",
+    "cite": [
+     "D31",
+     "D33",
+     "F8"
+    ]
+   },
+   {
+    "structure": "Lateral ulnar collateral ligament",
+    "when": "Over-dissection posterior to the equator, most likely through the Kocher interval.",
+    "protect": "Stay anterior to the equator; choose Kaplan when LUCL is at risk.",
+    "cite": [
+     "D34",
+     "D67",
+     "D52"
+    ]
+   },
+   {
+    "structure": "Radial nerve",
+    "when": "Excessive anterior capsular incision over the anterolateral capsule.",
+    "protect": "Limit anterior capsular incision.",
+    "cite": [
+     "D35",
+     "A8"
+    ]
+   },
+   {
+    "structure": "Proximal ulna and PRUJ",
+    "when": "Hardware outside the nonarticulating safe zone.",
+    "protect": "Place hardware in the safe zone between styloid and Lister's tubercle; check rotation.",
+    "cite": [
+     "D49",
+     "D38"
+    ]
+   },
+   {
+    "structure": "Radial neck and head blood supply",
+    "when": "Extensive radial neck dissection.",
+    "protect": "Limit neck dissection to what is needed; avoid excess stripping.",
+    "cite": [
+     "D54",
+     "D84"
+    ]
+   }
+  ],
+  "postop": {
+   "immobilization": "Brief well-padded splint for soft-tissue rest, then start motion early. Avoid casting.",
+   "weight_bearing": "No evidence-defined load limit. Avoid loading the operated arm early.",
+   "motion": "Start early active motion per surgeon.",
+   "dvt": "Not addressed in evidence. Use institutional VTE prophylaxis protocol.",
+   "follow_up": "Wound check and suture removal at about 10-14 days. Serial radiographs to confirm reduction; begin strengthening once healing is evident.",
+   "red_flags": [
+    "Loss of thumb extension (PIN palsy)",
+    "Radiographic loss of reduction or hardware migration",
+    "Persistent elbow or forearm instability",
+    "Wrist or distal forearm pain (possible Essex-Lopresti)",
+    "Wound breakdown or drainage"
+   ],
+   "ask_attending": [
+    "How long is the splint before motion starts?",
+    "Which radiograph intervals do you want before strengthening?",
+    "Do you want VTE prophylaxis, and for how long?"
+   ],
+   "cite": [
+    "D56",
+    "D57",
+    "D62",
+    "D53",
+    "D50"
+   ]
+  },
+  "must_know": [
+   {
+    "text": "Operate for a mechanical block or instability. Displacement >2 mm alone is a relative indication.",
+    "cite": [
+     "F2",
+     "R1"
+    ]
+   },
+   {
+    "text": "ORIF is reasonable for 3 or fewer articular fragments; more than 3 favors arthroplasty.",
+    "cite": [
+     "D64",
+     "F1"
+    ]
+   },
+   {
+    "text": "Hardware belongs in the nonarticulating safe zone to avoid PRUJ impingement.",
+    "cite": [
+     "D65",
+     "D38"
+    ]
+   },
+   {
+    "text": "PIN is protected by full pronation and avoiding distal dissection and retraction.",
+    "cite": [
+     "D66",
+     "D32"
+    ]
+   },
+   {
+    "text": "Stay anterior to the equator to avoid LUCL injury and PLRI.",
+    "cite": [
+     "D67",
+     "D52"
+    ]
+   },
+   {
+    "text": "Never excise the radial head in an unstable elbow or Essex-Lopresti injury.",
+    "cite": [
+     "D69",
+     "F4"
+    ]
+   },
+   {
+    "text": "Radial head is a key stabilizer against proximal migration and posterolateral instability.",
+    "cite": [
+     "D70",
+     "F17",
+     "F29"
+    ]
+   }
+  ],
+  "oral_questions": [
+   {
+    "q": "What are the indications for radial head ORIF?",
+    "a": "A mechanical block to rotation, or elbow/forearm instability. A displaced (>2 mm) large fragment in an active patient is relative. A true block warrants surgery regardless of fragment size.",
+    "cite": [
+     "F2",
+     "D2",
+     "R1"
+    ]
+   },
+   {
+    "q": "When do you choose arthroplasty over ORIF?",
+    "a": "More than 3 articular fragments or when stable fixation cannot be ensured.",
+    "cite": [
+     "F1",
+     "D73"
+    ]
+   },
+   {
+    "q": "Where is the safe zone and how do you find it?",
+    "a": "The nonarticulating arc (about 90°) between the radial styloid and Lister's tubercle, found by palpating those landmarks.",
+    "cite": [
+     "D74",
+     "D38"
+    ]
+   },
+   {
+    "q": "How do you protect the PIN?",
+    "a": "Full forearm pronation, dissecting the supinator off the radius, and avoiding distal dissection and radial-sided retraction.",
+    "cite": [
+     "D32",
+     "D33"
+    ]
+   },
+   {
+    "q": "Kocher versus Kaplan: which and why?",
+    "a": "Kocher is posterior and risks the LUCL. Kaplan is anterior with lower LUCL risk. Both risk the PIN. Use Kaplan for distal extension through the bicipital tuberosity.",
+    "cite": [
+     "D76",
+     "D20",
+     "F22"
+    ]
+   },
+   {
+    "q": "What does the radius pull test tell you?",
+    "a": "Proximal radial migration >=3 mm suggests interosseous membrane disruption and possible Essex-Lopresti injury.",
+    "cite": [
+     "F7",
+     "D45"
+    ]
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "isolated_lateral",
+   "label": "Isolated lateral radial head or neck fracture, stable elbow",
+   "your_case": "Displaced partial or complete articular radial head fracture with 3 or fewer fragments, no dislocation, no ligament injury.",
+   "match_terms": [
+    "isolated",
+    "lateral",
+    "mason ii",
+    "mason i",
+    "simple",
+    "kocher",
+    "kaplan",
+    "orif",
+    "radial head orif",
+    "stable elbow"
+   ],
+   "is_default": true,
+   "plan": "Anatomic screw fixation with a mini-plate only if the neck is involved; confirm stability and no PRUJ contact before closure.",
+   "approach_name": "",
+   "approach_notes": [
+    {
+     "text": "Kocher interval is usually sufficient for most isolated fractures.",
+     "cite": [
+      "D36"
+     ]
+    },
+    {
+     "text": "Choose Kaplan if the fracture extends through the bicipital tuberosity.",
+     "cite": [
+      "D20",
+      "F22"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Reduce articular surface and hold with K-wires.",
+     "check": "Articular step-off gone on AP and lateral fluoroscopy; no residual block on full rotation.",
+     "mistake": "Residual step-off or block leads to pain, stiffness and fixation failure.",
+     "cite": [
+      "D25",
+      "D43"
+     ]
+    },
+    {
+     "step": "Place compression screws (parallel for partial, off-axis for complete).",
+     "check": "No screw penetration on AP, lateral and rotational radial head views.",
+     "mistake": "Intra-articular screw penetration damages the joint surface and limits rotation.",
+     "cite": [
+      "D26",
+      "D44"
+     ]
+    },
+    {
+     "step": "Final rotation and stability check before closure.",
+     "check": "Full pronation and supination without block, hardware clear of the PRUJ.",
+     "mistake": "A missed block or PRUJ impingement requires reoperation.",
+     "cite": [
+      "D43",
+      "D47"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Screw only or add plate?",
+     "text": "Add a safe-zone mini-plate only if the neck needs support. Otherwise use screws to minimize PRUJ impingement.",
+     "cite": [
+      "D27",
+      "D37"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "PIN",
+     "when": "Distal dissection or retraction during supinator dissection.",
+     "protect": "Pronate fully and keep dissection off the distal radius.",
+     "cite": [
+      "D33",
+      "D31"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Brief splint then early active motion; avoid casting so the wound and stability can be checked.",
+     "cite": [
+      "D56",
+      "D57"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "terrible_triad",
+   "label": "Terrible triad or fracture-dislocation with LUCL injury",
+   "your_case": "Elbow dislocation with radial head fracture and coronoid fracture, with lateral collateral ligament avulsion or instability.",
+   "match_terms": [
+    "terrible triad",
+    "fracture dislocation",
+    "fracture-dislocation",
+    "elbow dislocation",
+    "lcl",
+    "lucl",
+    "coronoid",
+    "pivot shift",
+    "posterolateral rotatory",
+    "rotatory instability"
+   ],
+   "is_default": false,
+   "plan": "Fix the coronoid or anterior capsule first, then fix or replace the radial head, repair the LCL to the humerus, and add MCL repair only for residual instability.",
+   "approach_name": "",
+   "approach_notes": [
+    {
+     "text": "Kaplan lowers LUCL risk; prefer it when the lateral ligament is intact or still needs protection.",
+     "cite": [
+      "D18",
+      "D67"
+     ]
+    },
+    {
+     "text": "If the LCL is already avulsed, use the traumatic window and tag the ligament for repair.",
+     "cite": [
+      "D23"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Fix the coronoid or lasso the anterior capsule first, often working through the radial head defect.",
+     "check": "Coronoid fragment or capsule secured before the head goes back; sutures or screws clear of the joint on lateral fluoro.",
+     "mistake": "Replacing the head first blocks access to the coronoid and leaves anterior instability.",
+     "cite": [
+      "R3",
+      "D79",
+      "F9"
+     ]
+    },
+    {
+     "step": "Fix a non-comminuted head or replace a comminuted head.",
+     "check": "Radiocapitellar contact restored and the head stable through a full arc.",
+     "mistake": "An unfixed or unstable head leaves posterolateral rotatory instability.",
+     "cite": [
+      "F29",
+      "F28",
+      "D5"
+     ]
+    },
+    {
+     "step": "Repair the LCL to its humeral origin with bone tunnels or anchors, then retest stability.",
+     "check": "Tensioned at 90 degrees flexion with forearm pronation; stable on pivot shift and through an arc. MCL only if still unstable.",
+     "mistake": "A poorly tensioned repair or a skipped retest leaves residual instability.",
+     "cite": [
+      "D29",
+      "F25",
+      "F23",
+      "D79"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Coronoid fixation needed?",
+     "text": "Small type I tip fragments may be left or lassoed with the anterior capsule if the elbow is stable after radial head and LCL treatment. Fix larger fragments first.",
+     "cite": [
+      "R4",
+      "D79"
+     ]
+    },
+    {
+     "title": "Replace or fix the head?",
+     "text": "Fix non-comminuted fractures with <40% articular involvement; replace comminuted fractures with more than 3 fragments.",
+     "cite": [
+      "F28",
+      "F1"
+     ]
+    },
+    {
+     "title": "MCL repair needed?",
+     "text": "Repair or reconstruct MCL only for persistent posteromedial instability after head and LCL treatment.",
+     "cite": [
+      "F23",
+      "D79"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "LUCL",
+     "when": "Posterior over-dissection or LUCL tear during exposure.",
+     "protect": "Stay anterior to the equator; use Kaplan if the lateral ligament needs protection.",
+     "cite": [
+      "D52",
+      "D18"
+     ]
+    },
+    {
+     "structure": "Radial head implant",
+     "when": "Press-fit bipolar prosthesis in terrible triad.",
+     "protect": "Avoid press-fit bipolar stems; prefer a fixed or monopolar implant in terrible triad.",
+     "cite": [
+      "D40"
+     ]
+    }
+   ],
+   "weight_bearing": "Avoid shoulder abduction and gravity-loaded varus positions for about 6-12 weeks after LUCL repair.",
+   "postop_notes": [
+    {
+     "text": "Begin range of motion by 48 hours, emphasize active motion, and use pronation and overhead positioning to enhance stability.",
+     "cite": [
+      "D61",
+      "D59"
+     ]
+    },
+    {
+     "text": "Forearm position: pronation if the MCL is intact; neutral if both lateral and medial ligaments are injured.",
+     "cite": [
+      "D58",
+      "D85"
+     ]
+    },
+    {
+     "text": "Post-traumatic stiffness is the most common reoperation after terrible triad fixation; plan early therapy.",
+     "cite": [
+      "D55"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "essex_lopresti",
+   "label": "Essex-Lopresti injury (longitudinal forearm instability)",
+   "your_case": "Radial head fracture with DRUJ injury and interosseous membrane disruption; longitudinal instability of the forearm.",
+   "match_terms": [
+    "essex-lopresti",
+    "essex lopresti",
+    "druj",
+    "ulnar styloid",
+    "longitudinal instability",
+    "interosseous membrane",
+    "radius pull",
+    "proximal migration",
+    "ballottement"
+   ],
+   "is_default": false,
+   "plan": "Fix or replace the radial head to preserve radial length, never excise, and address the DRUJ and interosseous membrane as indicated.",
+   "approach_name": "",
+   "approach_notes": [
+    {
+     "text": "Assess DRUJ and wrist with forearm and wrist films and compare ulnar variance with the contralateral side before surgery.",
+     "cite": [
+      "D50",
+      "F11"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Fix or replace radial head to restore length.",
+     "check": "Radiocapitellar contact restored on fluoroscopy and forearm length maintained.",
+     "mistake": "Excision or shortening allows proximal migration and ulnocarpal impaction.",
+     "cite": [
+      "F6",
+      "F4",
+      "D78"
+     ]
+    },
+    {
+     "step": "Perform radius pull test before closure.",
+     "check": "Proximal translation under 3 mm (normal under 3 mm).",
+     "mistake": "Missed interosseous membrane disruption leaves residual longitudinal instability.",
+     "cite": [
+      "D45",
+      "F7"
+     ]
+    },
+    {
+     "step": "Confirm DRUJ stability.",
+     "check": "Ballottement and ulnar variance compared with the contralateral side.",
+     "mistake": "Missed DRUJ injury, a frequently missed diagnosis.",
+     "cite": [
+      "D50",
+      "F19"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Excision?",
+     "text": "Never excise the radial head in Essex-Lopresti injury.",
+     "cite": [
+      "F4",
+      "D69"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Radial length and interosseous membrane",
+     "when": "Excision or inadequate head fixation.",
+     "protect": "Fix or replace the head and check the DRUJ and membrane.",
+     "cite": [
+      "D78",
+      "D69"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Follow up for wrist and DRUJ symptoms and serial forearm films to confirm maintained radial length.",
+     "cite": [
+      "D50",
+      "D62"
+     ]
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  "DVT prophylaxis and duration are not in the evidence.",
+  "Weight-bearing limits for the isolated case are not defined in the evidence.",
+  "Mason III: F21 (resection or arthroplasty) conflicts with D8 (ORIF better than resection). Resolved toward F; confirm with attending.",
+  "Forearm position after LUCL repair: D58 (pronation with intact MCL, neutral when both injured) vs D85 (pronation). Confirm with attending.",
+  "Incision length: D16 (curved, about 2 cm proximal to about 5 cm distal) vs A25 (straight 6-8 cm over the condyle). Used D16.",
+  "Kaplan interval described as ED-ECRB (D18, A26 ECRB-EDC) vs EDC-ECRB (F14). Treated as the same interval.",
+  "PIN safe-zone distance (about 48 mm from the radiocapitellar joint, A7) is not supported by a board fact; omitted.",
+  "Splint vs cast: D56 says avoid casting; D57 allows a brief splint. Used the brief splint.",
+  "Lateral epicondylar osteotomy (D21, A31) is an exposure option with no fixation details in evidence; not included in steps."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 10
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "slug": "tibial_plateau_fracture_orif",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-opus-5-5",
+ "evidence_base": "ai_draft",
+ "brief_generated_at": "2026-12-09T04:45:39Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship_after_fixes",
+ "scores": {
+  "accuracy": 4,
+  "safety": 5,
+  "completeness": 4,
+  "variants": 4,
+  "oral_board": 4
+ },
+ "issues": [
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "variants[0].decisions[0]",
+   "quote": "especially with widening >5 mm or depression >10 mm",
+   "problem": "The classic predictor of lateral meniscal tear is articular depression >6 mm with widening >5 mm (Gardner); >10 mm is a wrong, pimpable threshold.",
+   "fix": "Expect a peripheral lateral tear, especially with condylar widening >5 mm or articular depression >6 mm."
+  },
+  {
+   "severity": "minor",
+   "confidence": "low",
+   "location": "common.oral_questions[1]",
+   "quote": "Saphenous nerve and vein and the posterior tibial recurrent artery.",
+   "problem": "The vessel usually cited at risk in the posteromedial approach is the inferior medial genicular artery; it is missing from the board answer.",
+   "fix": "Saphenous nerve and vein, the inferior medial genicular artery, and the popliteal artery and tibial nerve, which lie behind popliteus and medial gastrocnemius."
+  },
+  {
+   "severity": "minor",
+   "confidence": "low",
+   "location": "variants[1].match_terms",
+   "quote": "medial, schatzker iv, schatzker 4, posteromedial, medial plateau, shear",
+   "problem": "Bare 'medial' and 'posteromedial' would pull a typed 'bicondylar with posteromedial fragment' into the Schatzker IV variant; 'schatzker i' in variant 0 is also a substring of 'schatzker iv'.",
+   "fix": "Drop bare 'medial'; keep 'medial plateau', 'medial condyle', 'schatzker iv', 'schatzker 4', 'posteromedial shear' and match whole terms."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "variants[2].decisions[0]",
+   "quote": "Omit it only if the medial plateau and anteromedial cortex are intact and connected to the shaft (AO B pattern).",
+   "problem": "Internally contradictory: in a bicondylar (AO C) fracture the medial plateau is by definition fractured; an intact, shaft-connected medial plateau is not this variant.",
+   "fix": "Omit the medial plate only for a simple, noncomminuted medial fracture line without a posteromedial fragment that reduces anatomically and is captured by lateral locking screws."
+  }
+ ],
+ "missing_variants": [],
+ "summary": "Accurate, well-sequenced brief with correct approaches, intervals and staging; the one pimpable error is the >10 mm depression threshold for meniscal tear (should be >6 mm). Minor routing and wording fixes only."
+}

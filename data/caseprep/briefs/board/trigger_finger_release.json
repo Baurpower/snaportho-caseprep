@@ -1,0 +1,243 @@
+{
+ "slug": "trigger_finger_release",
+ "topics": [
+  "trigger-finger",
+  "flexor-pulley-system"
+ ],
+ "boards_build": "boards-2026-11-08",
+ "facts": [
+  {
+   "id": "1c66b774-4e55-4bda-9bb2-8bb6cae1d385",
+   "label": "Pediatric persistent triggering after A1: resect ulnar FDS slip",
+   "statement": "In pediatric trigger finger surgery, the ulnar slip of the flexor digitorum superficialis is resected as the initial step when triggering persists after A1 pulley release.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "59cff0d5-f887-4d22-bbaf-9bb67887d17f",
+   "label": "Persistent triggering after FDS release: release A3 pulley",
+   "statement": "If triggering persists after FDS slip release in pediatric trigger finger, release of the A3 pulley may be performed.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "798a20a7-5517-4ff8-827a-b785be10105c",
+   "label": "Proximal FDS decussation causes persistent pediatric triggering",
+   "statement": "In pediatric trigger finger, persistent triggering after A-1 pulley release may be caused by a more proximal decussation of the FDS tendon (sublimis), which may need release or resection of one or both limbs.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "b944b87d-548b-42f4-8e70-267144d3b570",
+   "label": "Tendon-pulley size disparity causes trigger finger, mainly A1",
+   "statement": "Trigger finger results from a size disparity between the flexor tendon and the surrounding retinacular pulley system, most commonly at the A1 pulley.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "eb660d6d-c887-4ba5-8446-e19973ebf520",
+   "label": "Extensile incision for pediatric trigger finger multi-site pathology",
+   "statement": "An extensile incision is preferred over a horizontal incision for pediatric trigger finger surgery because the pathology may lie at multiple sites along the flexor sheath.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "07a57ba6-62cf-47da-820b-867731838048",
+   "label": "A1, A3, A5 pulleys arise from palmar plates of MCP, PIP, DIP",
+   "statement": "The A1, A3, and A5 flexor tendon pulleys are joint pulleys that arise from the palmar plates of the MP, PIP, and DIP joints, respectively.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "ab76b8ce-c651-47bf-b362-abf819fb455f",
+   "label": "Oblique pulley plus annular pulleys loss causes FPL bowstringing",
+   "statement": "Loss of both the oblique pulley and the proximal annular pulleys (A1 and Av) causes flexor pollicis longus bowstringing.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "29e9d343-ea8a-49a1-a2ad-7367d49de850",
+   "label": "Schoffl grade II: complete A4 or partial A2/A3 rupture",
+   "statement": "Schoffl classification Grade II flexor pulley injury is defined as complete rupture of the A4 pulley or partial rupture of the A2 or A3 pulley.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "33e778ad-67b9-460f-b54c-0f5f320dbf22",
+   "label": "Grade IV pulley injury needs surgical reconstruction",
+   "statement": "Severe (grade IV) flexor pulley injuries require surgical reconstruction, whereas most pulley injuries can be treated nonoperatively.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "fc9e110b-43ae-40a3-9505-363e5d612a97",
+   "label": "Grade II pulley injury: taping, nonoperative treatment",
+   "statement": "Grade II flexor pulley injuries are treated with taping of the affected pulley.",
+   "tier": "standard",
+   "tested": 1
+  }
+ ],
+ "practice": [
+  {
+   "fact_id": "1c66b774-4e55-4bda-9bb2-8bb6cae1d385",
+   "stem": "A 5-year-old has triggering of the long finger. At surgery, the A1 pulley is fully released, but the finger still catches with active flexion. What is the next step?",
+   "choices": [
+    "Resect the ulnar slip of the FDS",
+    "Release the A3 pulley",
+    "Release the A2 pulley",
+    "Reduction flexor tenoplasty of the FDP"
+   ],
+   "answer": 0,
+   "why": "Pediatric trigger finger often comes from abnormal FDS anatomy, such as a proximal decussation. The first step when triggering persists after A1 release is to resect one FDS slip, the ulnar slip.",
+   "trap": 1,
+   "trap_why": "A3 release is the next step only if triggering still persists after the FDS slip has been resected.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "fact_id": "59cff0d5-f887-4d22-bbaf-9bb67887d17f",
+   "stem": "A 4-year-old has triggering of the long finger. Through an extensile incision the A1 pulley is released and the ulnar FDS slip is resected, but intraoperative triggering persists. What is the next step?",
+   "choices": [
+    "Release the A3 pulley",
+    "Release the A2 pulley",
+    "Resect the radial FDS slip",
+    "Excise the FDP nodule"
+   ],
+   "answer": 0,
+   "why": "Pediatric trigger finger often has multi-level pathology. When triggering persists after A1 release and FDS slip resection, releasing the A3 pulley is the next sequential step.",
+   "trap": 1,
+   "trap_why": "The A2 pulley is critical for preventing bowstringing and should be preserved. Releasing it risks flexor tendon bowstringing and loss of flexion power.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "fact_id": "798a20a7-5517-4ff8-827a-b785be10105c",
+   "stem": "A 5-year-old undergoes A-1 pulley release for a triggering long finger; intraoperatively the A-1 pulley is confirmed fully divided, yet active flexion still produces catching. What is the most likely cause?",
+   "choices": [
+    "Proximal decussation of the flexor digitorum superficialis",
+    "Residual intact fibers of the A-1 pulley",
+    "Nodular thickening of the flexor digitorum profundus at the A-2 pulley",
+    "Tight A-3 pulley over the middle phalanx"
+   ],
+   "answer": 0,
+   "why": "In children, triggering often arises from a more proximal FDS (sublimis) decussation catching the FDP, so release or resection of one or both FDS limbs may be needed after A-1 release.",
+   "trap": 1,
+   "trap_why": "Incomplete A-1 release causes persistent adult triggering, but here the A-1 was confirmed fully divided, pointing to the FDS decussation.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "fact_id": "b944b87d-548b-42f4-8e70-267144d3b570",
+   "stem": "A 55-year-old woman has painful catching of her ring finger with a tender palpable nodule at the distal palmar crease. What is the underlying pathophysiologic mechanism of her condition?",
+   "choices": [
+    "Size mismatch between the flexor tendon and the A1 pulley",
+    "Synovial proliferation causing FDP rupture at the A4 pulley",
+    "Contracture of the pretendinous band of palmar fascia",
+    "Subluxation of the extensor tendon over the MCP head"
+   ],
+   "answer": 0,
+   "why": "Trigger finger arises from a disparity in size between the flexor tendon and its retinacular pulley system, most often at the A1 pulley at the distal palmar crease, causing catching.",
+   "trap": 2,
+   "trap_why": "Pretendinous band contracture is Dupuytren disease, which causes fixed flexion contracture with cords, not painful catching or triggering.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "fact_id": "eb660d6d-c887-4ba5-8446-e19973ebf520",
+   "stem": "A 4-year-old has triggering of the long finger (not the thumb) and is scheduled for operative release. Which skin incision is preferred, and the reason?",
+   "choices": [
+    "Extensile (e.g., Bruner) incision, since pathology may lie at several sites along the sheath",
+    "Transverse incision over the A1 pulley, since pathology is confined to A1",
+    "Percutaneous A1 release, since an open incision adds no diagnostic value",
+    "Midaxial incision, to avoid scarring over the flexor sheath"
+   ],
+   "answer": 0,
+   "why": "Pediatric finger triggering may arise from FDS decussation, FDS/FDP nodules, or tight A2/A3 pulleys. An extensile exposure allows proximal and distal exploration of the sheath.",
+   "trap": 1,
+   "trap_why": "A small transverse A1 incision suits adult trigger finger or pediatric trigger thumb, where the pathology is localized at the A1 pulley.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "fact_id": "07a57ba6-62cf-47da-820b-867731838048",
+   "stem": "During flexor tendon exploration of a finger, a surgeon notes an annular pulley that arises from the palmar plate of the PIP joint rather than from the phalangeal shaft. Which pulley is this?",
+   "choices": [
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+   ],
+   "answer": 2,
+   "why": "The odd-numbered annular pulleys are joint pulleys: A1, A3 and A5 arise from the palmar plates of the MP, PIP and DIP joints, respectively. A3 overlies the PIP joint.",
+   "trap": 3,
+   "trap_why": "A4 is a bony pulley arising from the middle phalanx shaft. A2 and A4 are the even-numbered, periosteal-origin pulleys over the phalangeal shafts.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "fact_id": "ab76b8ce-c651-47bf-b362-abf819fb455f",
+   "stem": "During trigger thumb release, a surgeon divides the A1 pulley and inadvertently also releases the Av pulley and the oblique pulley. Which complication is most likely?",
+   "choices": [
+    "Flexor pollicis longus bowstringing",
+    "Recurrent triggering of the thumb",
+    "Radial digital nerve neuroma",
+    "Thumb IP joint flexion contracture"
+   ],
+   "answer": 0,
+   "why": "The oblique pulley is the key thumb pulley; losing it together with the proximal annular pulleys (A1 and Av) leaves the FPL unrestrained, so it bowstrings with flexion.",
+   "trap": 1,
+   "trap_why": "Recurrent triggering follows incomplete A1 release, not over-release; here the pulleys were excessively divided.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "fact_id": "29e9d343-ea8a-49a1-a2ad-7367d49de850",
+   "stem": "A 24-year-old rock climber feels a pop in his ring finger during a crimp hold. Ultrasound shows a partial tear of the A2 pulley with no bowstringing. What is the Schöffl grade of this injury?",
+   "choices": [
+    "Grade I",
+    "Grade II",
+    "Grade III",
+    "Grade IV"
+   ],
+   "answer": 1,
+   "why": "Schöffl grade II is a complete A4 rupture or a partial A2 or A3 rupture. A partial A2 tear therefore fits grade II, which is treated nonoperatively with taping.",
+   "trap": 2,
+   "trap_why": "Grade III is a complete rupture of A2 or A3. It would be correct if the A2 were fully torn rather than partially torn.\n",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "fact_id": "33e778ad-67b9-460f-b54c-0f5f320dbf22",
+   "stem": "A 26-year-old rock climber felt several pops in his ring finger during a crimp. MRI shows complete ruptures of the A2, A3, and A4 pulleys with marked flexor tendon bowstringing. What is the most appropriate management?",
+   "choices": [
+    "Surgical pulley reconstruction",
+    "Buddy taping and early return to climbing",
+    "Pulley-protective ring taping with graded therapy",
+    "Splint immobilization followed by H-taping"
+   ],
+   "answer": 0,
+   "why": "Multiple pulley ruptures with bowstringing are a severe (grade IV) injury; unlike most pulley injuries, these need surgical reconstruction to restore flexor mechanics.",
+   "trap": 3,
+   "trap_why": "Immobilization then taping is nonoperative care that suits lesser pulley injuries, not multiple ruptures with bowstringing.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "fact_id": "fc9e110b-43ae-40a3-9505-363e5d612a97",
+   "stem": "A 24-year-old rock climber feels a pop in his ring finger while crimping. Exam and ultrasound show a complete A4 pulley rupture with intact A2 and A3 and no bowstringing. What is the most appropriate management?",
+   "choices": [
+    "Pulley protection taping with early functional therapy",
+    "Free tendon graft reconstruction of the A4 pulley",
+    "Cast immobilization of the finger in full extension for 6 weeks",
+    "Surgical reconstruction of both the A2 and A4 pulleys"
+   ],
+   "answer": 0,
+   "why": "An isolated complete A4 rupture is a Schöffl grade II injury, which is treated nonoperatively with protective pulley taping and graded return to activity.",
+   "trap": 1,
+   "trap_why": "A4 graft reconstruction is reserved for grade IV (multiple pulley ruptures with bowstringing), not an isolated A4 tear without bowstringing.",
+   "tier": "standard",
+   "tested": 1
+  }
+ ],
+ "guidance": []
+}

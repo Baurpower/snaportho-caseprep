@@ -1,0 +1,38 @@
+{
+ "slug": "intertrochanteric_hip_fracture_orif",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-opus-5-5",
+ "evidence_base": "ai_draft",
+ "brief_generated_at": "2026-12-09T05:02:17Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship_after_fixes",
+ "scores": {
+  "accuracy": 5,
+  "safety": 4,
+  "completeness": 4,
+  "variants": 5,
+  "oral_board": 5
+ },
+ "issues": [
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "common.steps[1]",
+   "quote": "Confirm reduction: Check AP and lateral fluoroscopy before any implant goes in. Reduction quality matters more than implant choice.",
+   "problem": "Never says what an acceptable reduction is. A PGY-2 must know: neck-shaft angle neutral or slight valgus versus the other side, no varus, no posterior sag or flexion on the lateral, and medial cortical contact.",
+   "fix": "Acceptable reduction: neck-shaft angle equal to or slightly valgus versus the contralateral side, no varus, no posterior sag on the lateral, anteromedial cortices in contact."
+  },
+  {
+   "severity": "minor",
+   "confidence": "low",
+   "location": "variants[1].your_case",
+   "quote": "Stable IT fracture (31A1 to A2.1) with an intact posteromedial cortex and lateral wall of at least 20.5 mm",
+   "problem": "In the current AO/OTA (2018) classification 31A2 is defined by an incompetent lateral wall (20.5 mm or less), so 'A2.1 with lateral wall at least 20.5 mm' is internally contradictory.",
+   "fix": "Stable IT fracture (AO/OTA 31A1) with an intact posteromedial cortex and lateral wall thickness over 20.5 mm."
+  }
+ ],
+ "missing_variants": [],
+ "summary": "High-quality IT brief: correct TAD, lateral wall, reverse obliquity, nail start and anterior-perforation teaching, with sensible short nail, SHS and long nail variants. Only real gap is an explicit definition of an acceptable reduction."
+}

@@ -1,0 +1,72 @@
+{
+ "slug": "distal_humerus_fracture_orif",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "ai_draft",
+ "brief_generated_at": "2026-12-09T04:51:08Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship_after_fixes",
+ "scores": {
+  "accuracy": 4,
+  "safety": 4,
+  "completeness": 4,
+  "variants": 3,
+  "oral_board": 4
+ },
+ "issues": [
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "variants[0].match_terms",
+   "quote": "c1, c2, c3",
+   "problem": "This routes C3 (multifragmentary articular) fractures to the paratricipital default. C3 and most complex C2 fractures need olecranon osteotomy to see the joint.",
+   "fix": "bicolumnar, c1, c2, simple articular, complete articular, paratricipital, dual plate, t fracture, y fracture (move c3 and articular comminution to the osteotomy variant)"
+  },
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "common.decisions[2]",
+   "quote": "switch to olecranon osteotomy if anterior comminution or poor articular view",
+   "problem": "The standard trigger for osteotomy is articular comminution (C3) or a coronal-plane articular fragment, not 'anterior comminution'. variants[1] repeats the same criterion.",
+   "fix": "Paratricipital for extra-articular and simple articular (C1) fractures. Olecranon osteotomy for articular comminution (C3) or when the articular surface cannot be seen."
+  },
+  {
+   "severity": "major",
+   "confidence": "high",
+   "location": "variants[2].match_terms",
+   "quote": "capitellum, trochlea",
+   "problem": "This routes coronal shear capitellum and trochlea fractures to single-column paratricipital plating. Those fractures need a lateral approach with anterior-to-posterior headless screws, with or without a posterior buttress.",
+   "fix": "single column, milch, extra-articular, extraarticular, ao a, ao b, partial articular, lateral column, medial column (remove capitellum and trochlea)"
+  },
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "variants[2].your_case",
+   "quote": "Single-column or extra-articular fracture, or simple partial articular fracture, fixed with one plate through a paratricipital approach.",
+   "problem": "Low extra-articular supracondylar fractures (AO 13-A2/A3) generally still need dual-column plating. One plate suits single-column or partial articular fractures, or higher extra-articular patterns.",
+   "fix": "Single-column (Milch) or partial articular fracture fixed with one column plate. Low extra-articular supracondylar fractures still get a plate on each column."
+  },
+  {
+   "severity": "minor",
+   "confidence": "high",
+   "location": "common.plan",
+   "quote": "Dual-plate ORIF of a bicolumnar intra-articular distal humerus fracture",
+   "problem": "The common plan is not true for the single-plate variant 2.",
+   "fix": "ORIF of a distal humerus fracture: reconstruct the articular block, reattach it to the shaft, and plate each involved column."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "variants[0].match_terms",
+   "quote": "schatzker",
+   "problem": "Schatzker is a tibial plateau (and olecranon) classification, not a distal humerus term. It could misroute typed cases.",
+   "fix": "Remove 'schatzker' from the match_terms."
+  }
+ ],
+ "missing_variants": [
+  "Coronal shear capitellum/trochlea fracture: lateral (Kocher or extensile lateral) approach, anterior-to-posterior headless compression screws, with or without a posterior buttress plate"
+ ],
+ "summary": "The core dual-plate principles, ulnar nerve handling, osteotomy technique and dangers are correct. Variant routing needs fixing: C3 goes to paratricipital, coronal shear fractures go to single-column plating, and low supracondylar fractures are given one plate."
+}

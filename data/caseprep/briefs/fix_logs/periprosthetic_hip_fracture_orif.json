@@ -1,0 +1,61 @@
+{
+ "slug": "periprosthetic_hip_fracture_orif",
+ "fixed": [
+  {
+   "location": "variants[1].plan",
+   "severity": "major",
+   "before": "Retain both well-fixed components. Use a locking plate with or without cerclage, bypassing the fracture on both sides.",
+   "after": "Retain the well-fixed stem. Use a long lateral locking plate that bridges the fracture and overlaps the stem proximally, leaving no unprotected bone between stem tip and plate."
+  },
+  {
+   "location": "variants[1].critical_moments[0]",
+   "severity": "major",
+   "before": "step: Lay the plate to bypass the fracture by at least 2 cortical diameters and fix the distal cortices. | check: Fluoroscopy hip to knee shows the fracture bridged, with no unprotected gap. | mistake: A short plate leaves a stress riser and refracture.",
+   "after": "step: Lay a long plate that bridges the fracture and overlaps the stem proximally, then fix the distal cortices. | check: Fluoroscopy hip to knee shows no unprotected bone between stem tip and plate end. | mistake: A plate stopping short of the stem leaves a stress riser and refracture."
+  },
+  {
+   "location": "common.steps[4]",
+   "severity": "major",
+   "before": "title: Apply the plate | text: Apply a long lateral femoral locking plate that overlaps the stem and bypasses the fracture by at least 2 cortical diameters.",
+   "after": "title: Apply the plate | text: Apply a long lateral locking plate that overlaps the stem and extends well distal to the fracture, ideally to the distal femoral metaphysis, to avoid a new stress riser."
+  },
+  {
+   "location": "common.must_know[3]",
+   "severity": "major",
+   "before": "text: Bypass the fracture by at least 2 cortical diameters, with 6-8 locked cortices distally.",
+   "after": "text: Use a long plate overlapping the stem and reaching the distal metaphysis, with 6-8 locked cortices distally; two cortical diameters is the revision-stem bypass rule."
+  },
+  {
+   "location": "common.oral_questions[3]",
+   "severity": "major",
+   "before": "q: How far must fixation bypass the fracture, and how many distal cortices? | a: At least 2 cortical diameters. A minimum of 6-8 locked cortices distally.",
+   "after": "q: How long should the plate be, and how many distal cortices? | a: Long: overlap the stem and extend to the distal femoral metaphysis, with at least 6-8 locked cortices distally. Two cortical diameters is the revision-stem bypass rule."
+  },
+  {
+   "location": "variants[0].plan",
+   "severity": "major",
+   "before": "Retain the stable stem. Use a long lateral locking plate with cables, overlapping the stem and bypassing the fracture by at least 2 cortical diameters.",
+   "after": "Retain the stable stem. Use a long lateral locking plate with cables, overlapping the stem and extending well distal to the fracture, ideally to the distal metaphysis."
+  },
+  {
+   "location": "variants[0].critical_moments[0]",
+   "severity": "major",
+   "before": "step: Overlap the plate with the stem and bypass the fracture by at least 2 cortical diameters. | check: Fluoroscopy AP and lateral of the whole femur shows no gap or stress riser between plate end and stem. | mistake: A stress riser between plate and stem tip leads to refracture.",
+   "after": "step: Overlap the plate with the stem and extend it well distal to the fracture, ideally to the distal metaphysis. | check: Fluoroscopy AP and lateral of the whole femur shows no gap or stress riser between plate end and stem. | mistake: A stress riser between plate and stem tip leads to refracture."
+  },
+  {
+   "location": "variants[1].match_terms",
+   "severity": "minor",
+   "before": "[\"c\", \"vancouver c\", \"distal to stem\", \"below stem\", \"well distal\", \"distal femur\"]",
+   "after": "[\"vancouver c\", \"distal to stem\", \"below stem tip\", \"well distal to stem\"]"
+  }
+ ],
+ "declined": [],
+ "variants_added": [
+  "b2_b3_revision: Vancouver B2/B3 loose stem, revision to long tapered fluted or diaphyseal-engaging stem plus cerclage",
+  "ag_trochanter: Vancouver AG displaced greater trochanter fracture (claw plate or cable-grip)"
+ ],
+ "structural": [
+  "Match terms with hyphens can never match the normalized prompt; rewrote them with spaces: b1: dropped 'well-fixed' (duplicate of 'well fixed')"
+ ]
+}

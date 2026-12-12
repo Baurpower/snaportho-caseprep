@@ -1,0 +1,41 @@
+{
+ "slug": "metacarpal_fracture_orif",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "ai_draft",
+ "brief_generated_at": "2026-12-09T04:55:15Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship_after_fixes",
+ "scores": {
+  "accuracy": 4,
+  "safety": 4,
+  "completeness": 4,
+  "variants": 3,
+  "oral_board": 4
+ },
+ "issues": [
+  {
+   "severity": "major",
+   "confidence": "high",
+   "location": "variants[2].match_terms",
+   "quote": "baby bennett, bennett, fifth base, 5th base",
+   "problem": "The bare term 'bennett' would send a thumb Bennett fracture (first metacarpal base) to the small-finger CMC variant.",
+   "fix": "baby bennett, reverse bennett, fifth base, 5th base, small finger cmc, ulnar cmc, carpometacarpal, fracture-dislocation, hamatometacarpal"
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.steps[1]",
+   "quote": "Use the Jahss maneuver: MCP and PIP flexed to 90 degrees, dorsal force on the metacarpal head through the proximal phalanx.",
+   "problem": "The Jahss maneuver is for neck fractures. Shaft fractures and CMC fracture-dislocations (variants 1 and 2) are reduced differently.",
+   "fix": "Neck: Jahss maneuver. Shaft: traction, rotation correction and direct pressure. CMC: longitudinal traction with pressure over the dorsal base. Reassess rotation."
+  }
+ ],
+ "missing_variants": [
+  "Thumb metacarpal base fracture (Bennett/Rolando)",
+  "Transverse shaft fracture of a central metacarpal (dorsal plate or IM screw)"
+ ],
+ "summary": "Accurate tolerances, rotation teaching and fixation logic, with good nerve and ECU protection. Fix the 'bennett' match term that would send thumb Bennett fractures to the small-finger CMC variant, and consider adding a thumb base variant."
+}

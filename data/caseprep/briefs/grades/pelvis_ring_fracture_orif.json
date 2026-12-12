@@ -1,0 +1,106 @@
+{
+ "slug": "pelvis_ring_fracture_orif",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "certified",
+ "brief_generated_at": "2026-12-09T04:55:48Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "rework",
+ "scores": {
+  "accuracy": 2,
+  "safety": 2,
+  "completeness": 2,
+  "variants": 2,
+  "oral_board": 3
+ },
+ "issues": [
+  {
+   "severity": "critical",
+   "confidence": "high",
+   "location": "variants[1].approach_name",
+   "quote": "Percutaneous iliosacral (open Kocher-Langenbeck if closed reduction fails)",
+   "problem": "Kocher-Langenbeck is a posterior acetabular approach and does not expose the SI joint or sacrum. Open posterior ring reduction is via a posterior paramedian approach over the SI joint/sacrum or an anterior approach to the SI joint (lateral ilioinguinal window).",
+   "fix": "Percutaneous iliosacral screws; if closed reduction fails, open reduction via a posterior approach over the SI joint or an anterior approach through the lateral window."
+  },
+  {
+   "severity": "major",
+   "confidence": "high",
+   "location": "common.approach.name",
+   "quote": "Anterior (Pfannenstiel, ilioinguinal or modified Stoppa) or posterior (Kocher-Langenbeck); choose per variant",
+   "problem": "Same error carried into the common approach, incision ('posterior to the greater trochanter for posterior column/wall'), intervals[2], decisions[2] and danger[3]; these describe acetabular fixation, not posterior ring fixation.",
+   "fix": "Anterior (Pfannenstiel/Stoppa or ilioinguinal) for symphysis and rami; posterior paramedian approach over the SI joint/sacrum, or percutaneous iliosacral screws, for the posterior ring."
+  },
+  {
+   "severity": "major",
+   "confidence": "high",
+   "location": "variants[1].critical_moments[2]",
+   "quote": "STEP: Confirm no intra-articular hardware on Judet views.",
+   "problem": "Iliosacral screws do not approach the hip joint. The real must-do check is that the screw is outside the S1 foramen and spinal canal (outlet view) and has not exited the anterior sacrum (inlet view).",
+   "fix": "STEP: Confirm final screw on inlet, outlet and lateral views. CHECK: Not in the S1 foramen or canal, not out the anterior ala or anterior sacral body."
+  },
+  {
+   "severity": "major",
+   "confidence": "high",
+   "location": "variants[0].match_terms",
+   "quote": "symphysis, pubic, anterior, ramus, diastasis, apc, plate, pfannenstiel, stoppa, ilioinguinal",
+   "problem": "'apc' and 'diastasis' route APC-III injuries (complete SI disruption) to the anterior-only variant, where posterior fixation would be missed.",
+   "fix": "symphysis, pubic, ramus, diastasis, apc-ii, open book, pfannenstiel, symphyseal plate"
+  },
+  {
+   "severity": "major",
+   "confidence": "high",
+   "location": "variants[0].critical_moments[0]",
+   "quote": "Develop the retropubic space and expose the superior rami and symphysis.",
+   "problem": "The bladder is the key structure at risk in the space of Retzius during symphyseal plating and is missing from all danger lists; no Foley or bladder-injury check.",
+   "fix": "Foley in place. Develop the space of Retzius, pack the bladder away with a malleable retractor, and check for bladder injury before plating."
+  },
+  {
+   "severity": "minor",
+   "confidence": "high",
+   "location": "variants[0].your_case",
+   "quote": "Pubic symphysis diastasis or ramus fractures without posterior SI disruption.",
+   "problem": "Symphyseal diastasis over 2.5 cm (APC-II) always includes anterior SI, sacrospinous and sacrotuberous disruption; the variant should be framed as APC-II with intact posterior SI ligaments.",
+   "fix": "APC-II open-book injury: symphysis diastasis with anterior SI widening but intact posterior SI ligaments; anterior plate alone restores stability."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.decisions[1]",
+   "quote": "choose Stoppa when posterior column access is needed from inside the pelvis.",
+   "problem": "Posterior column is acetabular content; for the ring, Stoppa is chosen for symphysis/ramus plating and quadrilateral or pelvic brim access.",
+   "fix": "Choose Pfannenstiel for symphysis; extend to modified Stoppa or add a lateral window for rami and brim fractures."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.setup[0]",
+   "quote": "Review CT and Judet views and confirm the fracture pattern and planned approach before incision.",
+   "problem": "Pelvic ring planning uses AP, inlet and outlet views plus CT; Judet views are acetabular (steps[4] and steps[6] repeat acetabular landmarks and Judets).",
+   "fix": "Review AP, inlet and outlet films and CT; classify by Young-Burgess and confirm the planned approach before incision."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "variants[2].your_case",
+   "quote": "Vertical sacral fracture or combined anterior and posterior ring disruption.",
+   "problem": "Fracture line orientation is not vertical instability; a vertical zone I-II sacral fracture is common in stable LC-I. Vertical shear is defined by cranial-posterior translation of the hemipelvis.",
+   "fix": "Vertically unstable injury (vertical shear or APC-III): hemipelvis translated cranially/posteriorly with complete posterior disruption; fix posterior and anterior ring."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.postop.weight_bearing",
+   "quote": "Set by attending and by variant; see variant weight-bearing notes.",
+   "problem": "No variant gives a default; standard is touch-down weight bearing on the injured side for about 6-12 weeks (bilateral unstable injuries: wheelchair transfers).",
+   "fix": "Typically touch-down weight bearing on the injured side for 6-12 weeks; confirm with attending."
+  }
+ ],
+ "missing_variants": [
+  "Lateral compression LC-II crescent fracture-dislocation (open reduction, LC-II screws)",
+  "Anterior ring percutaneous superior ramus screw, anterior external fixator or subcutaneous internal fixator (INFIX)",
+  "Spinopelvic dissociation (U-type sacral fracture) needing lumbopelvic fixation"
+ ],
+ "summary": "Pelvic ring brief is contaminated with acetabular content: it names Kocher-Langenbeck for open SI reduction and checks iliosacral screws for hip joint penetration, while missing the bladder and the S1 foramen check. Variant routing sends APC injuries to anterior-only fixation and omits LC and anterior percutaneous options."
+}

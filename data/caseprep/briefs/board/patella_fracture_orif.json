@@ -1,0 +1,196 @@
+{
+ "slug": "patella_fracture_orif",
+ "topics": [
+  "patella-fracture"
+ ],
+ "boards_build": "boards-2026-11-08",
+ "facts": [
+  {
+   "id": "ef00860b-5cfb-42ed-892b-72d53bd24e78",
+   "label": "Symptomatic hardware is the most common patella fixation complication",
+   "statement": "Symptomatic hardware is the most common complication following operative fixation of patella fractures.",
+   "tier": "core",
+   "tested": 2
+  },
+  {
+   "id": "09bce2bb-16da-4425-96d9-e7051852c6e0",
+   "label": "Fixed-angle plate best resists gap widening in transverse fractures",
+   "statement": "Fixed-angle plate fixation stabilizes transverse patella fractures under cyclic loading, with no significant fracture gap widening, whereas anterior tension wiring and lag screws with tension wiring show significant fracture displacement.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "232f91a6-ebba-4d19-8492-c8da899e75ee",
+   "label": "Patella tension banding leads to implant removal in over 50%",
+   "statement": "Tension band fixation of patella fractures leads to implant removal in over 50% of cases in multiple studies.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "2fc032f4-a531-4f42-af6c-2f6f3a175e4b",
+   "label": "Partial patellectomy for small comminuted pole fractures not fixable",
+   "statement": "Partial patellectomy is a recommended treatment for comminuted superior or inferior pole patella fractures measuring less than 50% of the patella's height that are not amenable to ORIF.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "490928a3-28d0-4833-9780-e8a7af1a47ab",
+   "label": "Anterior knee pain drives early dysfunction after patella ORIF",
+   "statement": "Anterior knee pain is a common symptom after operative treatment of patella fractures and is the most likely cause of functional impairment in the first months after fixation.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "70af4be2-033a-4194-9f10-6d99668f6041",
+   "label": "Symptomatic prominent hardware is indication for removal",
+   "statement": "Symptomatic (prominent) hardware after patella fracture fixation is an indication for hardware removal.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "acabb83d-c233-42ad-b9c0-67e1c4a27d1d",
+   "label": "Proximal-only bent K-wire tension band has highest migration risk",
+   "statement": "Tension band wiring with K-wires bent only proximally carries the highest risk of hardware migration among patella fixation techniques.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "id": "ad10d6d3-01c7-42bb-a94c-cfe7fb36ab5c",
+   "label": "Inferior pole fractures favor ORIF over pole resection",
+   "statement": "Inferior pole patella fractures are best treated with open reduction and internal fixation when possible, as ORIF has been associated with better outcomes than pole resection.",
+   "tier": "standard",
+   "tested": 1
+  }
+ ],
+ "practice": [
+  {
+   "fact_id": "ef00860b-5cfb-42ed-892b-72d53bd24e78",
+   "stem": "A 45-year-old undergoes ORIF of a displaced transverse patella fracture with cannulated screws and an anterior tension band wire. Which complication is he most likely to develop?",
+   "choices": [
+    "Symptomatic hardware",
+    "Fracture nonunion",
+    "Loss of fixation",
+    "Deep infection"
+   ],
+   "answer": 0,
+   "why": "The patella is subcutaneous with little soft-tissue cover, so the anterior wire and screw heads irritate the skin; hardware symptoms are the most common complication and often lead to removal.",
+   "trap": 2,
+   "trap_why": "Loss of fixation is the classic failure in osteoporotic bone or with poor technique, but it occurs far less often than hardware irritation in a healthy 45-year-old.",
+   "tier": "core",
+   "tested": 2
+  },
+  {
+   "fact_id": "09bce2bb-16da-4425-96d9-e7051852c6e0",
+   "stem": "A biomechanical study loads simulated transverse patella fractures through repeated knee extension cycles, comparing three fixation constructs. Which construct showed no significant fracture gap widening?",
+   "choices": [
+    "Fixed-angle plate",
+    "Anterior tension band wiring",
+    "Cannulated lag screws with tension wiring",
+    "Longitudinal K-wires with cerclage wire"
+   ],
+   "answer": 0,
+   "why": "The fixed-angle plate held transverse patella fractures stable under cyclic loading without significant gap widening. Both tension wiring constructs showed significant fracture displacement.",
+   "trap": 2,
+   "trap_why": "Lag screws with tension wiring are often seen as stronger than plain tension banding, but here they still showed significant gap widening under cyclic load.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "fact_id": "232f91a6-ebba-4d19-8492-c8da899e75ee",
+   "stem": "A 45-year-old undergoes ORIF of a displaced transverse patella fracture with K-wires and a figure-of-eight tension band and goes on to uneventful union. Roughly what proportion of such patients ultimately undergo implant removal?",
+   "choices": [
+    "Less than 5%",
+    "About 10–15%",
+    "About 25%",
+    "More than 50%"
+   ],
+   "answer": 3,
+   "why": "Multiple series show more than half of patients with patellar tension band constructs return for hardware removal, because the subcutaneous wires cause symptomatic irritation and pain.",
+   "trap": 1,
+   "trap_why": "10–15% is close to removal rates for deeper implants. It badly underestimates this subcutaneous construct, where symptomatic hardware is the most common complication.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "fact_id": "2fc032f4-a531-4f42-af6c-2f6f3a175e4b",
+   "stem": "A 58-year-old falls onto his knee and cannot perform a straight-leg raise. CT shows a severely comminuted inferior pole patella fracture involving about 30% of patellar height; the fragments are too small to hold fixation. What is the best treatment?",
+   "choices": [
+    "Partial patellectomy with patellar tendon reattachment",
+    "Tension band wiring with cannulated screws",
+    "Total patellectomy",
+    "Cylinder cast in extension for 6 weeks"
+   ],
+   "answer": 0,
+   "why": "The extensor mechanism is disrupted, so surgery is needed. Small comminuted pole fragments (<50% of height) that can't be fixed are excised, and the tendon is reattached to the remaining patella.",
+   "trap": 1,
+   "trap_why": "Tension banding is right for fixable transverse or pole fractures. Comminuted small fragments won't hold the implants, so fixation fails here.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "fact_id": "490928a3-28d0-4833-9780-e8a7af1a47ab",
+   "stem": "A 42-year-old undergoes tension-band fixation of a transverse patella fracture. Radiographs show healing with no hardware failure. In the first few months after surgery, which complaint most commonly limits his function?",
+   "choices": [
+    "Anterior knee pain",
+    "Loss of terminal knee flexion",
+    "Extensor lag from quadriceps rupture",
+    "Instability from patellar dislocation"
+   ],
+   "answer": 0,
+   "why": "Anterior knee pain is common after patella fracture fixation and is the leading cause of functional impairment in the early months, from scarring, maltracking, muscle weakness and hardware irritation.",
+   "trap": 1,
+   "trap_why": "Some stiffness can occur, but motion is usually regained with rehab. Pain is the main limiter. Stiffness matters more after prolonged immobilization.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "fact_id": "70af4be2-033a-4194-9f10-6d99668f6041",
+   "stem": "A 45-year-old is 14 months out from tension band wiring of a transverse patella fracture. The fracture is radiographically healed, but she has anterior knee pain with kneeling over palpable, prominent wire ends. What is the best next step?",
+   "choices": [
+    "Hardware removal",
+    "Revision ORIF with fixed-angle plate",
+    "Partial patellectomy",
+    "Activity modification and quadriceps strengthening only"
+   ],
+   "answer": 0,
+   "why": "With the fracture healed, symptomatic prominent hardware over the subcutaneous patella is an indication for removal, which relieves the irritation.",
+   "trap": 1,
+   "trap_why": "Revision fixation addresses nonunion or failed fixation with displacement; this fracture is healed and only the hardware is the problem.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "fact_id": "acabb83d-c233-42ad-b9c0-67e1c4a27d1d",
+   "stem": "A 45-year-old undergoes ORIF of a displaced transverse patella fracture. Which fixation construct carries the highest risk of postoperative hardware migration?",
+   "choices": [
+    "Tension band with K-wires bent only proximally",
+    "Tension band with K-wires bent at both ends",
+    "Cannulated screws with anterior tension band wire",
+    "Fixed-angle anterior patellar plate"
+   ],
+   "answer": 0,
+   "why": "When K-wires are bent only at the proximal end, the distal ends are unsecured, so the wires can back out or migrate. This configuration has the highest migration risk among patella constructs.",
+   "trap": 2,
+   "trap_why": "Cannulated screws are threaded and anchored in bone, so they resist backing out. Their main drawback is wire breakage or prominence, not migration.",
+   "tier": "standard",
+   "tested": 1
+  },
+  {
+   "fact_id": "ad10d6d3-01c7-42bb-a94c-cfe7fb36ab5c",
+   "stem": "A 45-year-old falls onto his knee and cannot perform a straight-leg raise. Radiographs show a displaced extra-articular inferior pole patella fracture with a fragment large enough to hold fixation. What is the preferred treatment?",
+   "choices": [
+    "Open reduction and internal fixation of the inferior pole fragment",
+    "Partial patellectomy with patellar tendon advancement",
+    "Total patellectomy with extensor mechanism repair",
+    "Cylinder cast in extension for 6 weeks"
+   ],
+   "answer": 0,
+   "why": "ORIF of inferior pole fractures has been associated with better outcomes than pole resection. Preserving the pole keeps patellar length and avoids tendon advancement and its risk of patella baja.",
+   "trap": 1,
+   "trap_why": "Partial patellectomy is reserved for small, comminuted pole fragments that cannot be fixed. It is not the first choice when the fragment can hold fixation.",
+   "tier": "standard",
+   "tested": 1
+  }
+ ],
+ "guidance": []
+}

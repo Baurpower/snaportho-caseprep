@@ -1,0 +1,41 @@
+{
+ "slug": "partial_meniscectomy",
+ "fixed": [
+  {
+   "location": "common.decisions[2].text",
+   "severity": "minor",
+   "before": "Bucket-handle tears should be repaired, not resected. A double PCL sign on MRI points to a displaced medial bucket handle.",
+   "after": "Repair bucket-handle tears when the fragment is healthy and peripheral; resect chronic, degenerate or complex fragments that cannot be repaired. Double PCL sign means displaced medial bucket handle."
+  },
+  {
+   "location": "common.decisions[2].cite",
+   "severity": "minor",
+   "before": "[\"F3\", \"F1\"]",
+   "after": "[\"F3\", \"F1\", \"R1\"]"
+  },
+  {
+   "location": "variants[2].decisions[1].text",
+   "severity": "minor",
+   "before": "Repair success is higher with concomitant ACL reconstruction than with an intact ACL. Discuss ACL with attending.",
+   "after": "If the ACL is torn, reconstruct it with the root repair; ACL deficiency stresses the root repair."
+  },
+  {
+   "location": "variants[2].decisions[1].cite",
+   "severity": "minor",
+   "before": "[\"D34\", \"F9\", \"F22\"]",
+   "after": "[\"F22\"]"
+  },
+  {
+   "location": "variants[1].postop_notes[0].text",
+   "severity": "minor",
+   "before": "If only decompression and resection, use common postop. If the tear was repaired, use the repair protocol (root variant postop).",
+   "after": "If only decompression and resection, use common postop. If the tear was repaired, use the attending's meniscal repair protocol."
+  }
+ ],
+ "declined": [],
+ "variants_added": [
+  "Irreparable displaced bucket-handle tear (resection)",
+  "Discoid lateral meniscus saucerization"
+ ],
+ "structural": []
+}

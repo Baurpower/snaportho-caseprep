@@ -1,0 +1,32 @@
+{
+ "slug": "clavicle_fracture_orif",
+ "fixed": [
+  {
+   "location": "common.approach.exposure[0]",
+   "severity": "minor",
+   "before": "Raise only limited subcutaneous flaps, then open the clavipectoral fascia and periosteum.",
+   "after": "Raise only limited subcutaneous flaps, then incise the myofascial layer and periosteum as one sleeve for repair over the plate."
+  },
+  {
+   "location": "variants[2].critical_moments[1].mistake",
+   "severity": "minor",
+   "before": "Using a hook plate or CC screw commits the patient to a second procedure for removal.",
+   "after": "Too few screws in the small lateral fragment, or screws into the AC joint, lead to loss of fixation."
+  },
+  {
+   "location": "common.oral_questions[5].a",
+   "severity": "minor",
+   "before": "In an RCT, scores improved up to 1 year. Meta-analyses show lower nonunion but no clinically relevant final functional advantage. Nonoperative care leaves strength deficits of about 80% of the other side.",
+   "after": "In an RCT, scores improved up to 1 year. Meta-analyses show lower nonunion but no clinically relevant final functional advantage. Nonoperative care can leave strength and endurance at about 80% of the other side."
+  }
+ ],
+ "declined": [
+  {
+   "location": "common.must_know[2]",
+   "severity": "minor",
+   "reason": ">2 cm shortening is the standard tested nonunion risk factor (F3); >15 mm is the separate operative-indication threshold. Both are board facts in different contexts."
+  }
+ ],
+ "variants_added": [],
+ "structural": []
+}

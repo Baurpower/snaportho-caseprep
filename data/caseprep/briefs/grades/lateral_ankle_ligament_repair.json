@@ -1,0 +1,64 @@
+{
+ "slug": "lateral_ankle_ligament_repair",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "certified",
+ "brief_generated_at": "2026-12-09T04:54:07Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship_after_fixes",
+ "scores": {
+  "accuracy": 3,
+  "safety": 4,
+  "completeness": 4,
+  "variants": 3,
+  "oral_board": 3
+ },
+ "issues": [
+  {
+   "severity": "major",
+   "confidence": "high",
+   "location": "common.must_know[1]",
+   "quote": "Anterior drawer in plantarflexion tests ATFL. In dorsiflexion it tests CFL.",
+   "problem": "The CFL is tested by talar tilt (inversion stress) in neutral or dorsiflexion, not by an anterior drawer. This is a classic pimp question.",
+   "fix": "Anterior drawer in slight plantarflexion tests the ATFL. Talar tilt (inversion stress) in neutral or dorsiflexion tests the CFL."
+  },
+  {
+   "severity": "major",
+   "confidence": "high",
+   "location": "common.oral_questions[0]",
+   "quote": "A: Anterior drawer in plantarflexion. Dorsiflexion tests the CFL.",
+   "problem": "Wrong board answer: the CFL is assessed with the talar tilt (inversion) test.",
+   "fix": "A: Anterior drawer in slight plantarflexion. The CFL is tested by talar tilt (inversion stress) in dorsiflexion."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.setup[1]",
+   "quote": "anterior drawer in plantarflexion (ATFL) and in dorsiflexion (CFL), and talar tilt compared with the contralateral side.",
+   "problem": "Same error carried into the exam under anesthesia.",
+   "fix": "anterior drawer in slight plantarflexion (ATFL) and talar tilt in dorsiflexion (CFL), compared with the contralateral side."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "variants[1].critical_moments[0]",
+   "quote": "Anterior drawer in dorsiflexion stable.",
+   "problem": "The CFL repair should be checked with inversion (talar tilt) stress, not an anterior drawer.",
+   "fix": "Inversion stress (talar tilt) in dorsiflexion stable."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.steps[4]",
+   "quote": "Imbricate the ligament or reattach it to the fibula with anchors or transosseous sutures.",
+   "problem": "Leaves out the ankle position for tying, a standard technical point that guards against over-tightening.",
+   "fix": "Imbricate or reattach to the fibula with anchors or transosseous sutures; tie with the ankle in neutral dorsiflexion and slight eversion."
+  }
+ ],
+ "missing_variants": [
+  "Anatomic graft reconstruction (revision, poor tissue, generalized ligamentous laxity, high BMI)"
+ ],
+ "summary": "The Brostrom-Gould technique, nerve risks and hindfoot varus teaching are sound. It wrongly teaches that an anterior drawer in dorsiflexion tests the CFL, and it has no graft-reconstruction variant."
+}

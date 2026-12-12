@@ -1,0 +1,64 @@
+{
+ "slug": "subtrochanteric_femur_fracture_im_nail",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "ai_draft",
+ "brief_generated_at": "2026-12-09T04:58:45Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship_after_fixes",
+ "scores": {
+  "accuracy": 4,
+  "safety": 4,
+  "completeness": 4,
+  "variants": 3,
+  "oral_board": 4
+ },
+ "issues": [
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "variants[0].approach_notes[1]",
+   "quote": "Piriformis entry with a straight nail pushes the fracture into varus; trochanteric nails have a proximal lateral bend.",
+   "problem": "Backwards. A straight nail is designed for the collinear piriformis portal; varus (and medial comminution) results from passing a straight nail through a lateral or trochanteric start. Trochanteric nails carry the proximal valgus bend to compensate.",
+   "fix": "A straight nail through a trochanteric or lateral start drives varus; use a trochanteric nail with a proximal lateral bend, or a straight nail only through the piriformis fossa."
+  },
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "variants[0].decisions[0]",
+   "quote": "Long nail for extension?: If the fracture extends distally, choose a long nail; its longer lever arm resists displacement.",
+   "problem": "Implies a short nail is acceptable for a subtrochanteric fracture. Standard is a long cephalomedullary nail for all subtrochanteric fractures; a short nail ends near the fracture and risks stress-riser fracture and failure (common.decisions[0] has the same framing).",
+   "fix": "Always use a long, statically locked cephalomedullary nail for a subtrochanteric fracture; a short nail ends too close to the fracture and fails."
+  },
+  {
+   "severity": "major",
+   "confidence": "high",
+   "location": "variants[1].match_terms",
+   "quote": "atypical, bisphosphonate, black line, impending, prophylactic, pathologic, whole femur, thigh pain",
+   "problem": "'pathologic' routes a metastatic or tumour subtrochanteric fracture to the bisphosphonate variant. Metastatic lesions need staging, biopsy if no known primary, consideration of embolization (renal/thyroid) and possibly endoprosthesis; none is covered.",
+   "fix": "atypical, bisphosphonate, black line, impending atypical, prodromal thigh pain, lateral cortical beaking"
+  },
+  {
+   "severity": "minor",
+   "confidence": "low",
+   "location": "common.approach.incision",
+   "quote": "Make a 3-5 cm incision about 10-15 cm proximal to the trochanter tip, farther in obesity",
+   "problem": "Too far proximal for a standard patient; the usual percutaneous trochanteric incision begins about 3-8 cm proximal to the tip on the femoral axis line.",
+   "fix": "Make a 3-5 cm incision starting about 3-8 cm proximal to the trochanter tip, farther in obesity, along the proximal extension of the femoral axis."
+  },
+  {
+   "severity": "minor",
+   "confidence": "high",
+   "location": "common.plan",
+   "quote": "{'text': 'Reduce the proximal fragment out of flexion, abduction and external rotation before guidewire passage",
+   "problem": "Rendering artifact: the plan displays as a raw dictionary with citation keys instead of text.",
+   "fix": "Reduce the proximal fragment out of flexion, abduction and external rotation before guidewire passage, then place a reamed, statically locked long cephalomedullary nail through a trochanteric entry."
+  }
+ ],
+ "missing_variants": [
+  "Pathologic (metastatic or tumour) subtrochanteric fracture: staging, biopsy if no known primary, preop embolization for renal/thyroid, long CMN versus proximal femoral replacement"
+ ],
+ "summary": "Good subtrochanteric brief with correct deforming forces, reduction manoeuvres, start point and atypical-fracture content. Fix the reversed straight-nail/piriformis varus statement, make long nails the rule, and stop routing metastatic pathologic fractures to the bisphosphonate variant."
+}

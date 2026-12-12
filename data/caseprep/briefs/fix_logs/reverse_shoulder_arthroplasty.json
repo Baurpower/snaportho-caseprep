@@ -1,0 +1,50 @@
+{
+ "slug": "reverse_shoulder_arthroplasty",
+ "fixed": [
+  {
+   "location": "common.decisions[2]",
+   "severity": "major",
+   "before": "{\"text\": \"Set stem height and version so the deltoid is tensioned and the implant is stable at trial.\", \"cite\": [\"D19\"]}",
+   "after": "{\"text\": \"Tension the deltoid enough for stability without over-lengthening. Excess lengthening risks acromial or scapular spine stress fracture and plexus traction palsy.\", \"cite\": [\"D19\", \"R1\", \"F14\"]}"
+  },
+  {
+   "location": "common.postop.red_flags[1] (inserted)",
+   "severity": "major",
+   "before": "",
+   "after": "New focal acromial or scapular spine pain with loss of elevation weeks postop: acromial stress fracture"
+  },
+  {
+   "location": "common.danger[0]",
+   "severity": "minor",
+   "before": "{\"protect\": \"Retract with care inferiorly; keep retractors superficial to the nerve on the deep deltoid surface.\", \"cite\": [\"D5\", \"A8\", \"F15\"]}",
+   "after": "{\"protect\": \"Palpate the nerve at the inferior subscapularis border (tug test). Release the inferior capsule close to bone, arm externally rotated, retractor protecting the nerve.\", \"cite\": [\"D5\", \"A8\", \"F15\", \"R3\"]}"
+  },
+  {
+   "location": "variants[0].danger[0]",
+   "severity": "minor",
+   "before": "{\"when\": \"Inferior retraction under the deep deltoid\", \"protect\": \"Keep retractors superficial and inferior retraction minimal.\", \"cite\": [\"D5\", \"A8\"]}",
+   "after": "{\"when\": \"Inferior capsular release and inferior retraction\", \"protect\": \"Tug test at the inferior subscapularis border; release capsule close to bone with the arm externally rotated.\", \"cite\": [\"D5\", \"A8\", \"R3\"]}"
+  },
+  {
+   "location": "variants[1].critical_moments[1]",
+   "severity": "minor",
+   "before": "{\"step\": \"Subscapularis and humeral exposure through split\", \"cite\": [\"D16\", \"D13\"]}",
+   "after": "{\"step\": \"Deliver the humeral head through the superior cuff defect, preserving the subscapularis where possible\", \"cite\": [\"R4\", \"D16\", \"D13\"]}"
+  },
+  {
+   "location": "gaps[4]",
+   "severity": "minor",
+   "before": "Musculocutaneous nerve distance conflicts: D11 says 5-8 cm below coracoid; A5 says as close as 2.5 cm. A5 used for the deltopectoral approach.",
+   "after": "Musculocutaneous nerve distance conflicts: one line says 5-8 cm below the coracoid, another as close as 2.5 cm. The closer figure is used for the deltopectoral approach."
+  }
+ ],
+ "declined": [],
+ "variants_added": [
+  "proximal_humerus_fracture",
+  "glenoid_bone_loss",
+  "revision_to_rsa"
+ ],
+ "structural": [
+  "Added fracture RSA, glenoid bone loss, and revision-to-RSA variants."
+ ]
+}

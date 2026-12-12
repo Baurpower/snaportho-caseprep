@@ -10,7 +10,7 @@ Selection rules, in order:
    Langenbeck, direct anterior, cephalomedullary nail, ...), the options that
    match the most terms win; the mapping's applicability condition breaks ties.
    A unique winner is selected; a tie narrows the choice list to the tied rows.
-3. Otherwise no implicit default: the user chooses, even with one option.
+3. A lone eligible option is selected; otherwise the user chooses.
 """
 from copy import deepcopy
 import re
@@ -124,11 +124,30 @@ def _case_sites(query_tokens, procedure_tokens):
     return sites
 
 
+# Corridors that are wrong for the routine version of a procedure: offered only when the prompt names them.
+# (In situ SCFE pinning is percutaneous, not a surgical hip dislocation; pediatric supracondylar
+# fractures are closed-pinned, and an open medial approach is the exception.)
+_ONLY_WHEN_NAMED = {
+    'scfe_pinning': {'proximal_femur_surgical_hip_dislocation': ('dislocation', 'ganz', 'open', 'dunn')},
+    'supracondylar_humerus_fracture_pediatric': {'*medial*': ('open', 'medial', 'irreducible')},
+}
+
+
+def _named_only_excluded(approach_id, query, procedure_slug):
+    for pattern, words in (_ONLY_WHEN_NAMED.get(procedure_slug) or {}).items():
+        hit = (pattern.strip('*') in approach_id) if pattern.startswith('*') else pattern == approach_id
+        if hit and not any(f' {w} ' in query for w in words):
+            return True
+    return False
+
+
 def _exclusion_reason(row, query, query_tokens, procedure_tokens, procedure_slug):
     packet, mappings = row['packet'], row['mappings']
     # Old aliases explicitly identified as needing review are not serving permissions.
     if not mappings or not any(m.get('mapping_status') in {'authored_packet', 'procedure_id_alias', 'authored_v3_agent_review_pending'} for m in mappings):
         return 'not_serving'
+    if _named_only_excluded(row['approach_id'], query, procedure_slug):
+        return 'unusual_corridor_not_requested'
     raw_label = normalized(' '.join([packet.get('name', ''), row['approach_id']]))
     label = canonical_tokens(' '.join([packet.get('name', ''), row['approach_id'], *packet.get('aliases', [])]))
     pediatric_case = 'pediatric' in query_tokens or 'pediatric' in procedure_tokens
@@ -202,6 +221,10 @@ def select_graph_approach(prompt, response):
         return any(normalized(s) and f' {normalized(s)} ' in query for s in phrases)
 
     explicit = [r for r in candidates if f' {normalized(r["approach_id"])} ' in query]
+    if not explicit:  # the clarification card's readable form: "using the <name>"
+        named = [r for r in candidates if normalized(r['packet'].get('name', ''))
+                 and f' using the {normalized(r["packet"]["name"])} ' in query]
+        explicit = named if len(named) == 1 else []
     if len(explicit) == 1 and any(_phrase_hits(r) for r in candidates if r is not explicit[0]):
         explicit = []
     negated = any(word in query for word in _NEGATIONS)
@@ -219,7 +242,9 @@ def select_graph_approach(prompt, response):
             matches = [r for s, r in top if s[1] == best_secondary]
     if 1 < len(matches) < len(candidates):
         candidates = matches  # Narrow the choice to the options the prompt actually named.
-    # No implicit first-row/default selection, even when only one option exists.
+    # A lone eligible option is the answer: asking the resident to confirm it is a wasted tap.
+    if not matches and len(candidates) == 1 and not negated:
+        matches = list(candidates)
     selected = matches[0] if len(matches) == 1 else None
     options = [{
         'approach_id': r['approach_id'], 'name': r['packet'].get('name', r['approach_id']),
@@ -229,7 +254,9 @@ def select_graph_approach(prompt, response):
         'review_status': 'approved', 'content_hash': r['content_hash'],
     } for r in candidates]
     if selected:
-        reason = 'explicit_exact_match' if selected in explicit else 'named_approach_match'
+        reason = ('explicit_exact_match' if selected in explicit
+                  else 'only_eligible_option' if len(candidates) == 1 and not explicit and not _named_score(selected, query_tokens)[0]
+                  else 'named_approach_match')
     else:
         reason = 'ambiguous_or_unspecified' if options else 'no_eligible_mapping'
     decision = {

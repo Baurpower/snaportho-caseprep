@@ -1,0 +1,40 @@
+{
+ "slug": "achilles_tendon_repair",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "ai_draft",
+ "brief_generated_at": "2026-12-09T04:47:36Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship_after_fixes",
+ "scores": {
+  "accuracy": 4,
+  "safety": 4,
+  "completeness": 4,
+  "variants": 3,
+  "oral_board": 5
+ },
+ "issues": [
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "variants[2].plan",
+   "quote": "Debride diseased distal tendon, repair with proximal lengthening, and augment with FHL transfer or reconstruction.",
+   "problem": "Omits the defining steps of insertional repair: excise the Haglund prominence and bursa, and reattach the tendon to the calcaneus with suture anchors. Lengthening is only needed if the tendon will not reach.",
+   "fix": "Debride diseased tendon, excise Haglund prominence and bursa, reattach to the calcaneus with suture anchors, and add FHL transfer; V-Y lengthen only if needed."
+  },
+  {
+   "severity": "minor",
+   "confidence": "low",
+   "location": "variants[2].critical_moments[1]",
+   "quote": "STEP: Proximal lengthening then tension repair.",
+   "problem": "Presents lengthening as routine and leaves out anchor fixation to the calcaneal footprint.",
+   "fix": "STEP: Reattach the tendon to the calcaneal footprint with anchors, adding V-Y lengthening only if it will not reach in matched plantarflexion."
+  }
+ ],
+ "missing_variants": [
+  "Percutaneous / minimally invasive acute repair (jig-assisted)"
+ ],
+ "summary": "Strong acute and chronic content with correct sural, plantaris, FHL and gap-based teaching. The insertional variant leaves out calcaneal anchor reattachment and Haglund excision, and there is no percutaneous variant."
+}

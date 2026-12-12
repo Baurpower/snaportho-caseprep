@@ -1,0 +1,52 @@
+{
+ "slug": "acdf",
+ "fixed": [
+  {
+   "location": "variants[1].match_terms",
+   "severity": "major",
+   "before": "[\"three level\", \"3 level\", \"multilevel\", \"multi-level\", \"four level\", \"3-level\", \"c3-c7\", \"c3-4\", \"c4-7\"]",
+   "after": "[\"three level\", \"3 level\", \"multilevel\", \"multi-level\", \"four level\", \"3-level\", \"c3-c7\", \"c4-7\"]"
+  },
+  {
+   "location": "common.danger[5].when",
+   "severity": "minor",
+   "before": "High exposures only. SLN palsy impairs the gag reflex; hypoglossal injury deviates the tongue to the injured side.",
+   "after": "High exposures only. SLN palsy causes voice fatigue and loss of high pitch (external branch) or supraglottic numbness and aspiration (internal branch)."
+  },
+  {
+   "location": "common.postop.red_flags[3]",
+   "severity": "minor",
+   "before": "Deltoid or biceps weakness: observe C5 palsy unless hardware concern, then image.",
+   "after": "Deltoid or biceps weakness: image to exclude graft, hardware or hematoma compression; if none, observe as C5 palsy."
+  },
+  {
+   "location": "variants[0].postop_notes[0] (same C5 palsy workup, consistency with red_flags[3])",
+   "severity": "minor",
+   "before": "Transient C5 palsy usually appears about 2-7 days after surgery; observe if no hardware concern.",
+   "after": "Transient C5 palsy usually appears about 2-7 days after surgery; image to exclude compression, then observe."
+  },
+  {
+   "location": "common.oral_questions[4].a",
+   "severity": "minor",
+   "before": "With more than two levels and preserved lordosis, posterior fusion is preferred. Combined surgery is favored with kyphosis above +12 degrees and more than two levels.",
+   "after": "With more than two levels and preserved lordosis, posterior fusion is preferred. Combined surgery is favored with more than two levels and fixed kyphosis, roughly over 10-13 degrees; thresholds vary by source."
+  },
+  {
+   "location": "variants[2].approach_name",
+   "severity": "minor",
+   "before": "Revision anterior approach on the side of the paralysed cord",
+   "after": "Revision anterior approach: side of any paralysed cord; if both cords work, prior side or unscarred contralateral side per attending"
+  },
+  {
+   "location": "variants[2].critical_moments[1]",
+   "severity": "minor",
+   "before": "RLN visualized in the tracheoesophageal groove before retractor placement.",
+   "after": "Plane developed bluntly medial to the sheath with the esophagus identified on the NG tube; RLN protected in the groove, not routinely dissected."
+  }
+ ],
+ "declined": [],
+ "variants_added": [],
+ "structural": [
+  "Moved match term c3-4 from the 3+ level variant to the 1-2 level default variant."
+ ]
+}

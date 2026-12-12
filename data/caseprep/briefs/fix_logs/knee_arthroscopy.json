@@ -1,0 +1,22 @@
+{
+ "slug": "knee_arthroscopy",
+ "fixed": [
+  {
+   "location": "variants[0].match_terms",
+   "severity": "minor",
+   "before": "[\"partial meniscectomy\", \"meniscectomy\", \"degenerative\", \"complex\", \"radial\", \"flap\", \"parrot beak\", \"oblique\", \"debridement\"]",
+   "after": "[\"partial meniscectomy\", \"meniscectomy\", \"degenerative\", \"complex\", \"radial\", \"flap\", \"parrot beak\", \"oblique\"]"
+  }
+ ],
+ "declined": [
+  {
+   "location": "missing_variants: Loose body removal / chondroplasty",
+   "severity": "variant",
+   "reason": "Uses the default portals and survey; septic washout took the fifth variant slot as the more distinct case. 'debridement' removed from the meniscectomy variant instead."
+  }
+ ],
+ "variants_added": [
+  "Septic knee: arthroscopic irrigation and debridement"
+ ],
+ "structural": []
+}

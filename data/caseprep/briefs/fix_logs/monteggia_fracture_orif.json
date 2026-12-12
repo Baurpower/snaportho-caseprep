@@ -1,0 +1,82 @@
+{
+ "slug": "monteggia_fracture_orif",
+ "fixed": [
+  {
+   "location": "common.plan",
+   "severity": "minor",
+   "before": "Anatomic ulnar ORIF first (length, rotation, alignment). Confirm concentric radial head with elbow flexed and forearm cycled. Open Kocher only if it stays unstable.",
+   "after": "Anatomic ulnar ORIF first (length, rotation, alignment). Confirm a concentric radial head with the elbow flexed and forearm cycled. Open through Kocher if the head stays out or is fractured."
+  },
+  {
+   "location": "common.setup[0]",
+   "severity": "major",
+   "before": "Pre-op: confirm Bado type and rule out associated injuries: radial head fracture, olecranon extension, DRUJ injury (Essex-Lopresti).",
+   "after": "Pre-op: confirm Bado type. Rule out radial head and coronoid fractures, olecranon extension, LCL injury and DRUJ injury (Essex-Lopresti)."
+  },
+  {
+   "location": "common.setup[2]",
+   "severity": "minor",
+   "before": "Supine, arm across chest or on hand table; fluoro from the opposite side; image AP and true lateral of elbow and forearm.",
+   "after": "Supine, arm across chest or on hand table, or lateral decubitus over a bolster for posterior fracture-dislocations. Image AP and true lateral of elbow and forearm."
+  },
+  {
+   "location": "common.must_know[3]",
+   "severity": "major",
+   "before": "If the radial head stays unstable after ulnar fixation, revise the ulna before any radial neck osteotomy.",
+   "after": "If the radial head stays out after ulnar fixation, recheck the ulna first. If it is anatomic, open-reduce through Kocher and clear the interposed annular ligament."
+  },
+  {
+   "location": "common.oral_questions[2].a",
+   "severity": "major",
+   "before": "Revise ulnar fixation first. If still unstable, open Kocher reduction. Radial neck osteotomy is last resort.",
+   "after": "Recheck the ulna first. If it is anatomic, the annular ligament or capsule is usually interposed: open Kocher reduction, extract and repair the annular ligament."
+  },
+  {
+   "location": "common.oral_questions[5].a",
+   "severity": "minor",
+   "before": "Radial head fracture, olecranon extension, and DRUJ injury (Essex-Lopresti).",
+   "after": "Radial head and coronoid fractures, LCL injury, olecranon extension, and DRUJ injury (Essex-Lopresti)."
+  },
+  {
+   "location": "variants[0].match_terms",
+   "severity": "minor",
+   "before": "[\"reduces\", \"concentric\", \"ulna only\", \"closed reduction\", \"stable radial head\", \"bado i\", \"anterior\", \"isolated ulna\"]",
+   "after": "[\"reduces\", \"concentric\", \"ulna only\", \"closed reduction\", \"stable radial head\", \"bado 1\", \"anterior\", \"isolated ulna\"]"
+  },
+  {
+   "location": "variants[1].your_case",
+   "severity": "major",
+   "before": "Radial head stays dislocated or unstable after anatomic ulnar fixation; open radial head reduction required.",
+   "after": "Radial head stays dislocated or unstable after anatomic ulnar fixation, usually from an interposed annular ligament; open reduction required."
+  },
+  {
+   "location": "variants[1].plan",
+   "severity": "major",
+   "before": "Revise ulnar fixation first. If still unstable, open Kocher reduction of the radial head, protecting LCL and PIN.",
+   "after": "Recheck the ulnar reduction first. If anatomic, open Kocher reduction, clear the interposed annular ligament or capsule, and repair the annular ligament."
+  },
+  {
+   "location": "variants[1].critical_moments[0].mistake",
+   "severity": "major",
+   "before": "Going to radial head or neck osteotomy before revising the ulna. Radial neck osteotomy is last resort.",
+   "after": "Opening the radiocapitellar joint before rechecking the ulna. A slightly short or malrotated ulna is the usual cause."
+  },
+  {
+   "location": "variants[1].critical_moments[1].step",
+   "severity": "major",
+   "before": "Kocher: split anconeus and ECU interval; anterior capsulotomy; reduce head under direct view with forearm pronated.",
+   "after": "Kocher: anconeus-ECU interval, anterior capsulotomy, extract interposed annular ligament or capsule, and reduce the head under direct view."
+  },
+  {
+   "location": "variants[1].decisions[0]",
+   "severity": "major",
+   "before": "{\"title\": \"Radial neck osteotomy?\", \"text\": \"Last resort only, after ulnar revision and open Kocher reduction both fail.\", \"cite\": [\"F4\"]}",
+   "after": "{\"title\": \"What blocks reduction?\", \"text\": \"Usually interposed annular ligament or capsule, occasionally an osteochondral fragment. Extract it and repair the annular ligament. Radial neck osteotomy is for chronic cases only.\", \"cite\": [\"R1\"]}"
+  }
+ ],
+ "declined": [],
+ "variants_added": [
+  "posterior_fracture_dislocation"
+ ],
+ "structural": []
+}

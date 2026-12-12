@@ -1,0 +1,1902 @@
+{
+ "format_version": 1,
+ "slug": "scaphoid_fracture_orif",
+ "status": "ai_brief",
+ "prompt_version": "brief-v1",
+ "model": "claude-haiku-5-5",
+ "generated_at": "2026-12-09T04:58:23Z",
+ "evidence_base": "ai_draft",
+ "approach_ids": [
+  "scaphoid_dorsal_open",
+  "scaphoid_palmar_minimally_invasive",
+  "scaphoid_palmar_open"
+ ],
+ "evidence": {
+  "D1": {
+   "text": "Scaphoid fractures displaced more than 1 mm: ORIF is recommended; casting or splinting is not indicated for displaced fractures.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: scaphoid-fracture — Scaphoid fracture: operative indication for displaced fractures",
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.611)"
+   ]
+  },
+  "D2": {
+   "text": "Radiolunate angle >15° or intrascaphoid angle >35° (humpback) are indications for ORIF.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: scaphoid-fracture — Scaphoid fracture ORIF indication by radiolunate and intrascaphoid angle",
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.544)"
+   ]
+  },
+  "D3": {
+   "text": "Proximal pole fractures are generally treated surgically. Prolonged casting carries a higher risk of delayed union, nonunion and osteonecrosis, especially in young athletes.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: scaphoid-fracture — Scaphoid proximal pole fracture: nonoperative casting versus operative fixation",
+    "Orthobullets: scaphoid-fracture — Scaphoid proximal pole fracture: mechanism of poor union"
+   ]
+  },
+  "D4": {
+   "text": "Other operative indications include comminuted or vertical oblique fractures and transscaphoid perilunate fracture-dislocation.",
+   "kind": "draft:indications",
+   "source": [
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.544)",
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.611)"
+   ]
+  },
+  "D5": {
+   "text": "The decision depends on fracture location, fracture characteristics and time from injury. Age, occupation and handedness matter less than location and displacement.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: scaphoid-fracture — Scaphoid fracture: operative indication for displaced fractures"
+   ]
+  },
+  "D6": {
+   "text": "Nondisplaced or minimally displaced fractures can often be casted with union comparable to surgery. Union is 88-95% if casting starts within 3 weeks; waist fractures may need 3-4 months in the cast.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: scaphoid-fracture — Nondisplaced or minimally displaced scaphoid fracture: nonoperative cast union"
+   ]
+  },
+  "D7": {
+   "text": "For nondisplaced fractures, percutaneous screw fixation gives faster union and return to work or sport than casting. Ultimate union and 2-year motion and grip do not differ.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: scaphoid-fracture — Scaphoid fracture: percutaneous screw fixation versus cast for nondisplaced fractures",
+    "Miller's Review of Orthopaedics, 8th ed. (printed p.544)"
+   ]
+  },
+  "D8": {
+   "text": "Displaced waist fractures with cyst formation and humpback deformity need an open approach; percutaneous fixation is insufficient.",
+   "kind": "draft:indications",
+   "source": [
+    "Orthobullets: scaphoid-fracture — Scaphoid fracture: applicability of percutaneous and arthroscopic screw fixation"
+   ]
+  },
+  "D9": {
+   "text": "Position supine with the arm on a radiolucent hand table. For volar access, supinate the forearm and extend the wrist over a bolster; for dorsal access, leave the wrist free to flex for the proximal pole.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Palmar open approach to the scaphoid",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Dorsal open approach to the scaphoid"
+   ]
+  },
+  "D10": {
+   "text": "Before incision, confirm that PA, lateral, oblique and scaphoid-axis fluoroscopic views can be obtained.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Dorsal open approach to the scaphoid",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Palmar open approach to the scaphoid"
+   ]
+  },
+  "D11": {
+   "text": "Prep the entire hand and forearm. Have fine retractors and bone graft instruments available.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Palmar open approach to the scaphoid"
+   ]
+  },
+  "D12": {
+   "text": "Use a regional block, general anesthesia, or both, per anesthesia and surgeon preference.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D13": {
+   "text": "Apply a well-padded upper-arm tourniquet and exsanguinate before incision.",
+   "kind": "draft:setup_positioning",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D14": {
+   "text": "Approach selection: waist fractures may be approached volarly or dorsally. Proximal pole fractures go dorsal. Distal pole fractures and humpback deformities are usually approached volarly.",
+   "kind": "draft:approach",
+   "source": [
+    "Orthobullets: scaphoid-fracture — Scaphoid waist fracture approach selection (dorsal vs volar)",
+    "Orthobullets: scaphoid-fracture — Scaphoid proximal pole fracture dorsal approach ORIF"
+   ]
+  },
+  "D15": {
+   "text": "Volar incision: center over the scaphoid tubercle in line with the FCR. Make it oblique or zigzag at the wrist crease to avoid scar contracture.",
+   "kind": "draft:approach",
+   "source": [
+    "AAOS ROCK: Physical Examination and Anatomy of the Hand, Forearm, and Wrist (p.68)",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Palmar open approach to the scaphoid"
+   ]
+  },
+  "D16": {
+   "text": "Volar superficial: divide the FCR sheath as far distally as possible and retract the tendon ulnarly.",
+   "kind": "draft:approach",
+   "source": [
+    "AAOS ROCK: Physical Examination and Anatomy of the Hand, Forearm, and Wrist (p.68)",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Palmar open approach to the scaphoid"
+   ]
+  },
+  "D17": {
+   "text": "Volar deep: incise the radioscaphocapitate and long radiolunate ligaments obliquely, in line with the thumb metacarpal, starting on the distal pole. Raise full-thickness flaps sharply and tag them for repair.",
+   "kind": "draft:approach",
+   "source": [
+    "AAOS ROCK: Physical Examination and Anatomy of the Hand, Forearm, and Wrist (p.68)",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Palmar open approach to the scaphoid"
+   ]
+  },
+  "D18": {
+   "text": "Dorsal incision: 3-4 cm, centered over Lister's tubercle.",
+   "kind": "draft:approach",
+   "source": [
+    "Orthobullets: scaphoid-fracture — Scaphoid proximal pole fracture dorsal approach ORIF",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Dorsal open approach to the scaphoid"
+   ]
+  },
+  "D19": {
+   "text": "Dorsal superficial: open the third compartment and mobilize the EPL radially with the second-compartment tendons. Retract the fourth compartment ulnarly.",
+   "kind": "draft:approach",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Dorsal open approach to the scaphoid"
+   ]
+  },
+  "D20": {
+   "text": "Dorsal deep: make a longitudinal or T-shaped capsulotomy without stripping the capsule from the dorsal ridge. Flex the wrist to bring the proximal pole into view.",
+   "kind": "draft:approach",
+   "source": [
+    "Orthobullets: scaphoid-fracture — Scaphoid proximal pole fracture dorsal approach ORIF",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Dorsal open approach to the scaphoid"
+   ]
+  },
+  "D21": {
+   "text": "Before drilling or cutting, localize the fracture with a needle and confirm its position on fluoroscopy.",
+   "kind": "draft:key_steps",
+   "source": [
+    "AAOS ROCK: Physical Examination and Anatomy of the Hand, Forearm, and Wrist (p.68)"
+   ]
+  },
+  "D22": {
+   "text": "Debride hematoma and fibrous tissue from the fracture site and irrigate.",
+   "kind": "draft:key_steps",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D23": {
+   "text": "Reduce the fracture and correct any humpback, in which the proximal pole is extended with the lunate and the distal pole is flexed. The goal is to restore scaphoid alignment and carpal kinematics.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: scapholunate-ligament-injury-and-disi — Scaphoid nonunion humpback deformity",
+    "AAOS ROCK: Fractures and Dislocations of the Carpus (p.19)"
+   ]
+  },
+  "D24": {
+   "text": "K-wire joysticks may assist reduction. Hold the reduction with a provisional K-wire placed away from the planned central screw path.",
+   "kind": "draft:key_steps",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D25": {
+   "text": "Volar guidewire: extend and ulnarly deviate the wrist. Enter through the volar-radial tuberosity and aim proximally, dorsally and ulnarly. Resect part of the trapezium if it blocks a central trajectory.",
+   "kind": "draft:key_steps",
+   "source": [
+    "AAOS ROCK: Fractures and Dislocations of the Carpus (p.21)",
+    "Orthobullets: scaphoid-fracture — Scaphoid volar retrograde screw trajectory and trapezium excision"
+   ]
+  },
+  "D26": {
+   "text": "Dorsal guidewire: pronate and flex the wrist until the scaphoid appears as a circle on fluoroscopy. Insert the wire at the center of the circle, at the base of the proximal pole.",
+   "kind": "draft:key_steps",
+   "source": [
+    "AAOS ROCK: Fractures and Dislocations of the Carpus (p.22)"
+   ]
+  },
+  "D27": {
+   "text": "Advance the guidewire to the subchondral bone of the opposite pole, confirm on imaging and measure. For most screws, ROCK advises subtracting about 4 mm from the measured length.",
+   "kind": "draft:key_steps",
+   "source": [
+    "AAOS ROCK: Fractures and Dislocations of the Carpus (p.21)"
+   ]
+  },
+  "D28": {
+   "text": "Drill over the guidewire and insert a headless compression screw seated just below the subchondral bone.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: scaphoid-fracture — Scaphoid screw seating depth and length",
+    "Orthobullets: scaphoid-fracture — Scaphoid fracture fixation: screw versus Kirschner wire implant choice"
+   ]
+  },
+  "D29": {
+   "text": "Graft any volar defect or cystic bone loss before final compression where needed.",
+   "kind": "draft:key_steps",
+   "source": [
+    "Orthobullets: scaphoid-fracture — Scaphoid nonunion or delayed fracture: bone grafting and graft type",
+    "Orthobullets: scaphoid-fracture — Displaced scaphoid distal pole and humpback fracture volar approach"
+   ]
+  },
+  "D30": {
+   "text": "Repair the volar radioscaphocapitate and long radiolunate ligaments, or the dorsal capsule, then close skin.",
+   "kind": "draft:key_steps",
+   "source": [
+    "AAOS ROCK: Physical Examination and Anatomy of the Hand, Forearm, and Wrist (p.68)"
+   ]
+  },
+  "D31": {
+   "text": "Dorsal ridge vessels: the dorsal carpal branch of the radial artery enters just distal to the waist and flows retrograde to the proximal pole. Do not strip the capsule off the dorsal ridge.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "Orthobullets: scaphoid-fracture — Scaphoid blood supply and avascular necrosis risk by fracture location",
+    "Orthobullets: scaphoid-fracture — Scaphoid proximal pole fracture dorsal approach ORIF"
+   ]
+  },
+  "D32": {
+   "text": "Superficial palmar branch of the radial artery: crosses the distal volar wound. It is typically ligated, or it may be mobilized and retracted.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "AAOS ROCK: Physical Examination and Anatomy of the Hand, Forearm, and Wrist (p.68)"
+   ]
+  },
+  "D33": {
+   "text": "Palmar cutaneous and radial sensory nerve branches: at risk in the volar approach. Spread bluntly down to bone and retract gently.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "AAOS ROCK: Fractures and Dislocations of the Carpus (p.22)",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Palmar open approach to the scaphoid"
+   ]
+  },
+  "D34": {
+   "text": "Volar extrinsic ligaments (radioscaphocapitate, long radiolunate): if left unrepaired after division, carpal instability or palmar scaphoid tilt may result.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Palmar open approach to the scaphoid",
+    "AAOS ROCK: Physical Examination and Anatomy of the Hand, Forearm, and Wrist (p.68)"
+   ]
+  },
+  "D35": {
+   "text": "Dorsal approach: superficial radial nerve branches, the EPL and the fourth-compartment tendons are at risk. Avoid sustained focal retraction.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Dorsal open approach to the scaphoid",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Dorsal open approach to the scaphoid"
+   ]
+  },
+  "D36": {
+   "text": "Percutaneous dorsal screw: PIN, EDC and EIP are at increased risk because they lie close to the entry point.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "Orthobullets: scaphoid-fracture — Percutaneous dorsal scaphoid screw complications versus open dorsal visualization"
+   ]
+  },
+  "D37": {
+   "text": "STT and radiocarpal cartilage: do not lever retractors against articular surfaces.",
+   "kind": "draft:structures_at_risk",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Palmar open approach to the scaphoid",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Dorsal open approach to the scaphoid"
+   ]
+  },
+  "D38": {
+   "text": "Standard construct: a single headless cannulated compression screw, often variable pitch, placed along the scaphoid's long axis. Displaced fractures are best treated this way.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: scaphoid-fracture — Displaced scaphoid fracture treatment with compression screw",
+    "AAOS ROCK: Fractures and Dislocations of the Carpus (p.21)"
+   ]
+  },
+  "D39": {
+   "text": "A central headless compression screw gives greater biomechanical stability than K-wires.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: scaphoid-fracture — Scaphoid fracture fixation: screw versus Kirschner wire implant choice"
+   ]
+  },
+  "D40": {
+   "text": "K-wire fixation is limited to proximal pole fragments too small to accept the trailing head of a compression screw.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: scaphoid-fracture — Scaphoid fracture fixation: screw versus Kirschner wire implant choice"
+   ]
+  },
+  "D41": {
+   "text": "Use the longest screw the central axis allows. Central screws are longer, with more length on each side of the fracture, and stiffer than eccentric screws.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: scaphoid-fracture — Scaphoid screw seating depth and length",
+    "Orthobullets: scaphoid-fracture — Scaphoid screw placement: central-axis position and fixation stiffness"
+   ]
+  },
+  "D42": {
+   "text": "Cannulated screws may be easier to center and give similar or shorter time to union compared with Herbert screws.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: scaphoid-fracture — Scaphoid fracture fixation: screw versus Kirschner wire implant choice"
+   ]
+  },
+  "D43": {
+   "text": "Less common constructs include a volar plate, staples, K-wires, or two headless screws.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "AAOS ROCK: Fractures and Dislocations of the Carpus (p.21)"
+   ]
+  },
+  "D44": {
+   "text": "Bone graft may be needed for humpback deformity, bone loss, or cysts from delayed treatment.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: scaphoid-fracture — Scaphoid nonunion or delayed fracture: bone grafting and graft type",
+    "Orthobullets: scaphoid-fracture — Displaced scaphoid distal pole and humpback fracture volar approach"
+   ]
+  },
+  "D45": {
+   "text": "Vascularized bone graft is reserved for nonunion, not acute fracture fixation.",
+   "kind": "draft:implants_and_fixation",
+   "source": [
+    "Orthobullets: scaphoid-fracture-nonunion — Vascularized bone grafting indication in scaphoid nonunion versus acute fracture"
+   ]
+  },
+  "D46": {
+   "text": "Confirm a center-center guidewire and screw position on orthogonal views, with at least 2 mm of bone coverage at each end.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "Orthobullets: scaphoid-fracture — Scaphoid screw placement: central-axis position and fixation stiffness"
+   ]
+  },
+  "D47": {
+   "text": "Seat the screw just below the subchondral bone; direct visualization is the best way to judge seating.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "Orthobullets: scaphoid-fracture — Scaphoid screw seating depth and length"
+   ]
+  },
+  "D48": {
+   "text": "Use multiplanar imaging to confirm that no wire or screw crosses the radiocarpal or midcarpal joints.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Dorsal open approach to the scaphoid",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Minimally invasive palmar approach to the scaphoid"
+   ]
+  },
+  "D49": {
+   "text": "On the lateral view, check that scaphoid alignment is restored and the humpback corrected.",
+   "kind": "draft:checkpoints",
+   "source": [
+    "AAOS ROCK: Fractures and Dislocations of the Carpus (p.19)",
+    "Orthobullets: scapholunate-ligament-injury-and-disi — Scaphoid nonunion humpback deformity"
+   ]
+  },
+  "D50": {
+   "text": "A starting point too radial, or a screw tip dorsal in the proximal pole, is a suboptimal position that can contribute to nonunion.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: scaphoid-fracture — Scaphoid screw placement: central-axis position and fixation stiffness"
+   ]
+  },
+  "D51": {
+   "text": "Percutaneous dorsal screws are more often left prominent above the subchondral bone. An open dorsal approach lets you see the seating directly.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: scaphoid-fracture — Percutaneous dorsal scaphoid screw complications versus open dorsal visualization"
+   ]
+  },
+  "D52": {
+   "text": "In dorsal technique, extending the wrist to obtain views may bend the guidewire.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "AAOS ROCK: Fractures and Dislocations of the Carpus (p.22)"
+   ]
+  },
+  "D53": {
+   "text": "Do not accept an eccentric wire or keep redirecting it through unprotected soft tissue. If you need direct reduction or grafting, convert to a formal open approach.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Minimally invasive palmar approach to the scaphoid",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Minimally invasive palmar approach to the scaphoid"
+   ]
+  },
+  "D54": {
+   "text": "Scapholunate injuries are often missed and can lead to DISI. Assess the SL interval, which can be done through the dorsal exposure.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: scapholunate-ligament-injury-and-disi — Scapholunate injury mechanism and missed diagnosis",
+    "AO Surgery Reference approach notes (unreviewed paraphrase): Dorsal open approach to the scaphoid"
+   ]
+  },
+  "D55": {
+   "text": "Chronic pain after fixation may come from nonunion, a loose, migrated or broken implant, or a neuroma.",
+   "kind": "draft:pitfalls",
+   "source": [
+    "Orthobullets: scaphoid-fracture-nonunion — Chronic pain causes after dorsal percutaneous screw fixation of scaphoid waist fracture"
+   ]
+  },
+  "D56": {
+   "text": "Place a well-padded splint, elevate the hand and start finger motion immediately. The splint type is per surgeon preference.",
+   "kind": "draft:postop",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D57": {
+   "text": "See the patient at about 10-14 days for wound check and suture removal, then move to a cast or removable splint per surgeon preference.",
+   "kind": "draft:postop",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D58": {
+   "text": "Assess union with fine-cut CT along the scaphoid axis. Reading healing on 12-week radiographs alone has poor interobserver reliability.",
+   "kind": "draft:postop",
+   "source": [
+    "Orthobullets: scaphoid-fracture — Scaphoid fracture post-fixation union assessment imaging",
+    "Orthobullets: scaphoid-fracture-nonunion — Scaphoid nonunion CT and MRI findings for union and nonunion assessment"
+   ]
+  },
+  "D59": {
+   "text": "Union after primary fixation exceeds 90%.",
+   "kind": "draft:postop",
+   "source": [
+    "Orthobullets: scaphoid-fracture — Scaphoid fracture: union rate after primary fixation"
+   ]
+  },
+  "D60": {
+   "text": "Nonunion is conventionally defined as no healing more than 6 months after fixation. Absence of bridging trabeculae on CT at 6 months has been held diagnostic.",
+   "kind": "draft:postop",
+   "source": [
+    "Orthobullets: scaphoid-fracture-nonunion — Scaphoid nonunion diagnosis timing and clinical suspicion after fixation",
+    "Orthobullets: scaphoid-fracture — Scaphoid nonunion: CT diagnosis at 6 months after screw fixation"
+   ]
+  },
+  "D61": {
+   "text": "Untreated nonunion progresses to SNAC wrist arthritis and carpal instability, so it needs prompt diagnosis and treatment.",
+   "kind": "draft:postop",
+   "source": [
+    "Orthobullets: scaphoid-fracture-nonunion — Complications of untreated scaphoid nonunion (SNAC and carpal instability)"
+   ]
+  },
+  "D62": {
+   "text": "Return to heavy loading or contact sport generally waits until union is confirmed, per surgeon preference.",
+   "kind": "draft:postop",
+   "source": [
+    "standard technique"
+   ]
+  },
+  "D63": {
+   "text": "ORIF is indicated for displacement >1 mm, intrascaphoid angle >35° or radiolunate angle >15°, and generally for proximal pole fractures.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D64": {
+   "text": "Blood supply is retrograde from the dorsal carpal branch of the radial artery, so more proximal fractures carry more risk of AVN and nonunion.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D65": {
+   "text": "Proximal pole fractures go dorsal; distal pole fractures and humpback deformities usually go volar; waist fractures can go either way.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D66": {
+   "text": "The goal is the longest center-center screw seated just below the subchondral bone with at least 2 mm of bone coverage.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D67": {
+   "text": "A headless cannulated compression screw is the implant of choice and is more stable than K-wires.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D68": {
+   "text": "In the dorsal approach, avoid stripping capsule from the dorsal ridge to preserve the vessels that feed the proximal pole.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D69": {
+   "text": "Humpback deformity or cystic bone loss usually needs bone grafting, typically through a volar approach.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D70": {
+   "text": "Union is best judged on fine-cut CT; nonunion is defined as no healing at more than 6 months.",
+   "kind": "draft:must_know",
+   "source": null
+  },
+  "D71": {
+   "text": "Q: What is the main blood supply of the scaphoid and why does it matter? A: The dorsal carpal branch of the radial artery supplies it, entering at the dorsal ridge and flowing retrograde. The more proximal the fracture, the higher the risk of AVN and nonunion.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D72": {
+   "text": "Q: What are the indications for ORIF of an acute scaphoid fracture? A: Displacement >1 mm, intrascaphoid angle >35°, radiolunate angle >15°, proximal pole fracture, and perilunate fracture-dislocation.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D73": {
+   "text": "Q: Which approach for a proximal pole fracture, and why? A: Dorsal. It allows direct visualization and reduction of the fracture, grafting through the same incision, and more reliable screw placement than a volar approach.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D74": {
+   "text": "Q: Why is a humpback deformity approached volarly? A: The volar radioscaphocapitate ligament acts as the hinge fulcrum, and the volar bone defect has to be grafted.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D75": {
+   "text": "Q: What is a humpback deformity and how does it develop? A: It is an apex-dorsal deformity. The proximal pole extends with the lunate through the SL ligament, while the distal pole stays flexed through the scaphotrapezial ligament.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D76": {
+   "text": "Q: Where should the screw sit? A: In the central axis (center-center), as long as possible, just below the subchondral bone, with at least 2 mm of bone coverage. This maximizes stiffness and the chance of union.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D77": {
+   "text": "Q: In a volar retrograde approach, what blocks a central trajectory and how do you deal with it? A: The trapezium. Hyperextend and ulnarly deviate the wrist; if that fails, excise part of the trapezium to move the starting point ulnar and dorsal.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D78": {
+   "text": "Q: Why not just use K-wires? A: K-wires are less stable than a headless compression screw. They are limited to proximal pole fragments too small for the screw's trailing head.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D79": {
+   "text": "Q: What does percutaneous fixation of a nondisplaced fracture gain over casting? A: Faster union and return to work or sport. Ultimate union rates and 2-year motion and grip strength are no different.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D80": {
+   "text": "Q: What is at risk with a percutaneous dorsal screw? A: The posterior interosseous nerve and the EDC and EIP tendons.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D81": {
+   "text": "Q: Is the APL at risk in the dorsal approach? A: No. It is not in the surgical field.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D82": {
+   "text": "Q: How do you assess union after fixation? A: Fine-cut CT along the scaphoid axis is the most specific study. Plain radiographs at 12 weeks have poor interobserver reliability.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D83": {
+   "text": "Q: How is scaphoid nonunion defined after fixation? A: Failure to heal more than 6 months after fixation.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "D84": {
+   "text": "Q: Would you use a vascularized graft for this acute fracture? A: No. Vascularized or corticocancellous grafting is reserved for nonunion.",
+   "kind": "draft:pimp",
+   "source": null
+  },
+  "A1": {
+   "text": "[Dorsal open approach to the scaphoid] corridor: Dorsal interval through the third extensor compartment and dorsal capsule to the proximal scaphoid and scapholunate interval",
+   "kind": "approach:corridor",
+   "source": [
+    "Dorsal open approach to the scaphoid"
+   ]
+  },
+  "A2": {
+   "text": "[Dorsal open approach to the scaphoid] positioning: Position supine with the arm on a radiolucent hand table and the wrist free to flex for proximal-pole visualization and extend for imaging and guidewire placement.",
+   "kind": "approach:positioning",
+   "source": [
+    "Dorsal open approach to the scaphoid"
+   ]
+  },
+  "A3": {
+   "text": "[Dorsal open approach to the scaphoid] incision: Use a longitudinal dorsal incision beginning near Lister tubercle and extending approximately 3 cm distally over the proximal scaphoid corridor.",
+   "kind": "approach:incision",
+   "source": [
+    "Dorsal open approach to the scaphoid"
+   ]
+  },
+  "A4": {
+   "text": "[Dorsal open approach to the scaphoid] superficial interval: Protect superficial sensory branches, open the third extensor compartment over EPL, and mobilize EPL radially with the second-compartment tendons while retracting the fourth compartment ulnarly.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Dorsal open approach to the scaphoid"
+   ]
+  },
+  "A5": {
+   "text": "[Dorsal open approach to the scaphoid] deep interval: Create a longitudinal or T-shaped dorsal capsulotomy from the dorsal radial rim toward the dorsal intercarpal ligament, preserving capsular attachment and vessels along the dorsal scaphoid ridge.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Dorsal open approach to the scaphoid"
+   ]
+  },
+  "A6": {
+   "text": "[Dorsal open approach to the scaphoid] layers: Skin and subcutaneous tissue, extensor retinaculum and third compartment, protected extensor tendons, dorsal wrist capsule, then proximal scaphoid and scapholunate interval.",
+   "kind": "approach:layers",
+   "source": [
+    "Dorsal open approach to the scaphoid"
+   ]
+  },
+  "A7": {
+   "text": "[Dorsal open approach to the scaphoid] structures at risk: The superficial radial nerve branches, EPL and adjacent extensor tendons, dorsal scaphoid blood supply, scapholunate ligament, and radiocarpal cartilage are at risk.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Dorsal open approach to the scaphoid"
+   ]
+  },
+  "A8": {
+   "text": "[Dorsal open approach to the scaphoid] danger zones: Do not strip the capsule or vascular tissue from the dorsal scaphoid ridge, and do not advance wires or screws across the radiocarpal or midcarpal joints without multiplanar confirmation.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Dorsal open approach to the scaphoid"
+   ]
+  },
+  "A9": {
+   "text": "[Dorsal open approach to the scaphoid] exposure: Wrist flexion brings the proximal scaphoid into view and provides direct access to the proximal pole and scapholunate interval for reduction, grafting, or antegrade fixation.",
+   "kind": "approach:exposure",
+   "source": [
+    "Dorsal open approach to the scaphoid"
+   ]
+  },
+  "A10": {
+   "text": "[Dorsal open approach to the scaphoid] indications: Use dorsal access for proximal-pole scaphoid fractures, selected nonunions requiring proximal visualization, associated complete scapholunate injury, or an antegrade central screw trajectory.",
+   "kind": "approach:indications",
+   "source": [
+    "Dorsal open approach to the scaphoid"
+   ]
+  },
+  "A11": {
+   "text": "[Dorsal open approach to the scaphoid] closure: Repair the dorsal capsule, restore the third-compartment retinaculum without constricting EPL, and leave EPL superficial to the repaired retinaculum if necessary to avoid tethering.",
+   "kind": "approach:closure",
+   "source": [
+    "Dorsal open approach to the scaphoid"
+   ]
+  },
+  "A12": {
+   "text": "[Minimally invasive palmar approach to the scaphoid] corridor: Small palmar window distal to the STT joint for fluoroscopically guided retrograde guidewire and screw placement",
+   "kind": "approach:corridor",
+   "source": [
+    "Minimally invasive palmar approach to the scaphoid"
+   ]
+  },
+  "A13": {
+   "text": "[Minimally invasive palmar approach to the scaphoid] positioning: Position supine with the forearm supinated on a radiolucent table and hyperextend the wrist over a bolster to use ligamentotaxis and present the distal scaphoid.",
+   "kind": "approach:positioning",
+   "source": [
+    "Minimally invasive palmar approach to the scaphoid"
+   ]
+  },
+  "A14": {
+   "text": "[Minimally invasive palmar approach to the scaphoid] incision: Make an approximately 1-cm palmar stab incision just distal to the localized STT joint and enlarge only enough to protect soft tissue and reach the distal scaphoid capsule.",
+   "kind": "approach:incision",
+   "source": [
+    "Minimally invasive palmar approach to the scaphoid"
+   ]
+  },
+  "A15": {
+   "text": "[Minimally invasive palmar approach to the scaphoid] superficial interval: Bluntly dissect through subcutaneous tissue while protecting superficial radial and palmar cutaneous sensory branches and avoiding the FCR and radial artery.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Minimally invasive palmar approach to the scaphoid"
+   ]
+  },
+  "A16": {
+   "text": "[Minimally invasive palmar approach to the scaphoid] deep interval: Open the capsule sufficiently to identify or palpate the distal scaphoid entry point, then maintain a protected soft-tissue sleeve for guidewire drilling and screw insertion.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Minimally invasive palmar approach to the scaphoid"
+   ]
+  },
+  "A17": {
+   "text": "[Minimally invasive palmar approach to the scaphoid] layers: Skin and subcutaneous tissue, protected neurovascular and tendon structures, small capsular window at the STT interval, then distal scaphoid entry point.",
+   "kind": "approach:layers",
+   "source": [
+    "Minimally invasive palmar approach to the scaphoid"
+   ]
+  },
+  "A18": {
+   "text": "[Minimally invasive palmar approach to the scaphoid] structures at risk: Palmar cutaneous and superficial radial sensory branches, FCR, radial artery branches, STT cartilage, and scaphoid articular surfaces are at risk from incision or repeated wire passes.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Minimally invasive palmar approach to the scaphoid"
+   ]
+  },
+  "A19": {
+   "text": "[Minimally invasive palmar approach to the scaphoid] danger zones: Do not accept a wire that is eccentric or crosses an unintended joint, and do not repeatedly redirect a wire through unprotected soft tissue because tendon, nerve, and cartilage injury may be occult.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Minimally invasive palmar approach to the scaphoid"
+   ]
+  },
+  "A20": {
+   "text": "[Minimally invasive palmar approach to the scaphoid] exposure: Provides limited access to the distal scaphoid entry point for retrograde fixation while preserving most capsular and ligamentous attachments.",
+   "kind": "approach:exposure",
+   "source": [
+    "Minimally invasive palmar approach to the scaphoid"
+   ]
+  },
+  "A21": {
+   "text": "[Minimally invasive palmar approach to the scaphoid] indications: Consider this approach for an acute, reducible, minimally displaced scaphoid waist fracture and selected proximal-third fractures when percutaneous retrograde fixation can achieve a safe central trajectory.",
+   "kind": "approach:indications",
+   "source": [
+    "Minimally invasive palmar approach to the scaphoid"
+   ]
+  },
+  "A22": {
+   "text": "[Minimally invasive palmar approach to the scaphoid] closure: Remove the soft-tissue guide, inspect the small capsular and skin wounds, achieve hemostasis, and close without trapping a sensory branch or tethering FCR.",
+   "kind": "approach:closure",
+   "source": [
+    "Minimally invasive palmar approach to the scaphoid"
+   ]
+  },
+  "A23": {
+   "text": "[Palmar open approach to the scaphoid] corridor: Palmar FCR-based corridor through the volar capsule and STT interval to the distal pole and waist of the scaphoid",
+   "kind": "approach:corridor",
+   "source": [
+    "Palmar open approach to the scaphoid"
+   ]
+  },
+  "A24": {
+   "text": "[Palmar open approach to the scaphoid] positioning: Position supine with the arm on a radiolucent hand table and the forearm supinated; allow controlled wrist extension over a bolster for distal-pole access.",
+   "kind": "approach:positioning",
+   "source": [
+    "Palmar open approach to the scaphoid"
+   ]
+  },
+  "A25": {
+   "text": "[Palmar open approach to the scaphoid] incision: Begin longitudinally over the distal FCR and angle toward the scaphoid tubercle and STT joint; a zigzag configuration may reduce contracture across the wrist crease.",
+   "kind": "approach:incision",
+   "source": [
+    "Palmar open approach to the scaphoid"
+   ]
+  },
+  "A26": {
+   "text": "[Palmar open approach to the scaphoid] superficial interval: Control any superficial palmar branch of the radial artery, open the FCR sheath, and retract FCR ulnarly while protecting the palmar cutaneous nerve and radial neurovascular structures.",
+   "kind": "approach:superficial_interval",
+   "source": [
+    "Palmar open approach to the scaphoid"
+   ]
+  },
+  "A27": {
+   "text": "[Palmar open approach to the scaphoid] deep interval: Open the palmar capsule obliquely from the scaphoid tubercle toward the palmar radius, preserving radioscaphocapitate and long radiolunate ligament tissue whenever exposure permits.",
+   "kind": "approach:deep_interval",
+   "source": [
+    "Palmar open approach to the scaphoid"
+   ]
+  },
+  "A28": {
+   "text": "[Palmar open approach to the scaphoid] layers: Skin and subcutaneous tissue, FCR sheath, protected tendon and neurovascular branches, palmar capsule and extrinsic ligaments, STT interval, then distal scaphoid and waist.",
+   "kind": "approach:layers",
+   "source": [
+    "Palmar open approach to the scaphoid"
+   ]
+  },
+  "A29": {
+   "text": "[Palmar open approach to the scaphoid] structures at risk: The radial artery and palmar branches, palmar cutaneous sensory nerves, FCR tendon, extrinsic palmar ligaments, scaphoid blood supply, and STT cartilage are at risk.",
+   "kind": "approach:structures_at_risk",
+   "source": [
+    "Palmar open approach to the scaphoid"
+   ]
+  },
+  "A30": {
+   "text": "[Palmar open approach to the scaphoid] danger zones: Avoid indiscriminate division of the radioscaphocapitate and long radiolunate ligaments; unrepaired palmar ligament injury can permit carpal instability or palmar scaphoid tilt.",
+   "kind": "approach:danger_zones",
+   "source": [
+    "Palmar open approach to the scaphoid"
+   ]
+  },
+  "A31": {
+   "text": "[Palmar open approach to the scaphoid] exposure: Provides broad direct visualization of the distal pole and waist, with access for reduction, correction of humpback deformity, graft placement, and retrograde fixation.",
+   "kind": "approach:exposure",
+   "source": [
+    "Palmar open approach to the scaphoid"
+   ]
+  },
+  "A32": {
+   "text": "[Palmar open approach to the scaphoid] indications: Use the open palmar approach for irreducible or comminuted waist and distal-two-thirds fractures, established deformity or nonunion requiring grafting, and cases needing direct volar reduction.",
+   "kind": "approach:indications",
+   "source": [
+    "Palmar open approach to the scaphoid"
+   ]
+  },
+  "A33": {
+   "text": "[Palmar open approach to the scaphoid] closure: Repair every divided palmar ligament, close the capsule and FCR sheath without tendon constriction, then close skin without tension across the wrist crease.",
+   "kind": "approach:closure",
+   "source": [
+    "Palmar open approach to the scaphoid"
+   ]
+  },
+  "F1": {
+   "text": "For proximal pole scaphoid fractures, open reduction and internal fixation through a dorsal approach is the preferred operative technique, with screw placement more reliable than through a volar approach. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Dorsal approach for proximal pole fixation"
+   ]
+  },
+  "F2": {
+   "text": "Proximal pole scaphoid fractures carry a high risk of avascular necrosis and nonunion, so operative fixation is preferred over nonoperative treatment, especially in young athletes. (board fact, tested 3x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Proximal pole fractures need surgery, not casting"
+   ]
+  },
+  "F3": {
+   "text": "A scaphoid non-union with cystic change or osteonecrosis at the fracture site is an indication for a vascularized bone graft rather than cancellous graft with internal fixation alone. (board fact, tested 2x, core)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Cyst or osteonecrosis at nonunion needs vascularized graft"
+   ]
+  },
+  "F4": {
+   "text": "A CT scan along the scaphoid axis is the gold standard for diagnosing scaphoid fracture non-union following fixation. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: CT along scaphoid axis assesses union and nonunion"
+   ]
+  },
+  "F5": {
+   "text": "Achieving a center-center screw position in scaphoid fracture fixation maximizes screw length purchase and construct stiffness, providing the highest chance of union. (board fact, tested 2x, high)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Central, center-center screw position maximizes stiffness and union"
+   ]
+  },
+  "F6": {
+   "text": "Compared with casting, percutaneous screw fixation of scaphoid fractures mainly shortens time to union. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Percutaneous screw speeds union versus casting"
+   ]
+  },
+  "F7": {
+   "text": "A scaphoid view is a postero-anterior (PA) view with 20° ulnar deviation. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Scaphoid view is PA with 20° ulnar deviation"
+   ]
+  },
+  "F8": {
+   "text": "A displaced scaphoid waist fracture is optimally treated with open reduction and internal fixation (ORIF) with screw fixation. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Displaced scaphoid fractures need ORIF, not casting"
+   ]
+  },
+  "F9": {
+   "text": "Vascularized medial femoral condyle bone grafting with fixation is most commonly used for proximal scaphoid avascular necrosis and scaphoid nonunion. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Vascularized MFC graft is used for proximal scaphoid AVN and nonunion"
+   ]
+  },
+  "F10": {
+   "text": "The medial femoral condyle vascularized bone graft is supplied by the longitudinal branch of the descending geniculate artery. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Medial femoral condyle graft supplied by descending geniculate"
+   ]
+  },
+  "F11": {
+   "text": "A cannulated compression screw placed in the central scaphoid via a dorsal approach provides greater biomechanical stability for fracture healing than Kirschner wires. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Cannulated central compression screw beats Kirschner wires"
+   ]
+  },
+  "F12": {
+   "text": "Scaphoid nonunion: no union 6 months after casting or surgical fixation. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Nonunion defined as no union at 6 months"
+   ]
+  },
+  "F13": {
+   "text": "Scaphoid screw fixation should sit just below the subchondral bone, and seating is best judged by direct visualization. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Screw seated just below subchondral bone, checked visually"
+   ]
+  },
+  "F14": {
+   "text": "Open dorsal approach for scaphoid screw fixation decreases the risk of screw prominence above the subchondral bone compared to percutaneous dorsal approach. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Open dorsal scaphoid approach lowers screw prominence risk"
+   ]
+  },
+  "F15": {
+   "text": "Increased force through the scaphoid with wrist extension is a proposed mechanism explaining scaphoid fractures from falls onto an outstretched hand with the wrist extended. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Wrist extension mechanism loads scaphoid in falls"
+   ]
+  },
+  "F16": {
+   "text": "Minimally displaced scaphoid waist fractures may be treated non-operatively with prolonged cast immobilization for 3-4 months. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Minimally displaced waist fracture treated with prolonged casting"
+   ]
+  },
+  "F17": {
+   "text": "Open reduction and internal fixation (ORIF) is recommended for scaphoid fractures displaced more than 1mm. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: ORIF threshold: displacement over 1 mm"
+   ]
+  },
+  "F18": {
+   "text": "Scaphoid fractures with a radiolunate angle greater than 15 degrees or an intrascaphoid angle greater than 35 degrees are indications for ORIF. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Radiolunate or intrascaphoid angle thresholds indicate ORIF"
+   ]
+  },
+  "F19": {
+   "text": "Immobilization of the wrist alone provides sufficient stability for scaphoid fractures, and adding immobilization of the thumb or elbow does not add stability. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Cast immobilization needs wrist only, not thumb or elbow"
+   ]
+  },
+  "F20": {
+   "text": "Of all scaphoid fracture locations, proximal pole fractures heal least often and most slowly. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Proximal pole fractures have poorest union from retrograde flow"
+   ]
+  },
+  "F21": {
+   "text": "Displaced scaphoid distal pole and waist fractures are typically approached volarly, especially when a humpback deformity is present. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Displaced distal pole and waist fractures approached volarly"
+   ]
+  },
+  "F22": {
+   "text": "Achieving a central screw position in a volar retrograde scaphoid approach may require excision of a portion of the trapezium to move the screw starting point more ulnar and dorsal. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Volar retrograde approach may need trapezium excision for central screw"
+   ]
+  },
+  "F23": {
+   "text": "Meta-analyses of scaphoid nonunion autograft show no significant difference in union rates between vascularized and non-vascularized bone graft. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Vascularized vs non-vascularized graft: no union difference"
+   ]
+  },
+  "F24": {
+   "text": "Meta-analyses of scaphoid nonunion autograft show no significant difference in union rates between distal radius and iliac crest graft donor sources. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Distal radius vs iliac crest graft: no union difference"
+   ]
+  },
+  "F25": {
+   "text": "Symptomatic scaphoid waist nonunion is treated with open reduction internal fixation and bone grafting rather than non-operative immobilization. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Symptomatic waist nonunion: ORIF and grafting over immobilization"
+   ]
+  },
+  "F26": {
+   "text": "Scaphoid waist nonunion with proximal pole avascular necrosis and carpal collapse is best treated with a free vascularized medial femoral condyle bone graft. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Waist nonunion with proximal pole AVN and collapse: vascularized MFC graft"
+   ]
+  },
+  "F27": {
+   "text": "A displaced scaphoid fracture with humpback deformity and delayed diagnosis (nonunion) requires open reduction, deformity correction, and internal fixation with or without bone grafting. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Displaced humpback nonunion: open reduction, correction, fixation"
+   ]
+  },
+  "F28": {
+   "text": "Symptomatic scaphoid nonunion should be treated surgically rather than with prolonged casting, because casting requires 4-6 months of immobilization and carries a higher risk of treatment failure. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Symptomatic nonunion: surgery over prolonged casting"
+   ]
+  },
+  "F29": {
+   "text": "Displaced scaphoid fractures treated non-operatively may progress to nonunion with a humpback deformity, in which the distal fragment becomes excessively flexed relative to the proximal fragment. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Nonoperative displaced fracture can progress to humpback nonunion"
+   ]
+  },
+  "F30": {
+   "text": "A scaphoid nonunion with a step-off at the radial surface can be accompanied by osteonecrosis, suggested on MRI by markedly different signal intensity between the scaphoid fragments. (board fact, tested 1x, standard)",
+   "kind": "board_fact",
+   "source": [
+    "Board fact: Nonunion step-off with osteonecrosis seen as MRI signal difference"
+   ]
+  },
+  "R1": {
+   "text": "To correct a humpback, flex the proximal pole and lunate (a temporary radiolunate pin helps) and extend the distal pole, then graft the volar defect.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R2": {
+   "text": "For dorsal percutaneous scaphoid fixation, a small stab incision with blunt spreading to bone and a drill sleeve protects the nearby extensor tendons and PIN.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  },
+  "R3": {
+   "text": "Ligate, or mobilize and retract; the radial artery lies just radial to FCR, so keep dissection on the FCR's ulnar side and protect it.",
+   "kind": "reviewer_correction",
+   "source": [
+    "Claude review 2026-12-11, needs surgeon confirmation"
+   ]
+  }
+ },
+ "common": {
+  "plan": "Open reduction and internal fixation of acute scaphoid fracture with a headless cannulated compression screw placed centrally, just below subchondral bone. Approach (volar or dorsal) is chosen by fracture site.",
+  "indication": [
+   {
+    "text": "Displaced more than 1 mm: ORIF is recommended; casting is not indicated for displaced fractures.",
+    "cite": [
+     "D1",
+     "F17"
+    ]
+   },
+   {
+    "text": "Radiolunate angle >15° or intrascaphoid angle >35° (humpback) are indications for ORIF.",
+    "cite": [
+     "D2",
+     "F18"
+    ]
+   },
+   {
+    "text": "Proximal pole, comminuted, vertical oblique, or transscaphoid perilunate fracture-dislocation fractures are generally treated operatively.",
+    "cite": [
+     "D3",
+     "D4"
+    ]
+   }
+  ],
+  "setup": [
+   {
+    "text": "Supine, arm on a radiolucent hand table; forearm and wrist position set by approach.",
+    "cite": [
+     "D9"
+    ]
+   },
+   {
+    "text": "Before incision, confirm PA (20° ulnar deviation), lateral, oblique and scaphoid-axis fluoroscopic views are obtainable.",
+    "cite": [
+     "D10",
+     "F7"
+    ]
+   },
+   {
+    "text": "Prep entire hand and forearm; have fine retractors and bone graft instruments available.",
+    "cite": [
+     "D11"
+    ]
+   },
+   {
+    "text": "Regional block, general anesthesia, or both, per anesthesia and surgeon.",
+    "cite": [
+     "D12"
+    ]
+   },
+   {
+    "text": "Well-padded upper-arm tourniquet; exsanguinate before incision.",
+    "cite": [
+     "D13"
+    ]
+   }
+  ],
+  "approach": {
+   "name": "Volar or dorsal, chosen by fracture site (see variants)",
+   "incision": {
+    "text": "Volar: oblique or zigzag incision over scaphoid tubercle in line with FCR. Dorsal: 3-4 cm centered on Lister's tubercle.",
+    "cite": [
+     "D15",
+     "D18"
+    ]
+   },
+   "intervals": [
+    {
+     "text": "Volar: divide FCR sheath as far distally as possible; retract FCR ulnarly. Dorsal: open third compartment; mobilize EPL radially.",
+     "cite": [
+      "D16",
+      "D19"
+     ]
+    }
+   ],
+   "exposure": [
+    {
+     "text": "Volar: incise radioscaphocapitate and long radiolunate ligaments obliquely; raise full-thickness flaps and tag for repair. Dorsal: longitudinal or T capsulotomy; keep capsule on dorsal ridge.",
+     "cite": [
+      "D17",
+      "D20"
+     ]
+    }
+   ]
+  },
+  "steps": [
+   {
+    "title": "Localize fracture",
+    "text": "Localize fracture with a needle and confirm position on fluoroscopy before drilling or cutting.",
+    "cite": [
+     "D21"
+    ]
+   },
+   {
+    "title": "Debride and irrigate",
+    "text": "Debride hematoma and fibrous tissue from the fracture site and irrigate.",
+    "cite": [
+     "D22"
+    ]
+   },
+   {
+    "title": "Reduce and correct humpback",
+    "text": "Reduce; flex the proximal pole and lunate (radiolunate pin if needed) and extend the distal pole to correct the humpback. Graft the volar defect.",
+    "cite": [
+     "D23",
+     "D75",
+     "R1"
+    ]
+   },
+   {
+    "title": "Provisional fixation",
+    "text": "Use K-wire joysticks if helpful; hold reduction with a provisional K-wire placed away from the planned screw path.",
+    "cite": [
+     "D24"
+    ]
+   },
+   {
+    "title": "Place central guidewire",
+    "text": "Place guidewire by the variant-specific route; confirm center-center position on orthogonal views.",
+    "cite": [
+     "D25",
+     "D26",
+     "D46"
+    ]
+   },
+   {
+    "title": "Measure length",
+    "text": "Advance guidewire to subchondral bone of the opposite pole; measure; subtract about 4 mm for most screws.",
+    "cite": [
+     "D27"
+    ]
+   },
+   {
+    "title": "Drill and insert screw",
+    "text": "Drill over the guidewire; insert headless compression screw seated just below subchondral bone.",
+    "cite": [
+     "D28",
+     "D47"
+    ]
+   },
+   {
+    "title": "Graft defects",
+    "text": "Graft any volar defect or cystic bone loss before final compression where needed.",
+    "cite": [
+     "D29",
+     "D44"
+    ]
+   },
+   {
+    "title": "Confirm and close",
+    "text": "Confirm on multiplanar imaging that no wire or screw crosses radiocarpal or midcarpal joints; repair ligaments or capsule; close.",
+    "cite": [
+     "D48",
+     "D30"
+    ]
+   }
+  ],
+  "decisions": [
+   {
+    "title": "Implant choice",
+    "text": "Headless cannulated compression screw, longest central length. K-wires only for proximal pole fragments too small to accept the screw head.",
+    "cite": [
+     "D38",
+     "D40",
+     "D41"
+    ]
+   },
+   {
+    "title": "Central trajectory achieved?",
+    "text": "If not, do not accept an eccentric wire or keep redirecting it through soft tissue; convert to formal open approach.",
+    "cite": [
+     "D53"
+    ]
+   },
+   {
+    "title": "Graft needed?",
+    "text": "Humpback, bone loss or cysts from delayed treatment: graft. Vascularized graft is not for acute fixation.",
+    "cite": [
+     "D44",
+     "D45"
+    ]
+   },
+   {
+    "title": "Screw seating acceptable?",
+    "text": "Accept only a screw seated below subchondral bone with at least 2 mm of bone coverage at each end.",
+    "cite": [
+     "D46",
+     "D47"
+    ]
+   },
+   {
+    "title": "Scapholunate assessment",
+    "text": "Assess the SL interval on fluoroscopy, and directly when the approach is dorsal; a missed SL injury can lead to DISI.",
+    "cite": [
+     "D54"
+    ]
+   }
+  ],
+  "danger": [
+   {
+    "structure": "Dorsal ridge vessels (dorsal carpal branch of radial artery)",
+    "when": "Capsule stripped off dorsal ridge",
+    "protect": "Preserve capsular attachment on dorsal ridge; proximal pole supply is retrograde.",
+    "cite": [
+     "D31",
+     "D68"
+    ]
+   },
+   {
+    "structure": "Superficial palmar branch of radial artery",
+    "when": "Volar incision crosses distal wound",
+    "protect": "Ligate, or mobilize and retract; the radial artery lies just radial to FCR, so keep dissection on the FCR's ulnar side and protect it.",
+    "cite": [
+     "D32",
+     "R3"
+    ]
+   },
+   {
+    "structure": "Palmar cutaneous and radial sensory branches",
+    "when": "Volar dissection",
+    "protect": "Spread bluntly down to bone; retract gently.",
+    "cite": [
+     "D33"
+    ]
+   },
+   {
+    "structure": "Volar extrinsic ligaments (radioscaphocapitate, long radiolunate)",
+    "when": "Divided and left unrepaired",
+    "protect": "Repair; unrepaired ligaments risk instability or palmar scaphoid tilt.",
+    "cite": [
+     "D34",
+     "D30"
+    ]
+   },
+   {
+    "structure": "STT and radiocarpal cartilage",
+    "when": "Levering retractors against articular surfaces",
+    "protect": "Do not lever retractors against articular surfaces.",
+    "cite": [
+     "D37"
+    ]
+   }
+  ],
+  "postop": {
+   "immobilization": "Well-padded splint; elevate hand. Splint or cast type per surgeon.",
+   "weight_bearing": "Not specified in evidence; confirm with attending (see ask_attending).",
+   "motion": "Start finger motion immediately. Wrist motion timeline per attending.",
+   "dvt": "Not addressed in evidence; follow institutional VTE protocol.",
+   "follow_up": "Wound check and suture removal at about 10-14 days; then cast or removable splint per surgeon.",
+   "red_flags": [
+    "Persistent pain: consider nonunion, loose or migrated implant, or neuroma.",
+    "Sensory change in palmar cutaneous or superficial radial distribution.",
+    "No healing at 6 months: nonunion, which progresses to SNAC arthritis and instability if untreated."
+   ],
+   "ask_attending": [
+    "Splint or cast type and duration after ORIF?",
+    "Weight bearing and when wrist motion starts?",
+    "Timing of first fine-cut CT for union?",
+    "Return to heavy loading or contact sport once union confirmed?"
+   ],
+   "cite": [
+    "D56",
+    "D57",
+    "D58",
+    "D60",
+    "D61",
+    "D62",
+    "D55"
+   ]
+  },
+  "must_know": [
+   {
+    "text": "Displaced >1 mm, radiolunate >15° or intrascaphoid >35°: ORIF.",
+    "cite": [
+     "D1",
+     "D2"
+    ]
+   },
+   {
+    "text": "Proximal pole: dorsal approach preferred; screw placement more reliable than volar.",
+    "cite": [
+     "F1"
+    ]
+   },
+   {
+    "text": "Blood supply is retrograde from the dorsal carpal branch; proximal fractures carry higher AVN and nonunion risk.",
+    "cite": [
+     "D64",
+     "F2"
+    ]
+   },
+   {
+    "text": "Goal: longest center-center screw seated just below subchondral bone with at least 2 mm coverage.",
+    "cite": [
+     "D66",
+     "F5",
+     "F13"
+    ]
+   },
+   {
+    "text": "Headless cannulated compression screw is the implant of choice; more stable than K-wires.",
+    "cite": [
+     "D67",
+     "F11"
+    ]
+   },
+   {
+    "text": "Dorsal approach: keep capsule on the dorsal ridge to preserve feeding vessels.",
+    "cite": [
+     "D68"
+    ]
+   },
+   {
+    "text": "Union on fine-cut CT along scaphoid axis; nonunion is no healing at more than 6 months.",
+    "cite": [
+     "D70",
+     "F4",
+     "F12"
+    ]
+   }
+  ],
+  "oral_questions": [
+   {
+    "q": "What are the indications for ORIF of an acute scaphoid fracture?",
+    "a": "Displacement >1 mm, intrascaphoid angle >35°, radiolunate angle >15°, proximal pole fracture, perilunate fracture-dislocation.",
+    "cite": [
+     "D72"
+    ]
+   },
+   {
+    "q": "Which approach for a proximal pole fracture, and why?",
+    "a": "Dorsal: direct visualization and reduction, grafting through same incision, more reliable screw placement than volar.",
+    "cite": [
+     "D73",
+     "F1"
+    ]
+   },
+   {
+    "q": "Why is a humpback deformity approached volarly?",
+    "a": "The volar radioscaphocapitate ligament is the hinge fulcrum, and the volar bone defect needs grafting.",
+    "cite": [
+     "D74",
+     "D69"
+    ]
+   },
+   {
+    "q": "Where should the screw sit?",
+    "a": "Center-center, as long as possible, just below subchondral bone, with at least 2 mm coverage; maximizes stiffness.",
+    "cite": [
+     "D76",
+     "F5"
+    ]
+   },
+   {
+    "q": "What blocks a volar retrograde central trajectory?",
+    "a": "The trapezium. Hyperextend and ulnarly deviate; if that fails, excise part of the trapezium.",
+    "cite": [
+     "D77",
+     "F22"
+    ]
+   },
+   {
+    "q": "How do you assess union after fixation?",
+    "a": "Fine-cut CT along the scaphoid axis; plain radiographs at 12 weeks have poor interobserver reliability.",
+    "cite": [
+     "D82",
+     "F4"
+    ]
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "volar_waist_distal",
+   "label": "Displaced waist or distal pole: volar open",
+   "your_case": "Displaced waist or distal-pole fracture, often with humpback, reduced and fixed through a volar window.",
+   "match_terms": [
+    "waist",
+    "displaced waist",
+    "distal pole",
+    "distal",
+    "humpback",
+    "volar",
+    "waist fracture"
+   ],
+   "is_default": true,
+   "plan": "Volar open approach to reduce and correct humpback, place a central retrograde screw, and graft the volar defect as needed.",
+   "approach_name": "Palmar open (FCR-based)",
+   "approach_notes": [
+    {
+     "text": "Oblique or zigzag incision over scaphoid tubercle, angled toward STT joint, across wrist crease.",
+     "cite": [
+      "A25",
+      "D15"
+     ]
+    },
+    {
+     "text": "Control superficial palmar radial artery branch; open FCR sheath; retract FCR ulnarly; protect palmar cutaneous nerve.",
+     "cite": [
+      "A26",
+      "D32"
+     ]
+    },
+    {
+     "text": "Open palmar capsule obliquely from tubercle toward radius; preserve radioscaphocapitate and long radiolunate where exposure allows.",
+     "cite": [
+      "A27"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Reduce under direct vision and correct humpback.",
+     "check": "Lateral fluoroscopy: scaphoid alignment restored and humpback corrected.",
+     "mistake": "Residual humpback left in place; carpal kinematics and union compromised.",
+     "cite": [
+      "D23",
+      "D49"
+     ]
+    },
+    {
+     "step": "Place volar retrograde guidewire: extend and ulnarly deviate; enter volar-radial tuberosity; aim proximal, dorsal and ulnar.",
+     "check": "Center-center on orthogonal views; wire not eccentric.",
+     "mistake": "Starting point too radial or trapezium blocks path; eccentric or dorsal-tip screw contributes to nonunion.",
+     "cite": [
+      "D25",
+      "D50"
+     ]
+    },
+    {
+     "step": "Seat screw and graft volar defect before final compression.",
+     "check": "Direct visualization: screw just below subchondral bone with at least 2 mm coverage.",
+     "mistake": "Screw left prominent or short purchase; direct visualization is the best judge of seating.",
+     "cite": [
+      "D47",
+      "D46",
+      "D29",
+      "F13"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Trapezium blocks central path?",
+     "text": "Hyperextend and ulnarly deviate first; if still blocked, excise part of trapezium to move starting point ulnar and dorsal.",
+     "cite": [
+      "D77",
+      "F22"
+     ]
+    },
+    {
+     "title": "Volar graft needed?",
+     "text": "Volar defect or cystic loss: graft before compression. Humpback usually needs volar grafting.",
+     "cite": [
+      "D69",
+      "D29"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "FCR tendon",
+     "when": "Retracted ulnarly and closed under tension",
+     "protect": "Close FCR sheath without constriction; avoid tethering on closure.",
+     "cite": [
+      "A33"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Grafted volar defect: judge union on fine-cut CT along scaphoid axis.",
+     "cite": [
+      "D58"
+     ]
+    },
+    {
+     "text": "Humpback corrected: check lateral view at follow-up for maintained alignment.",
+     "cite": [
+      "D49"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dorsal_proximal_pole",
+   "label": "Proximal pole: dorsal open",
+   "your_case": "Proximal-pole fracture; dorsal exposure for direct reduction and antegrade central screw.",
+   "match_terms": [
+    "proximal pole",
+    "proximal",
+    "dorsal",
+    "antegrade",
+    "proximal third"
+   ],
+   "is_default": false,
+   "plan": "Dorsal open approach: direct visualization and reduction, antegrade central screw seated under vision, graft through same incision if needed.",
+   "approach_name": "Dorsal open (third compartment, capsulotomy)",
+   "approach_notes": [
+    {
+     "text": "3-4 cm incision centered on Lister's tubercle; open third compartment over EPL.",
+     "cite": [
+      "D18",
+      "D19"
+     ]
+    },
+    {
+     "text": "Longitudinal or T capsulotomy; do not strip capsule from dorsal ridge; flex wrist to bring proximal pole into view.",
+     "cite": [
+      "D20",
+      "A9"
+     ]
+    },
+    {
+     "text": "Retract fourth compartment ulnarly; avoid sustained focal retraction on superficial radial branches.",
+     "cite": [
+      "D35",
+      "A4"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Capsulotomy and exposure of proximal pole.",
+     "check": "Proximal pole visible with wrist flexed; dorsal ridge capsule intact.",
+     "mistake": "Stripped ridge compromises the retrograde dorsal supply to the proximal pole.",
+     "cite": [
+      "D20",
+      "D31"
+     ]
+    },
+    {
+     "step": "Antegrade guidewire: pronate and flex until scaphoid appears as a circle; insert at center at base of proximal pole.",
+     "check": "Center-center on orthogonal views; wire not bent.",
+     "mistake": "Extending wrist to obtain views bends the wire; eccentric wire contributes to nonunion.",
+     "cite": [
+      "D26",
+      "D52",
+      "D50"
+     ]
+    },
+    {
+     "step": "Seat screw under direct visualization.",
+     "check": "Just below subchondral bone with at least 2 mm coverage; no prominence.",
+     "mistake": "Screw left prominent above subchondral bone; open view is the way to prevent this.",
+     "cite": [
+      "D51",
+      "F14",
+      "D47"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Fragment too small for screw?",
+     "text": "K-wire fixation only if the proximal fragment is too small to accept the screw head.",
+     "cite": [
+      "D40"
+     ]
+    },
+    {
+     "title": "Scapholunate interval?",
+     "text": "Assess SL interval through the dorsal exposure; a missed SL injury leads to DISI.",
+     "cite": [
+      "D54"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "EPL and fourth-compartment tendons",
+     "when": "Dorsal mobilization and retraction",
+     "protect": "Mobilize EPL radially; retract fourth compartment ulnarly; repair retinaculum without constricting EPL.",
+     "cite": [
+      "D19",
+      "A11"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Proximal pole fixation carries high AVN and nonunion risk; closer follow-up is warranted.",
+     "cite": [
+      "F2",
+      "D64"
+     ]
+    },
+    {
+     "text": "Track union with fine-cut CT along scaphoid axis; nonunion is no healing at 6 months.",
+     "cite": [
+      "D70",
+      "D60"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mini_palmar_minimal",
+   "label": "Minimally displaced waist, reducible: mini palmar retrograde",
+   "your_case": "Reducible, minimally displaced waist fracture; retrograde central screw through a small palmar window distal to STT.",
+   "match_terms": [
+    "minimally displaced",
+    "mini palmar",
+    "minimally invasive",
+    "volar percutaneous",
+    "retrograde percutaneous",
+    "retrograde",
+    "reducible"
+   ],
+   "is_default": false,
+   "plan": "Small palmar window distal to STT, ligamentotaxis with hyperextension, retrograde central screw; convert to open if not reducible or not central.",
+   "approach_name": "Minimally invasive palmar (STT-level stab)",
+   "approach_notes": [
+    {
+     "text": "About 1 cm stab incision just distal to STT; enlarge only enough to protect soft tissue.",
+     "cite": [
+      "A14"
+     ]
+    },
+    {
+     "text": "Hyperextend wrist over bolster for ligamentotaxis; forearm supinated.",
+     "cite": [
+      "A13"
+     ]
+    },
+    {
+     "text": "Protect palmar cutaneous and superficial radial sensory branches, FCR and radial artery branches.",
+     "cite": [
+      "A15",
+      "A18"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Reduce with ligamentotaxis under fluoroscopy.",
+     "check": "Lateral and PA: alignment restored; no residual displacement >1 mm.",
+     "mistake": "Residual displacement >1 mm needs open reduction; closed or percutaneous fixation is inadequate.",
+     "cite": [
+      "D1",
+      "A21"
+     ]
+    },
+    {
+     "step": "Pass guidewire through a protected soft-tissue sleeve into distal scaphoid.",
+     "check": "Center-center on orthogonal fluoroscopy; no unintended joint crossing.",
+     "mistake": "Repeated wire passes injure tendon, nerve or cartilage occultly; eccentric wire accepted.",
+     "cite": [
+      "A19",
+      "A18",
+      "D53"
+     ]
+    },
+    {
+     "step": "Place screw seated just below subchondral bone.",
+     "check": "Fluoroscopic seating with at least 2 mm coverage; convert if not central.",
+     "mistake": "Short or prominent screw; seating judged on fluoroscopy alone can miss prominence.",
+     "cite": [
+      "D46",
+      "D51"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Convert to open?",
+     "text": "If reduction is not achieved, the wire is eccentric, or a central trajectory cannot be kept, convert to a formal open approach.",
+     "cite": [
+      "D53",
+      "A32",
+      "A19"
+     ]
+    },
+    {
+     "title": "Trapezium resection?",
+     "text": "If trapezium blocks the central volar trajectory, hyperextend and ulnarly deviate first; excision is the last resort.",
+     "cite": [
+      "D77",
+      "F22"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "Palmar cutaneous and superficial radial sensory branches",
+     "when": "Dissection in stab window or closure",
+     "protect": "Bluntly dissect; avoid trapping a sensory branch at closure.",
+     "cite": [
+      "A15",
+      "A22"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Judge union on fine-cut CT along scaphoid axis, not radiographs alone.",
+     "cite": [
+      "D58",
+      "F4"
+     ]
+    },
+    {
+     "text": "Nonunion is no healing at 6 months after fixation.",
+     "cite": [
+      "D60",
+      "F12"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dorsal_percutaneous",
+   "label": "Nondisplaced waist: dorsal percutaneous antegrade",
+   "your_case": "Nondisplaced or minimally displaced waist fracture; patient chooses fixation for faster union and return to work or sport.",
+   "match_terms": [
+    "nondisplaced",
+    "non displaced",
+    "dorsal percutaneous",
+    "percutaneous",
+    "slade",
+    "antegrade percutaneous",
+    "athlete"
+   ],
+   "is_default": false,
+   "plan": "Fluoroscopy-guided dorsal percutaneous antegrade central headless screw; convert to open if displaced or the wire cannot be centered.",
+   "approach_name": "Dorsal percutaneous (antegrade)",
+   "approach_notes": [
+    {
+     "text": "Pronate and flex the wrist until the scaphoid appears as a circle; the entry is the center, at the proximal pole base.",
+     "cite": [
+      "D26"
+     ]
+    },
+    {
+     "text": "Small dorsal stab incision; spread bluntly to bone and pass wire and drill through a protective sleeve.",
+     "cite": [
+      "R2"
+     ]
+    },
+    {
+     "text": "PIN, EDC and EIP lie close to the entry point.",
+     "cite": [
+      "D36",
+      "D80"
+     ]
+    }
+   ],
+   "critical_moments": [
+    {
+     "step": "Confirm the fracture is still nondisplaced before fixing it.",
+     "check": "Fluoroscopy: no displacement over 1 mm and no humpback.",
+     "mistake": "Fixing a displaced or humpbacked fracture percutaneously; it needs an open approach.",
+     "cite": [
+      "D1",
+      "D8"
+     ]
+    },
+    {
+     "step": "Antegrade guidewire at the center of the circle with the wrist pronated and flexed.",
+     "check": "Center-center on PA, lateral, oblique and scaphoid-axis views.",
+     "mistake": "Extending the wrist for views with the wire across the radiocarpal joint bends the wire.",
+     "cite": [
+      "D26",
+      "D52",
+      "D50"
+     ]
+    },
+    {
+     "step": "Measure, subtract about 4 mm, drill and insert the headless screw.",
+     "check": "Screw buried below subchondral bone at both poles on several views.",
+     "mistake": "Percutaneous dorsal screws are more often left prominent; check every view before leaving.",
+     "cite": [
+      "D27",
+      "D51",
+      "F14"
+     ]
+    }
+   ],
+   "decisions": [
+    {
+     "title": "Fix or cast?",
+     "text": "Fixation gives faster union and return to work or sport; final union, motion and grip match casting.",
+     "cite": [
+      "D7",
+      "D79",
+      "F6"
+     ]
+    },
+    {
+     "title": "Wire not central?",
+     "text": "Do not keep redirecting through soft tissue; convert to a formal open approach.",
+     "cite": [
+      "D53"
+     ]
+    }
+   ],
+   "danger": [
+    {
+     "structure": "PIN, EDC and EIP",
+     "when": "Dorsal entry, drilling and screw insertion",
+     "protect": "Spread bluntly to bone and drill through a sleeve.",
+     "cite": [
+      "D36",
+      "D80"
+     ]
+    }
+   ],
+   "weight_bearing": "",
+   "postop_notes": [
+    {
+     "text": "Judge union on fine-cut CT along the scaphoid axis, not radiographs alone.",
+     "cite": [
+      "D58"
+     ]
+    },
+    {
+     "text": "Check the screw stays buried on follow-up imaging; percutaneous dorsal screws are more often prominent.",
+     "cite": [
+      "D51"
+     ]
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  "Weight-bearing and wrist-motion timeline after ORIF not in evidence.",
+  "VTE prophylaxis not in evidence.",
+  "Splint or cast duration and removable-splint timing not in evidence.",
+  "Antibiotic prophylaxis and tourniquet time not in evidence.",
+  "Screw length guidance beyond the ROCK 4 mm subtraction not in evidence.",
+  "Interval to first CT union assessment not specified.",
+  "Dorsal capsular closure detail beyond A11 not specified."
+ ],
+ "revisions": [
+  {
+   "at": "2026-12-11",
+   "by": "claude review fixes, needs surgeon confirmation",
+   "changes": 4
+  },
+  {
+   "at": "2026-12-11",
+   "by": "claude regrade fixes, needs surgeon confirmation",
+   "changes": 1
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "slug": "revision_tha",
+ "fixed": [
+  {
+   "location": "common.oral_questions[0]",
+   "severity": "minor",
+   "before": "{\"a\": \"IIIA is superolateral, up and out, 10-2 o'clock, more than 3 cm migration, needing augments or allograft. IIIB is up and in, 9-5, with pelvic discontinuity.\", \"cite\": [\"D99\", \"F13\", \"F2\"]}",
+   "after": "{\"a\": \"IIIA is superolateral, up and out, 10-2 o'clock, over 3 cm migration, needing augments or allograft. IIIB is up and in, 9-5 o'clock, Kohler's line breached, often with pelvic discontinuity to exclude.\", \"cite\": [\"D99\", \"F13\", \"F2\"]}"
+  },
+  {
+   "location": "variants[2].critical_moments[2]",
+   "severity": "minor",
+   "before": "{\"check\": \"Stem is stable with at least 4 cm of isthmus engaged, or a salvage option is chosen.\", \"cite\": [\"D59\", \"D60\", \"F23\"]}",
+   "after": "{\"check\": \"Stem is axially and rotationally stable with about 3-4 cm of diaphyseal scratch fit, or a salvage option is chosen.\", \"cite\": [\"D59\", \"F23\", \"R1\"]}"
+  },
+  {
+   "location": "common.oral_questions[5]",
+   "severity": "minor",
+   "before": "{\"a\": \"Trochanteric plate with cables is first choice, with less migration than cables alone. Complications: fragment fracture, nonunion, migration over 1 cm.\", \"cite\": [\"D107\", \"D77\"]}",
+   "after": "{\"a\": \"Two or three cerclage cables or wires are standard; add a trochanteric plate for poor bone or comminution. Complications: fragment fracture, nonunion, migration over 1 cm.\", \"cite\": [\"R2\", \"A11\", \"D77\"]}"
+  },
+  {
+   "location": "common.steps[6]",
+   "severity": "minor",
+   "before": "{\"text\": \"Fix the ETO with a trochanteric plate plus cables. Place a cable distal to the transverse cut. Repair short rotators and capsule through posterior trochanter drill holes. Close in layers.\", \"cite\": [\"D34\", \"D35\", \"A11\"]}",
+   "after": "{\"text\": \"Fix the ETO with cerclage cables or wires, adding a trochanteric plate for poor bone. Cable distal to the transverse cut. Repair rotators and capsule. Close in layers.\", \"cite\": [\"A11\", \"R2\", \"D35\"]}"
+  },
+  {
+   "location": "variants[0].postop_notes[0]",
+   "severity": "minor",
+   "before": "{\"text\": \"ETO fixed with plate plus cables. Protected weight bearing until serial films show union.\", \"cite\": [\"D34\", \"D85\", \"D88\"]}",
+   "after": "{\"text\": \"If an ETO was done, protected weight bearing until serial films show union.\", \"cite\": [\"D85\", \"D88\"]}"
+  },
+  {
+   "location": "variants[0].plan",
+   "severity": "minor",
+   "before": "Exchange the cup with a hemispherical porous cup and screws. Exchange the stem with an uncemented fully porous-coated stem, through an ETO if the stem must come out.",
+   "after": "Exchange the cup with a hemispherical porous cup and screws. Exchange the loose stem for an uncemented fully porous-coated stem; ETO only for cement, varus remodeling or a stuck stem."
+  },
+  {
+   "location": "variants[0].critical_moments[1]",
+   "severity": "minor",
+   "before": "{\"step\": \"Extract the femoral stem through the ETO. Protect the distal transverse end with a cable.\", \"check\": \"Stem is free under direct canal vision and the osteotomy fragment is stable.\", \"cite\": [\"A8\", \"A9\", \"D77\"]}",
+   "after": "{\"step\": \"Extract the loose stem. Add an ETO only for retained cement, varus remodeling or a stem that will not come out; cable its distal end.\", \"check\": \"Stem is out, the canal is clear, and any osteotomy fragment is stable.\", \"cite\": [\"D26\", \"A8\", \"D77\"]}"
+  },
+  {
+   "location": "variants[0].weight_bearing",
+   "severity": "minor",
+   "before": "Protected weight bearing, toe-touch to partial, for several weeks after ETO. Duration per attending.",
+   "after": "Protected weight bearing, toe-touch to partial, for several weeks, longer after an ETO. Duration per attending."
+  },
+  {
+   "location": "variants[1].match_terms",
+   "severity": "major",
+   "before": "acetabular only, cup only, well-fixed stem, groin pain, loose cup, stem fine",
+   "after": "unchanged; liner exchange, head and liner, poly wear, polyethylene wear, trunnionosis now route to new head_liner_exchange variant"
+  }
+ ],
+ "declined": [],
+ "variants_added": [
+  "head_liner_exchange",
+  "recurrent_instability"
+ ],
+ "structural": [
+  "Added isolated head and liner exchange variant (fixes routing of wear, osteolysis and trunnionosis cases).",
+  "Added recurrent instability with well-fixed components variant."
+ ]
+}

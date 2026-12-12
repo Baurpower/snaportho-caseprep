@@ -1,0 +1,44 @@
+{
+ "slug": "cervical_laminectomy_fusion",
+ "fixed": [
+  {
+   "location": "common.indication[2]",
+   "severity": "minor",
+   "before": "Check sagittal alignment on neutral, flexion and extension laterals before committing to posterior-only surgery.",
+   "after": "Check alignment on neutral, flexion and extension laterals and the K-line; if anterior pathology crosses the K-line, posterior-only decompression fails."
+  },
+  {
+   "location": "common.steps[2]",
+   "severity": "minor",
+   "before": "While landmarks are intact, start lateral mass pilots slightly medial to center and aim laterally and cranially. Confirm level on fluoro first.",
+   "after": "While landmarks are intact, start lateral mass pilots slightly medial to center, aiming lateral and cranial. At C7 the lateral mass is thin; consider a pedicle screw. Confirm level first."
+  },
+  {
+   "location": "variants[1].match_terms",
+   "severity": "major",
+   "before": "[\"c1\", \"c2\", \"c1-c2\", \"upper cervical\", \"occiput\", \"extension to c2\", \"pars screw\", \"pedicle screw\", \"laminar screw\"]",
+   "after": "[\"c1-c2\", \"c1 c2\", \"atlantoaxial\", \"c1 lateral mass\", \"upper cervical to c1\", \"include c1\", \"c1 to\"]"
+  },
+  {
+   "location": "variants[1].plan",
+   "severity": "major",
+   "before": "Extend fixation to C1-C2 when the construct needs upper cervical fixation, using a C1 lateral mass and C2 pars/pedicle or laminar screws.",
+   "after": "Include C1 only for C1-C2 pathology or instability: C1 lateral mass plus C2 pars, pedicle or laminar screws. C1-C2 fusion sacrifices about half of neck rotation."
+  },
+  {
+   "location": "variants[1].danger[0]",
+   "severity": "major",
+   "before": "C1 lateral mass or C2 pars screw trajectory outside the safe corridor.",
+   "after": "C1 lateral mass or C2 pars screw outside the safe corridor. The internal carotid lies anterior to C1, so overlong bicortical C1 screws are dangerous."
+  }
+ ],
+ "declined": [],
+ "variants_added": [
+  "Extension to C2 only (cranial anchor, C1 spared)",
+  "Extension across the cervicothoracic junction to T1-T2 (C7/T1 pedicle screws)"
+ ],
+ "structural": [
+  "Refocused the C1-C2 variant on C1 inclusion only; removed broad terms c1, c2, occiput, extension to c2, pars/pedicle/laminar screw; added C1 hazard danger line.",
+  "Trimmed default variant match terms (laminectomy fusion, multilevel, lateral mass) that would outscore the C2 and cervicothoracic variants in mixed prompts."
+ ]
+}

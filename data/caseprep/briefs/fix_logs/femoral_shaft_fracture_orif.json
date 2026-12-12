@@ -1,0 +1,62 @@
+{
+ "slug": "femoral_shaft_fracture_orif",
+ "fixed": [
+  {
+   "location": "common.decisions[1]",
+   "severity": "major",
+   "before": "title: Broad or narrow plate? | text: Evidence allows either broad or narrow lateral plate. Choice is attending-dependent; confirm before the case.",
+   "after": "title: Plate choice | text: Adult femur: broad 4.5 mm plate, long enough for at least 8 cortices (4 bicortical screws) each side in compression plating; narrow plate only for a small femur."
+  },
+  {
+   "location": "variants[0].plan",
+   "severity": "minor",
+   "before": "Direct lateral exposure, anatomic reduction, and lateral plate fixation.",
+   "after": "Direct lateral exposure, anatomic reduction, interfragmentary compression (lag screw or compression plating) with a broad lateral plate on the tension side."
+  },
+  {
+   "location": "common.steps[4]",
+   "severity": "minor",
+   "before": "title: Protect neurovascular bundles | text: Keep retractors lateral on bone. Retract the femoral bundle anteromedially gently. Protect the sciatic nerve posteriorly; use hip extension and knee flexion to relax.",
+   "after": "title: Protect neurovascular bundles | text: Retract vastus lateralis anteriorly and keep retractors on bone so the medial femoral vessels are never reached. Protect the sciatic nerve posteriorly; hip extension and knee flexion relax it."
+  },
+  {
+   "location": "variants[1].critical_moments[1]",
+   "severity": "minor",
+   "before": "step: Indirect reduction and rotation check before locking | check: Length, alignment, and rotation confirmed on fluoroscopy and against the contralateral femur before locking screws. | mistake: Comminution with indirect reduction increases malrotation risk; the deformity is locked in.",
+   "after": "step: Indirect reduction and rotation check before locking | check: Length, alignment and rotation match the contralateral femur on fluoroscopy before any screw; the plate spans well beyond the comminution. | mistake: Comminution with indirect reduction increases malrotation risk; the deformity is locked in."
+  },
+  {
+   "location": "variants[1].decisions",
+   "severity": "minor",
+   "before": "",
+   "after": "title: Bridge construct | text: Long plate (span ratio about 3), screw density under 0.5, holes left empty over the comminution so the construct stays relatively flexible."
+  },
+  {
+   "location": "common.postop.weight_bearing",
+   "severity": "minor",
+   "before": "Confirm with attending (see ask_attending).",
+   "after": "Typically touch-down to partial weight bearing for 6-12 weeks after plating, advancing with callus; confirm with attending."
+  },
+  {
+   "location": "common.postop.cite",
+   "severity": "minor",
+   "before": "[\"D31\", \"D30\", \"D29\", \"D7\"]",
+   "after": "[\"D31\", \"D30\", \"D29\", \"D7\", \"R5\"]"
+  },
+  {
+   "location": "variants[1].weight_bearing",
+   "severity": "minor",
+   "before": "Confirm with attending; comminuted bridge-plating protocol is not in evidence.",
+   "after": "Typically touch-down to partial weight bearing until callus, often 6-12 weeks; confirm with attending."
+  },
+  {
+   "location": "variants[0].decisions[0]",
+   "severity": "major",
+   "before": "Broad or narrow plate? | Attending-dependent; evidence allows either broad or narrow lateral plate.",
+   "after": "Plate choice | Broad 4.5 mm lateral plate for the adult femur; narrow plate only for a small femur."
+  }
+ ],
+ "declined": [],
+ "variants_added": [],
+ "structural": []
+}
