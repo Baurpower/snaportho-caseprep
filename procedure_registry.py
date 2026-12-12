@@ -513,7 +513,7 @@ def resolve_procedure(prompt: str, openai_client: Optional[Any] = None) -> Dict[
     # branches. Generic requests require an explicit approach choice; explicit
     # open/endoscopic requests retain that identity without creating web-owned
     # pseudo-slugs.
-    if re.search(r"\b(carpal tunnel (release|surgery)|ctr)\b", norm):
+    if re.search(r"\b(carpal tunnel (release|surgery)|ctr|ectr|octr)\b", norm):
         requested_approach = None
         entity_kind = "procedure"
         requires_clarification = True
@@ -521,12 +521,12 @@ def resolve_procedure(prompt: str, openai_client: Optional[Any] = None) -> Dict[
             "Choose open or endoscopic carpal tunnel release so approach-specific "
             "preparation can be shown safely."
         )
-        if "endoscopic" in norm:
+        if "endoscopic" in norm or re.search(r"\bectr\b", norm):
             requested_approach = "endoscopic"
             entity_kind = "approach"
             requires_clarification = False
             clarification_reason = None
-        elif re.search(r"\b(open|mini open)\b", norm):
+        elif re.search(r"\b(open|mini open|octr)\b", norm):
             requested_approach = "open"
             entity_kind = "approach"
             requires_clarification = False

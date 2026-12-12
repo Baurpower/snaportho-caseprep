@@ -133,3 +133,45 @@ class NamedApproachSelectionTests(unittest.TestCase):
 
     def test_payload_kept_for_its_own_or_unspecific_approach(self):
         test_payload_kept_for_its_own_or_unspecific_approach()
+
+
+# 2026-12-12 audit: picker asked when the prompt already decided, or offered a corridor twice.
+CTR = _response('carpal_tunnel_release', [
+    ('approach_wrist_carpal_tunnel', 'Open carpal tunnel approach', ('open carpal tunnel release', 'mini-open carpal tunnel release')),
+    ('approach_wrist_carpal_tunnel_endoscopic', 'Endoscopic carpal tunnel approach', ('endoscopic carpal tunnel release',)),
+])
+TRIMAL = _response('trimalleolar_ankle_orif', [
+    ('malleolus_lateral_fibula', 'Lateral approach to the fibula and lateral malleolus', ()),
+    ('distal_tibia_posteromedial', 'Posteromedial approach to the distal tibia', ()),
+    ('distal_tibia_posterolateral', 'Posterolateral approach to the distal tibia', ()),
+])
+RTSA = _response('reverse_shoulder_arthroplasty', [
+    ('approach_shoulder_deltopectoral', 'Deltopectoral', ()),
+    ('approach_shoulder_lateral_deltoid_split', 'Anterolateral / superolateral deltoid split', ()),
+    ('proximal_humerus_deltopectoral', 'Deltopectoral approach to the proximal humerus', ()),
+])
+RTSA['candidates'][0]['mappings'] = [{'mapping_status': 'authored_v3_agent_review_pending', 'condition': ''}]
+
+
+def test_open_and_endoscopic_carpal_tunnel_select_without_asking():
+    for prompt, expected in (('Open carpal tunnel release', 'approach_wrist_carpal_tunnel'),
+                             ('mini open carpal tunnel release', 'approach_wrist_carpal_tunnel'),
+                             ('Endoscopic carpal tunnel release', 'approach_wrist_carpal_tunnel_endoscopic'),
+                             ('ECTR', 'approach_wrist_carpal_tunnel_endoscopic')):
+        assert select_graph_approach(prompt, CTR)[0]['selected_approach_id'] == expected, prompt
+    decision, _ = select_graph_approach('carpal tunnel release', CTR)
+    assert decision['status'] == 'choice_required'  # the resolver asks open vs endoscopic on purpose
+
+
+def test_multi_incision_ankle_follows_the_brief_unless_an_approach_is_named():
+    decision, packets = select_graph_approach('Trimalleolar ankle fracture ORIF', TRIMAL)
+    assert (decision['status'], decision['approaches'], packets) == ('unavailable', [], [])
+    assert decision['selection_reason'] == 'multi_incision_brief'
+    decision, _ = select_graph_approach('trimalleolar ORIF posteromedial approach', TRIMAL)
+    assert decision['selected_approach_id'] == 'distal_tibia_posteromedial'
+
+
+def test_duplicate_corridor_is_offered_once():
+    decision, _ = select_graph_approach('Reverse shoulder arthroplasty', RTSA)
+    assert _ids(decision) == ['approach_shoulder_lateral_deltoid_split', 'proximal_humerus_deltopectoral']
+    assert decision['exclusion_reasons']['approach_shoulder_deltopectoral'] == 'duplicate_corridor'

@@ -23,6 +23,8 @@ def normalized(value):
 # Multi-word phrases first: they rewrite to canonical tokens before splitting.
 _PHRASES = (
     (r'\bcrpp\b', 'closed percutaneous pinning'),
+    (r'\bectr\b', 'endoscopic carpal tunnel release'),
+    (r'\boctr\b', 'open carpal tunnel release'),
     (r'\bperc\b', 'percutaneous'),
     (r'\b(?:peds|paeds|paediatric|pediatrics|child|children|kid|kids|infant|toddler)\b', 'pediatric'),
     (r'\b(?:ex fix|exfix|external fixation|external fixator)\b', 'exfix'),
@@ -55,6 +57,7 @@ APPROACH_TERMS = {
     'ilioinguinal', 'iliofemoral', 'piriformis', 'trochanteric', 'cephalomedullary', 'nail',
     'antegrade', 'retrograde', 'mipo', 'submuscular', 'arthroscopic', 'parapatellar',
     'subvastus', 'midvastus', 'spanning', 'bridge', 'percutaneous', 'flip', 'triceps',
+    'endoscopic',
 }
 _DIRECTIONS = {
     'volar': {'volar'}, 'dorsal': {'dorsal'}, 'anterior': {'anterior'}, 'posterior': {'posterior'},
@@ -99,6 +102,13 @@ _CONDITION_STOPWORDS = {
 }
 
 
+def _expand(value):
+    text = f' {normalized(value)} '
+    for pattern in (r'\bectr\b', r'\boctr\b'):
+        text = re.sub(pattern, dict(_PHRASES)[pattern], text)
+    return text
+
+
 def canonical_tokens(value):
     text = f' {normalized(value)} '
     for pattern, replacement in _PHRASES:
@@ -141,6 +151,38 @@ def _named_only_excluded(approach_id, query, procedure_slug):
     return False
 
 
+# Fractures fixed through two or three incisions: no single approach packet is "the"
+# approach, so an unnamed request is not asked to pick one. The case brief's variant
+# supplies the incisions (v1.2 fills the approach sections from it).
+MULTI_INCISION = {'ankle_fracture_orif', 'bimalleolar_ankle_orif', 'trimalleolar_ankle_orif',
+                  'pilon_ankle_fracture_orif'}
+
+
+def _name_terms(row):
+    return canonical_tokens(row['packet'].get('name', '')) & APPROACH_TERMS
+
+
+def _authored(row):
+    return any(m.get('mapping_status') == 'authored_packet' for m in row['mappings'])
+
+
+def _drop_duplicates(rows):
+    """Two packets for one corridor ("Deltopectoral" / "Deltopectoral approach to the proximal
+    humerus"): same approach terms and one name extends the other. Keep the authored mapping."""
+    dropped = set()
+    for a in rows:
+        for b in rows:
+            if a is b or id(a) in dropped or id(b) in dropped:
+                continue
+            na, nb = normalized(a['packet'].get('name', '')), normalized(b['packet'].get('name', ''))
+            terms = _name_terms(a)
+            if not terms or terms != _name_terms(b) or not (na and nb) or na == nb or not nb.startswith(na):
+                continue
+            # a's name is the shorter prefix of b's: keep the authored one (b on a tie).
+            dropped.add(id(a) if _authored(b) or not _authored(a) else id(b))
+    return [r for r in rows if id(r) not in dropped], [r for r in rows if id(r) in dropped]
+
+
 def _exclusion_reason(row, query, query_tokens, procedure_tokens, procedure_slug):
     packet, mappings = row['packet'], row['mappings']
     # Old aliases explicitly identified as needing review are not serving permissions.
@@ -164,6 +206,10 @@ def _exclusion_reason(row, query, query_tokens, procedure_tokens, procedure_slug
         return 'open_approach_for_closed_case'
     if 'open' in query_tokens and 'percutaneous' in label and 'open' not in label:
         return 'percutaneous_option_for_open_case'
+    if 'open' in query_tokens and 'endoscopic' in label and 'endoscopic' not in query_tokens:
+        return 'endoscopic_option_for_open_case'
+    if 'endoscopic' in query_tokens and 'endoscopic' not in label and 'open' in label:
+        return 'open_option_for_endoscopic_case'
     if 'periprosthetic' in raw_label and 'periprosthetic' not in query and 'periprosthetic' not in procedure_slug:
         return 'periprosthetic_mismatch'
     if ({'exfix', 'safezone'} & label) and not ({'exfix', 'safezone', 'pin', 'pins', 'schanz'} & query_tokens):
@@ -220,11 +266,21 @@ def select_graph_approach(prompt, response):
         phrases = [r['approach_id'], r['packet'].get('name', ''), *r['packet'].get('aliases', [])]
         return any(normalized(s) and f' {normalized(s)} ' in query for s in phrases)
 
+    candidates, duplicates = _drop_duplicates(candidates)
+    for r in duplicates:
+        excluded.append(r['approach_id'])
+        exclusion_reasons[r['approach_id']] = 'duplicate_corridor'
+    query_expanded = f' {normalized(_expand(prompt))} '
     explicit = [r for r in candidates if f' {normalized(r["approach_id"])} ' in query]
     if not explicit:  # the clarification card's readable form: "using the <name>"
         named = [r for r in candidates if normalized(r['packet'].get('name', ''))
                  and f' using the {normalized(r["packet"]["name"])} ' in query]
         explicit = named if len(named) == 1 else []
+    if not explicit:  # the prompt says a packet's own name or alias ("open carpal tunnel release")
+        aliased = [r for r in candidates if any(
+            normalized(a) and len(normalized(a).split()) >= 2 and f' {normalized(a)} ' in query_expanded
+            for a in [r['packet'].get('name', ''), *r['packet'].get('aliases', [])])]
+        explicit = aliased if len(aliased) == 1 else []
     if len(explicit) == 1 and any(_phrase_hits(r) for r in candidates if r is not explicit[0]):
         explicit = []
     negated = any(word in query for word in _NEGATIONS)
@@ -240,6 +296,14 @@ def select_graph_approach(prompt, response):
             top = [(s, r) for s, r in scored if s[0] == best_primary]
             best_secondary = max(s[1] for s, _ in top)
             matches = [r for s, r in top if s[1] == best_secondary]
+    if not matches and procedure_slug in MULTI_INCISION and not negated:
+        decision = {
+            'approaches': [], 'selected_approach_id': None, 'selected_approach_ids': [],
+            'status': 'unavailable', 'message': 'Multi-incision case: approaches follow the case brief.',
+            'selection_reason': 'multi_incision_brief', 'excluded_approach_ids': excluded,
+            'exclusion_reasons': exclusion_reasons,
+        }
+        return decision, []
     if 1 < len(matches) < len(candidates):
         candidates = matches  # Narrow the choice to the options the prompt actually named.
     # A lone eligible option is the answer: asking the resident to confirm it is a wasted tap.
