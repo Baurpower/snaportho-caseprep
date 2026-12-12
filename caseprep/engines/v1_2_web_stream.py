@@ -2,13 +2,14 @@
 
 from __future__ import annotations
 
+import asyncio
 import json
 import re
 import time
 from typing import Any, AsyncIterator, Dict, Iterable, List, Optional, Tuple
 
 from caseprep.engines.v1_1_web_stream import stream_caseprep_packet
-from caseprep.services import ai_draft_packets, case_briefs
+from caseprep.services import ai_draft_packets, case_briefs, ondemand_briefs
 from caseprep.schemas_v1_1_packet import SECTION_IDS, sse_event
 
 
@@ -272,6 +273,31 @@ def evaluate_packet_coverage(
     }
 
 
+# On-demand briefs: how long one request waits for a build before telling the
+# resident to come back (the web proxy cuts the stream at 60 s).
+ONDEMAND_HOLD_S = 45.0
+ONDEMAND_POLL_S = 3.0
+
+
+def _ondemand_clarification(state: Dict[str, Any], prompt: str) -> Optional[Dict[str, Any]]:
+    """What to tell the resident when an on-demand brief is not ready (None = nothing to say)."""
+    kind = state.get("state")
+    if kind == "existing" and state.get("name"):
+        return {"reason": f"Did you mean {state['name']}?",
+                "options": [{"label": state["name"], "prompt": state["name"]}]}
+    if kind == "building":
+        return {"reason": "Building case prep for this procedure. A new procedure takes about 3-5 minutes "
+                          "the first time; ask again shortly and it will load instantly.",
+                "options": [{"label": "Check again", "prompt": prompt}]}
+    if kind == "capped":
+        return {"reason": "New procedures can't be built right now. Try again later, or choose a related "
+                          "procedure we already cover.", "options": []}
+    if kind == "failed":
+        return {"reason": "We couldn't build reliable prep for this procedure. Try its standard name, or a "
+                          "related procedure we already cover.", "options": []}
+    return None
+
+
 def _draft_section(section_id: str, *, items=None, payload=None, source: str = "ai_draft") -> Dict[str, Any]:
     """A packet section built from an AI draft or brief: always generated, never grounded."""
     items = list(items or [])
@@ -323,6 +349,7 @@ async def stream_caseprep_packet_v1_2(
     brief_owned: set = set()
     certified = False
     sources_seen = False
+    ondemand_brief = False
 
     async for frame in stream_caseprep_packet(
         prompt,
@@ -336,6 +363,42 @@ async def stream_caseprep_packet_v1_2(
             yield sse_event(name, data)
             continue
         if name == "header":
+            case = data.get("case") or {}
+            if version == "v1.3" and not case.get("canonical_slug") and ondemand_briefs.enabled():
+                state = await asyncio.to_thread(ondemand_briefs.ensure, prompt)
+                while state and state.get("state") == "building" and \
+                        time.monotonic() - started < ONDEMAND_HOLD_S:
+                    await asyncio.sleep(ONDEMAND_POLL_S)
+                    elapsed = time.monotonic() - started
+                    yield sse_event("progress", {
+                        "phase": "assembling",
+                        "label": "Building case prep for a new procedure (first request takes a few minutes)",
+                        "progress_min": min(85, 24 + int(elapsed)), "progress_max": 90,
+                        "elapsed_ms": int(elapsed * 1000), "heartbeat": True,
+                    })
+                    state = await asyncio.to_thread(ondemand_briefs.lookup, prompt) or state
+                if state and state.get("state") == "ready":
+                    ondemand_brief = True
+                    case = {**case, "canonical_slug": state["slug"], "canonical_name": state["name"],
+                            "resolver_method": "ondemand_brief", "confidence": 0.8}
+                    data = {**data, "case": case,
+                            "header": {**(data.get("header") or {}), "display_name": state["name"]}}
+                else:
+                    asked = _ondemand_clarification(state or {}, prompt)
+                    if asked:
+                        yield sse_event("resolution", {
+                            "case": case, "unresolved_prompt_tokens": [], "compatibility_status": "needs_clarification",
+                            "modifiers": case.get("modifiers") or [], "explicit_question": False, "compound": False,
+                        })
+                        yield sse_event("clarification", {"case": case, "clarification_reason": asked["reason"],
+                                                          "options": asked["options"], "unresolved_prompt_tokens": []})
+                        yield sse_event("done", {
+                            "coverage_status": "clarification_required", "quality_gate": "withheld",
+                            "grounded_percentage": 0, "omitted_sections": list(EXPECTED_CLINICAL_SECTIONS),
+                            "pipeline_status": {"ondemand_brief": {"status": (state or {}).get("state")}},
+                            "timing": {"total_ms": int((time.monotonic() - started) * 1000)}, "warnings": [],
+                        })
+                        return
             header_data = data
             problem = _resolution_problem(prompt, data.get("case") or {}, data.get("header") or {})
             resolution = {
@@ -418,7 +481,8 @@ async def stream_caseprep_packet_v1_2(
             if transformed is not None and (draft or brief or board):
                 section_id = str(transformed.get("section_id"))
                 if section_id == "pimp_questions":
-                    live = transformed.get("items") or []
+                    # An unresolved prompt's live retrieval is not about this procedure.
+                    live = [] if ondemand_brief else transformed.get("items") or []
                     if draft:
                         live = ai_draft_packets.merge_pimp(draft, live)
                     transformed["items"] = case_briefs.merge_questions(
@@ -478,7 +542,7 @@ async def stream_caseprep_packet_v1_2(
                         yield sse_event("section", section)
                         sources_seen = True
                 if brief and not certified:
-                    warnings.append(f"{case_briefs.REVIEW_LABEL}: drafted by AI from cited sources; confirm with your attending.")
+                    warnings.append(f"{case_briefs.review_label(brief)}: drafted by AI from cited sources; confirm with your attending.")
             if draft:
                 for section_id, items in ai_draft_packets.draft_sections(draft).items():
                     if items and not _item_count(emitted_sections.get(section_id)):
@@ -520,7 +584,10 @@ async def stream_caseprep_packet_v1_2(
                 **data,
                 **summary,
                 "timing": timing,
-                "warnings": list(dict.fromkeys([*(data.get("warnings") or []), *warnings])),
+                "warnings": list(dict.fromkeys([
+                    *([w for w in data.get("warnings") or [] if "Essentials" not in str(w)] if ondemand_brief
+                      else data.get("warnings") or []),
+                    *warnings])),
                 "retrieval_summary": {
                     "accepted_count": summary["grounded_count"],
                     "generated_count": summary["generated_count"],

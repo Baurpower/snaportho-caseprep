@@ -81,6 +81,9 @@ def _clean_tree(node: Any) -> Any:
 
 
 def review_label(brief: Optional[Dict[str, Any]]) -> str:
+    if brief and brief.get("evidence_base") == "ondemand" and brief.get("status") != "human_reviewed":
+        from caseprep.services.ondemand_briefs import REVIEW_LABEL as ONDEMAND_LABEL
+        return ONDEMAND_LABEL
     if brief and brief.get("status") == "human_reviewed":
         who = brief.get("reviewed_by")
         return f"Brief reviewed by {who}" if who else "Brief reviewed"
@@ -102,7 +105,7 @@ def _read(directory: str, slug: str) -> Optional[Dict[str, Any]]:
 def load_brief(slug: Optional[str]) -> Optional[Dict[str, Any]]:
     if not enabled() or not _safe(slug):
         return None
-    data = _read(str(BRIEF_DIR), slug)
+    data = _read(str(BRIEF_DIR), slug) or _ondemand("load_brief", slug)
     if not data or data.get("status") not in SERVABLE_STATUSES or not data.get("variants"):
         return None
     return {**data, "common": _clean_tree(data.get("common") or {}), "variants": _clean_tree(data["variants"]),
@@ -110,7 +113,18 @@ def load_brief(slug: Optional[str]) -> Optional[Dict[str, Any]]:
 
 
 def load_board(slug: Optional[str]) -> Optional[Dict[str, Any]]:
-    return _read(str(BOARD_DIR), slug) if enabled() and _safe(slug) else None
+    if not enabled() or not _safe(slug):
+        return None
+    return _read(str(BOARD_DIR), slug) or _ondemand("load_board", slug)
+
+
+def _ondemand(fn: str, slug: str) -> Optional[Dict[str, Any]]:
+    """Briefs built at request time for procedures the registry lacks (ondemand_briefs)."""
+    try:
+        from caseprep.services import ondemand_briefs
+        return getattr(ondemand_briefs, fn)(slug)
+    except Exception:  # noqa: BLE001 — a broken runtime dir must not break curated packets
+        return None
 
 
 def has_brief(slug: Optional[str]) -> bool:
