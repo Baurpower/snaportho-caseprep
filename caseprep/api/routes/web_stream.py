@@ -70,3 +70,23 @@ async def case_prep_web_v1_3_stream(request: CasePrepRequest) -> StreamingRespon
             (request.prompt or "").strip(), openai_client=OPENAI_CLIENT, config=cfg
         )
     )
+
+
+@router.get("/case-prep/ondemand/builds")
+async def ondemand_builds() -> dict:
+    """On-demand briefs built so far (served or held back by review), for the reviewer queue."""
+    from caseprep.services import ondemand_briefs
+
+    return {"enabled": ondemand_briefs.enabled(), "spent_today_usd": round(ondemand_briefs.spent_today(), 4),
+            "daily_cap_usd": ondemand_briefs.daily_cap(), "builds": ondemand_briefs.list_builds()}
+
+
+@router.get("/case-prep/ondemand/builds/{slug}")
+async def ondemand_build(slug: str) -> dict:
+    """The full built brief (served or not), to promote into data/caseprep/briefs after review."""
+    from caseprep.services import ondemand_briefs
+
+    data = ondemand_briefs.load_build(slug)
+    if not data:
+        raise HTTPException(status_code=404, detail="No on-demand build with that slug.")
+    return data
