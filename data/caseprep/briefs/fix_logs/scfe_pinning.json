@@ -36,6 +36,13 @@
    "severity": "minor",
    "before": "Modified Dunn realignment is reserved for severe or unstable slips needing correction.",
    "after": "Modified Dunn realignment is considered for severe slips (Southwick slip angle over 50 degrees) and some unstable slips, in experienced hands."
+  },
+  {
+   "location": "common.setup[0].text",
+   "severity": "critical",
+   "before": "Confirm AP pelvis/hip and true lateral (or frog-lateral) fluoro before committing to pin position and length.",
+   "after": "Confirm AP pelvis/hip and a true lateral fluoro before committing to pin position and length. Use a cross-table lateral, not frog-lateral positioning, for an unstable slip.",
+   "by": "claude 2026-12-12 post-deploy audit, needs surgeon confirmation"
   }
  ],
  "declined": [],

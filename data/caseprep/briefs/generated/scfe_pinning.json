@@ -60,10 +60,10 @@
    ]
   },
   "D8": {
-   "text": "Fluoroscopy is the primary 'approach' tool: AP pelvis/hip + true lateral (or frog-lateral equivalent) mandatory before committing to final pin position and length.",
-   "kind": "certified:must_know_anatomy",
+   "text": "Fluoroscopy is the primary 'approach' tool: AP pelvis/hip plus a true lateral (cross-table, never frog-lateral in an unstable slip) before committing to final pin position and length.",
+   "kind": "certified:must_know_anatomy+corrected",
    "source": [
-    "reviewed CasePrep payload"
+    "Reviewer correction"
    ]
   },
   "D9": {
@@ -628,7 +628,7 @@
   ],
   "setup": [
    {
-    "text": "Confirm AP pelvis/hip and true lateral (or frog-lateral) fluoro before committing to pin position and length.",
+    "text": "Confirm AP pelvis/hip and a true lateral fluoro before committing to pin position and length. Use a cross-table lateral, not frog-lateral positioning, for an unstable slip.",
     "cite": [
      "D8",
      "D23",
@@ -1314,6 +1314,11 @@
    "at": "2026-12-11",
    "by": "claude review fixes, needs surgeon confirmation",
    "changes": 6
+  },
+  {
+   "at": "2026-12-12",
+   "by": "claude 2026-12-12 post-deploy audit, needs surgeon confirmation",
+   "changes": 1
   }
  ]
 }

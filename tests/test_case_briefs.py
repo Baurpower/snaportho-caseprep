@@ -115,6 +115,32 @@ class VariantTests(unittest.TestCase):
         self.assertIn("Bicondylar", note)
         self.assertIn("'bicondylar'", note)
 
+    def test_procedure_name_terms_do_not_outscore_the_named_variant(self):
+        brief = {"slug": "carpal_tunnel_release", "variants": [
+            {"id": "open", "is_default": True, "approach_name": "", "match_terms": ["open", "carpal tunnel"]},
+            {"id": "endo", "is_default": False, "approach_name": "", "match_terms": ["endoscopic"]},
+        ]}
+        self.assertEqual(case_briefs.pick_variant(brief, "Endoscopic carpal tunnel release")[0]["id"], "endo")
+        self.assertEqual(case_briefs.pick_variant(brief, "Open carpal tunnel release")[0]["id"], "open")
+        self.assertEqual(case_briefs.pick_variant(brief, "carpal tunnel release"), (brief["variants"][0], False))
+
+    def test_selected_approach_overrides_a_contradicting_default(self):
+        brief = {"slug": "trimalleolar_ankle_orif", "variants": [
+            {"id": "prone", "is_default": True, "approach_name": "Posterolateral approach (prone)", "match_terms": ["prone"]},
+            {"id": "pm", "is_default": False, "approach_name": "Posteromedial approach plus separate lateral fibular approach",
+             "match_terms": ["haraguchi 2"]},
+            {"id": "supine", "is_default": False, "approach_name": "Lateral approach to fibula (supine) plus medial approach",
+             "match_terms": ["supine"]},
+        ]}
+        prompt = "Trimalleolar ORIF using the Lateral approach to the fibula and lateral malleolus"
+        variant, matched = case_briefs.pick_variant(brief, prompt, "Lateral approach to the fibula and lateral malleolus")
+        self.assertEqual((variant["id"], matched), ("supine", True))
+        # An approach the default agrees with keeps the default.
+        variant, matched = case_briefs.pick_variant(brief, "Trimalleolar ORIF", "Posterolateral approach to the distal tibia")
+        self.assertEqual((variant["id"], matched), ("prone", False))
+        # A default with no named approach is never overridden.
+        self.assertEqual(case_briefs.pick_variant(BRIEF, "tibial plateau ORIF", "Dual incision")[0]["id"], "lateral")
+
     def test_near_duplicate_questions(self):
         seen = [case_briefs._norm("What is the posteromedial interval?")]
         self.assertTrue(case_briefs.near_duplicate("What's the posteromedial interval used for?", seen))
