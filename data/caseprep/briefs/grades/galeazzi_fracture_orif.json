@@ -1,0 +1,30 @@
+{
+ "slug": "galeazzi_fracture_orif",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "ai_draft",
+ "brief_generated_at": "2026-12-09T04:52:45Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship",
+ "scores": {
+  "accuracy": 5,
+  "safety": 5,
+  "completeness": 5,
+  "variants": 5,
+  "oral_board": 4
+ },
+ "issues": [
+  {
+   "severity": "minor",
+   "confidence": "high",
+   "location": "common.postop.red_flags[0]",
+   "quote": "Persistent instability or loss of forearm rotation (D39)",
+   "problem": "Internal evidence IDs (D39, D23, D25, D43, D42) leak into the resident-facing red flags.",
+   "fix": "Persistent DRUJ instability or loss of forearm rotation"
+  }
+ ],
+ "missing_variants": [],
+ "summary": "Accurate brief with the correct radius-first sequence, DRUJ testing, supination and pinning, and ECU interposition teaching, and appropriate variants. Only cosmetic evidence-ID leakage needs removal."
+}

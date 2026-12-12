@@ -1,0 +1,64 @@
+{
+ "slug": "posterior_lumbar_decompression_fusion",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "certified",
+ "brief_generated_at": "2026-12-09T04:56:45Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship_after_fixes",
+ "scores": {
+  "accuracy": 4,
+  "safety": 3,
+  "completeness": 3,
+  "variants": 3,
+  "oral_board": 4
+ },
+ "issues": [
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "variants[0].danger[1]",
+   "quote": "Screw passes through anterior cortex.",
+   "problem": "Does not name what is at risk: aorta, vena cava and iliac vessels anterior to the body and disc, from anterior screw perforation or a curette through the anterior annulus. Potentially lethal.",
+   "fix": "Aorta, vena cava and iliac vessels lie anterior; screw perforation or a curette through the anterior annulus can be lethal. Unexplained hypotension: suspect vascular injury."
+  },
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "variants[0].decisions[0]",
+   "quote": "Decide whether to add interbody support (TLIF or PLIF) based on the planned construct.",
+   "problem": "match_terms route TLIF/PLIF here, but the variant has no interbody content: facetectomy, Kambin's triangle, exiting root above, disc prep limits, cage placement.",
+   "fix": "TLIF: unilateral facetectomy, enter Kambin's triangle protecting the exiting root above and dura medially, keep disc prep inside the anterior annulus, place cage anteriorly."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.postop.weight_bearing",
+   "quote": "Per attending protocol. Confirm before leaving OR.",
+   "problem": "Lumbar decompression and fusion patients are weight bearing as tolerated with ambulation on POD 0-1; leaving it open suggests a restriction exists.",
+   "fix": "Weight bearing as tolerated; ambulate on POD 0-1. Brace, bending and lifting limits per attending."
+  },
+  {
+   "severity": "minor",
+   "confidence": "low",
+   "location": "common.decisions[0]",
+   "quote": "Fuse only for instability or spondylolisthesis.",
+   "problem": "Omits iatrogenic instability (pars fracture, more than about 50% bilateral facet resection), deformity and recurrent same-level stenosis as fusion indications.",
+   "fix": "Fuse for spondylolisthesis, dynamic or iatrogenic instability (pars fracture, over 50% bilateral facet resection) or deformity; decompress alone for stable stenosis."
+  },
+  {
+   "severity": "minor",
+   "confidence": "low",
+   "location": "variants[1].match_terms",
+   "quote": "laminectomy, stable, no fusion",
+   "problem": "\"laminectomy\" also matches \"laminectomy and fusion\", and \"facetectomy\" matches TLIF descriptions, routing fusion cases to the no-fusion variant.",
+   "fix": "decompression only, laminectomy alone, stable, no fusion, without fusion, no screws"
+  }
+ ],
+ "missing_variants": [
+  "Interbody fusion (TLIF/PLIF) with its own steps and dangers"
+ ],
+ "summary": "Decompression content is accurate and safe. The fusion default lacks great-vessel danger and any TLIF/PLIF technique even though it routes those cases."
+}

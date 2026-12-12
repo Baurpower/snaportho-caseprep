@@ -1,0 +1,65 @@
+{
+ "slug": "cervical_laminectomy_fusion",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "ai_draft",
+ "brief_generated_at": "2026-12-09T04:49:56Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship_after_fixes",
+ "scores": {
+  "accuracy": 4,
+  "safety": 4,
+  "completeness": 4,
+  "variants": 3,
+  "oral_board": 4
+ },
+ "issues": [
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "variants[1].plan",
+   "quote": "Extend fixation to C1-C2 when the construct needs upper cervical fixation, using a C1 lateral mass and C2 pars/pedicle or laminar screws.",
+   "problem": "Conflates the common extension to C2 (cranial anchor or C2-3 stenosis) with C1 inclusion, which is rare in myelopathy and sacrifices about half of neck rotation.",
+   "fix": "Usually extend only to C2 (pars, pedicle or laminar screw) for a strong cranial anchor; include C1 only for C1-C2 pathology or instability."
+  },
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "variants[1].match_terms",
+   "quote": "c1, c2, c1-c2, upper cervical, occiput, extension to c2",
+   "problem": "\"c2\" and \"extension to c2\" send routine C2-C7 constructs to a variant planning C1 screws; \"occiput\" sends occipitocervical fusion to a variant with no occiput content.",
+   "fix": "c1-c2, atlantoaxial, c1 lateral mass, upper cervical to c1 (route C2-only extension separately; remove occiput)"
+  },
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "variants[1].danger[0]",
+   "quote": "C1 lateral mass or C2 pars screw trajectory outside the safe corridor.",
+   "problem": "Omits the classic C1 hazards: brisk C1-C2 venous plexus bleeding, the C2 root over the C1 entry point, and the ICA anterior to C1 with long bicortical screws.",
+   "fix": "Also: the C1-C2 venous plexus bleeds briskly, the C2 root crosses the C1 entry, and the ICA lies anterior to C1; avoid overlong bicortical C1 screws."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.indication[2]",
+   "quote": "Check sagittal alignment on neutral, flexion and extension laterals before committing to posterior-only surgery.",
+   "problem": "Omits the K-line, the standard board test of whether posterior decompression can work with OPLL or large disc-osteophyte.",
+   "fix": "Check alignment on neutral, flexion and extension laterals and the K-line; if anterior pathology crosses the K-line, posterior-only decompression fails."
+  },
+  {
+   "severity": "minor",
+   "confidence": "low",
+   "location": "common.steps[2]",
+   "quote": "start lateral mass pilots slightly medial to center and aim laterally and cranially.",
+   "problem": "No warning that C7 lateral masses are thin and often take a pedicle screw or are skipped.",
+   "fix": "Start lateral mass pilots slightly medial to center, aiming lateral and cranial; at C7 the lateral mass is thin, so consider a pedicle screw."
+  }
+ ],
+ "missing_variants": [
+  "Extension across the cervicothoracic junction to T1-T2 with C7/T1 pedicle screws",
+  "Extension to C2 only (C2 pars, pedicle or laminar anchor) without C1"
+ ],
+ "summary": "Common content on laminectomy-fusion, C5 palsy and alignment is sound. The upper-cervical variant conflates C2 extension with C1 fixation, has over-broad match terms and lacks the key C1 dangers."
+}

@@ -1,0 +1,54 @@
+{
+ "slug": "boxers_fracture_orif",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "ai_draft",
+ "brief_generated_at": "2026-12-09T04:48:20Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship_after_fixes",
+ "scores": {
+  "accuracy": 4,
+  "safety": 4,
+  "completeness": 4,
+  "variants": 4,
+  "oral_board": 4
+ },
+ "issues": [
+  {
+   "severity": "major",
+   "confidence": "high",
+   "location": "variants[1].critical_moments[0]",
+   "quote": "Extensor mechanism lies ulnar to dissection.",
+   "problem": "Wrong anatomy that contradicts approach_notes[1]. In the dorsoulnar approach the dissection runs ulnar to EDM/EDC, so the extensor mechanism lies radial to it.",
+   "fix": "CHECK: Dorsal sensory branch identified and mobilized. Dissection stays ulnar to EDM; the extensor mechanism lies radial to it."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.decisions[3]",
+   "quote": "About 2-5 mm is tolerable without scissoring.",
+   "problem": "Shortening causes extensor lag, not scissoring. Scissoring comes from rotation.",
+   "fix": "About 2-5 mm of shortening is tolerable; more causes extensor lag of about 7 degrees per 2 mm."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.steps[1]",
+   "quote": "Flex MCP and PIP to 90 degrees, then push dorsally on the metacarpal head through the proximal phalanx.",
+   "problem": "Leaves out the classic warning: do not splint in the Jahss position, because PIP flexion immobilization causes contracture.",
+   "fix": "Flex MCP and PIP to 90 degrees and push dorsally through the proximal phalanx. Never immobilize in this position; splint intrinsic plus."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "variants[2].critical_moments[2]",
+   "quote": "Antibiotics per protocol started.",
+   "problem": "Misses the board fact on fight-bite coverage: Eikenella, strep, staph and anaerobes, usually with IV ampicillin-sulbactam.",
+   "fix": "CHECK: IV ampicillin-sulbactam (covers Eikenella, strep, staph, anaerobes) started. Closure choice documented."
+  }
+ ],
+ "missing_variants": [],
+ "summary": "Solid boxer's brief with correct tolerances, Jahss reduction, shortening and rotation teaching, and a useful fight-bite variant. Fix the dorsoulnar-approach CHECK that places the extensors on the wrong side."
+}

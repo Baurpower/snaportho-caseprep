@@ -1,0 +1,62 @@
+{
+ "slug": "hip_arthroscopy",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "ai_draft",
+ "brief_generated_at": "2026-12-09T04:53:12Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship_after_fixes",
+ "scores": {
+  "accuracy": 4,
+  "safety": 4,
+  "completeness": 4,
+  "variants": 3,
+  "oral_board": 4
+ },
+ "issues": [
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "variants[1].critical_moments[2]",
+   "quote": "STEP: Repair the chondrolabral junction after osteoplasty.",
+   "problem": "Contradicts the common sequence (labral repair under traction in the central compartment, then release traction for osteoplasty). Repairing after osteoplasty means re-applying traction and is unexplained.",
+   "fix": "STEP: Repair the chondrolabral junction under traction before releasing it for osteoplasty, unless the attending uses a periphery-first sequence."
+  },
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "variants[2].critical_moments[0]",
+   "quote": "STEP: Rim trim to resect overhang at the anterosuperior quadrant.",
+   "problem": "Omits the key pincer risk: over-resecting the rim creates iatrogenic dysplasia and instability. Retroversion with posterior wall deficiency needs PAO, not rim trim.",
+   "fix": "STEP: Trim only the measured overhang; recheck LCEA on fluoroscopy and do not drop it below about 25\u00b0. Retroversion with posterior wall deficiency needs PAO."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "variants[2].match_terms",
+   "quote": "pincer, retroversion, overcoverage, crossover, rim trim, protrusio, acetabular",
+   "problem": "Routes protrusio (global overcoverage) to the arthroscopic rim-trim variant, though the brief itself sends protrusio to surgical hip dislocation.",
+   "fix": "pincer, retroversion, overcoverage, crossover, rim trim, acetabular"
+  },
+  {
+   "severity": "minor",
+   "confidence": "low",
+   "location": "common.danger[0]",
+   "quote": "Anterior portal, even when correctly placed; worse if placed medially.",
+   "problem": "The anterior portal entry also lists no femoral nerve or ascending branch of the lateral femoral circumflex artery, both of which a medial portal puts at risk.",
+   "fix": "Anterior portal; medial drift also endangers the femoral nerve and ascending LFCA branch. Stay lateral to the vertical line from the ASIS."
+  },
+  {
+   "severity": "minor",
+   "confidence": "low",
+   "location": "common.oral_questions[0]",
+   "quote": "Residual unaddressed deformity, including an incompletely resected AIIS spur or subspine.",
+   "problem": "The commonest residual deformity is an under-resected cam; leading with AIIS gives the wrong emphasis for the board answer.",
+   "fix": "Residual unaddressed deformity, most often an under-resected cam, also missed pincer or AIIS/subspine lesions."
+  }
+ ],
+ "missing_variants": [],
+ "summary": "Sound FAI brief with correct portals, nerves and indications. Fix the variant 1 sequence that puts labral repair after osteoplasty, and add the rim over-resection/instability warning to the pincer variant."
+}

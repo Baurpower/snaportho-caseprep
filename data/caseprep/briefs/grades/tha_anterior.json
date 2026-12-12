@@ -1,0 +1,46 @@
+{
+ "slug": "tha_anterior",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-opus-5-5",
+ "evidence_base": "certified",
+ "brief_generated_at": "2026-12-09T05:02:17Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship_after_fixes",
+ "scores": {
+  "accuracy": 5,
+  "safety": 4,
+  "completeness": 3,
+  "variants": 4,
+  "oral_board": 4
+ },
+ "issues": [
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "common.steps[4]",
+   "quote": "Ream under fluoro. Impact the cup and check its position on AP fluoro.",
+   "problem": "Gives no cup target. Inclination and anteversion goals are core THA knowledge and the main point of fluoro in DA, and a PGY-2 will be asked for them.",
+   "fix": "Ream medial to the teardrop. Target about 40 degrees inclination and 15-25 degrees anteversion (Lewinnek 40\u00b110 / 15\u00b110), matched to the C-arm-aligned AP pelvis."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.indication[0]",
+   "quote": "Confirm the booked case is a direct anterior primary THA, not a posterior or lateral approach.",
+   "problem": "This is a booking check, not an indication. The brief never states the clinical indication.",
+   "fix": "End-stage hip arthritis or osteonecrosis with disabling pain despite nonoperative care, with joint-space loss on AP pelvis and lateral radiographs."
+  },
+  {
+   "severity": "minor",
+   "confidence": "low",
+   "location": "common.steps[5]",
+   "quote": "Release the superior capsule and conjoint tendon stepwise until the femur elevates lateral to the acetabulum.",
+   "problem": "Leaves out the usual order. The superolateral capsule comes first, then the conjoint tendon and piriformis only as needed, and the obturator externus should be preserved.",
+   "fix": "Release the superolateral capsule first, then the conjoint tendon and piriformis only if needed. Preserve obturator externus, then elevate with the hook."
+  }
+ ],
+ "missing_variants": [],
+ "summary": "Accurate DA THA brief: intervals, LFCN, LFCA and femoral-fracture teaching are all correct. Add cup inclination and anteversion targets and a real indication line."
+}

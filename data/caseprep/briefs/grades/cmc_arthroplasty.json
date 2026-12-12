@@ -1,0 +1,56 @@
+{
+ "slug": "cmc_arthroplasty",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "ai_draft",
+ "brief_generated_at": "2026-12-09T04:50:16Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship_after_fixes",
+ "scores": {
+  "accuracy": 4,
+  "safety": 4,
+  "completeness": 4,
+  "variants": 3,
+  "oral_board": 4
+ },
+ "issues": [
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "variants[1].match_terms",
+   "quote": "young laborer, manual laborer, stage iii, no sst",
+   "problem": "Bare 'stage iii' would send most typed stage III cases (older non-laborers, where trapeziectomy is the default) to arthrodesis. 'sst' is a typo for STT.",
+   "fix": "arthrodesis, fusion, cmc fusion, young laborer, manual laborer, no stt arthritis"
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "variants[0].match_terms",
+   "quote": "trapeziectomy, eaton i, eaton ii, eaton iii",
+   "problem": "Eaton I disease is not a trapeziectomy indication. It is treated nonoperatively, with volar ligament reconstruction, or with a first metacarpal extension osteotomy.",
+   "fix": "trapeziectomy, eaton ii, eaton iii, lrti, suspensionplasty, non-laborer, default"
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.plan",
+   "quote": "Thumb CMC arthroplasty: remove the trapezium with or without ligament reconstruction and address MCP hyperextension.",
+   "problem": "The COMMON plan is not true for the arthrodesis variant, which keeps the trapezium.",
+   "fix": "Treat basilar thumb arthritis by trapeziectomy (default) or CMC arthrodesis per variant, and address MCP hyperextension."
+  },
+  {
+   "severity": "minor",
+   "confidence": "low",
+   "location": "common.danger[0]",
+   "quote": "Stay ulnar and distal to the dorsoradial capsule; the artery is safer at the first metacarpal base.",
+   "problem": "The radial artery crosses dorsal to the trapezium and dives between the first and second metacarpal bases, so dorsal-ulnar dissection at the base can still injure it.",
+   "fix": "Identify the radial artery as it crosses the dorsal trapezium toward the first intermetacarpal space; keep dissection subperiosteal there."
+  }
+ ],
+ "missing_variants": [
+  "Early disease (Eaton I-II): volar ligament reconstruction or first metacarpal extension osteotomy"
+ ],
+ "summary": "Accurate, evidence-aligned trapeziectomy brief with correct MCP hyperextension thresholds, Eaton IV logic and FCR handling. Fix the 'stage iii' match term that would send typical stage III patients to fusion."
+}

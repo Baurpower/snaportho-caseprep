@@ -1,0 +1,48 @@
+{
+ "slug": "hip_hemiarthroplasty",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-opus-5-5",
+ "evidence_base": "certified",
+ "brief_generated_at": "2026-12-09T05:02:18Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship_after_fixes",
+ "scores": {
+  "accuracy": 5,
+  "safety": 4,
+  "completeness": 4,
+  "variants": 3,
+  "oral_board": 5
+ },
+ "issues": [
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "common.approach.name",
+   "quote": "Direct lateral (Hardinge/transgluteal)",
+   "problem": "The posterior approach is at least as common for hemiarthroplasty (the most common in many US centres) and changes the dissection, the structures at risk (sciatic nerve, short rotator repair), the dislocation manoeuvre and postop precautions. Every case is routed to Hardinge content.",
+   "fix": "Add a posterior-approach variant: rotator and capsule release and repair, sciatic nerve protection, posterior dislocation in flexion-adduction-internal rotation, posterior hip precautions."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.danger[2]",
+   "quote": "Sciatic nerve | when: Femoral broaching and posterior retraction",
+   "problem": "The femoral nerve is the nerve at risk with the anterior-based Hardinge exposure, from retractors levered over the anterior acetabular rim; it is missing from the danger list.",
+   "fix": "Femoral nerve | when: Retractor over the anterior acetabular rim | protect: Keep the anterior retractor on bone inside the capsule, at the rim, not deep into the psoas."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.oral_questions[0]",
+   "quote": "It runs within gluteus medius about 5 cm above the GT.",
+   "problem": "The superior gluteal nerve runs in the plane between gluteus medius and minimus, not within medius.",
+   "fix": "It runs between gluteus medius and minimus about 5 cm above the GT tip. Split no more than 3-5 cm proximal to the tip."
+  }
+ ],
+ "missing_variants": [
+  "Posterior approach hemiarthroplasty (short external rotator release and repair, sciatic nerve protection, posterior precautions)"
+ ],
+ "summary": "Accurate, well-built Hardinge hemiarthroplasty brief with correct superior gluteal nerve limit, cementing advantages, anterior dislocation and abductor repair teaching. The main gap is the lack of a posterior-approach variant, which many residents will scrub."
+}

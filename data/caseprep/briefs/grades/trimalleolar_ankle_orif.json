@@ -1,0 +1,30 @@
+{
+ "slug": "trimalleolar_ankle_orif",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-opus-5-5",
+ "evidence_base": "ai_draft",
+ "brief_generated_at": "2026-12-09T05:02:18Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship",
+ "scores": {
+  "accuracy": 5,
+  "safety": 5,
+  "completeness": 4,
+  "variants": 5,
+  "oral_board": 5
+ },
+ "issues": [
+  {
+   "severity": "minor",
+   "confidence": "low",
+   "location": "variants[0].danger[0]",
+   "quote": "It runs parallel to the lateral Achilles and usually lies medial to the incision.",
+   "problem": "The sural nerve crosses the posterolateral field obliquely, from the Achilles toward the back of the lateral malleolus, and is often in the wound; 'usually medial' may lower vigilance.",
+   "fix": "It crosses the field obliquely from the lateral Achilles toward the lateral malleolus; identify it in the subcutaneous layer and retract it with a flap."
+  }
+ ],
+ "missing_variants": [],
+ "summary": "Excellent trimalleolar brief: CT-driven Haraguchi variants, correct posterolateral interval, posterior malleolus rationale and syndesmosis technique. One minor imprecision about where the sural nerve lies."
+}

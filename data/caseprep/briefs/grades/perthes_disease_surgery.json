@@ -1,0 +1,64 @@
+{
+ "slug": "perthes_disease_surgery",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "ai_draft",
+ "brief_generated_at": "2026-12-09T04:56:25Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship_after_fixes",
+ "scores": {
+  "accuracy": 4,
+  "safety": 4,
+  "completeness": 3,
+  "variants": 4,
+  "oral_board": 4
+ },
+ "issues": [
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "common.indication[0]",
+   "quote": "Surgical containment helps lateral pillar B or B/C hips in children older than 8 years at onset.",
+   "problem": "Omits timing: containment helps only early (before or in early fragmentation) while the head is moldable; late containment in reossification does not help.",
+   "fix": "Containment helps lateral pillar B or B/C hips with onset after age 8, done early (before or in early fragmentation) while the head is still moldable."
+  },
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "variants[1].critical_moments[0]",
+   "quote": "Fluoroscopy confirms cut position; bundle is seen and protected above piriformis.",
+   "problem": "The superior gluteal bundle and sciatic nerve are not visualized in a Salter or triple osteotomy; they are protected by subperiosteal notch exposure and retractors. danger[0] also says avoid the notch, which the cut must enter.",
+   "fix": "CHECK: Notch exposed subperiosteally from inner and outer tables, retractors in the notch before the Gigli saw; neurovascular structures stay outside the periosteum."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "variants[1].danger[1]",
+   "quote": "Identify and retract; stay about 10-15 mm medial to the ASIS.",
+   "problem": "Directs dissection to where the nerve lies; protection is working lateral to it through the tensor-sartorius interval.",
+   "fix": "Identify and retract medially; work through the tensor-sartorius interval lateral to the nerve, which lies about 10-15 mm medial to the ASIS."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "variants[0].critical_moments[1]",
+   "quote": "Varus is measured against native neck-shaft angle of about 125 degrees; rotation matches plan.",
+   "problem": "No target or limit: typical aim is about 15-20 degrees of varus, keeping the final neck-shaft angle above about 110-115 to limit shortening and Trendelenburg gait.",
+   "fix": "Aim about 15-20 degrees of varus, keeping final neck-shaft angle no less than about 110-115 degrees to limit shortening and abductor weakness."
+  },
+  {
+   "severity": "minor",
+   "confidence": "low",
+   "location": "variants[2].critical_moments[0]",
+   "quote": "Flattened lateral head impinging on the lateral acetabular lip.",
+   "problem": "Misses the arthrogram finding that justifies valgus: best congruency in adduction, which the valgus osteotomy reproduces.",
+   "fix": "Arthrogram: abduction hinges laterally with medial dye pooling; adduction gives best congruency, which the valgus osteotomy reproduces."
+  }
+ ],
+ "missing_variants": [
+  "Shelf acetabuloplasty (labral support) for an older child or extruded head"
+ ],
+ "summary": "Indications, Herring/Stulberg facts and the femoral varus technique are accurate. Add the timing rule for containment and fix the pelvic-osteotomy notch protection."
+}

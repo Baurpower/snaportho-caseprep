@@ -1,0 +1,30 @@
+{
+ "slug": "patellar_tendon_repair",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "ai_draft",
+ "brief_generated_at": "2026-12-09T04:55:36Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship",
+ "scores": {
+  "accuracy": 5,
+  "safety": 5,
+  "completeness": 4,
+  "variants": 4,
+  "oral_board": 4
+ },
+ "issues": [
+  {
+   "severity": "minor",
+   "confidence": "low",
+   "location": "variants[2].plan",
+   "quote": "Repair with expected contracture: mobilize the retracted stump, shorten nothing, consider augmentation, and set realistic expectations.",
+   "problem": "Chronic ruptures (beyond about 6 weeks) with quadriceps contracture often need allograft reconstruction (e.g. Achilles) or quadriceps release, not just augmented repair.",
+   "fix": "Mobilize the retracted stump and quadriceps; if the patella cannot be brought to normal height, plan graft reconstruction (semitendinosus or allograft) per attending."
+  }
+ ],
+ "missing_variants": [],
+ "summary": "Accurate and safe: correct rupture location, Insall-Salvati use, motion restrictions and tunnel/anchor teaching. One minor gap for chronic reconstruction."
+}

@@ -1,0 +1,65 @@
+{
+ "slug": "total_ankle_arthroplasty",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "ai_draft",
+ "brief_generated_at": "2026-12-09T05:00:27Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "rework",
+ "scores": {
+  "accuracy": 3,
+  "safety": 2,
+  "completeness": 3,
+  "variants": 2,
+  "oral_board": 4
+ },
+ "issues": [
+  {
+   "severity": "critical",
+   "confidence": "high",
+   "location": "variants[1].critical_moments[1]",
+   "quote": "STEP: Medial soft-tissue release or deltoid assessment as needed.",
+   "problem": "This is the wrong direction for a valgus, deltoid-insufficient ankle. The medial side is already lax, so medial release worsens instability. Valgus needs lateral release and medial reconstruction; medial (deltoid) release is for varus ankles.",
+   "fix": "STEP: Release the tight lateral side (lateral gutter, consider fibular osteotomy) and reconstruct or augment the medial side (deltoid or spring ligament, medializing calcaneal osteotomy) as needed."
+  },
+  {
+   "severity": "major",
+   "confidence": "high",
+   "location": "variants[1].approach_notes[0]",
+   "quote": "Plan soft-tissue balancing and possible medial release before final implant.",
+   "problem": "Same directional error: a valgus ankle with deltoid insufficiency should not get a medial release.",
+   "fix": "Plan lateral release and medial stabilization (deltoid or spring ligament reconstruction, medializing calcaneal osteotomy) before final implant. Document preop deformity."
+  },
+  {
+   "severity": "major",
+   "confidence": "high",
+   "location": "variants[1].danger[0]",
+   "quote": "Medial malleolus and deltoid | when: During medial release or forced correction",
+   "problem": "Assumes a medial release that should not be done in the valgus ankle.",
+   "fix": "Medial malleolus and residual deltoid | when: Tibial cut, gutter debridement or forced correction | protect: Pin the malleolus, preserve remaining deltoid, confirm on fluoroscopy."
+  },
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "common.decisions[1]",
+   "quote": "Insufficient talar stock or pre-existing subtalar arthrosis: arthrodesis including the subtalar joint rather than TAA.",
+   "problem": "Contradicts indication[1]. Adjacent hindfoot (subtalar) arthritis favors TAA to preserve ankle motion, with subtalar fusion added if needed. Only insufficient talar stock forces TTC arthrodesis.",
+   "fix": "Insufficient talar stock or talar osteonecrosis: TTC arthrodesis. Subtalar arthrosis alone is not a contraindication; TAA can be combined with or staged with subtalar fusion."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.must_know[4]",
+   "quote": "Failure is by loosening, malalignment or instability.",
+   "problem": "Leaves out wound complications. Anterior wound healing problems are among the most common TAA complications, and residents are expected to know it.",
+   "fix": "Failure is by loosening, malalignment or instability. Anterior wound complications are among the most common problems, so handle skin gently and avoid undermining."
+  }
+ ],
+ "missing_variants": [
+  "Varus ankle deformity (medial/deltoid release, lateral ligament reconstruction, possible calcaneal or supramalleolar osteotomy)",
+  "Conversion of ankle arthrodesis to TAA (fibula intact)"
+ ],
+ "summary": "The common section is mostly accurate, but the valgus variant teaches medial release, the opposite of the correct balancing, which could destabilize a deltoid-deficient ankle. There is no varus variant, and the subtalar arthrosis decision contradicts the indications."
+}

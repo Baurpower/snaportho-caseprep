@@ -1,0 +1,48 @@
+{
+ "slug": "cubital_tunnel_release",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "ai_draft",
+ "brief_generated_at": "2026-12-09T04:49:57Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship_after_fixes",
+ "scores": {
+  "accuracy": 4,
+  "safety": 4,
+  "completeness": 4,
+  "variants": 4,
+  "oral_board": 4
+ },
+ "issues": [
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "variants[1].decisions[0]",
+   "quote": "subcutaneous is not recommended for idiopathic disease. Confirm the choice with the attending.",
+   "problem": "Misleading. Transposition is not indicated for a stable nerve, but anterior subcutaneous transposition is a standard choice for an idiopathic subluxing nerve. As written, this variant has no usable option.",
+   "fix": "Both subcutaneous and submuscular anterior transposition are accepted for an unstable nerve; submuscular is favored for revision or thin patients. Confirm with the attending."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.decisions[2]",
+   "quote": "Subcutaneous transposition is not recommended for idiopathic disease.",
+   "problem": "Too broad. The evidence argues against routine transposition for a stable nerve, not against subcutaneous transposition when the nerve is unstable.",
+   "fix": "Routine transposition of a stable nerve is not recommended for idiopathic disease."
+  },
+  {
+   "severity": "major",
+   "confidence": "high",
+   "location": "variants[1].critical_moments[2]",
+   "quote": "STEP: Check for tethering or a kink after transposition.",
+   "problem": "Leaves out the must-do steps of anterior transposition: excise the medial intermuscular septum and release the distal FCU and flexor-pronator fascia. These are the classic sites of new kinking and failure.",
+   "fix": "STEP: Excise the distal medial intermuscular septum and release distal FCU and flexor-pronator fascia, then check for tethering or kink through full motion."
+  }
+ ],
+ "missing_variants": [
+  "Revision cubital tunnel surgery (prior transposition, submuscular transposition)"
+ ],
+ "summary": "Good in situ release brief with correct anatomy, Osborne ligament, MABC risk and the C8 differential. The transposition variant needs a clear subcutaneous versus submuscular answer and the medial intermuscular septum excision step."
+}

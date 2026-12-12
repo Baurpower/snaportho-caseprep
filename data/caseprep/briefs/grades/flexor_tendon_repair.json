@@ -1,0 +1,41 @@
+{
+ "slug": "flexor_tendon_repair",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "ai_draft",
+ "brief_generated_at": "2026-12-09T04:52:37Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship_after_fixes",
+ "scores": {
+  "accuracy": 4,
+  "safety": 4,
+  "completeness": 4,
+  "variants": 3,
+  "oral_board": 4
+ },
+ "issues": [
+  {
+   "severity": "major",
+   "confidence": "high",
+   "location": "variants[2].critical_moments[1]",
+   "quote": "STEP: Type III fragment: reduce at the A4 level and fix with screw or K-wire.",
+   "problem": "The type III fragment is caught at A4. It has to be brought back and reduced anatomically to its bed at the volar base of the distal phalanx, not fixed at the A4 level.",
+   "fix": "STEP: Type III fragment (caught at A4): retrieve, reduce anatomically to the volar base of the distal phalanx, and fix with screw or K-wire."
+  },
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "variants[1].decisions[0]",
+   "quote": "For 60\u201375% width, epitendinous alone is enough. Adding core adds bulk without less gapping.",
+   "problem": "Conflicts with the standard board answer and with common.indication[1]. Partial lacerations over 60% get core plus epitendinous repair. Trimming or epitendinous-only is for under 60%.",
+   "fix": "Over 60% width: core plus epitendinous repair. Under 60%: trim frayed edges or epitendinous suture only, then early protected motion."
+  }
+ ],
+ "missing_variants": [
+  "FPL (thumb) flexor tendon laceration",
+  "Zone 5 wrist laceration with multiple tendons and median/ulnar nerve (spaghetti wrist)"
+ ],
+ "summary": "Strong zone 2 brief with correct strand-count, pulley, quadriga and jersey-finger timing teaching. Fix the type III jersey reduction target and the partial-laceration repair rule."
+}

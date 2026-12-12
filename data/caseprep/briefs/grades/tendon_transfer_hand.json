@@ -1,0 +1,83 @@
+{
+ "slug": "tendon_transfer_hand",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "ai_draft",
+ "brief_generated_at": "2026-12-09T04:59:06Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "rework",
+ "scores": {
+  "accuracy": 2,
+  "safety": 3,
+  "completeness": 2,
+  "variants": 2,
+  "oral_board": 3
+ },
+ "issues": [
+  {
+   "severity": "critical",
+   "confidence": "high",
+   "location": "variants[1].your_case",
+   "quote": "Persistent PIN palsy over 12 months or after failed repair, with wrist, finger and thumb drop.",
+   "problem": "PIN palsy spares ECRL (and usually ECRB), so there is no wrist drop, only finger and thumb drop with radial deviation on wrist extension. PT to ECRB is for high radial nerve palsy; doing it in PIN palsy is an unnecessary transfer.",
+   "fix": "Persistent high radial nerve palsy over 12 months or after failed repair, with wrist, finger and thumb drop. In PIN palsy, omit PT to ECRB."
+  },
+  {
+   "severity": "major",
+   "confidence": "high",
+   "location": "variants[1].match_terms",
+   "quote": "radial nerve, pin, posterior interosseous, wrist drop",
+   "problem": "Sends typed PIN palsy cases to a plan that includes PT to ECRB.",
+   "fix": "radial nerve, high radial, radial palsy, wrist drop, humeral shaft radial nerve, finger drop, thumb extension"
+  },
+  {
+   "severity": "major",
+   "confidence": "high",
+   "location": "variants[0].decisions[0]",
+   "quote": "FDS ring vs EIP donor: FDS ring for the strongest synergistic pull; EIP when the index extensor is expendable with independent extension.",
+   "problem": "The variant matches 'high median', but in high median palsy the FDS and PL are paralyzed and cannot be donors. The brief never says so.",
+   "fix": "Low median: FDS ring or EIP. High median: FDS and PL are paralyzed, so use EIP (or ADM)."
+  },
+  {
+   "severity": "major",
+   "confidence": "high",
+   "location": "variants[2].approach_notes[2]",
+   "quote": "Route the FDS dorsally into the lateral band to assist PIP extension.",
+   "problem": "Leaves out the key routing. The slip must pass through the lumbrical canal palmar to the deep transverse metacarpal ligament to flex the MCP. Dorsal routing would extend the MCP and worsen the claw.",
+   "fix": "Route each FDS slip through the lumbrical canal, palmar to the deep transverse metacarpal ligament, into the radial lateral band."
+  },
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "common.steps[1]",
+   "quote": "Establish the pulley so the line of pull runs toward the pisiform, per the variant route.",
+   "problem": "This is opponensplasty-specific content in the COMMON block. The radial palsy and claw transfers have no pisiform pulley.",
+   "fix": "Create a pulley only where the variant needs one (opponensplasty: toward the pisiform); otherwise keep a straight line of pull."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.must_know[2]",
+   "quote": "all to the APB, with a pulley toward the pisiform.",
+   "problem": "Camitz and Huber transfers do not use a pisiform pulley, which oral_questions[4] itself notes.",
+   "fix": "All insert on the APB; FDS and EIP use a pulley toward the pisiform, Camitz and Huber do not."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "variants[1].critical_moments[0]",
+   "quote": "STEP: Tension the PT to ECRB wrist transfer with the wrist positioned neutral.",
+   "problem": "PT to ECRB is usually tensioned with the wrist in about 30-45 degrees of extension.",
+   "fix": "STEP: Tension the PT to ECRB transfer with the wrist held in about 30-45 degrees of extension."
+  }
+ ],
+ "missing_variants": [
+  "EIP to EPL transfer for attritional EPL rupture",
+  "True PIN palsy (FCR or FCU to EDC, PL to EPL, no PT to ECRB)",
+  "Ulnar palsy key pinch and index abduction (adductorplasty; EIP or APL to first dorsal interosseous)",
+  "Simple claw (positive Bouvier): FDS lasso or MCP capsulodesis"
+ ],
+ "summary": "Tenets and opponensplasty basics are fine, but the radial-palsy variant mixes up PIN and high radial palsy, high median donor limits are missing, and the claw transfer routing is wrong. The most common transfer (EIP to EPL) and ulnar-palsy pinch transfers are absent."
+}

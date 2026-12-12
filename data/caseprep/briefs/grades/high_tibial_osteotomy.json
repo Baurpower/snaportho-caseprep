@@ -1,0 +1,54 @@
+{
+ "slug": "high_tibial_osteotomy",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "ai_draft",
+ "brief_generated_at": "2026-12-09T04:52:57Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship_after_fixes",
+ "scores": {
+  "accuracy": 4,
+  "safety": 3,
+  "completeness": 4,
+  "variants": 4,
+  "oral_board": 4
+ },
+ "issues": [
+  {
+   "severity": "critical",
+   "confidence": "medium",
+   "location": "variants[1].approach_notes[1]",
+   "quote": "Fibular osteotomy at the level of the planned wedge allows the lateral wedge to close.",
+   "problem": "The wedge level is the fibular head and neck, where the common peroneal nerve wraps. Cutting the fibula there risks foot drop. Standard options are a fibular shaft osteotomy at the mid-distal third (about 15 cm or more below the head) or PTFJ release or fibular head resection.",
+   "fix": "Release the fibula through a separate fibular shaft osteotomy at the middle-distal third (about 15 cm below the head) or by PTFJ disruption, never at the fibular neck."
+  },
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "common.must_know[3]",
+   "quote": "Varus over 10 degrees is a contraindication (board fact).",
+   "problem": "This appears to borrow the UKA fixed-varus cutoff. The usual HTO board answer is that a needed correction over about 15-20 degrees is a contraindication, and the same error is repeated in oral_questions[1].",
+   "fix": "A planned correction over about 15-20 degrees is a contraindication (consider double-level osteotomy). Varus thrust and lateral tibial subluxation over 1 cm are also contraindications."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.oral_questions[1]",
+   "quote": "lateral tibial subluxation; varus thrust; varus over 10 degrees.",
+   "problem": "Repeats the questionable varus over 10 degrees threshold in the oral-board answer.",
+   "fix": "lateral tibial subluxation over 1 cm; varus thrust; correction needed over about 15-20 degrees."
+  },
+  {
+   "severity": "minor",
+   "confidence": "high",
+   "location": "common.plan",
+   "quote": "{'text': 'Valgus-producing HTO for isolated medial compartment OA with varus.",
+   "problem": "Rendering artifact: the plan shows as a raw dict with citation keys instead of text.",
+   "fix": "Valgus-producing HTO for isolated medial compartment OA with varus. Overcorrect to 8-10 degrees of valgus and check the sagittal slope as well."
+  }
+ ],
+ "missing_variants": [],
+ "summary": "Accurate opening-wedge HTO brief with good guidewire, hinge, slope and patella baja teaching. The closing-wedge variant puts the fibular osteotomy at the peroneal nerve level, and the varus over 10 degrees contraindication needs correcting."
+}

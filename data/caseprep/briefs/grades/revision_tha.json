@@ -1,0 +1,65 @@
+{
+ "slug": "revision_tha",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "ai_draft",
+ "brief_generated_at": "2026-12-09T04:57:47Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship_after_fixes",
+ "scores": {
+  "accuracy": 4,
+  "safety": 4,
+  "completeness": 4,
+  "variants": 3,
+  "oral_board": 4
+ },
+ "issues": [
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "variants[1].match_terms",
+   "quote": "acetabular only, cup only, well-fixed stem, groin pain, loose cup, stem fine",
+   "problem": "No variant or term covers the common isolated head and liner exchange (poly wear, osteolysis, trunnionosis). Those cases fall to the default both-loose variant with an ETO plan.",
+   "fix": "acetabular only, cup only, well-fixed stem, groin pain, loose cup, stem fine, liner exchange, head and liner exchange, poly wear, osteolysis, trunnionosis"
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.oral_questions[0]",
+   "quote": "IIIB is up and in, 9-5, with pelvic discontinuity.",
+   "problem": "Paprosky IIIB has a high association with pelvic discontinuity but does not define it. Discontinuity is a separate diagnosis to look for.",
+   "fix": "IIIB is up and in, 9-5 o'clock, Kohler's line violated, with a high risk of pelvic discontinuity that must be specifically excluded."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "variants[2].critical_moments[2]",
+   "quote": "Stem is stable with at least 4 cm of isthmus engaged, or a salvage option is chosen.",
+   "problem": "This contradicts the definition: IIIB means less than 4 cm of intact isthmus. Modular tapered stems need about 3-4 cm of diaphyseal scratch fit, not 4 cm of isthmus.",
+   "fix": "Stem is axially and rotationally stable with about 3-4 cm of diaphyseal scratch fit below the damaged segment, or a salvage option is chosen."
+  },
+  {
+   "severity": "minor",
+   "confidence": "low",
+   "location": "common.oral_questions[5]",
+   "quote": "Trochanteric plate with cables is first choice, with less migration than cables alone.",
+   "problem": "Most ETOs are fixed with two or three cerclage cables or wires alone. A plate (claw) is added for poor bone or a high-risk fragment, so calling it first choice is debatable.",
+   "fix": "Two or three cerclage cables or wires are standard. Add a trochanteric claw plate for poor bone or a comminuted fragment. Complications: nonunion, fragment fracture, migration over 1 cm."
+  },
+  {
+   "severity": "minor",
+   "confidence": "low",
+   "location": "variants[0].plan",
+   "quote": "Exchange the stem with an uncemented fully porous-coated stem, through an ETO if the stem must come out.",
+   "problem": "In this variant the stem is loose, so it usually comes out without an ETO. An ETO is mainly for a well-fixed stem, cement, or a remodeled varus femur.",
+   "fix": "Exchange the stem with an uncemented fully porous-coated stem. Add an ETO only for retained cement, varus remodeling, or a stem that will not extract."
+  }
+ ],
+ "missing_variants": [
+  "Isolated head and liner exchange with retained well-fixed components (wear, osteolysis, trunnionosis)",
+  "Revision for recurrent instability with well-fixed components"
+ ],
+ "summary": "Strong revision THA brief: Paprosky typing, screw safe zones, ETO and constraint ladder are all correct. Add routing or a variant for isolated head and liner exchange, and tighten the IIIB definition."
+}

@@ -1,0 +1,54 @@
+{
+ "slug": "distal_femur_periprosthetic_orif",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "ai_draft",
+ "brief_generated_at": "2026-12-09T04:51:14Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship",
+ "scores": {
+  "accuracy": 4,
+  "safety": 5,
+  "completeness": 4,
+  "variants": 4,
+  "oral_board": 4
+ },
+ "issues": [
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "variants[1].critical_moments[0]",
+   "quote": "Anterior start point or burring an undersized box puts metal debris in the joint; extension deformity follows.",
+   "problem": "Contradicts variants[1].danger[1]: the extension (recurvatum) deformity comes from the forced posterior start point in a CR notch, not from an anterior start. An anterior start mainly risks hitting the femoral component.",
+   "fix": "An anterior start strikes the femoral component and burring sheds metal debris; the obligatory posterior start tends to leave the distal fragment in extension, so check the lateral."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.plan",
+   "quote": "submuscular locked lateral plate spanning the full femoral stem.",
+   "problem": "A standard TKA femoral component has no stem; the intent is a long plate spanning most of the femur. The brief never addresses an ipsilateral hip stem, where the plate must overlap it to avoid an interprosthetic stress riser.",
+   "fix": "Submuscular locked lateral plate spanning most of the femur; if there is an ipsilateral hip stem, overlap it to avoid an interprosthetic stress riser."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.decisions[4]",
+   "quote": "If hardware is failing with pain, effusion or limited motion, rule out periprosthetic joint infection before revision.",
+   "problem": "Infection screening is framed only for later failure; standard practice is preop ESR/CRP for every periprosthetic fracture, with aspiration if elevated or if pre-injury pain suggests a problem.",
+   "fix": "Check ESR and CRP preop for every periprosthetic fracture; aspirate if elevated or if there was pre-injury pain, before committing to fixation."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.must_know[0]",
+   "quote": "Well-fixed component with adequate stock is fixed; loose component or poor stock is revised or replaced (DFR).",
+   "problem": "The Lewis-Rorabeck classification, the usual board framework for this decision, is never named.",
+   "fix": "Lewis-Rorabeck: I nondisplaced, II displaced with a well-fixed component (fix), III loose component (revise or DFR)."
+  }
+ ],
+ "missing_variants": [],
+ "summary": "Sound periprosthetic distal femur brief with correct fix-versus-revise logic, nail eligibility by component design, construct stiffness and screw-length teaching. Minor issues: a contradictory start-point/deformity statement, unclear 'full stem' wording, and missing routine infection screen and Rorabeck classification."
+}

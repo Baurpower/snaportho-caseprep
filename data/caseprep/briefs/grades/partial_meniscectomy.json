@@ -1,0 +1,49 @@
+{
+ "slug": "partial_meniscectomy",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "ai_draft",
+ "brief_generated_at": "2026-12-09T04:55:26Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship",
+ "scores": {
+  "accuracy": 4,
+  "safety": 5,
+  "completeness": 4,
+  "variants": 4,
+  "oral_board": 4
+ },
+ "issues": [
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.decisions[2]",
+   "quote": "Bucket-handle tears should be repaired, not resected.",
+   "problem": "Too absolute; chronic, degenerate, complex or white-white bucket handles are routinely resected, which is a common reason this case is booked.",
+   "fix": "Repair bucket-handle tears when the fragment is healthy and peripheral; resect chronic, degenerate or complex fragments that cannot be repaired."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "variants[2].decisions[1]",
+   "quote": "Repair success is higher with concomitant ACL reconstruction than with an intact ACL.",
+   "problem": "This is meniscal body repair data misapplied to medial root tears, which are usually degenerative with an intact ACL; root tears with ACL injury are usually lateral.",
+   "fix": "If the ACL is torn, reconstruct it with the root repair; ACL deficiency stresses the root repair."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "variants[1].postop_notes[0]",
+   "quote": "If the tear was repaired, use the repair protocol (root variant postop).",
+   "problem": "A peripheral repair of a horizontal cleavage tear follows a standard meniscal repair protocol, not the root repair non-weight-bearing protocol.",
+   "fix": "If the tear was repaired, use the attending's meniscal repair protocol."
+  }
+ ],
+ "missing_variants": [
+  "Irreparable displaced bucket-handle tear (resection)",
+  "Discoid lateral meniscus saucerization"
+ ],
+ "summary": "Accurate and safe, with good repair-versus-resect teaching and root/OA caveats. Only minor wording fixes are needed."
+}

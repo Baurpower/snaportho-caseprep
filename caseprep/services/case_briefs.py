@@ -13,9 +13,12 @@ split-depression vs bicondylar plateau). The resident's prompt picks the
 variant by its match terms; otherwise the default variant is used and the
 packet names the others.
 
-Briefs are AI-written and not clinically reviewed: every item is marked
-generated, and uncertified packets carry REVIEW_LABEL. Set
-``CASEPREP_BRIEFS=0`` to turn briefs and board content off.
+Only briefs whose ``status`` is servable are used. The generator writes
+``ai_brief`` when its review pass finds no critical or high-confidence major
+problem, and ``needs_review`` otherwise (not served). A surgeon who fixes a
+brief by hand sets ``human_reviewed`` with ``reviewed_by``/``reviewed_at``
+(``scripts/briefs/grade.py --mark-reviewed``). AI briefs carry REVIEW_LABEL.
+Set ``CASEPREP_BRIEFS=0`` to turn briefs and board content off.
 """
 
 from __future__ import annotations
@@ -33,6 +36,7 @@ ROOT = Path(__file__).resolve().parents[2] / "data" / "caseprep" / "briefs"
 BRIEF_DIR = ROOT / "generated"
 BOARD_DIR = ROOT / "board"
 REVIEW_LABEL = "AI brief — not reviewed"
+SERVABLE_STATUSES = {"ai_brief", "human_reviewed"}
 SOURCE_PREFIX = "aibrief"
 BOARD_PREFIX = "board"
 APPROACH_SECTIONS = ("approach_quick_brief", "approach_exposure", "approach_safety")
@@ -51,6 +55,38 @@ def _safe(slug: Optional[str]) -> bool:
     return bool(slug) and "/" not in slug and "\\" not in slug and not slug.startswith(".")
 
 
+# Evidence ids (D12, F4) that leaked out of cite arrays into resident-visible text:
+# "(F4)", "(D23, D25)", "per D18". A# is left alone: it collides with pulleys (A1-A4).
+_LEAKED_IDS = re.compile(r"\s*\((?:per |see )?[DF]\d{1,3}(?:\s*[,;/]\s*(?:per )?[DF]\d{1,3})*\)|\s+per [DF]\d{1,3}\b")
+# An object the writer returned where a string belonged, saved as its Python repr.
+_REPR_TEXT = re.compile(r"""^\{'text': (['"])(.*?)\1, 'cite': \[[^\]]*\]\}$""", re.S)
+
+
+def clean_text(text: str) -> str:
+    """Strip leaked evidence ids and unwrap repr'd {'text': ..., 'cite': [...]} strings."""
+    m = _REPR_TEXT.match(text)
+    if m:
+        text = m.group(2).replace("\\'", "'")
+    return _LEAKED_IDS.sub("", text)
+
+
+def _clean_tree(node: Any) -> Any:
+    if isinstance(node, str):
+        return clean_text(node)
+    if isinstance(node, list):
+        return [_clean_tree(v) for v in node]
+    if isinstance(node, dict):
+        return {k: (v if k == "cite" else _clean_tree(v)) for k, v in node.items()}
+    return node
+
+
+def review_label(brief: Optional[Dict[str, Any]]) -> str:
+    if brief and brief.get("status") == "human_reviewed":
+        who = brief.get("reviewed_by")
+        return f"Brief reviewed by {who}" if who else "Brief reviewed"
+    return REVIEW_LABEL
+
+
 @lru_cache(maxsize=256)
 def _read(directory: str, slug: str) -> Optional[Dict[str, Any]]:
     path = Path(directory) / f"{slug}.json"
@@ -67,9 +103,10 @@ def load_brief(slug: Optional[str]) -> Optional[Dict[str, Any]]:
     if not enabled() or not _safe(slug):
         return None
     data = _read(str(BRIEF_DIR), slug)
-    if not data or data.get("status") != "ai_brief" or not data.get("variants"):
+    if not data or data.get("status") not in SERVABLE_STATUSES or not data.get("variants"):
         return None
-    return data
+    return {**data, "common": _clean_tree(data.get("common") or {}), "variants": _clean_tree(data["variants"]),
+            "gaps": _clean_tree(data.get("gaps") or [])}
 
 
 def load_board(slug: Optional[str]) -> Optional[Dict[str, Any]]:
@@ -269,7 +306,7 @@ def brief_essentials(brief: Dict[str, Any], variant: Dict[str, Any], matched: bo
         },
         "verification": {
             "passed": False,
-            "errors": [f"{REVIEW_LABEL}: lines cite their evidence but have not been checked by a reviewer."],
+            "errors": [f"{review_label(brief)}: lines cite their evidence but have not been checked by a reviewer."],
             "core_claim_coverage": 0.0,
             "cited_evidence_count": len(cites([*moments, *(common.get("must_know") or [])])),
             "source_ids": cites(common.get("must_know") or [])[:8],
@@ -407,7 +444,7 @@ def brief_payload(brief: Dict[str, Any], board: Optional[Dict[str, Any]], varian
     return {
         "brief_version": 1,
         "slug": brief["slug"],
-        "review_label": REVIEW_LABEL,
+        "review_label": review_label(brief),
         "certified_packet": certified,
         "generated_at": brief.get("generated_at"),
         "selected_variant_id": variant.get("id"),

@@ -1,0 +1,40 @@
+{
+ "slug": "distal_biceps_tenodesis_proximal",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "ai_draft",
+ "brief_generated_at": "2026-12-09T04:50:51Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship",
+ "scores": {
+  "accuracy": 4,
+  "safety": 5,
+  "completeness": 4,
+  "variants": 4,
+  "oral_board": 4
+ },
+ "issues": [
+  {
+   "severity": "minor",
+   "confidence": "low",
+   "location": "variants[0].approach_notes[0]",
+   "quote": "Pooled data suggest more persistent groove pain with it.",
+   "problem": "Contradicts common.decisions[1], which says anterior pain rates are similar between sub- and suprapectoral.",
+   "fix": "Arthroscopic suprapectoral tenodesis is an alternative; pain outcomes are broadly similar, but subpectoral removes the tendon from the groove."
+  },
+  {
+   "severity": "minor",
+   "confidence": "low",
+   "location": "common.postop.red_flags[0]",
+   "quote": "New numbness or weakness over the lateral forearm (musculocutaneous nerve).",
+   "problem": "Weakness from musculocutaneous injury shows as elbow flexion weakness; it is not a lateral forearm sign.",
+   "fix": "New lateral forearm numbness or elbow flexion weakness (musculocutaneous nerve)."
+  }
+ ],
+ "missing_variants": [
+  "All-arthroscopic suprapectoral tenodesis"
+ ],
+ "summary": "Accurate proximal LHB tenodesis brief with correct subpectoral anatomy, nerve risks and pulley/subscapularis logic. Note that the slug says 'distal_biceps' although the content is proximal, so check how cases are routed to it."
+}

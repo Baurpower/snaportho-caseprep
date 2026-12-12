@@ -1,0 +1,81 @@
+{
+ "slug": "revision_tka",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "ai_draft",
+ "brief_generated_at": "2026-12-09T04:58:02Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship_after_fixes",
+ "scores": {
+  "accuracy": 3,
+  "safety": 4,
+  "completeness": 4,
+  "variants": 3,
+  "oral_board": 3
+ },
+ "issues": [
+  {
+   "severity": "major",
+   "confidence": "high",
+   "location": "common.plan",
+   "quote": "revise from a lateral extensile exposure using bone-loss fixation sized to AORI",
+   "problem": "This contradicts the approach section. The standard is the most lateral usable skin incision with a medial parapatellar arthrotomy, not a lateral exposure, so the line could prompt a lateral arthrotomy.",
+   "fix": "Revise through the most lateral usable prior incision and a medial parapatellar arthrotomy kept extensile, using bone-loss fixation sized to AORI."
+  },
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "common.indication[1]",
+   "quote": "WBC >2,500 cells/mm3 with 60% PMNs is highly suggestive of infection.",
+   "problem": "This threshold is outdated. Current MSIS/ICM 2018 chronic PJI cutoffs are synovial WBC >3,000 and PMN >80% (acute: >10,000 and >90%), and board answers follow them.",
+   "fix": "Chronic PJI: synovial WBC >3,000 cells/uL and PMN >80% (ICM 2018). Add alpha-defensin or leukocyte esterase when results are equivocal."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.oral_questions[0]",
+   "quote": "WBC >2,500 with 60% PMNs is highly suggestive.",
+   "problem": "The oral-board answer uses the same outdated threshold.",
+   "fix": "Synovial WBC >3,000 with >80% PMNs (ICM 2018) for chronic PJI. Use a higher threshold in the early postoperative period."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.oral_questions[5]",
+   "quote": "Varus-valgus constrained does not control AP translation.",
+   "problem": "VVC inserts do give some AP stability through the post-cam. The real limit is that they cannot handle a large flexion-extension gap mismatch without risking post dislocation.",
+   "fix": "A VVC insert cannot compensate for a large flexion-extension gap mismatch or absent collaterals; its post can dislocate in a loose flexion gap."
+  },
+  {
+   "severity": "minor",
+   "confidence": "low",
+   "location": "variants[0].critical_moments[2]",
+   "quote": "Cone for uncontained defect; sleeve only with circumferential containment.",
+   "problem": "This overstates the distinction and contradicts common.decisions[0]. Cones and metaphyseal sleeves are both used for large contained and uncontained (AORI 2B/3) metaphyseal defects.",
+   "fix": "Cone or sleeve for large AORI 2B/3 metaphyseal defects, per implant system and attending. Make sure the metaphysis gives enough host contact for fixation."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "variants[0].match_terms",
+   "quote": "loosening, aseptic, late, cement lucency, smooth lucent, osteolysis, well fixed",
+   "problem": "\"well fixed\" describes a non-loose implant and should not route to the aseptic loosening variant.",
+   "fix": "loosening, aseptic, late, cement lucency, smooth lucent, osteolysis, subsidence"
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.postop.ask_attending[1]",
+   "quote": "Flexion restriction and duration after TTO or quad snip?",
+   "problem": "A quad snip usually needs no rehab restriction. Grouping it with TTO implies otherwise.",
+   "fix": "Flexion and active extension restriction and duration after TTO or V-Y turndown? (A quad snip usually needs none.)"
+  }
+ ],
+ "missing_variants": [
+  "Acute PJI (early postoperative or acute hematogenous): DAIR with modular poly exchange",
+  "Second-stage reimplantation after spacer"
+ ],
+ "summary": "Comprehensive revision TKA brief with correct exposure, bone-loss and constraint algorithms. Fix the plan line that says lateral exposure and the outdated synovial WBC threshold, and consider adding a DAIR variant."
+}

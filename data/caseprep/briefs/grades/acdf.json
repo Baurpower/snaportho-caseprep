@@ -1,0 +1,70 @@
+{
+ "slug": "acdf",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "ai_draft",
+ "brief_generated_at": "2026-12-09T04:47:31Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship_after_fixes",
+ "scores": {
+  "accuracy": 4,
+  "safety": 4,
+  "completeness": 4,
+  "variants": 4,
+  "oral_board": 4
+ },
+ "issues": [
+  {
+   "severity": "major",
+   "confidence": "high",
+   "location": "variants[1].match_terms",
+   "quote": "c3-c7, c3-4, c4-7",
+   "problem": "\"c3-4\" is a single level, so a typed single-level C3-4 ACDF routes to the 3+ level variant; variant 0 lists c4-5, c5-6, c6-7 but not c3-4.",
+   "fix": "three level, 3 level, multilevel, multi-level, four level, 3-level, c3-c7, c4-7 (move c3-4 to the 1-2 level variant)"
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.danger[5]",
+   "quote": "SLN palsy impairs the gag reflex",
+   "problem": "SLN injury causes loss of high pitch and voice fatigue (external branch, cricothyroid) or supraglottic numbness with aspiration (internal branch); the gag reflex is IX/X.",
+   "fix": "SLN palsy causes voice fatigue and loss of high pitch (external branch) or supraglottic numbness and aspiration (internal branch)."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.postop.red_flags[3]",
+   "quote": "Deltoid or biceps weakness: observe C5 palsy unless hardware concern, then image.",
+   "problem": "A new postop motor deficit should be imaged first to exclude graft, hardware, hematoma or residual compression; as written it conflicts with red_flags[1].",
+   "fix": "Deltoid or biceps weakness: image to exclude graft, hardware or hematoma compression; if none, observe as C5 palsy."
+  },
+  {
+   "severity": "minor",
+   "confidence": "low",
+   "location": "common.oral_questions[4]",
+   "quote": "Combined surgery is favored with kyphosis above +12 degrees and more than two levels.",
+   "problem": "Threshold is inconsistent with the 13 degrees used in indication[4], and \"+12\" kyphosis is ambiguous in sign.",
+   "fix": "Combined surgery is favored with more than two levels and fixed kyphosis, roughly over 10-13 degrees; thresholds vary by source."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "variants[2].approach_name",
+   "quote": "Revision anterior approach on the side of the paralysed cord",
+   "problem": "Gives no guidance when both cords work; then the prior side or the unscarred contralateral side are both options, an attending decision.",
+   "fix": "Revision anterior approach: side of any paralysed cord; if both cords work, prior side or unscarred contralateral side per attending."
+  },
+  {
+   "severity": "minor",
+   "confidence": "low",
+   "location": "variants[2].critical_moments[1]",
+   "quote": "RLN visualized in the tracheoesophageal groove before retractor placement.",
+   "problem": "Routine dissection of the RLN out of scar is not standard and itself risks injury; protection comes from side choice and careful plane development.",
+   "fix": "CHECK: Plane developed bluntly medial to the sheath with the esophagus identified on the NG tube; RLN protected in the groove, not routinely dissected."
+  }
+ ],
+ "missing_variants": [],
+ "summary": "Accurate, safe ACDF brief with correct anatomy, airway risk factors and revision-side logic. Fix the c3-4 routing error and a few imprecise lines (SLN function, C5 palsy workup, kyphosis thresholds)."
+}

@@ -1,0 +1,73 @@
+{
+ "slug": "tha_posterior",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "certified",
+ "brief_generated_at": "2026-12-09T04:58:59Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship_after_fixes",
+ "scores": {
+  "accuracy": 3,
+  "safety": 4,
+  "completeness": 3,
+  "variants": 3,
+  "oral_board": 3
+ },
+ "issues": [
+  {
+   "severity": "major",
+   "confidence": "high",
+   "location": "common.danger[1]",
+   "quote": "Inferior gluteal artery and nerve | when: Aggressive deep dissection or retraction near quadratus femoris.",
+   "problem": "The vessel at risk at quadratus femoris is the medial femoral circumflex artery. The inferior gluteal neurovascular bundle is at risk with a maximus split carried too far proximally or below piriformis.",
+   "fix": "Medial femoral circumflex artery (deep to/within quadratus femoris): coagulate if releasing quadratus. Inferior gluteal nerve: limit the maximus split proximally to avoid denervating its upper fibers."
+  },
+  {
+   "severity": "major",
+   "confidence": "high",
+   "location": "common.must_know[3]",
+   "quote": "The inferior gluteal artery and nerve lie near quadratus femoris and are injured by aggressive deep dissection.",
+   "problem": "Same misattribution as danger[1]. On the oral boards, bleeding at quadratus femoris is from the MFCA.",
+   "fix": "Releasing quadratus femoris bleeds from the MFCA. A maximus split carried too far proximally risks the inferior gluteal nerve."
+  },
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "common.steps[5]",
+   "quote": "Ream, insert the acetabular and femoral components, and trial reduction using standard technique.",
+   "problem": "The core of the case is left as \"standard technique\": no cup targets, no femoral version, and no posterior stability test. Those are key for posterior-approach dislocation prevention.",
+   "fix": "Ream to the medial wall. Cup about 40 degrees inclination, 15-25 degrees anteversion. With trials, check stability at 90 degrees flexion with 45+ degrees IR and in extension-ER, plus leg length."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.danger[4]",
+   "quote": "Posterior stability | when: Hardware or retractors placed to compress the sciatic nerve or inferior gluteal bundle.",
+   "problem": "Mislabeled: the structure is the sciatic nerve or a vessel, not \"posterior stability\". The line duplicates danger[0].",
+   "fix": "Sciatic nerve | when: posterior acetabular retractor placement | protect: keep the retractor on bone deep to the capsule and the rotator cuff of tissue."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.postop.weight_bearing",
+   "quote": "Not specified in the supplied evidence; confirm protocol with the attending.",
+   "problem": "Routine primary press-fit THA is weight bearing as tolerated. Leaving this blank is a gap a PGY-2 should not have.",
+   "fix": "Weight bearing as tolerated with a walker for a stable press-fit primary THA, unless an intraoperative fracture was fixed; confirm with the attending."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.indication[0]",
+   "quote": "Indication and diagnosis are not in the supplied evidence; confirm with the attending before the case.",
+   "problem": "There is no clinical indication at all.",
+   "fix": "End-stage hip arthritis or osteonecrosis with disabling pain despite nonoperative care, with radiographic joint-space loss."
+  }
+ ],
+ "missing_variants": [
+  "THA for displaced femoral neck fracture (higher dislocation risk, no osteophytes, often cemented stem)",
+  "Conversion THA after failed hip fixation (hardware removal)"
+ ],
+ "summary": "Sciatic nerve protection and posterior repair are well covered, but the brief gives the inferior gluteal bundle as the quadratus femoris danger instead of the MFCA. Implantation, cup targets and stability testing are left as \"standard technique\"."
+}

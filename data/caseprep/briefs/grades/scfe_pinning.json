@@ -1,0 +1,70 @@
+{
+ "slug": "scfe_pinning",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "certified",
+ "brief_generated_at": "2026-12-09T04:58:08Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship_after_fixes",
+ "scores": {
+  "accuracy": 4,
+  "safety": 3,
+  "completeness": 4,
+  "variants": 4,
+  "oral_board": 4
+ },
+ "issues": [
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "common.postop.weight_bearing",
+   "quote": "Not specified in evidence; toe-touch is not recommended as initial management of SCFE.",
+   "problem": "Misapplies a statement about nonoperative treatment. After in situ pinning, protected weight bearing on crutches is standard; the line implies the opposite.",
+   "fix": "Stable slip: crutches, touch-down to partial weight bearing about 4-6 weeks, then advance. No running or contact sports until the physis closes."
+  },
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "variants[1].weight_bearing",
+   "quote": "Not in evidence; toe-touch is not recommended as initial management, so confirm weight bearing with attending.",
+   "problem": "For an unstable slip, protected (touch-down) weight bearing for about 6-8 weeks is standard; the line discourages the protection these hips need.",
+   "fix": "Unstable slip: touch-down weight bearing on crutches for about 6-8 weeks, then advance per radiographs and attending."
+  },
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "variants[2].critical_moments[2]",
+   "quote": "Develop retinacular flap and realign under direct vision without forced reduction.",
+   "problem": "Omits the key modified Dunn step: resect posterior metaphyseal callus and slightly shorten the neck so realignment does not stretch the retinacular vessels.",
+   "fix": "STEP: Develop the retinacular flap, resect posterior callus and slightly shorten the neck, then realign the epiphysis without tension on the retinaculum."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.danger[3]",
+   "quote": "Starting point too posterior or distal; misreading AP view alone.",
+   "problem": "Does not state the distal limit: an entry below the lesser trochanter is a stress riser for subtrochanteric fracture.",
+   "fix": "Starting point too posterior, or distal to the lesser trochanter, where it becomes a stress riser for subtrochanteric fracture."
+  },
+  {
+   "severity": "minor",
+   "confidence": "low",
+   "location": "variants[1].plan",
+   "quote": "Stabilize in situ gently without forced reduction; consider two screws; monitor epiphyseal perfusion if available.",
+   "problem": "Omits urgency and capsular decompression, both standard teaching for unstable SCFE.",
+   "fix": "Urgent gentle in situ fixation, ideally within 24 hours; consider capsulotomy or aspiration to relieve tamponade; consider two screws; monitor perfusion if available."
+  },
+  {
+   "severity": "minor",
+   "confidence": "low",
+   "location": "common.indication[2]",
+   "quote": "Modified Dunn realignment is reserved for severe or unstable slips needing correction.",
+   "problem": "\"Severe\" is undefined; the Southwick slip angle (mild under 30, moderate 30-50, severe over 50 degrees) is a standard pimp question.",
+   "fix": "Modified Dunn realignment is considered for severe slips (Southwick slip angle over 50 degrees) and some unstable slips, in experienced hands."
+  }
+ ],
+ "missing_variants": [],
+ "summary": "Pinning technique, stability definition and perfusion content are accurate. Weight-bearing lines misapply a nonoperative statement, and the Dunn variant omits callus resection and neck shortening."
+}

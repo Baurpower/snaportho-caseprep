@@ -378,7 +378,7 @@ async def stream_caseprep_packet_v1_2(
                 elif not certified:
                     draft = ai_draft_packets.load_draft(slug)
             if brief and not certified:
-                header["review_label"] = case_briefs.REVIEW_LABEL
+                header["review_label"] = case_briefs.review_label(brief)
                 header["ai_draft"] = True
             elif draft:
                 header["review_label"] = ai_draft_packets.REVIEW_LABEL

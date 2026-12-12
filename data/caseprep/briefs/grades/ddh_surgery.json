@@ -1,0 +1,81 @@
+{
+ "slug": "ddh_surgery",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "ai_draft",
+ "brief_generated_at": "2026-12-09T04:51:04Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship_after_fixes",
+ "scores": {
+  "accuracy": 3,
+  "safety": 4,
+  "completeness": 3,
+  "variants": 3,
+  "oral_board": 4
+ },
+ "issues": [
+  {
+   "severity": "major",
+   "confidence": "high",
+   "location": "variants[2].danger[1]",
+   "quote": "Identify and retract. It lies medial to the iliopsoas.",
+   "problem": "The femoral nerve lies on the anterior surface of the iliopsoas, lateral to the artery, so it sits on the tendon being lengthened; approach_notes[2] repeats the error.",
+   "fix": "Femoral nerve lies on the anterior iliopsoas, lateral to the artery; identify and protect it before fractional psoas lengthening at the pelvic brim."
+  },
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "variants[2].critical_moments[2]",
+   "quote": "Perform the pelvic osteotomy only after congruent reduction is confirmed on an abduction-internal rotation view.",
+   "problem": "The variant has no protection of the sciatic nerve and superior gluteal vessels when the Salter/Pemberton cut or Gigli saw passes the sciatic notch.",
+   "fix": "STEP: After congruent reduction, expose the sciatic notch subperiosteally from both tables with notch retractors before the Gigli saw or osteotome."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "variants[2].decisions[0]",
+   "quote": "Salter or Pemberton at about 2-10 years. Triple in older children with open triradiate. PAO once triradiate is closed.",
+   "problem": "Salter is generally used from about 18 months to 6 years; Pemberton or Dega to triradiate closure.",
+   "fix": "Salter about 18 months to 6 years with concentric reduction; Pemberton or Dega until triradiate closure; triple in older children; PAO once closed."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "variants[1].decisions[1]",
+   "quote": "Needed in most children over 36 months with high dislocation.",
+   "problem": "Not true for this variant: the medial approach is for infants up to about 12 months, where femoral shortening is not done.",
+   "fix": "Not needed in infants; if tension demands shortening, convert to the anterior approach."
+  },
+  {
+   "severity": "minor",
+   "confidence": "low",
+   "location": "variants[1].danger[1]",
+   "quote": "Medial approach, with no capsulorrhaphy, carries higher osteonecrosis risk.",
+   "problem": "Medial-approach dangers omit the obturator nerve branches lying on adductor brevis and magnus in the deep interval.",
+   "fix": "Also protect the anterior obturator nerve branch on adductor brevis and the posterior branch on adductor magnus in the deep interval."
+  },
+  {
+   "severity": "minor",
+   "confidence": "low",
+   "location": "common.steps[1]",
+   "quote": "Medial dye pool 5-6 mm suggests success. Over 6 mm predicts failure.",
+   "problem": "Usual teaching is a medial dye pool of 5 mm or less for an acceptable reduction; above that predicts failure.",
+   "fix": "Medial dye pool 5 mm or less suggests a good reduction; wider predicts failure. Hourglass means iliopsoas constriction."
+  },
+  {
+   "severity": "minor",
+   "confidence": "low",
+   "location": "variants[2].match_terms",
+   "quote": "osteotomy, salter, pemberton, pao, triple",
+   "problem": "\"pao\" routes adolescent/adult periacetabular osteotomy cases to a toddler open-reduction variant.",
+   "fix": "anterior, open reduction anterior, over 18 months, osteotomy, salter, pemberton, dega, femoral shortening"
+  }
+ ],
+ "missing_variants": [
+  "Isolated pelvic and/or femoral osteotomy for residual dysplasia after prior reduction (no open reduction)",
+  "Pavlik harness management (named in title, no variant)"
+ ],
+ "summary": "Age ladder, safe zone, arthrogram and closed-reduction content are good. The anterior variant misplaces the femoral nerve and lacks sciatic notch protection for the pelvic osteotomy."
+}

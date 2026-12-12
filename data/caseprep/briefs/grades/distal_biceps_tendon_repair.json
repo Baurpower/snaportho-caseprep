@@ -1,0 +1,64 @@
+{
+ "slug": "distal_biceps_tendon_repair",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "ai_draft",
+ "brief_generated_at": "2026-12-09T04:50:31Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship_after_fixes",
+ "scores": {
+  "accuracy": 3,
+  "safety": 4,
+  "completeness": 4,
+  "variants": 3,
+  "oral_board": 4
+ },
+ "issues": [
+  {
+   "severity": "critical",
+   "confidence": "high",
+   "location": "common.plan",
+   "quote": "Anatomic reattachment of the ruptured distal biceps to the ulnar tuberosity",
+   "problem": "The biceps inserts on the radial tuberosity (its ulnar aspect). The ulnar tuberosity is the brachialis insertion.",
+   "fix": "Anatomic reattachment of the ruptured distal biceps to the ulnar aspect of the radial tuberosity"
+  },
+  {
+   "severity": "critical",
+   "confidence": "high",
+   "location": "variants[0].critical_moments[1]",
+   "quote": "Dock the tendon on the ulnar tuberosity with forearm supinated and elbow flexed.",
+   "problem": "Wrong bone in the key operative step; the tendon docks on the radial tuberosity, ulnar side.",
+   "fix": "Dock the tendon on the ulnar aspect of the radial tuberosity with forearm supinated and elbow flexed."
+  },
+  {
+   "severity": "major",
+   "confidence": "high",
+   "location": "common.must_know[5]",
+   "quote": "mentally verify tendon docking on ulnar tuberosity.",
+   "problem": "Same anatomic error in a must-know fact a resident may repeat when pimped.",
+   "fix": "verify tendon docking on the ulnar aspect of the radial tuberosity."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "variants[1].critical_moments[1]",
+   "quote": "Pass the tendon and button through the posterolateral view while keeping PIN in view.",
+   "problem": "The PIN is not exposed in the two-incision technique. It is protected by forearm pronation, a muscle-splitting approach and staying on the tuberosity.",
+   "fix": "Pass the tendon between radius and ulna to the posterolateral wound with the forearm pronated; protect the PIN by staying on the tuberosity, not by exposing it."
+  },
+  {
+   "severity": "minor",
+   "confidence": "low",
+   "location": "common.postop.red_flags[3]",
+   "quote": "Wrist extension weakness with radial deviation (possible PIN injury).",
+   "problem": "Leaves out the cardinal sign of PIN palsy: loss of finger and thumb MCP extension.",
+   "fix": "Loss of finger and thumb MCP extension, with radial deviation on wrist extension (PIN injury)."
+  }
+ ],
+ "missing_variants": [
+  "Chronic retracted rupture needing graft reconstruction (e.g., Achilles or hamstring allograft)"
+ ],
+ "summary": "Good approach, nerve and fixation content, but it repeatedly names the ulnar tuberosity instead of the radial tuberosity as the insertion. Chronic graft reconstruction is not covered."
+}

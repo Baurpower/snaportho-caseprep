@@ -1,0 +1,38 @@
+{
+ "slug": "wrist_arthroscopy_tfcc",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "ai_draft",
+ "brief_generated_at": "2026-12-09T05:00:55Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship",
+ "scores": {
+  "accuracy": 5,
+  "safety": 5,
+  "completeness": 4,
+  "variants": 4,
+  "oral_board": 5
+ },
+ "issues": [
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "variants[2].decisions[0]",
+   "quote": "Wafer avoids osteotomy nonunion but alters the DRUJ. Shortening aims for slightly negative variance, nonunion about 5%.",
+   "problem": "Omits the selection rule: wafer suits up to about 4 mm positive variance with a stable, non-arthritic DRUJ; larger variance or DRUJ instability needs ulnar shortening.",
+   "fix": "Wafer for up to about 4 mm positive variance with a stable DRUJ; ulnar shortening for larger variance or instability. Shortening nonunion about 5%."
+  },
+  {
+   "severity": "minor",
+   "confidence": "low",
+   "location": "variants[0].match_terms",
+   "quote": "1b, 1c, 1d, peripheral, repair, foveal, avulsion, radial, ulnar, detached, suture",
+   "problem": "Generic 'ulnar' and 'radial' can capture 'ulnar shortening' or 'ulnar impaction' cases meant for the leveling variant.",
+   "fix": "1b, 1c, 1d, peripheral, repair, foveal, avulsion, radial avulsion, detached, suture"
+  }
+ ],
+ "missing_variants": [],
+ "summary": "Accurate portal anatomy, nerve risks, Palmer-based treatment and DRUJ testing. Only minor refinements are needed."
+}

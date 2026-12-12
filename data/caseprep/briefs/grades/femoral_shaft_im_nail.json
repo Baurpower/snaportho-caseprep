@@ -1,0 +1,38 @@
+{
+ "slug": "femoral_shaft_im_nail",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-opus-5-5",
+ "evidence_base": "ai_draft",
+ "brief_generated_at": "2026-12-09T05:02:17Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship",
+ "scores": {
+  "accuracy": 5,
+  "safety": 5,
+  "completeness": 4,
+  "variants": 5,
+  "oral_board": 5
+ },
+ "issues": [
+  {
+   "severity": "minor",
+   "confidence": "low",
+   "location": "variants[0].approach_notes[0]",
+   "quote": "Make a 3-5 cm incision about 10-15 cm proximal to the trochanter tip, in line with the femoral bow.",
+   "problem": "Further proximal than usual for an average patient; the portal incision typically starts about 3-8 cm proximal to the tip, moving farther only with obesity.",
+   "fix": "Make a 3-5 cm incision about 3-8 cm proximal to the trochanter tip, in line with the femoral axis; go farther proximal in obesity."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.decisions[1]",
+   "quote": "Choose retrograde for obesity, bilateral femurs, floating knee, distal shaft fracture, or ipsilateral neck or acetabular fracture.",
+   "problem": "Open fractures are not addressed anywhere (antibiotics within an hour, debridement before nailing, retrograde caution with an open knee wound); a common scenario for a PGY-2 on call.",
+   "fix": "Open fracture: antibiotics within 1 hour, formal debridement before reamed nailing; avoid a retrograde portal through a contaminated knee wound."
+  }
+ ],
+ "missing_variants": [],
+ "summary": "Excellent femoral nailing brief: correct start points, perforation and hoop-stress teaching, neck screening, rotation assessment and retrograde safe zone, with well-routed antegrade, retrograde and neck-shaft variants. Only small gaps (open fracture management, portal incision distance)."
+}

@@ -1,0 +1,54 @@
+{
+ "slug": "acetabulum_fracture_orif_posterior",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "certified",
+ "brief_generated_at": "2026-12-09T04:47:21Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship_after_fixes",
+ "scores": {
+  "accuracy": 4,
+  "safety": 4,
+  "completeness": 3,
+  "variants": 4,
+  "oral_board": 4
+ },
+ "issues": [
+  {
+   "severity": "major",
+   "confidence": "high",
+   "location": "common.steps[3]",
+   "quote": "Assess the fragment: Confirm the fracture fragments and articular surface, using palpation of the quadrilateral surface to guide posterior column reduction.",
+   "problem": "Omits marginal impaction and intra-articular debris, both common with posterior wall fracture-dislocations. Failure to elevate and graft impaction or to clear loose bodies is a classic cause of failure and a board question.",
+   "fix": "Distract the head (traction or femoral Schanz pin), clear loose bodies, then elevate marginal impaction against the femoral head as a template and back-fill with graft before reducing the wall."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.steps[4]",
+   "quote": "fix the posterior wall with plate and screws, checking position on fluoroscopy.",
+   "problem": "Does not mention spring plates for small or comminuted peripheral fragments, or the need to confirm all periarticular screws are extra-articular on AP and both Judet views.",
+   "fix": "Lag screws, then an undercontoured buttress plate (spring plates for small peripheral fragments); confirm screws are extra-articular on AP and both Judet views."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.postop.motion",
+   "quote": "Avoid sustained hip flexion with the knee extended in the early period to limit sciatic tension.",
+   "problem": "The more relevant early restriction after posterior wall fixation is posterior hip precautions (limit flexion, adduction and internal rotation) to protect the repair from redislocation.",
+   "fix": "Posterior hip precautions early (avoid deep flexion, adduction, internal rotation); confirm duration with attending."
+  },
+  {
+   "severity": "minor",
+   "confidence": "low",
+   "location": "common.approach.incision",
+   "quote": "Posterior curved incision from the PSIS or behind the greater trochanter, curving distally along the lateral femoral shaft.",
+   "problem": "The standard incision starts a few centimetres distal-lateral to the PSIS, runs to the tip of the greater trochanter, then turns distally along the femur; it is not an either/or starting point.",
+   "fix": "Incision from just distal-lateral to the PSIS to the greater trochanter tip, then distally along the femoral shaft about 10-15 cm."
+  }
+ ],
+ "missing_variants": [],
+ "summary": "Accurate Kocher-Langenbeck brief with correct sciatic, superior gluteal and MFCA protection and correct Judet view assignments. Main gap is marginal impaction and loose-body management in posterior wall fracture-dislocations."
+}

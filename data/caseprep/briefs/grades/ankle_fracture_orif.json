@@ -1,0 +1,30 @@
+{
+ "slug": "ankle_fracture_orif",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-opus-5-5",
+ "evidence_base": "ai_draft",
+ "brief_generated_at": "2026-12-09T04:45:48Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship",
+ "scores": {
+  "accuracy": 5,
+  "safety": 5,
+  "completeness": 4,
+  "variants": 4,
+  "oral_board": 5
+ },
+ "issues": [
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "variants[2].match_terms",
+   "quote": "vertical medial malleolus, medial malleolus, impaction",
+   "problem": "Bare 'medial malleolus' would route ordinary transverse medial malleolus or bimalleolar cases to the supination-adduction variant, with its medial-first sequence and antiglide plate.",
+   "fix": "Remove bare 'medial malleolus'; keep 'vertical medial malleolus', 'supination adduction', 'sad', 'anteromedial impaction'."
+  }
+ ],
+ "missing_variants": [],
+ "summary": "Accurate, board-ready ankle brief with correct mortise targets, syndesmosis technique and well-chosen variants. One routing term could send routine medial malleolus fractures to the SAD variant."
+}

@@ -1,0 +1,48 @@
+{
+ "slug": "tha_lateral",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "ai_draft",
+ "brief_generated_at": "2026-12-09T04:59:09Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship_after_fixes",
+ "scores": {
+  "accuracy": 4,
+  "safety": 4,
+  "completeness": 4,
+  "variants": 3,
+  "oral_board": 4
+ },
+ "issues": [
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "variants[1].decisions[1]",
+   "quote": "Spinal stiffness may justify more anteversion to avoid femoral neck impingement, but excess combined version raises anterior risk.",
+   "problem": "The variant never separates stuck-standing from stuck-sitting. Stuck-standing (the usual fusion pattern) needs more anteversion; stuck-sitting needs less. As written it conflicts with critical_moments[0] and could set the cup wrong.",
+   "fix": "Stuck-standing pelvis (cannot tilt back when sitting): posterior instability, so add anteversion or use dual mobility. Stuck-sitting (fixed posterior tilt): anterior instability, so avoid excess anteversion."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "variants[1].your_case",
+   "quote": "or spinal stiffness with stuck-sitting pelvis.",
+   "problem": "Most fusion-related instability is the stuck-standing pattern. Naming only stuck-sitting skews cup planning.",
+   "fix": "or spinal stiffness with abnormal spinopelvic motion (stuck-standing or stuck-sitting) on standing and sitting laterals."
+  },
+  {
+   "severity": "minor",
+   "confidence": "low",
+   "location": "common.postop.red_flags[1]",
+   "quote": "Apparent longer operative leg (abductor weakness)",
+   "problem": "Early apparent lengthening is common and usually comes from pelvic obliquity or abductor contracture, not weakness. It is not a red flag in itself.",
+   "fix": "True limb-length discrepancy on standing films, or a new limp with Trendelenburg sign (abductor repair failure)."
+  }
+ ],
+ "missing_variants": [
+  "THA for displaced femoral neck fracture via direct lateral approach"
+ ],
+ "summary": "Accurate Hardinge brief with correct medius split limits, SGN safe zone, Lewinnek targets and dislocation teaching. The spinopelvic variant needs to separate stuck-standing from stuck-sitting so the anteversion advice is not contradictory."
+}

@@ -1,0 +1,50 @@
+{
+ "slug": "acl_reconstruction",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-opus-5-5",
+ "evidence_base": "certified",
+ "brief_generated_at": "2026-12-09T05:02:17Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship_after_fixes",
+ "scores": {
+  "accuracy": 4,
+  "safety": 3,
+  "completeness": 4,
+  "variants": 3,
+  "oral_board": 4
+ },
+ "issues": [
+  {
+   "severity": "major",
+   "confidence": "high",
+   "location": "common.danger[2]",
+   "quote": "MCL and medial capsule | when: Tibial tunnel drilling and notch work",
+   "problem": "The posterior neurovascular bundle (popliteal artery, tibial nerve) is omitted from danger; it is at real risk when the tibial guide pin or reamer overshoots posteriorly. The MCL item is low-yield.",
+   "fix": "Popliteal artery and tibial nerve | when: Advancing tibial guide pin and reamer | protect: Cap the pin with a curette; never advance past the footprint."
+  },
+  {
+   "severity": "major",
+   "confidence": "high",
+   "location": "variants[2].match_terms",
+   "quote": "pediatric, skeletally immature, open physes, physeal sparing, kocher, itb, iliotibial band, adolescent",
+   "problem": "'adolescent' routes near-mature adolescents (Tanner 3-4) to the prepubescent ITB physeal-sparing technique; they usually get transphyseal or partial transphyseal soft-tissue reconstruction.",
+   "fix": "Remove 'adolescent'; keep this variant for prepubescent (Tanner 1-2) patients and route adolescents with little growth left to a transphyseal variant."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.approach.incision",
+   "quote": "Anterolateral portal just lateral to the patellar tendon at the joint line (soft spot).",
+   "problem": "A portal at the joint line risks the lateral meniscus anterior horn and gives a poor notch view; the AL portal sits about 1 cm above the joint line, near the inferior patellar pole.",
+   "fix": "Anterolateral portal just lateral to the patellar tendon, about 1 cm above the joint line at the inferior pole of the patella."
+  }
+ ],
+ "missing_variants": [
+  "Quadriceps tendon autograft",
+  "Adolescent near skeletal maturity: transphyseal or partial transphyseal soft-tissue graft",
+  "Allograft / revision ACL reconstruction"
+ ],
+ "summary": "Accurate, board-ready core content on tunnel position and failure modes. Add the posterior neurovascular bundle to danger and fix the 'adolescent' routing to the prepubescent ITB variant."
+}

@@ -1,0 +1,82 @@
+{
+ "slug": "posterior_spinal_fusion_scoliosis",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "ai_draft",
+ "brief_generated_at": "2026-12-09T04:56:42Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "rework",
+ "scores": {
+  "accuracy": 3,
+  "safety": 4,
+  "completeness": 3,
+  "variants": 2,
+  "oral_board": 4
+ },
+ "issues": [
+  {
+   "severity": "major",
+   "confidence": "high",
+   "location": "variants[0].your_case",
+   "quote": "Typical right thoracic or double major curve.",
+   "problem": "Double major is Lenke 3: the structural lumbar curve is fused, LIV usually L3 or L4. Lenke 2 is double thoracic. The touched-vertebra LIV rule does not apply to double major.",
+   "fix": "Typical right main thoracic (Lenke 1) or double thoracic (Lenke 2) curve. Double major (Lenke 3) fuses both curves, LIV usually L3 or L4."
+  },
+  {
+   "severity": "minor",
+   "confidence": "high",
+   "location": "variants[0].match_terms",
+   "quote": "lenke 2, double major, isolated long fusion",
+   "problem": "\"double major\" routes Lenke 3 cases to the Lenke 1-2 variant.",
+   "fix": "right thoracic, main thoracic, lenke 1, lenke 2, double thoracic, isolated long fusion, default"
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "variants[0].plan",
+   "quote": "Long-segment posterior fusion. LIV at the touched vertebra or caudal, at or below the stable sagittal vertebra.",
+   "problem": "No UIV guidance, though Lenke 2 needs the structural proximal thoracic curve fused (UIV T2) for shoulder balance.",
+   "fix": "Long posterior fusion. UIV T2 for Lenke 2 or high left shoulder, else T3-T5. LIV at touched vertebra or caudal, at or below stable sagittal vertebra."
+  },
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "variants[1].plan",
+   "quote": "Thoracic-only fusion; LIV in the thoracic spine. Preserve lumbar mobile segments.",
+   "problem": "Omits the key selective-fusion rule: do not overcorrect the thoracic curve beyond what the unfused lumbar curve can follow, or coronal decompensation results. LIV is often T12-L1.",
+   "fix": "Thoracic-only fusion, LIV usually T11-L1. Do not overcorrect the thoracic curve beyond the lumbar curve's spontaneous correction, or the trunk decompensates."
+  },
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "variants[2].critical_moments[1]",
+   "quote": "Posterior-only fusion in a growing spine. Consequence: progressive rotation and deformity.",
+   "problem": "Outdated: segmental pedicle screw constructs control the anterior column and crankshaft is now rare; posterior-only fusion is standard even at Risser 0.",
+   "fix": "MISTAKE: Hook or hybrid constructs in a very immature spine risk crankshaft; segmental pedicle screws largely prevent it, so anterior fusion is rarely needed."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "variants[2].decisions[0]",
+   "quote": "Anterior fusion is the option that prevents crankshaft after posterior fusion in an immature spine.",
+   "problem": "Same outdated premise; with all-pedicle-screw constructs anterior fusion is seldom added. Very young (Sanders 1-2) children may suit growth-friendly options instead.",
+   "fix": "Segmental pedicle screws largely prevent crankshaft; anterior fusion is rarely added. Very immature children (Sanders 1-2) may suit growth-friendly surgery instead."
+  },
+  {
+   "severity": "minor",
+   "confidence": "low",
+   "location": "common.must_know[4]",
+   "quote": "MEP or SSEP amplitude drop of 50% or more is an alert.",
+   "problem": "SSEP alert is 50% amplitude or 10% latency change; MEP alert criteria are usually a larger drop (about 65-80%) or loss of response.",
+   "fix": "Alerts: SSEP 50% amplitude drop or 10% latency rise; MEP loss or large (about 65-80%) amplitude drop. Global change suggests systemic or technical cause."
+  }
+ ],
+ "missing_variants": [
+  "Lenke 5 thoracolumbar/lumbar curve (selective lumbar fusion, LIV L3 or L4)",
+  "Lenke 3/6 double major (fuse both curves, LIV L3 or L4)",
+  "Neuromuscular scoliosis with fusion to pelvis (S2AI or iliac fixation)"
+ ],
+ "summary": "Common technique, neuromonitoring response and safety content are good. Variant structure needs rework: double major is misrouted, Lenke 5 and neuromuscular variants are missing, and the immature-spine variant rests on outdated crankshaft teaching."
+}

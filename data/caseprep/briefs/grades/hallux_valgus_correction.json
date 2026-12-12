@@ -1,0 +1,57 @@
+{
+ "slug": "hallux_valgus_correction",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "certified",
+ "brief_generated_at": "2026-12-09T04:52:51Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship_after_fixes",
+ "scores": {
+  "accuracy": 3,
+  "safety": 3,
+  "completeness": 4,
+  "variants": 3,
+  "oral_board": 3
+ },
+ "issues": [
+  {
+   "severity": "critical",
+   "confidence": "high",
+   "location": "variants[0].critical_moments[0]",
+   "quote": "Make the chevron osteotomy and translate the head medially, leaving a lateral hinge.",
+   "problem": "Wrong direction and wrong osteotomy type. The chevron is a complete osteotomy, and the capital fragment is translated laterally to reduce the IMA. Medial translation worsens the deformity.",
+   "fix": "Complete the chevron osteotomy and translate the capital fragment laterally (about 3-5 mm, up to ~50% of width), then fix it."
+  },
+  {
+   "severity": "major",
+   "confidence": "high",
+   "location": "variants[0].approach_notes[0]",
+   "quote": "Make the chevron cut at the distal first metatarsal through the medial incision; keep a lateral hinge.",
+   "problem": "A distal chevron has no hinge. It is a complete cut so the head can shift laterally.",
+   "fix": "Make a complete apex-distal chevron cut at the distal first metatarsal through the medial incision, then shift the head laterally."
+  },
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "common.must_know[5]",
+   "quote": "fibular sesamoid excision is most common.",
+   "problem": "The classic most common cause of iatrogenic hallux varus is excessive medial eminence resection, often with overcorrection or overplication, not fibular sesamoidectomy.",
+   "fix": "excessive medial eminence resection is classically the most common cause."
+  },
+  {
+   "severity": "minor",
+   "confidence": "low",
+   "location": "variants[2].decisions[0]",
+   "quote": "Modified McBride is an adjunct to Lapidus for pronation, not a stand-alone procedure.",
+   "problem": "A modified McBride (adductor/lateral capsule release, medial plication) addresses lateral contracture and sesamoid position, not pronation.",
+   "fix": "Modified McBride distal soft-tissue release is an adjunct to Lapidus to realign the sesamoids, not a stand-alone procedure."
+  }
+ ],
+ "missing_variants": [
+  "First MTP arthrodesis (severe deformity, MTP arthritis, inflammatory arthritis, revision)",
+  "Akin proximal phalanx osteotomy adjunct for hallux valgus interphalangeus"
+ ],
+ "summary": "The default chevron variant describes medial head translation with a lateral hinge, which is the opposite of the correct technique. It also misstates the commonest cause of hallux varus. The rest is sound."
+}

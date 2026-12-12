@@ -184,7 +184,7 @@ class BriefDataTests(unittest.TestCase):
             with self.subTest(slug=path.stem):
                 data = json.loads(path.read_text())
                 self.assertEqual(data["slug"], path.stem)
-                self.assertEqual(data["status"], "ai_brief")
+                self.assertIn(data["status"], {"ai_brief", "needs_review", "human_reviewed"})
                 variants = data["variants"]
                 self.assertTrue(1 <= len(variants) <= 5)
                 self.assertEqual(sum(1 for v in variants if v["is_default"]), 1)

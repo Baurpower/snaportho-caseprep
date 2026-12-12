@@ -1,0 +1,56 @@
+{
+ "slug": "distal_radius_fracture_orif",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-opus-5-5",
+ "evidence_base": "certified",
+ "brief_generated_at": "2026-12-09T04:46:10Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship_after_fixes",
+ "scores": {
+  "accuracy": 4,
+  "safety": 4,
+  "completeness": 4,
+  "variants": 4,
+  "oral_board": 4
+ },
+ "issues": [
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "common.plan",
+   "quote": "Open reduction through the modified Henry (FCR) approach and volar locking plate.",
+   "problem": "The COMMON block must be true for every variant, but its plan, approach, steps and wrist-motion postop are volar-plate specific; the bridge plate (variant 2) and radial styloid (variant 3) variants use dorsal approaches.",
+   "fix": "Restore length, inclination, volar tilt and the joint surface with the fixation chosen by variant; a volar locking plate through the FCR approach is the default."
+  },
+  {
+   "severity": "minor",
+   "confidence": "low",
+   "location": "common.must_know[5]",
+   "quote": "Vitamin C lowers the incidence of CRPS after distal radius fracture.",
+   "problem": "Stated as settled fact; later meta-analyses and the 2020 AAOS guideline show inconsistent or no benefit.",
+   "fix": "Vitamin C is often given for CRPS prophylaxis, but evidence is mixed and the 2020 AAOS guideline no longer strongly supports it."
+  },
+  {
+   "severity": "minor",
+   "confidence": "low",
+   "location": "common.indication[2]",
+   "quote": "Age 60 or older: meta-analyses show no functional difference between closed and operative treatment of unstable fractures",
+   "problem": "The usual guideline cut-off for equivalent outcomes is age 65 or older (AAOS 2020), not 60.",
+   "fix": "Age 65 or older: long-term function is similar after closed and operative treatment of unstable fractures, so operate selectively."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "variants[2].plan",
+   "quote": "Remove the plate after union.",
+   "problem": "Does not tell the resident that the plate blocks wrist motion until removal (typically about 12 weeks), so the common wrist-motion plan does not apply.",
+   "fix": "The wrist stays spanned until plate removal after union, typically about 12 weeks; push finger, forearm and shoulder motion meanwhile."
+  }
+ ],
+ "missing_variants": [
+  "Dorsal plating for a dorsal shear (dorsal Barton) or dorsal die-punch fragment"
+ ],
+ "summary": "Accurate, board-ready volar plating brief with correct interval, watershed, tilted lateral and EPL/FPL teaching. Main fix is that the COMMON block is volar-plate specific even though two variants use dorsal approaches."
+}

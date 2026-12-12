@@ -1,0 +1,46 @@
+{
+ "slug": "periacetabular_osteotomy",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "ai_draft",
+ "brief_generated_at": "2026-12-09T04:55:45Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship_after_fixes",
+ "scores": {
+  "accuracy": 4,
+  "safety": 4,
+  "completeness": 4,
+  "variants": 4,
+  "oral_board": 4
+ },
+ "issues": [
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "variants[0].critical_moments[1]",
+   "quote": "LCEA 25-45 degrees, T\u00f6nnis 0-10 degrees, femoral head no more than 10 mm lateral to ilioischial line",
+   "problem": "LCEA 25-45 is the normal-population range, not the correction target; 40-45 is overcoverage that produces the pincer FAI this brief warns against. Target about 25-35.",
+   "fix": "CHECK: LCEA about 25-35 degrees (avoid over 40), T\u00f6nnis 0-10, head within 10 mm of ilioischial line, no crossing sign, on AP and false profile."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.must_know[5]",
+   "quote": "Targets: LCEA 25-45 degrees, T\u00f6nnis 0-10 degrees",
+   "problem": "Same overcorrection-prone target range repeated as a must-know fact.",
+   "fix": "Targets: LCEA about 25-35 degrees (avoid over 40), T\u00f6nnis 0-10 degrees, femoral head no more than 10 mm lateral to the ilioischial line."
+  },
+  {
+   "severity": "minor",
+   "confidence": "low",
+   "location": "common.danger[0]",
+   "quote": "Enter through medial TFL sheath; keep dissection medial to ASIS.",
+   "problem": "\"Keep dissection medial to ASIS\" points to where the nerve runs; protection is staying in the TFL sheath lateral to it and retracting it medially.",
+   "fix": "Enter through the TFL sheath lateral to the nerve and retract the nerve medially with the sartorius."
+  }
+ ],
+ "missing_variants": [],
+ "summary": "Accurate Bernese PAO brief with correct cut sequence, approach and retroversion logic. Fix the LCEA target, which as written permits overcorrection."
+}

@@ -1,0 +1,38 @@
+{
+ "slug": "wrist_ganglion_excision",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "ai_draft",
+ "brief_generated_at": "2026-12-09T05:01:34Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship",
+ "scores": {
+  "accuracy": 5,
+  "safety": 5,
+  "completeness": 4,
+  "variants": 4,
+  "oral_board": 5
+ },
+ "issues": [
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "variants[2].approach_notes[1]",
+   "quote": "Identify ulnar nerve and artery within the canal before opening the roof.",
+   "problem": "You cannot see them inside the canal before opening it. Find the nerve and artery proximal to the canal, radial to FCU, and trace distally while releasing the roof.",
+   "fix": "Identify ulnar nerve and artery proximal to the canal, radial to FCU, and trace them distally as you release the roof."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "variants[2].danger[0]",
+   "quote": "Ulnar nerve and ulnar artery | when: Dissection within Guyon's canal.",
+   "problem": "Omits the deep motor branch, which ganglia usually compress as it curves around the hook of hamate. It is easily injured during cyst removal there.",
+   "fix": "Ulnar nerve, deep motor branch and artery | when: Dissection in Guyon's canal and around the hamate hook | protect: Trace the deep motor branch before excising."
+  }
+ ],
+ "missing_variants": [],
+ "summary": "Accurate on origin, histology, recurrence and approaches, with appropriate radial artery and SL ligament cautions. Minor refinements to the Guyon's canal variant only."
+}

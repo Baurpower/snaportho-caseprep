@@ -1,0 +1,81 @@
+{
+ "slug": "meniscus_repair",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "certified",
+ "brief_generated_at": "2026-12-09T04:54:17Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship_after_fixes",
+ "scores": {
+  "accuracy": 3,
+  "safety": 4,
+  "completeness": 3,
+  "variants": 3,
+  "oral_board": 3
+ },
+ "issues": [
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "common.decisions[1]",
+   "quote": "Inside-out is standard for posterior horn and bucket-handle tears; all-inside suits smaller, accessible tears.",
+   "problem": "Location-to-technique mapping is muddled: all-inside devices are the usual choice for posterior horn tears, inside-out the gold standard for body/mid-third and bucket-handle tears, outside-in for anterior horn.",
+   "fix": "Inside-out is the gold standard, best for body and bucket-handle tears; all-inside suits posterior horn tears; outside-in suits anterior horn tears."
+  },
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "variants[0].plan",
+   "quote": "Repair the medial tear with all-inside for accessible body tears, or inside-out through a posteromedial safety incision for posterior horn or bucket-handle tears.",
+   "problem": "Reverses the usual pairing: all-inside devices reach the posterior horn best, while body tears are the classic inside-out indication. Same error in must_know[4] and variants[0].decisions[0].",
+   "fix": "Repair with all-inside for posterior horn tears, or inside-out through a posteromedial safety incision for body and bucket-handle tears."
+  },
+  {
+   "severity": "major",
+   "confidence": "high",
+   "location": "variants[2].match_terms",
+   "quote": "root, posterior root, medial root, root tear, extrusion, root repair, ramp",
+   "problem": "Ramp lesions are meniscocapsular separations of the medial posterior horn repaired with a suture hook via a posteromedial portal, not root tears; 'ramp' routes them to transtibial root fixation.",
+   "fix": "Remove 'ramp' from root match_terms; route ramp lesions to the medial posterior horn variant or a dedicated ramp variant."
+  },
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "variants[1].critical_moments[0]",
+   "quote": "Identify the common peroneal nerve posterior and lateral to the fibular head before posterolateral dissection.",
+   "problem": "The posterolateral safety approach protects the peroneal nerve by staying anterior to the biceps femoris; routine exposure of the nerve is not done, and the nerve lies posteromedial to the biceps, wrapping the fibular neck.",
+   "fix": "Stay anterior to the biceps femoris; the peroneal nerve lies posterior and medial to it. Place the retractor between lateral gastrocnemius and capsule."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.approach.incision",
+   "quote": "Anterolateral viewing portal just lateral to patellar tendon at joint line",
+   "problem": "A portal at the joint line risks lacerating the lateral meniscus anterior horn; place it about 1 cm above the joint line.",
+   "fix": "Anterolateral viewing portal just lateral to the patellar tendon, about 1 cm above the joint line."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "variants[2].critical_moments[1]",
+   "quote": "Drill and guide position confirmed on fluoroscopy; no drilling beyond posterior cortex.",
+   "problem": "The transtibial root tunnel exits at the root footprint on the plateau, not the posterior cortex; the risk is the pin overshooting posteriorly past the footprint.",
+   "fix": "Guide pin exits at the root footprint on the plateau; cap it with a curette so it cannot advance into the posterior capsule."
+  },
+  {
+   "severity": "minor",
+   "confidence": "low",
+   "location": "common.postop.dvt",
+   "quote": "Chemoprophylaxis per attending and institutional protocol.",
+   "problem": "Implies routine chemoprophylaxis; after isolated arthroscopic meniscal repair it is usually given only for patient risk factors.",
+   "fix": "Early mobilization; chemoprophylaxis only for patient-specific risk factors, per attending."
+  }
+ ],
+ "missing_variants": [
+  "Ramp lesion (medial meniscocapsular separation) repair",
+  "Lateral meniscus posterior root tear (often with ACL tear)"
+ ],
+ "summary": "Sound on zones, nerves at risk and root biology, but the technique-by-location mapping is reversed and 'ramp' misroutes to root repair. Fix the device pairing and peroneal nerve guidance before release."
+}

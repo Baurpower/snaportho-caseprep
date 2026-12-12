@@ -1,0 +1,40 @@
+{
+ "slug": "elbow_arthroscopy",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "ai_draft",
+ "brief_generated_at": "2026-12-09T04:51:46Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship_after_fixes",
+ "scores": {
+  "accuracy": 4,
+  "safety": 4,
+  "completeness": 4,
+  "variants": 4,
+  "oral_board": 4
+ },
+ "issues": [
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "variants[1].danger[1]",
+   "quote": "Locate the nerve before release; work gently in the gutter.",
+   "problem": "Omits the standard ulnar nerve decompression (usually open) before posterior MCL release and when preop flexion is limited (about <100\u00b0), which prevents delayed ulnar neuritis.",
+   "fix": "Decompress the ulnar nerve before posterior MCL release, and routinely when preop flexion is under about 100\u00b0, to prevent delayed ulnar neuritis."
+  },
+  {
+   "severity": "minor",
+   "confidence": "low",
+   "location": "variants[2].decisions[1]",
+   "quote": "Both are options for the lesion bed; choice depends on the lesion.",
+   "problem": "Too vague for tomorrow; the deciding factors (size, containment, lateral wall involvement) are board-level.",
+   "fix": "Small contained lesions: marrow stimulation. Large or uncontained lesions involving the lateral capitellar wall: osteochondral autograft (OATS)."
+  }
+ ],
+ "missing_variants": [
+  "Posteromedial impingement / valgus extension overload in throwers (limited olecranon osteophyte resection to protect the UCL)"
+ ],
+ "summary": "Accurate portal and nerve safety content. The stiffness-release variant needs explicit ulnar nerve decompression to prevent delayed ulnar neuritis."
+}

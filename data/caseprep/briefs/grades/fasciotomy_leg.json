@@ -1,0 +1,30 @@
+{
+ "slug": "fasciotomy_leg",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "ai_draft",
+ "brief_generated_at": "2026-12-09T04:51:54Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship",
+ "scores": {
+  "accuracy": 5,
+  "safety": 5,
+  "completeness": 4,
+  "variants": 5,
+  "oral_board": 5
+ },
+ "issues": [
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.indication[0]",
+   "quote": "Acute compartment syndrome is an emergency.",
+   "problem": "There is no ischemia time frame; residents are routinely asked when muscle and nerve damage become irreversible.",
+   "fix": "Acute compartment syndrome is an emergency: muscle necrosis begins after about 4-6 hours of ischemia and is largely irreversible by about 8 hours."
+  }
+ ],
+ "missing_variants": [],
+ "summary": "Accurate two-incision and single-incision fasciotomy brief with correct incision landmarks, septum handling, deep posterior release and delta-p interpretation. Only the ischemia time frame is missing."
+}

@@ -1,0 +1,48 @@
+{
+ "slug": "scaphoid_fracture_orif",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "ai_draft",
+ "brief_generated_at": "2026-12-09T04:58:23Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship_after_fixes",
+ "scores": {
+  "accuracy": 3,
+  "safety": 3,
+  "completeness": 4,
+  "variants": 4,
+  "oral_board": 4
+ },
+ "issues": [
+  {
+   "severity": "critical",
+   "confidence": "high",
+   "location": "common.steps[2]",
+   "quote": "correct humpback by extending the proximal pole with the lunate and flexing the distal pole.",
+   "problem": "Backwards. In humpback, the proximal pole is already extended with the lunate (DISI) and the distal pole flexed. Doing this makes the deformity worse.",
+   "fix": "Correct humpback by flexing the proximal pole and lunate (radiolunate pin if needed) and extending the distal pole, then graft the volar defect."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.decisions[4]",
+   "quote": "Assess the SL interval through the dorsal exposure; a missed SL injury can lead to DISI.",
+   "problem": "This sits in COMMON, but the volar and mini-palmar variants have no dorsal exposure.",
+   "fix": "Assess the SL interval on fluoroscopy, and directly when the approach is dorsal; a missed SL injury can lead to DISI."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "variants[2].match_terms",
+   "quote": "percutaneous",
+   "problem": "'Percutaneous' also describes the common dorsal antegrade (Slade) technique, which would be routed to a volar retrograde variant.",
+   "fix": "minimally displaced, minimal, mini, volar percutaneous, retrograde percutaneous, reducible"
+  }
+ ],
+ "missing_variants": [
+  "Dorsal percutaneous antegrade screw for nondisplaced or minimally displaced waist fracture (Slade)"
+ ],
+ "summary": "Sound indications, blood supply, screw position and approach teaching. The humpback reduction maneuver is described backwards and must be fixed before release."
+}

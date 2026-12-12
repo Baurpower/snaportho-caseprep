@@ -1,0 +1,62 @@
+{
+ "slug": "femoral_shaft_fracture_orif",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "certified",
+ "brief_generated_at": "2026-12-09T04:52:40Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship_after_fixes",
+ "scores": {
+  "accuracy": 4,
+  "safety": 4,
+  "completeness": 3,
+  "variants": 4,
+  "oral_board": 4
+ },
+ "issues": [
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "common.decisions[1]",
+   "quote": "Broad or narrow plate?: Evidence allows either broad or narrow lateral plate. Choice is attending-dependent; confirm before the case.",
+   "problem": "Standard teaching for the adult femur is a broad 4.5 mm plate (staggered holes, greater strength); a narrow plate is reserved for small femurs. Presenting them as equivalent is a pimpable error and risks plate failure.",
+   "fix": "Adult femur: broad 4.5 mm plate, long enough for at least 8 cortices (4 bicortical screws) each side in compression plating; narrow plate only for a small femur."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "variants[0].plan",
+   "quote": "Direct lateral exposure, anatomic reduction, and lateral plate fixation.",
+   "problem": "Omits the stability principle: simple patterns get absolute stability (lag screw plus neutralization plate or compression plating) on the lateral tension side.",
+   "fix": "Direct lateral exposure, anatomic reduction, interfragmentary compression (lag screw or compression plating) with a broad lateral plate on the tension side."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.steps[4]",
+   "quote": "Retract the femoral bundle anteromedially gently.",
+   "problem": "The femoral bundle is never exposed in a lateral approach; the vastus lateralis is retracted anteriorly and the femoral vessels are protected by staying on bone.",
+   "fix": "Retract vastus lateralis anteriorly; keep retractors on bone so the medial femoral vessels are never reached."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "variants[1].critical_moments[1]",
+   "quote": "STEP: Indirect reduction and rotation check before locking",
+   "problem": "Bridge-plating principles are missing: long plate (plate span ratio about 3), few screws (screw density under 0.5), and an adequate working length across the comminution.",
+   "fix": "Use a long plate (span ratio about 3), leave holes empty over the comminution, and keep screw density under 0.5 so the construct stays relatively flexible."
+  },
+  {
+   "severity": "minor",
+   "confidence": "medium",
+   "location": "common.postop.weight_bearing",
+   "quote": "Confirm with attending (see ask_attending).",
+   "problem": "No default given; after femoral plating the standard is protected (touch-down to partial) weight bearing until callus, typically 6-12 weeks, unlike after nailing.",
+   "fix": "Typically touch-down to partial weight bearing for 6-12 weeks after plating, advancing with callus; confirm with attending."
+  }
+ ],
+ "missing_variants": [],
+ "summary": "Accurate lateral femoral plating brief with correct perforator, nerve and occult neck fracture teaching and a sensible MIPO variant. Main fix is plate selection (broad 4.5 mm for adult femur) and adding stability and bridge-plating principles."
+}

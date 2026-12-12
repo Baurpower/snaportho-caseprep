@@ -1,0 +1,48 @@
+{
+ "slug": "monteggia_fracture_orif",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "certified",
+ "brief_generated_at": "2026-12-09T04:54:54Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "rework",
+ "scores": {
+  "accuracy": 3,
+  "safety": 4,
+  "completeness": 2,
+  "variants": 2,
+  "oral_board": 3
+ },
+ "issues": [
+  {
+   "severity": "major",
+   "confidence": "high",
+   "location": "common.must_know[3]",
+   "quote": "If the radial head stays unstable after ulnar fixation, revise the ulna before any radial neck osteotomy.",
+   "problem": "In an acute Monteggia, a head that will not reduce after an anatomic ulna is usually blocked by the interposed annular ligament or capsule and needs open reduction. Radial neck osteotomy is a chronic or pediatric salvage, not an acute step.",
+   "fix": "If the radial head stays out after ulnar fixation, first recheck the ulnar reduction; if it is anatomic, open-reduce through Kocher and clear the interposed annular ligament."
+  },
+  {
+   "severity": "major",
+   "confidence": "high",
+   "location": "common.oral_questions[2]",
+   "quote": "Radial neck osteotomy is last resort.",
+   "problem": "The expected oral-board answer, annular ligament interposition, is missing. Offering radial neck osteotomy for an acute injury is misleading. variants[1].decisions[0] repeats it.",
+   "fix": "Recheck the ulna first. If it is anatomic, the annular ligament or capsule is usually interposed: open Kocher reduction, extract and repair the annular ligament."
+  },
+  {
+   "severity": "major",
+   "confidence": "medium",
+   "location": "common.setup[0]",
+   "quote": "rule out associated injuries: radial head fracture, olecranon extension, DRUJ injury (Essex-Lopresti).",
+   "problem": "The brief notes a radial head fracture but has no plan for the most common adult pattern: posterior Monteggia with radial head and/or coronoid fracture and LCL injury. That pattern changes the operation.",
+   "fix": "Rule out radial head and coronoid fractures, olecranon extension and LCL injury; Bado II with a head fracture needs head fixation or replacement plus LCL repair."
+  }
+ ],
+ "missing_variants": [
+  "Posterior (Bado II / Jupiter IIA) Monteggia with radial head and/or coronoid fracture: dorsal proximal ulna plate, radial head ORIF or arthroplasty, coronoid fixation, LCL repair"
+ ],
+ "summary": "Ulna-first principles and PIN and LUCL dangers are correct. The irreducible-head pathway wrongly ends in radial neck osteotomy and omits annular ligament interposition, and there is no variant for the common adult Monteggia with a radial head or coronoid fracture."
+}

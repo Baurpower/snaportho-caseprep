@@ -1,0 +1,33 @@
+{
+ "slug": "knee_arthroscopy",
+ "rubric_version": "grade-v1",
+ "grader": "claude-opus-5-5 (Claude Code subagent)",
+ "brief_model": "claude-haiku-5-5",
+ "evidence_base": "ai_draft",
+ "brief_generated_at": "2026-12-09T04:54:29Z",
+ "graded_at": "2026-12-10T18:28:17Z",
+ "usage": null,
+ "verdict": "ship",
+ "scores": {
+  "accuracy": 5,
+  "safety": 5,
+  "completeness": 4,
+  "variants": 4,
+  "oral_board": 5
+ },
+ "issues": [
+  {
+   "severity": "minor",
+   "confidence": "low",
+   "location": "variants[0].match_terms",
+   "quote": "partial meniscectomy, meniscectomy, degenerative, complex, radial, flap, parrot beak, oblique, debridement",
+   "problem": "'debridement' will route 'arthroscopic knee debridement' for osteoarthritis to the meniscectomy variant, though the brief rightly says not to scope primary OA.",
+   "fix": "Remove 'debridement' or add a chondroplasty/loose body variant that carries the OA caution."
+  }
+ ],
+ "missing_variants": [
+  "Loose body removal / chondroplasty",
+  "Synovectomy / septic knee washout"
+ ],
+ "summary": "Accurate, safe and well organized, with correct portal, interval and nerve teaching across meniscal variants. Missing only non-meniscal arthroscopy variants."
+}
