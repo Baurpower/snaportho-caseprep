@@ -130,15 +130,74 @@ def _term_hits(prompt: str, terms: Iterable[str]) -> Tuple[int, int]:
     return hits, longest
 
 
-def pick_variant(brief: Dict[str, Any], prompt: str) -> Tuple[Dict[str, Any], bool]:
-    """(variant, matched): the variant the prompt names, else the default one."""
-    text = " " + re.sub(r"[^a-z0-9]+", " ", str(prompt or "").lower()) + " "
+_APPROACH_STOPWORDS = {
+    "approach", "approaches", "to", "the", "and", "of", "a", "an", "for", "with", "plus", "through",
+    "separate", "open", "release", "procedure", "via", "or", "standard",
+}
+
+
+def _words(text: Any) -> List[str]:
+    return re.sub(r"[^a-z0-9]+", " ", str(text or "").lower()).split()
+
+
+def _specific_terms(brief: Dict[str, Any], terms: Iterable[str]) -> List[str]:
+    """Drop match terms made only of the procedure's own name words.
+
+    Every prompt for the procedure contains them ("carpal tunnel" in any carpal
+    tunnel release prompt), so they would let the default variant outscore the
+    variant the resident actually named ("endoscopic").
+    """
+    name = set(_words(str(brief.get("slug") or "").replace("_", " ")))
+    return [t for t in terms or [] if not (set(_words(t)) and set(_words(t)) <= name)]
+
+
+def _stem(word: str) -> str:
+    # Crude, applied to both sides: "fibular"/"fibula", "malleoli"/"malleolus" stay comparable enough.
+    return word[:-1] if len(word) > 4 and word.endswith(("s", "r")) else word
+
+
+def _approach_variant(variants: List[Dict[str, Any]], default: Dict[str, Any],
+                      approach_name: Optional[str]) -> Optional[Dict[str, Any]]:
+    """A variant to use instead of the default when the selected approach contradicts it.
+
+    Only when the default names an approach that shares no word with the selected
+    one (a trimalleolar brief defaulting to prone posterolateral after the resident
+    picked the lateral fibular approach). Variants are ranked by shared approach
+    words, then by whether their approach is named first ("Lateral approach to
+    fibula plus medial" beats "Posteromedial plus lateral fibular").
+    """
+    chosen_words = [_stem(w) for w in _words(approach_name) if w not in _APPROACH_STOPWORDS]
+    chosen = set(chosen_words)
+    if not chosen:
+        return None
+
+    def score(v: Dict[str, Any]) -> Tuple[int, int]:
+        words = [_stem(w) for w in _words(v.get("approach_name")) if w not in _APPROACH_STOPWORDS]
+        return len(chosen & set(words)), int(bool(words) and words[0] == chosen_words[0])
+
+    default_words = [w for w in _words(default.get("approach_name")) if w not in _APPROACH_STOPWORDS]
+    if not default_words or score(default)[0] > 0:
+        return None  # the default's approach is unknown or agrees with the selection
+    ranked = sorted(((score(v), i) for i, v in enumerate(variants) if v is not default), reverse=True)
+    if not ranked or ranked[0][0][0] == 0 or (len(ranked) > 1 and ranked[0][0] == ranked[1][0]):
+        return None
+    return variants[ranked[0][1]]
+
+
+def pick_variant(brief: Dict[str, Any], prompt: str,
+                 approach_name: Optional[str] = None) -> Tuple[Dict[str, Any], bool]:
+    """(variant, matched): the variant the prompt names, else the one matching
+    the selected approach, else the default one."""
+    text = " " + " ".join(_words(prompt)) + " "
     variants = brief.get("variants") or []
-    scored = [(_term_hits(text, v.get("match_terms")), i) for i, v in enumerate(variants)]
+    scored = [(_term_hits(text, _specific_terms(brief, v.get("match_terms"))), i) for i, v in enumerate(variants)]
     best = max(scored, key=lambda s: (s[0], -s[1]), default=((0, 0), 0))
     if best[0][0] > 0:
         return variants[best[1]], True
     default = next((v for v in variants if v.get("is_default")), variants[0])
+    by_approach = _approach_variant(variants, default, approach_name)
+    if by_approach is not None:
+        return by_approach, True
     return default, False
 
 

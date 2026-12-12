@@ -30,6 +30,20 @@
    "severity": "minor",
    "before": "Subacromial decompression only when indicated. Acromioplasty helps type 2 or 3 acromia, not as a routine add-on.",
    "after": "Subacromial decompression only when indicated; placebo-controlled trials showed isolated decompression for impingement no better than diagnostic arthroscopy."
+  },
+  {
+   "location": "variants[1].critical_moments[1].step",
+   "severity": "critical",
+   "before": "Place anchors from anterior-superior, shallow, directed lateral to medial glenoid.",
+   "after": "Place anchors on the superior glenoid articular margin with a short drill aimed away from the glenoid neck; take posterosuperior anchors through a posterolateral (Wilmington) portal.",
+   "by": "claude 2026-12-12 post-deploy audit, needs surgeon confirmation"
+  },
+  {
+   "location": "variants[1].critical_moments[1].check",
+   "severity": "critical",
+   "before": "Anchor seated on glenoid rim; drill direction confirmed under direct view.",
+   "after": "Anchor seated at the articular margin; drill trajectory stays off the medial glenoid neck under direct view.",
+   "by": "claude 2026-12-12 post-deploy audit, needs surgeon confirmation"
   }
  ],
  "declined": [
