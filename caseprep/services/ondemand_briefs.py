@@ -398,7 +398,9 @@ ONDEMAND_NOTE = (
     "This procedure has no curated packet. Evidence kinds: A = approach-library packets, F = Orthobullets-tested "
     "board facts, B = textbook passages (ROCK chapters and Miller's Review). Treat B like D in the rules: F wins over "
     "B on a conflict, and a B passage about a different operation or population must not be used for this one. "
-    "Adult patient unless the procedure itself is pediatric."
+    "Adult patient unless the procedure itself is pediatric. Never write a placeholder such as 'not covered by the "
+    "evidence': when the evidence is silent on a postop field, give the usual order for this operation from your own "
+    "knowledge (cite K) and put the surgeon-dependent choice in ask_attending."
 )
 
 
@@ -466,12 +468,19 @@ def grade_brief(cli, brief: Dict[str, Any], name: str) -> Dict[str, Any]:
     return json.loads(_text(msg))
 
 
+def _fixable(g, result: Dict[str, Any]) -> bool:
+    return result.get("verdict") == "rework" or any(
+        i["severity"] in g.FIX_SEVERITIES and i["confidence"] in g.FIX_CONFIDENCE for i in result.get("issues") or [])
+
+
 def review(cli, brief: Dict[str, Any], name: str) -> Dict[str, Any]:
     g, gen = _grade(), _gen()
     result = grade_brief(cli, brief, name)
     history = []
     for _ in range(REPAIR_ROUNDS):
-        if g.status_from_grade(result) == "ai_brief":
+        # Repair every fixable issue, not only the blocking ones: a medium-confidence major
+        # (e.g. "WBC >50k is diagnostic") would otherwise be served unfixed.
+        if not _fixable(g, result):
             break
         applied, skipped = g.apply_fixes(brief, result)
         history.append({"issues": len(result["issues"]), "applied": applied, "skipped": skipped})

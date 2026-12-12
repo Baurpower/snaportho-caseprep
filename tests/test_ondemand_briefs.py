@@ -87,6 +87,19 @@ class BuildTests(RuntimeDirTest):
         self.assertEqual(brief["variants"][0]["critical_moments"][0]["step"], "Corrected step.")
         self.assertEqual(len(brief["review"]["repair_rounds"]), 1)
 
+    def test_medium_confidence_major_is_repaired_even_when_servable(self):
+        line = TEMPLATE["common"]["must_know"][0]
+        text = line["text"] if isinstance(line, dict) else line
+        medium = {**CLEAN_GRADE, "verdict": "ship_after_fixes", "issues": [{
+            "severity": "major", "confidence": "medium", "location": "common.must_know[0]",
+            "quote": text, "problem": "overstated", "fix": "Nuanced line."}]}
+        cli = FakeClient([ident(), BRIEF_JSON, medium, CLEAN_GRADE])
+        self.assertEqual(ondemand_briefs.build("below knee amputation", cli=cli)["state"], "ready")
+        brief = ondemand_briefs.load_brief("below_knee_amputation")
+        got = brief["common"]["must_know"][0]
+        self.assertEqual(got["text"] if isinstance(got, dict) else got, "Nuanced line.")
+        self.assertEqual(len(cli.calls), 4)
+
     def test_brief_that_fails_review_is_kept_but_not_served(self):
         bad = {**CLEAN_GRADE, "verdict": "rework", "issues": []}
         cli = FakeClient([ident(), BRIEF_JSON, bad])
