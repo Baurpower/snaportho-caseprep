@@ -663,6 +663,22 @@ def _filter_runtime_approaches(
         ids = [str(value) for value in row.get("approach_ids") or [] if value]
         if ids and (not triggers or any(trigger in prompt_l for trigger in triggers)):
             extra.extend(ids)
+    # A conditional corridor whose triggers the prompt does not hit is not an option for
+    # this case ("mini-open" corridors for a bare "rotator cuff repair"): never offer it,
+    # and so never land on it as the default guide.
+    untriggered = {
+        str(value)
+        for row in mapping.get("conditional_approach_ids") or []
+        if isinstance(row, dict) and row.get("triggers")
+        for value in row.get("approach_ids") or []
+        if value
+    } - set(extra) - set(recommended)
+    if untriggered:
+        options = [
+            option
+            for option in options
+            if str(option.get("approach_id") or "") not in untriggered
+        ]
     allow = list(dict.fromkeys([*recommended, *extra]))
     by_id = {
         str(option.get("approach_id")): option
@@ -751,7 +767,9 @@ def approach_decision_payload(prompt: str, payload: Optional[Dict[str, Any]]) ->
         if approach_id in by_id and approach_id not in seen:
             merged.append(by_id[approach_id])
             seen.add(approach_id)
-    options = merged or options
+    # Empty only when every option was blocked or is an untriggered conditional
+    # corridor: falling back to the full list would serve exactly those.
+    options = merged
     if not selected and detect_requested_approach(
         prompt, {**packet, "approaches": unavailable_options}
     ):
