@@ -116,6 +116,16 @@ class BuildTests(RuntimeDirTest):
         self.assertEqual(ondemand_briefs.build("lap chole", cli=cli)["state"], "rejected")
         self.assertEqual(len(cli.calls), 1)
 
+    def test_known_procedure_from_another_region_is_not_offered(self):
+        # Haiku says "Hand Tendon Transfer" for a foot case: neither offer it nor
+        # build a brief under the hand name; stop after the identify call.
+        cli = FakeClient([ident("existing_procedure", existing_slug="tendon_transfer_hand",
+                                display_name="Hand Tendon Transfer", slug="hand_tendon_transfer")])
+        result = ondemand_briefs.build("5th metatarsal base excision and peroneal tendon transfer", cli=cli)
+        self.assertEqual(result["state"], "failed")
+        self.assertNotIn("existing_slug", result)
+        self.assertEqual(len(cli.calls), 1)
+
     def test_daily_cap_stops_before_the_expensive_calls(self):
         with patch.dict(os.environ, {"CASEPREP_ONDEMAND_DAILY_CAP_USD": "0.01"}):
             cli = FakeClient([ident(), BRIEF_JSON, CLEAN_GRADE])
