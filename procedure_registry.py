@@ -225,6 +225,55 @@ _ALIAS_COVERAGE_MIN = 0.8
 # actually disambiguate them; ask instead of guessing.
 _AMBIGUITY_MARGIN = 2.0
 
+# Body regions that legitimately share procedures. A registry entry's region is
+# compatible with a prompt that names its own region or one of these neighbours
+# ("intertrochanteric" is a hip word on a femur-region entry; a forearm-level
+# tendon transfer is still a hand-surgery tendon transfer).
+_REGION_NEIGHBOURS: Dict[str, set] = {
+    "shoulder": {"humerus"},
+    "humerus": {"shoulder", "elbow"},
+    "elbow": {"humerus", "forearm"},
+    "forearm": {"elbow", "wrist", "hand"},
+    "wrist": {"forearm", "hand"},
+    "hand": {"wrist", "forearm"},
+    "pelvis": {"hip"},
+    "hip": {"pelvis", "femur"},
+    "femur": {"hip", "knee"},
+    "knee": {"femur", "leg"},
+    "leg": {"knee", "ankle"},
+    "ankle": {"leg", "foot"},
+    "foot": {"ankle"},
+    "spine": set(),
+}
+
+
+def prompt_regions(prompt: str) -> List[str]:
+    """Body regions the prompt names, via the shared CasePrep region patterns."""
+    try:
+        from caseprep.services.prompt_understanding import infer_regions
+    except Exception:  # pragma: no cover - resolver must work standalone
+        return []
+    return infer_regions(prompt)
+
+
+def region_conflict(slug: str, prompt: str) -> bool:
+    """True when the prompt names body regions and none fits the procedure's region.
+
+    Aliases such as "tendon transfer", "hemiarthroplasty" and "fasciotomy" carry
+    no anatomy of their own, so they matched "peroneal tendon transfer at the 5th
+    metatarsal" (hand packet), "shoulder hemiarthroplasty" (hip packet) and
+    "forearm fasciotomy" (leg packet). A prompt that names no region gives no
+    evidence either way and is never a conflict.
+    """
+    definition = SLUG_TO_DEF.get(slug)
+    region = (definition.body_region if definition else "") or ""
+    if region not in _REGION_NEIGHBOURS:
+        return False
+    named = set(prompt_regions(prompt))
+    if not named:
+        return False
+    return not (named & ({region} | _REGION_NEIGHBOURS[region]))
+
 
 def _tokens(text: str) -> List[str]:
     return [token for token in _normalize(text).split() if token]
@@ -313,7 +362,9 @@ def _rank_candidates(norm_prompt: str) -> List[Tuple[float, str, str]]:
     return ranked
 
 
-def _partial_candidates(norm_prompt: str, limit: int = 4) -> List[Tuple[float, str, str]]:
+def _partial_candidates(
+    norm_prompt: str, limit: int = 4, original: str = ""
+) -> List[Tuple[float, str, str]]:
     """Loose "did you mean" candidates for prompts that resolved to nothing.
 
     Ranked on shared *specific* tokens only, so an unrelated prompt yields no
@@ -324,6 +375,8 @@ def _partial_candidates(norm_prompt: str, limit: int = 4) -> List[Tuple[float, s
         return []
     scored: Dict[str, Tuple[float, str]] = {}
     for definition in REGISTRY:
+        if original and region_conflict(definition.slug, original):
+            continue
         for alias in [definition.display_name, *definition.aliases]:
             alias_tokens = set(_specific(_tokens(alias)))
             shared = len(alias_tokens & prompt_tokens)
@@ -574,7 +627,10 @@ def resolve_procedure(prompt: str, openai_client: Optional[Any] = None) -> Dict[
     # appears verbatim as a phrase and "fuzzy" when it was assembled from
     # scattered / near-miss tokens, so downstream confidence gates and the
     # existing test matrix keep their meaning.
-    ranked = _rank_candidates(norm)
+    # A procedure from another body region is not a match, however well its
+    # region-free alias scored; drop it so the prompt can resolve to nothing and
+    # be prepped from the user's own words (on-demand brief) instead.
+    ranked = [row for row in _rank_candidates(norm) if not region_conflict(row[1], original)]
     if ranked:
         top_score, top_slug, top_alias = ranked[0]
         runner_up = ranked[1] if len(ranked) > 1 else None
@@ -669,7 +725,12 @@ def resolve_procedure(prompt: str, openai_client: Optional[Any] = None) -> Dict[
             data = json.loads(raw)
             cand = (data.get("procedure_slug") or "").strip()
             conf = float(data.get("confidence") or 0.0)
-            if cand in SLUG_TO_DEF and conf >= 0.8 and _gpt_answer_is_anchored(cand, norm):
+            if (
+                cand in SLUG_TO_DEF
+                and conf >= 0.8
+                and _gpt_answer_is_anchored(cand, norm)
+                and not region_conflict(cand, original)
+            ):
                 gpt_slug = cand
                 gpt_conf = conf
         except Exception:
@@ -688,7 +749,7 @@ def resolve_procedure(prompt: str, openai_client: Optional[Any] = None) -> Dict[
         "none",
         0.0,
         0.0,
-        suggested=_suggestions_for(_partial_candidates(norm)),
+        suggested=_suggestions_for(_partial_candidates(norm, original=original)),
     )
 
 

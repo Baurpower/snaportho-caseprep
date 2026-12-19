@@ -39,7 +39,9 @@ REGION_PATTERNS: Dict[str, tuple[tuple[str, int], ...]] = {
         (r"\b(hand|thumb|finger|metacarp\w*|phalang\w*)\b", 3),
         (r"\b(dupuytren|trigger (finger|thumb)|a1 pulley|opponensplasty)\b", 4),
         (r"\b(cmc|tmc|lrti|fdp|fpl|epl|eip|zone [1-5])\b", 3),
-        (r"\b(flexor tendon|extensor tendon|tendon transfer)\b", 3),
+        # "tendon transfer" is deliberately absent: transfers are done around the
+        # shoulder, foot and ankle too, so the phrase names no region.
+        (r"\b(flexor tendon|extensor tendon)\b", 3),
     ),
     "pelvis": (
         (r"\b(pelvis|pelvic|acetabul\w*|periacetabular)\b", 4),
@@ -48,13 +50,15 @@ REGION_PATTERNS: Dict[str, tuple[tuple[str, int], ...]] = {
     "hip": (
         (r"\b(hip|femoral neck|intertroch\w*|subtroch\w*)\b", 4),
         (r"\b(scfe|perthes|ddh|cephalomedullary|fai)\b", 4),
-        (r"\b(tha|hemiarthroplasty)\b", 3),
+        # "hemiarthroplasty" alone names no region (shoulder, radial head, hip).
+        (r"\btha\b", 3),
         (r"\b(total hip arthroplasty|total hip replacement)\b", 6),
     ),
     "femur": (
         (r"\b(femur|femoral) shaft\b", 5),
         (r"\bdistal femur\w*\b", 5),
         (r"\bfemur\b", 2),
+        (r"\bthigh\b", 3),
     ),
     "knee": (
         (r"\b(knee|tka|acl|menisc\w*|menisectomy|patell\w*|quadriceps|mpfl)\b", 3),
