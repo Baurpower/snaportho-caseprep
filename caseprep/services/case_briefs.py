@@ -227,6 +227,62 @@ def pick_variant(brief: Dict[str, Any], prompt: str,
     return default, False
 
 
+# ---------------------------------------------------------------- requests no version covers
+_ASKED = {"revision": "a revision", "redo": "a redo", "failed": "a failed prior procedure", "flap": "a flap"}
+_ASKED_RE = re.compile(r"\b(revisions?|redo|failed|flaps?)\b")
+# "not a revision", "no prior flap".
+_NOT_ASKED = re.compile(r"\b(?:non|not|no|without)(?: (?:a|an|any|prior|previous))* (?:revisions?|redo|failed|flaps?)\b")
+# Failed nonoperative care is the usual reason for the primary operation, not a failed one.
+_FAILED_NONOP = re.compile(
+    r"\bfailed (?:to\b|(?:(?:\d+|a|an|the|of|and|all|trial|course|weeks?|months?|years?|extensive|prior|initial|maximal"
+    r"|prolonged) )*(?:conservative|nonoperative|non operative|nonop|nonsurgical|non surgical|medical|pt|physical therapy"
+    r"|therapy|splint\w*|brac\w*|inject\w*|cast\w*|steroids?|nsaids?|closed (?:reduction|treatment|management))\b)")
+
+
+def uncovered_words(brief: Dict[str, Any], variant: Dict[str, Any], prompt: str) -> List[str]:
+    """Which of revision / redo / failed / flap the prompt asks for and this version does not cover.
+
+    Covered means the procedure or version is named for it ("Revision after failed release"),
+    or the version's own matching term is in the prompt ("flap tear"). A version for
+    revisions covers "redo" and "failed" too.
+    """
+    text = " ".join(_words(prompt)).replace("re do", "redo")
+    text = _FAILED_NONOP.sub(" ", _NOT_ASKED.sub(" ", text))
+    asked = [w.removesuffix("s") for w in dict.fromkeys(_ASKED_RE.findall(text))]
+    if not asked:
+        return []
+    terms = variant.get("match_terms") or []
+    name = set(_words(f"{str(brief.get('slug') or '').replace('_', ' ')} {variant.get('label')}"))
+    hit = {w for t in terms if _term_hits(f" {text} ", [" ".join(_words(t))])[0] for w in _words(t)}
+    is_revision = bool({"revision", "redo"} & (name | {w for t in terms for w in _words(t)}))
+
+    def covered(word: str) -> bool:
+        return word in name or word in hit or (is_revision and word != "flap")
+
+    return [w for w in dict.fromkeys(asked) if not covered(w)]
+
+
+def _procedure_name(brief: Dict[str, Any]) -> str:
+    slug = str(brief.get("slug") or "")
+    from procedure_registry import get_procedure_definition
+
+    definition = get_procedure_definition(slug)
+    return (definition.display_name if definition else (brief.get("ondemand") or {}).get("display_name")) \
+        or slug.replace("_", " ").capitalize()
+
+
+def uncovered_notice(brief: Dict[str, Any], variant: Dict[str, Any], prompt: str) -> Optional[str]:
+    """What this version covers and what was asked for, when it does not cover it."""
+    words = uncovered_words(brief, variant, prompt)
+    if not words:
+        return None
+    asked = " and ".join(dict.fromkeys(_ASKED[w] for w in words))
+    if re.search(r"\bflap tears?\b", " ".join(_words(prompt))):
+        asked = asked.replace("a flap", "a flap tear")
+    return (f"Heads up: this brief covers {_procedure_name(brief)}: {variant.get('label')}. "
+            f"You asked for {asked}, which it does not cover. Confirm the plan with your attending.")
+
+
 # ---------------------------------------------------------------- item helpers
 def _ids(slug: str, cites: Iterable[str]) -> List[str]:
     return [f"{SOURCE_PREFIX}:{slug}:{c}" for c in dict.fromkeys(cites or []) if c]
@@ -345,7 +401,8 @@ def brief_approach_sections(brief: Dict[str, Any], variant: Dict[str, Any]) -> D
     return {k: v for k, v in out.items() if v}
 
 
-def brief_essentials(brief: Dict[str, Any], variant: Dict[str, Any], matched: bool) -> Optional[Dict[str, Any]]:
+def brief_essentials(brief: Dict[str, Any], variant: Dict[str, Any], matched: bool,
+                     notice: Optional[str] = None) -> Optional[Dict[str, Any]]:
     slug = brief["slug"]
     common = brief.get("common") or {}
     postop = common.get("postop") or {}
@@ -353,7 +410,7 @@ def brief_essentials(brief: Dict[str, Any], variant: Dict[str, Any], matched: bo
     moments = variant.get("critical_moments") or []
     if not (indications or moments):
         return None
-    note = " ".join(t for t in (variant.get("your_case"), other_variant_note(brief, variant, matched)) if t)
+    note = " ".join(t for t in (notice, variant.get("your_case"), other_variant_note(brief, variant, matched)) if t)
     must = [r.get("text") for r in common.get("must_know") or [] if r.get("text")]
     priorities = [*(r.get("text") for r in variant.get("postop_notes") or []),
                   *(f"DVT: {postop['dvt']}" for _ in [0] if postop.get("dvt"))]
@@ -523,12 +580,19 @@ def _cited(node: Any, out: set) -> set:
 
 
 def brief_payload(brief: Dict[str, Any], board: Optional[Dict[str, Any]], variant: Dict[str, Any],
-                  matched: bool, *, certified: bool) -> Dict[str, Any]:
+                  matched: bool, *, certified: bool, prompt: str = "") -> Dict[str, Any]:
     """The whole brief for brief-first clients (``case_brief`` section, brief_version 1).
 
     Carries every variant so the client can switch locally, the evidence lines the brief
     cites (tap-to-source) and structured practice questions (tap-to-answer).
+
+    Web and iOS open on this view and do not show the Essentials note there, so a version
+    that does not cover the request says so at the start of its ``your_case``.
     """
+    variants = []
+    for v in brief.get("variants") or []:
+        notice = uncovered_notice(brief, v, prompt)
+        variants.append({**v, "your_case": f"{notice} {v.get('your_case') or ''}".strip()} if notice else v)
     cited = _cited([brief.get("common"), brief.get("variants")], set())
     evidence = brief.get("evidence") or {}
     return {
@@ -540,7 +604,7 @@ def brief_payload(brief: Dict[str, Any], board: Optional[Dict[str, Any]], varian
         "selected_variant_id": variant.get("id"),
         "variant_matched": matched,
         "common": brief.get("common") or {},
-        "variants": brief.get("variants") or [],
+        "variants": variants,
         "gaps": brief.get("gaps") or [],
         "evidence": {
             cid: {"text": ev.get("text"), "kind": ev.get("kind"),

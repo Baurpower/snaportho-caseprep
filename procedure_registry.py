@@ -537,12 +537,73 @@ def split_procedure_choice(prompt: str) -> Tuple[str, Optional[str]]:
     return text, None
 
 
+# Total hip approaches we have no brief for. "tha" is an alias of the posterior packet, so
+# these used to be served posterior prep as if it fit. "able" is also an ordinary word:
+# it counts only next to a hip or approach word, or in capitals, and never as "able to".
+_NEGATED = r"(?<!\bnon )(?<!\bnot )(?<!\bno )(?<!\bwithout )"
+_HIP_WORD = r"(?:tha|total hip|hip replacement|hip arthroplasty)"
+_UNSUPPORTED_HIP_APPROACHES = (
+    ("Watson-Jones", re.compile(_NEGATED + r"\bwatson jones\b")),
+    ("anterolateral", re.compile(_NEGATED + r"\bantero ?lateral\b")),
+    ("ABLE", re.compile(
+        rf"{_NEGATED}\bable(?= (?:approach|technique|{_HIP_WORD})\b)"
+        rf"|(?:\b(?:{_HIP_WORD}|via|using|through|with|by) )able\b(?! (?:to|bodied)\b)")),
+)
+_ABLE_CAPITALS = re.compile(r"\bABLE\b(?!\s+(?i:to|bodied)\b)")
+_NAMED_HIP_APPROACH = re.compile(
+    _NEGATED + r"\b(?:posterior|posterolateral|moore|southern|direct anterior|da|smith peters[eo]n|hueter"
+    r"|hardinge|direct lateral|lateral)\b(?! (?:decubitus|position\w*|wall|column|precautions)\b)")
+_THA_SLUGS = {"tha_posterior", "tha_anterior", "tha_lateral"}
+
+
+def _unsupported_hip_approach(original: str) -> Optional[str]:
+    """The total hip approach the prompt names that has no brief, unless it also names one that does."""
+    text = _normalize(original)
+    named, rest = None, text
+    for label, pattern in _UNSUPPORTED_HIP_APPROACHES:
+        if pattern.search(text):
+            named = named or label
+        rest = pattern.sub(" ", rest)
+    if named is None and original != original.upper():
+        shouted = _ABLE_CAPITALS.search(original)
+        if shouted and not re.search(
+                r"\b(?:non|not|no|without)[\s-]+$", original[:shouted.start()], re.I):
+            named = "ABLE"
+    return None if named is None or _NAMED_HIP_APPROACH.search(rest) else named
+
+
+def _ask_hip_approach(original: str, result: Dict[str, Any]) -> Dict[str, Any]:
+    """Ask instead of serving a total hip brief for an approach we have no brief for."""
+    offered = {result.get("procedure_slug")} if result.get("procedure_slug") else {
+        m.get("slug") for m in result.get("suggested_matches") or []}
+    if not offered & _THA_SLUGS or not offered <= _THA_SLUGS:
+        return result
+    named = _unsupported_hip_approach(original)
+    if named is None:
+        return result
+    return _result(
+        original, None, "unsupported_approach", 0.0, 0.0,
+        suggested=_suggestions_for([(60.0, "tha_posterior", ""), (60.0, "tha_anterior", "")]),
+        requires_clarification=True,
+        clarification_reason=(
+            f"There is no brief for the {named} approach to total hip arthroplasty. "
+            "Which brief do you want instead: posterior or direct anterior?"
+        ),
+    )
+
+
 def resolve_procedure(prompt: str, openai_client: Optional[Any] = None) -> Dict[str, Any]:
     """
     Multi-stage procedure resolver. Returns canonical slug + metadata.
     Router/playbook downstream MUST use only the returned procedure_slug (never raw prompt).
     """
     original = (prompt or "").strip()
+    result = _resolve_procedure(original, openai_client)
+    # A brief picked from the question's options is not asked about again.
+    return result if split_procedure_choice(original)[1] else _ask_hip_approach(original, result)
+
+
+def _resolve_procedure(original: str, openai_client: Optional[Any]) -> Dict[str, Any]:
     norm = _normalize(original)
 
     # The resident already picked this procedure: nothing else in the text may override it.

@@ -352,6 +352,8 @@ async def stream_caseprep_packet_v1_2(
     board: Optional[Dict[str, Any]] = None
     variant: Optional[Dict[str, Any]] = None
     variant_matched = False
+    typed = split_procedure_choice(prompt)[0]  # a picked procedure's own name must not vote for a version
+    notice: Optional[str] = None
     brief_owned: set = set()
     certified = False
     sources_seen = False
@@ -442,9 +444,9 @@ async def stream_caseprep_packet_v1_2(
                 brief = case_briefs.load_brief(slug)
                 if brief:
                     selected_approach = (header.get("approach_coverage") or {}).get("approach_name")
-                    # A picked procedure's own name must not vote for a version of it.
-                    typed = split_procedure_choice(prompt)[0]
                     variant, variant_matched = case_briefs.pick_variant(brief, typed, selected_approach)
+                    notice = case_briefs.uncovered_notice(brief, variant, typed)
+                    variant_matched = variant_matched and not notice
                     header["case_variant"] = variant.get("label")
                     header["case_variants"] = [v.get("label") for v in brief["variants"]]
                 elif not certified:
@@ -458,7 +460,7 @@ async def stream_caseprep_packet_v1_2(
             yield sse_event("header", {"case": data.get("case"), "header": header})
             if brief:
                 yield sse_event("section", _draft_section("case_brief", source="ai_brief", payload=case_briefs.brief_payload(
-                    brief, board, variant, variant_matched, certified=certified)))
+                    brief, board, variant, variant_matched, certified=certified, prompt=typed)))
             if brief and not certified:
                 # The brief is static: send the clinical body now instead of after live retrieval.
                 for section_id, items in case_briefs.brief_sections(brief, variant).items():
@@ -466,7 +468,7 @@ async def stream_caseprep_packet_v1_2(
                     emitted_sections[section_id] = section
                     brief_owned.add(section_id)
                     yield sse_event("section", section)
-                payload = case_briefs.brief_essentials(brief, variant, variant_matched)
+                payload = case_briefs.brief_essentials(brief, variant, variant_matched, notice)
                 if payload:
                     section = _draft_section("essentials", payload=payload, source="ai_brief")
                     emitted_sections["essentials"] = section
@@ -484,7 +486,7 @@ async def stream_caseprep_packet_v1_2(
                 continue  # the brief already sent this section
             if transformed is not None and brief and transformed.get("section_id") == "essentials" \
                     and transformed.get("source") == "grounded_fallback":
-                payload = case_briefs.brief_essentials(brief, variant, variant_matched)
+                payload = case_briefs.brief_essentials(brief, variant, variant_matched, notice)
                 if payload:
                     transformed = _draft_section("essentials", payload=payload, source="ai_brief")
             if transformed is not None and (draft or brief or board):
@@ -523,7 +525,7 @@ async def stream_caseprep_packet_v1_2(
                         emitted_sections[section_id] = section
                         yield sse_event("section", section)
                 if "essentials" not in emitted_sections:
-                    payload = case_briefs.brief_essentials(brief, variant, variant_matched)
+                    payload = case_briefs.brief_essentials(brief, variant, variant_matched, notice)
                     if payload:
                         section = _draft_section("essentials", payload=payload, source="ai_brief")
                         emitted_sections["essentials"] = section
