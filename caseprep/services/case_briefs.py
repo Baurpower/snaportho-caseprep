@@ -349,6 +349,33 @@ def _approach_fit() -> Dict[str, Dict[str, List[str]]]:
         return {}
 
 
+_SHOW_ALL = "; show all approaches"
+
+
+def split_show_all(prompt: str) -> Tuple[str, bool]:
+    """(the prompt without the "More approaches" marker, whether it was there)."""
+    text = (prompt or "").strip()
+    return (text[:-len(_SHOW_ALL)].strip(), True) if text.lower().endswith(_SHOW_ALL) else (text, False)
+
+
+def approach_options(slug: Optional[str], prompt: str, approaches: List[Dict[str, Any]], show_all: bool) -> List[Dict[str, Any]]:
+    """The approach question's options: those a brief describes first, the others behind
+    "More approaches", which asks again with the full list. An approach nobody reviewed is
+    not hidden, and nothing is when no option is covered or only one would be."""
+    from procedure_registry import opens_nailing_brief
+
+    fit = _approach_fit().get(str(slug), {})
+
+    def uncovered(option: Dict[str, Any]) -> bool:
+        return fit.get(str(option.get("approach_id"))) == [] and not opens_nailing_brief(slug, option["name"])
+
+    rest = [o for o in approaches if uncovered(o)]
+    first = [o for o in approaches if o not in rest]
+    hide = len(first) > 1 and len(rest) > 1 and not show_all
+    options = [{"label": o["name"], "prompt": f"{prompt} using the {o['name']}"} for o in (first if hide else first + rest)]
+    return options + ([{"label": "More approaches", "prompt": prompt + _SHOW_ALL}] if hide else [])
+
+
 def approach_notice(brief: Dict[str, Any], variant: Dict[str, Any], approach_id: Optional[str],
                     approach_name: Optional[str]) -> Optional[str]:
     """Says that this version describes another approach than the selected one.

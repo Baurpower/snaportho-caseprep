@@ -819,6 +819,10 @@ _NAILED_INSTEAD = {("femoral_shaft_fracture_orif", "femoral_shaft_im_nail"), ("h
                    ("tibial_shaft_fracture_orif", "tibial_shaft_im_nail")}
 
 
+def opens_nailing_brief(slug: Optional[str], approach_name: str) -> bool:
+    return any(slug == typed for typed, _nail in _NAILED_INSTEAD) and bool(re.search(r"\bnail", approach_name, re.I))
+
+
 _NO_LLM = object()  # resolve by the rules only
 
 
