@@ -193,7 +193,9 @@ async def stream_caseprep_packet(
     yield protocol.meta_event(packet_id)
     yield protocol.progress_event("connecting", "Starting case preparation", 2, 8)
 
-    prompt = (prompt or "").strip()
+    from caseprep.services.case_briefs import approach_options, split_show_all
+
+    prompt, show_all = split_show_all(prompt)
     if not prompt:
         yield protocol.error_event("Please enter a case description.")
         return
@@ -307,10 +309,8 @@ async def stream_caseprep_packet(
     ):
         refine_task.cancel()
         decision = approach_prep["decision"]
-        yield protocol.clarification_event(identity, decision["message"], [
-            {"label": o["name"], "prompt": f"{prompt} using the {o['name']}"}
-            for o in decision["approaches"]
-        ])
+        yield protocol.clarification_event(identity, decision["message"], approach_options(
+            identity["canonical_slug"], prompt, decision["approaches"], show_all))
         warnings.append(graph_response.get("reason") or decision["selection_reason"])
         yield protocol.done_event(pipeline_status,
             {"preflight_ms": preflight_ms, "total_ms": int((time.monotonic()-started)*1000)}, warnings)

@@ -352,6 +352,7 @@ async def stream_caseprep_packet_v1_2(
     board: Optional[Dict[str, Any]] = None
     variant: Optional[Dict[str, Any]] = None
     variant_matched = False
+    request, prompt = prompt, case_briefs.split_show_all(prompt)[0]
     typed = split_procedure_choice(prompt)[0]  # a picked procedure's own name must not vote for a version
     notice: Optional[str] = None
     brief_owned: set = set()
@@ -360,7 +361,7 @@ async def stream_caseprep_packet_v1_2(
     ondemand_brief = False
 
     async for frame in stream_caseprep_packet(
-        prompt,
+        request,
         openai_client=openai_client,
         config=config,
         policy_version=version,
