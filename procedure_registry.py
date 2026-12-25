@@ -717,6 +717,32 @@ def _shoulder_hemi(original: str, result: Dict[str, Any]) -> Dict[str, Any]:
     return result
 
 
+_CUFF = r"(?:rotator cuff|cuff|rcr)"
+_REVERSE = (r"(?:rsa|rtsa|reverse (?:total )?shoulder(?: (?:arthroplasty|replacement))?|reverse (?:tsa|arthroplasty)"
+            r"|reverse(?= (?:for|after|due|given|because|with|in|left|right)\b|$))")
+# The reverse is an alternative, a fallback, the past or the other side: not today's plan.
+_REVERSE_NOT_PLANNED = re.compile(
+    rf"\b(?:vs|versus|or|possible|possibly|avoid|not|no|without|prior|previous|history of|hx of|s p|status post|after|contralateral"
+    rf"|instead of|rather than|before|delay|backup|candidate for|too young for|consider)"
+    rf"(?: (?:a|an|the|left|right|contralateral|needing|prior))* {_REVERSE}\b"
+    rf"|\b{_REVERSE} (?:vs|versus|or|backup|back up|if|\d{{4}}|instead|available|on standby)\b")
+
+
+def _reverse_for_cuff(original: str, result: Dict[str, Any]) -> Dict[str, Any]:
+    """"RSA for failed cuff repair": the cuff is the reason, the reverse is the operation."""
+    text = " ".join(re.sub(r"[^a-z0-9]+", " ", original.lower()).split())
+    undecided = result.get("procedure_slug") in (None, "rotator_cuff_repair")
+    if not undecided or not re.search(rf"\b{_CUFF}\b", text) or _REVERSE_NOT_PLANNED.search(text):
+        return result
+    leads = rf"^(?:(?:\d+\w*|\w+ yo|left|right|l|r|primary|planned) )*{_REVERSE}\b"
+    replaces = rf"\b(?:to|for) (?:an? )?{_REVERSE}\b"
+    reason = rf"\b(?:failed|irreparable|massive|deficient|arthropathy|insufficiency)\b.*\b{_REVERSE}\b|\b{_REVERSE}\b.*\b(?:deficient|arthropathy)\b"
+    if re.search(rf"{leads}|{replaces}|{reason}", text):
+        return _result(original, "reverse_shoulder_arthroplasty", "modifier_alias", 100.0, 1.0,
+                       matched_alias="reverse for a cuff problem")
+    return result
+
+
 def _revision_arthroplasty(original: str, result: Dict[str, Any]) -> Dict[str, Any]:
     """Send a revision, redo or failed THA/TKA to the revision brief instead of the primary one."""
     slug = result.get("procedure_slug")
@@ -783,7 +809,8 @@ def resolve_procedure(prompt: str, openai_client: Optional[Any] = None) -> Dict[
     # A brief picked from the question's options is not asked about again.
     if split_procedure_choice(original)[1]:
         return result
-    result = _ask_hip_approach(original, _revision_arthroplasty(original, _shoulder_hemi(original, result)))
+    result = _ask_hip_approach(original, _revision_arthroplasty(
+        original, _reverse_for_cuff(original, _shoulder_hemi(original, result))))
     if typed and typed["procedure_slug"] not in _THA_SLUGS and typed["procedure_slug"] != result.get("procedure_slug") \
             and (typed["procedure_slug"], result.get("procedure_slug")) not in _NAILED_INSTEAD:
         # "RSA using the Deltopectoral approach to the proximal humerus" is not a fracture case.
