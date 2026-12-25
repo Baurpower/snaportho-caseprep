@@ -132,13 +132,18 @@ def has_brief(slug: Optional[str]) -> bool:
 
 
 # ---------------------------------------------------------------- variant choice
+# "non comminuted", "no flap": the word right before the term rules it out. (Prompts are
+# normalized first, so a hyphen is already a space; "nonunion" is one word and unaffected.)
+_NOT_NEGATED = r"(?<!\bnon )(?<!\bnot )(?<!\bno )(?<!\bwithout )"
+
+
 def _term_hits(prompt: str, terms: Iterable[str]) -> Tuple[int, int]:
     hits = longest = 0
     for term in terms or []:
         term = str(term).strip().lower()
         if len(term) < 2:
             continue
-        if re.search(r"(?<![a-z0-9])" + re.escape(term) + r"(?![a-z0-9])", prompt):
+        if re.search(r"(?<![a-z0-9])" + _NOT_NEGATED + re.escape(term) + r"(?![a-z0-9])", prompt):
             hits += 1
             longest = max(longest, len(term))
     return hits, longest
@@ -201,14 +206,21 @@ def _approach_variant(variants: List[Dict[str, Any]], default: Dict[str, Any],
 def pick_variant(brief: Dict[str, Any], prompt: str,
                  approach_name: Optional[str] = None) -> Tuple[Dict[str, Any], bool]:
     """(variant, matched): the variant the prompt names, else the one matching
-    the selected approach, else the default one."""
+    the selected approach, else the default one.
+
+    A tie on the number of terms is not a match: the default version wins it if it is
+    one of the tied ones, else the longest term does, and ``matched`` is False.
+    """
     text = " " + " ".join(_words(prompt)) + " "
     variants = brief.get("variants") or []
     scored = [(_term_hits(text, _specific_terms(brief, v.get("match_terms"))), i) for i, v in enumerate(variants)]
     best = max(scored, key=lambda s: (s[0], -s[1]), default=((0, 0), 0))
-    if best[0][0] > 0:
-        return variants[best[1]], True
     default = next((v for v in variants if v.get("is_default")), variants[0])
+    if best[0][0] > 0:
+        tied = [variants[i] for (hits, _longest), i in scored if hits == best[0][0]]
+        if len(tied) > 1:
+            return (default if any(v is default for v in tied) else variants[best[1]]), False
+        return variants[best[1]], True
     by_approach = _approach_variant(variants, default, approach_name)
     if by_approach is not None:
         return by_approach, True
@@ -252,7 +264,12 @@ def other_variant_note(brief: Dict[str, Any], variant: Dict[str, Any], matched: 
     others = [v.get("label") for v in brief.get("variants") or [] if v is not variant and v.get("label")]
     if not others:
         return None
-    lead = f"Brief for: {variant.get('label')}." if matched else f"Showing the most common version: {variant.get('label')}."
+    if matched:
+        lead = f"Brief for: {variant.get('label')}."
+    elif variant.get("is_default"):
+        lead = f"Showing the most common version: {variant.get('label')}."
+    else:
+        lead = f"Showing the closest version: {variant.get('label')}."
     examples = [str((v.get("match_terms") or [""])[0]) for v in brief["variants"] if v is not variant]
     hint = ", ".join(f"'{t}'" for t in examples if t)
     return f"{lead} Other versions: {'; '.join(others)}." + (f" Add {hint} to your case to switch." if hint else "")
