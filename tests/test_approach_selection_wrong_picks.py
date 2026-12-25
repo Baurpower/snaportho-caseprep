@@ -221,5 +221,27 @@ class LocalPathWrongPickTests(unittest.TestCase):
                          'approach_shoulder_deltopectoral')
 
 
+
+class NamedSideNotOfferedTests(unittest.TestCase):
+    """The only main option left must not be served when the prompt names a different side."""
+
+    def test_revision_hip_with_a_side_the_graph_lacks_gets_no_approach(self):
+        for prompt in ('redo anterolateral THA', 'redo anterior THA', 'revision THA anterolateral approach',
+                       'lateral THA revision'):
+            with self.subTest(prompt=prompt):
+                decision = _pick(prompt, REVISION)
+                self.assertIsNone(decision['selected_approach_id'])
+                self.assertEqual(decision['approaches'], [])  # not a question made of add-ons only
+
+    def test_matching_or_unnamed_side_still_picks_it(self):
+        for prompt in ('revision THA', 'revision posterior THA', 'revision THA posterolateral'):
+            with self.subTest(prompt=prompt):
+                self.assertEqual(_pick(prompt, REVISION)['selected_approach_id'], 'hip_periprosthetic_posterolateral')
+
+    def test_a_named_add_on_is_still_served(self):
+        self.assertEqual(_pick('redo anterior THA using the Extended trochanteric osteotomy (ETO) of the femur',
+                               REVISION)['selected_approach_id'], 'hip_extended_trochanteric_osteotomy')
+
+
 if __name__ == '__main__':
     unittest.main()

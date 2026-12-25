@@ -257,6 +257,19 @@ def _authored(row):
     return any(m.get('mapping_status') == 'authored_packet' for m in row['mappings'])
 
 
+def _source_pages(row):
+    return {str(s.get('url')).rstrip('/').lower() for s in row['packet'].get('sources') or []
+            if isinstance(s, dict) and s.get('url')}
+
+
+def _detailed_name(row):
+    """The name plus an alias, for different approaches that share one name."""
+    name = row['packet'].get('name') or row['approach_id']
+    detail = next((a for a in row['packet'].get('aliases') or [] if normalized(a) != normalized(name)),
+                  row['approach_id'].replace('_', ' '))
+    return f'{name} ({detail})'
+
+
 def _drop_duplicates(rows):
     """Two packets for one corridor ("Deltopectoral" / "Deltopectoral approach to the proximal
     humerus"): same approach terms and one name extends the other. Keep the authored mapping."""
@@ -266,10 +279,18 @@ def _drop_duplicates(rows):
             if a is b or id(a) in dropped or id(b) in dropped:
                 continue
             na, nb = normalized(a['packet'].get('name', '')), normalized(b['packet'].get('name', ''))
-            terms = _name_terms(a)
-            if not terms or not (na and nb):
+            if not (na and nb):
                 continue
-            # Identical names stay a choice: the packets differ and neither is the obvious one.
+            # One name and a shared source page: one approach written up twice. Keep the
+            # fuller packet. Without a shared page they stay a choice, told apart by _detailed_name.
+            if na == nb and _source_pages(a) & _source_pages(b):
+                def keep_order(r):
+                    return (not _authored(r), -len(r['packet'].get('claims') or []), r['approach_id'])
+                dropped.add(id(max(a, b, key=keep_order)))
+                continue
+            terms = _name_terms(a)
+            if not terms:
+                continue
             same_corridor = terms == _name_terms(b) and na != nb and nb.startswith(na)
             # A legacy / review-pending row restating an authored corridor ("Palmar / volar
             # modified Henry (FCR)" next to "Modified Henry volar approach ...").
@@ -398,6 +419,17 @@ def _off_procedure_site(row, procedure_tokens):
     return bool(sites) and not (sites & proc_sites)
 
 
+def _other_side_named(row, approach_tokens):
+    """The prompt names a side this option is not ("anterolateral" vs "posterolateral")."""
+    label_sides = _label(row) & _SIDE_TERMS
+    asked, has = _directions(approach_tokens & _SIDE_TERMS), _directions(label_sides)
+    if not (asked and has):
+        return False
+    if asked == {'lateral'}:  # a direct lateral corridor is not the posterolateral one
+        return 'lateral' not in label_sides
+    return not (asked <= has or has <= asked)
+
+
 def select_graph_approach(prompt, response):
     procedure_slug = response.get('procedure_slug', '') or ''
     if procedure_slug == 'carpal_tunnel_release':
@@ -448,7 +480,7 @@ def select_graph_approach(prompt, response):
     # the typed text before it says ("... without tourniquet" must not ask again).
     tapped = [r for r in candidates if any(
         normalized(n) and query.endswith(f' using the {normalized(n)} ')
-        for n in [r['packet'].get('name', ''), *r['packet'].get('aliases', [])])]
+        for n in [r['packet'].get('name', ''), _detailed_name(r), *r['packet'].get('aliases', [])])]
     if len(tapped) == 1:
         explicit = tapped
     negated = len(tapped) != 1 and any(word in query for word in _NEGATIONS)
@@ -499,16 +531,25 @@ def select_graph_approach(prompt, response):
             candidates = []
             excluded.append(lone['approach_id'])
             exclusion_reasons[lone['approach_id']] = 'only_option_targets_other_bone'
+        elif _other_side_named(lone, approach_tokens) and not _phrase_hits(lone):
+            # "redo anterolateral THA" with only a posterolateral corridor: serve none.
+            candidates = []
+            excluded.append(lone['approach_id'])
+            exclusion_reasons[lone['approach_id']] = 'only_option_is_another_side'
         else:
             matches = primary_rows
+    elif not matches and not primary_rows and not negated and approach_tokens & _SIDE_TERMS:
+        candidates = []  # only add-ons are left for the named side: not worth a question
     selected = matches[0] if len(matches) == 1 else None
+    names = [normalized(r['packet'].get('name', '')) for r in candidates]
     options = [{
-        'approach_id': r['approach_id'], 'name': r['packet'].get('name', r['approach_id']),
+        'approach_id': r['approach_id'],
+        'name': _detailed_name(r) if names.count(n) > 1 else r['packet'].get('name', r['approach_id']),
         'aliases': r['packet'].get('aliases', []), 'role': 'applicable',
         'selection_indications': [m.get('condition', '') for m in r['mappings'] if m.get('condition')],
         'selection_limitations': [], 'content_status': r['packet'].get('content_status'),
         'review_status': 'approved', 'content_hash': r['content_hash'],
-    } for r in candidates]
+    } for r, n in zip(candidates, names)]
     if selected:
         reason = ('explicit_exact_match' if selected in explicit
                   else 'only_eligible_option' if len(primary_rows) == 1 and not explicit and not _named_score(selected, approach_tokens, query_tokens)[0]
