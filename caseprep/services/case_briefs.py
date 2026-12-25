@@ -406,6 +406,9 @@ def version_notice(brief: Dict[str, Any], variant: Dict[str, Any], prompt: str,
     asked = uncovered_notice(brief, variant, prompt)
     approach = approach_notice(brief, variant, approach_id, approach_name)
     if asked and approach:
+        attending = " Confirm the plan with your attending."
+        if approach.endswith(attending):
+            asked = asked.removesuffix(attending)
         return f"{asked} Also, {approach.removeprefix('Heads up: ')}"
     return asked or approach
 
@@ -721,7 +724,8 @@ def brief_payload(brief: Dict[str, Any], board: Optional[Dict[str, Any]], varian
     variants = []
     for v in brief.get("variants") or []:
         notice = version_notice(brief, v, prompt, approach_id, approach_name)
-        variants.append({**v, "your_case": f"{notice} {v.get('your_case') or ''}".strip()} if notice else v)
+        # ``notice`` is also sent alone, so a client can take it off the front and box it.
+        variants.append({**v, "notice": notice, "your_case": f"{notice} {v.get('your_case') or ''}".strip()} if notice else v)
     cited = _cited([brief.get("common"), brief.get("variants")], set())
     evidence = brief.get("evidence") or {}
     return {

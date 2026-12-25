@@ -34,6 +34,10 @@ class TrimmedOptionTests(unittest.IsolatedAsyncioTestCase):
         header = event(await stream(chosen, HEMI), "header")
         self.assertEqual(header["header"]["approach_coverage"]["approach_id"], "hip_anterolateral_watson_jones")
 
+    async def test_the_question_is_plain(self):
+        asked = event(await stream("hip hemi", HEMI), "clarification")
+        self.assertEqual(asked["clarification_reason"], "Which approach are you using?")
+
     async def test_one_hidden_approach_is_simply_listed(self):
         self.assertEqual(list(await options("hip hemi", HEMI[1:])), [*COVERED, "Anterolateral hip approach (Watson-Jones)"])
 
