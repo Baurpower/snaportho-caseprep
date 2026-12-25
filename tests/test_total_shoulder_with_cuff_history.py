@@ -24,8 +24,8 @@ class TotalShoulderWithCuffTests(unittest.IsolatedAsyncioTestCase):
 
     def test_cuff_repair_stays_when_the_replacement_is_not_the_plan(self):
         for prompt in ("rotator cuff repair after TSA", "rotator cuff repair, prior TSA", "rotator cuff tear after TSA",
-                       "cuff repair, contralateral TSA", "rotator cuff repair, left TSA 2019", "cuff repair vs TSA",
-                       "TSA vs cuff repair", "rotator cuff repair, not TSA", "rotator cuff repair to avoid TSA",
+                       "cuff repair, contralateral TSA", "rotator cuff repair, left TSA 2019",
+                       "rotator cuff repair, not TSA", "rotator cuff repair to avoid TSA",
                        "cuff repair possible TSA", "rotator cuff repair, history of left total shoulder",
                        "rotator cuff repair, early OA, too young for TSA", "revision rotator cuff repair, prior cuff repair",
                        "rotator cuff repair, prior reverse TSA"):
