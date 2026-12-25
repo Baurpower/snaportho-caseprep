@@ -765,9 +765,10 @@ def _typed_operation(original: str) -> Optional[Dict[str, Any]]:
     typed = resolve_procedure(match["typed"])
     if not typed.get("procedure_slug") or typed.get("requires_clarification"):
         return None
-    alias = _normalize(typed.get("matched_alias") or "")
-    if alias and re.search(rf"\b(?:not|no|non|without) (?:an? )?{re.escape(alias)}\b", _normalize(match["typed"])):
-        return None  # "ankle ORIF not trimalleolar" matched the operation it rules out
+    # "ankle ORIF not trimalleolar" matched the operation it rules out.
+    names = set(_normalize(f"{typed.get('matched_alias') or ''} {_get_display_for_slug(typed['procedure_slug'])}").split())
+    if any(m[1] in names for m in re.finditer(r"\b(?:not|non|without) (?:an? )?(\w+)", _normalize(match["typed"]))):
+        return None
     return typed
 
 
