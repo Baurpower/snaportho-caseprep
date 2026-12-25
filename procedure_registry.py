@@ -460,7 +460,56 @@ def _result(
     }
 
 
+# "Open carpal tunnel release, prior endoscopic" names both techniques, but only one is
+# the operation being done. The resolver, approach selection and brief all use this.
+_CTR_WORDS = {"open": r"(?:mini )?open|octr", "endoscopic": r"endoscopic(?:ally)?|ectr"}
+_CTR_FILLER = r"(?: (?:a|an|the|to|for|left|right|prior|previous|failed|attempted|amenable|candidate|carpal|tunnel|release))*"
+# "endoscopic release, open palm wound": that "open" is the injury.
+_CTR_INJURY = r"(?! (?:(?!carpal|release|ctr)\w+ ){0,3}(?:fracture|fx|wound|injury)\b)"
+
+
+def _ctr_mentions(text: str, technique: str) -> List[Any]:
+    return list(re.finditer(rf"\b(?:{_CTR_WORDS[technique]})\b{_CTR_INJURY}", text))
+
+
+def _ctr_ruled_out(text: str, mention: Any) -> bool:
+    """This mention is an earlier operation, or one that is not being done."""
+    before, after = text[:mention.start()].rstrip(), text[mention.end():]
+    return bool(
+        re.search(rf"\b(?:prior|previous|previously|after|failed|status post|s p|history of|not|no|without|instead of|rather than){_CTR_FILLER}$", before)
+        or re.match(r"(?: (?:carpal|tunnel|release|was))* (?:done|failed|performed|previously|in \d{4}|\d+ (?:weeks?|months?|years?) ago)\b", after))
+
+
+def carpal_tunnel_technique(prompt: str) -> Tuple[Optional[str], str]:
+    """(technique, prompt without the other technique's words) when both are named.
+
+    The technique is None, and the prompt unchanged, when only one or neither is named,
+    or when the wording does not say which is being done.
+    """
+    text = " ".join(re.sub(r"[^a-z0-9]+", " ", (prompt or "").lower()).split())
+    if not all(re.search(rf"\b(?:{words})\b", text) for words in _CTR_WORDS.values()):
+        return None, prompt
+    technique = None
+    tapped = re.search(r" using the (open|endoscopic) carpal tunnel (?:release|approach)$", text)
+    converted = re.search(r"\b(possible |may |might )?(?:convert(?:ed)?|conversion) to (?:an? )?(open|octr|endoscopic|ectr)\b(.*)", text)
+    if tapped:
+        technique = tapped.group(1)
+    elif converted:
+        target = "open" if converted.group(2) in ("open", "octr") else "endoscopic"
+        planned = not (converted.group(1) or re.search(r"\b(?:if|prn|as needed|possible)\b", converted.group(3)))
+        technique = target if planned else ("endoscopic" if target == "open" else "open")
+    else:
+        current = [t for t in _CTR_WORDS if any(not _ctr_ruled_out(text, m) for m in _ctr_mentions(text, t))]
+        technique = current[0] if len(current) == 1 else None
+    if technique is None:
+        return None, prompt
+    other = _CTR_WORDS["endoscopic" if technique == "open" else "open"].replace("(?:mini )?", "(?:mini[ -])?")
+    return technique, re.sub(rf"\b(?:(?:not|no|without)\s+)?(?:{other})\b", " ", prompt, flags=re.I)
+
+
 def _resolve_carpal_tunnel(original: str, norm: str) -> Dict[str, Any]:
+    technique, _ = carpal_tunnel_technique(original)
+    both_named = all(re.search(rf"\b(?:{words})\b", norm) for words in _CTR_WORDS.values())
     requested_approach = None
     entity_kind = "procedure"
     requires_clarification = True
@@ -468,12 +517,14 @@ def _resolve_carpal_tunnel(original: str, norm: str) -> Dict[str, Any]:
         "Choose open or endoscopic carpal tunnel release so approach-specific "
         "preparation can be shown safely."
     )
-    if "endoscopic" in norm or re.search(r"\bectr\b", norm):
+    if both_named and technique is None:
+        pass  # "open vs endoscopic": ask
+    elif technique == "endoscopic" or (technique is None and ("endoscopic" in norm or re.search(r"\bectr\b", norm))):
         requested_approach = "endoscopic"
         entity_kind = "approach"
         requires_clarification = False
         clarification_reason = None
-    elif re.search(r"\b(open|mini open|octr)\b", norm):
+    elif technique == "open" or re.search(r"\b(open|mini open|octr)\b", norm):
         requested_approach = "open"
         entity_kind = "approach"
         requires_clarification = False

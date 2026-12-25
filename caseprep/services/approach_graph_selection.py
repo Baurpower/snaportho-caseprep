@@ -247,8 +247,11 @@ def _named_score(row, query_tokens):
 
 
 def select_graph_approach(prompt, response):
-    query = f' {normalized(prompt)} '
     procedure_slug = response.get('procedure_slug', '') or ''
+    if procedure_slug == 'carpal_tunnel_release':
+        from procedure_registry import carpal_tunnel_technique
+        prompt = carpal_tunnel_technique(prompt)[1]  # "open release, prior endoscopic" is an open case
+    query = f' {normalized(prompt)} '
     query_tokens = canonical_tokens(prompt)
     procedure_tokens = canonical_tokens(procedure_slug.replace('_', ' '))
     candidates, excluded, exclusion_reasons = [], [], {}

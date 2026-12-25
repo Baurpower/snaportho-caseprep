@@ -137,16 +137,20 @@ def has_brief(slug: Optional[str]) -> bool:
 _NOT_NEGATED = r"(?<!\bnon )(?<!\bnot )(?<!\bno )(?<!\bwithout )"
 
 
-def _term_hits(prompt: str, terms: Iterable[str]) -> Tuple[int, int]:
-    hits = longest = 0
+def _matching_terms(prompt: str, terms: Iterable[str]) -> List[str]:
+    found = []
     for term in terms or []:
         term = str(term).strip().lower()
         if len(term) < 2:
             continue
         if re.search(r"(?<![a-z0-9])" + _NOT_NEGATED + re.escape(term) + r"(?![a-z0-9])", prompt):
-            hits += 1
-            longest = max(longest, len(term))
-    return hits, longest
+            found.append(term)
+    return found
+
+
+def _term_hits(prompt: str, terms: Iterable[str]) -> Tuple[int, int]:
+    found = _matching_terms(prompt, terms)
+    return len(found), max(map(len, found), default=0)
 
 
 _APPROACH_STOPWORDS = {
@@ -209,8 +213,14 @@ def pick_variant(brief: Dict[str, Any], prompt: str,
     the selected approach, else the default one.
 
     A tie on the number of terms is not a match: the default version wins it if it is
-    one of the tied ones, else the longest term does, and ``matched`` is False.
+    one of the tied ones, else the longest term does, and ``matched`` is False. The
+    exception, when the default is not tied: a term that contains every term of the other
+    tied versions ("pediatric trigger thumb" over "trigger thumb") is a real match.
     """
+    if brief.get("slug") == "carpal_tunnel_release":
+        from procedure_registry import carpal_tunnel_technique
+
+        prompt = carpal_tunnel_technique(prompt)[1]  # leave out the earlier operation
     text = " " + " ".join(_words(prompt)) + " "
     variants = brief.get("variants") or []
     scored = [(_term_hits(text, _specific_terms(brief, v.get("match_terms"))), i) for i, v in enumerate(variants)]
@@ -219,7 +229,14 @@ def pick_variant(brief: Dict[str, Any], prompt: str,
     if best[0][0] > 0:
         tied = [variants[i] for (hits, _longest), i in scored if hits == best[0][0]]
         if len(tied) > 1:
-            return (default if any(v is default for v in tied) else variants[best[1]]), False
+            if any(v is default for v in tied):
+                return default, False
+            found = [_matching_terms(text, _specific_terms(brief, v.get("match_terms"))) for v in tied]
+            for i, version in enumerate(tied):
+                rivals = [t for j, terms in enumerate(found) if j != i for t in terms]
+                if any(all(t != term and f" {t} " in f" {term} " for t in rivals) for term in found[i]):
+                    return version, True
+            return variants[best[1]], False
         return variants[best[1]], True
     by_approach = _approach_variant(variants, default, approach_name)
     if by_approach is not None:
@@ -256,7 +273,15 @@ def uncovered_words(brief: Dict[str, Any], variant: Dict[str, Any], prompt: str)
     hit = {w for t in terms if _term_hits(f" {text} ", [" ".join(_words(t))])[0] for w in _words(t)}
     is_revision = bool({"revision", "redo"} & (name | {w for t in terms for w in _words(t)}))
 
+    # A flap that is part of the operation's own approach ("posterior gluteal myocutaneous
+    # flap"). Plural "full-thickness flaps" is only how the skin is raised.
+    approach = _words(((brief.get("common") or {}).get("approach") or {}).get("name"))
+    kinds = re.findall(r"(\w+) flaps?\b", text)
+    own_flap = "flap" in approach and all(k in approach or k in {"a", "the", "with", "and"} for k in kinds)
+
     def covered(word: str) -> bool:
+        if word == "flap" and own_flap:
+            return True
         return word in name or word in hit or (is_revision and word != "flap")
 
     return [w for w in dict.fromkeys(asked) if not covered(w)]
