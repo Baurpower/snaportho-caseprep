@@ -220,13 +220,14 @@ def _revision_to_reverse(text: str) -> bool:
                           rf"|\b{_SHOULDER_ARTHROPLASTY} (?:shoulder )?(?:arthroplasty )?(?:revision|redo)\b(?! (?:cuff|rotator|rcr))", text))
 
 
-# "RSA for failed cuff repair": the cuff repair failed, so this is a primary reverse.
+# "RSA for failed cuff repair": the cuff repair failed, so this is a primary replacement.
 _EARLIER_CUFF = re.compile(r"\b(?:failed|revision|redo)(?: (?:failed|revision|redo|prior|previous|left|right|arthroscopic|open|massive))*"
                            r" (?:rotator cuff|cuff|rcr)\b(?: repairs?\b)?")
 
 
 def _without_earlier_cuff(brief: Dict[str, Any], text: str) -> str:
-    return _EARLIER_CUFF.sub("cuff", text) if brief.get("slug") == "reverse_shoulder_arthroplasty" else text
+    replacement = brief.get("slug") in ("reverse_shoulder_arthroplasty", "total_shoulder_arthroplasty")
+    return _EARLIER_CUFF.sub("cuff", text) if replacement else text
 
 
 def pick_variant(brief: Dict[str, Any], prompt: str,

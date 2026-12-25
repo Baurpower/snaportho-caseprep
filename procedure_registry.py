@@ -720,12 +720,20 @@ def _shoulder_hemi(original: str, result: Dict[str, Any]) -> Dict[str, Any]:
 _CUFF = r"(?:rotator cuff|cuff|rcr)"
 _REVERSE = (r"(?:rsa|rtsa|reverse (?:total )?shoulder(?: (?:arthroplasty|replacement))?|reverse (?:tsa|arthroplasty)"
             r"|reverse(?= (?:for|after|due|given|because|with|in|left|right)\b|$))")
-# The reverse is an alternative, a fallback, the past or the other side: not today's plan.
-_REVERSE_NOT_PLANNED = re.compile(
-    rf"\b(?:vs|versus|or|possible|possibly|avoid|not|no|without|prior|previous|history of|hx of|s p|status post|after|contralateral"
-    rf"|instead of|rather than|before|delay|backup|candidate for|too young for|consider)"
-    rf"(?: (?:a|an|the|left|right|contralateral|needing|prior))* {_REVERSE}\b"
-    rf"|\b{_REVERSE} (?:vs|versus|or|backup|back up|if|\d{{4}}|instead|available|on standby)\b")
+_TOTAL = (r"(?<!reverse )(?:a?tsa|(?:anatomic )?total shoulder(?: (?:arthroplasty|replacement))?"
+          r"|shoulder (?:arthroplasty|replacement))")
+
+
+def _not_planned(operation: str) -> Any:
+    """The replacement is an alternative, a fallback, the past or the other side."""
+    return re.compile(
+        rf"\b(?:vs|versus|or|possible|possibly|avoid|not|no|without|prior|previous|history of|hx of|s p|status post|after|contralateral"
+        rf"|instead of|rather than|before|delay|backup|candidate for|too young for|consider)"
+        rf"(?: (?:a|an|the|left|right|contralateral|needing|prior))* {operation}\b"
+        rf"|\b{operation} (?:vs|versus|or|backup|back up|if|\d{{4}}|instead|available|on standby)\b")
+
+
+_REVERSE_NOT_PLANNED, _TOTAL_NOT_PLANNED = _not_planned(_REVERSE), _not_planned(_TOTAL)
 
 
 def _reverse_for_cuff(original: str, result: Dict[str, Any]) -> Dict[str, Any]:
@@ -740,6 +748,24 @@ def _reverse_for_cuff(original: str, result: Dict[str, Any]) -> Dict[str, Any]:
     if re.search(rf"{leads}|{replaces}|{reason}", text):
         return _result(original, "reverse_shoulder_arthroplasty", "modifier_alias", 100.0, 1.0,
                        matched_alias="reverse for a cuff problem")
+    return result
+
+
+def _total_with_cuff_history(original: str, result: Dict[str, Any]) -> Dict[str, Any]:
+    """"TSA for OA, prior rotator cuff repair": the cuff repair is history, not the case."""
+    text = " ".join(re.sub(r"[^a-z0-9]+", " ", original.lower()).split())
+    undecided = result.get("procedure_slug") in (None, "rotator_cuff_repair")
+    if not undecided or not re.search(rf"\b{_CUFF}\b", text) or _TOTAL_NOT_PLANNED.search(text):
+        return result
+    # An anatomic replacement needs a working cuff, so these may mean a reverse. A named
+    # reverse was handled before this; what is left of it is undecided.
+    if re.search(r"\b(?:deficient|insufficiency|arthropathy|irreparable|massive|reverse|rsa|rtsa)\b", text):
+        return result
+    leads = rf"^(?:(?:\d+\w*|\w+ yo|left|right|l|r|primary|planned|revision|failed) )*{_TOTAL}\b"
+    history = rf"\b(?:prior|previous|old|history of|hx of|s p|status post)(?: (?:left|right|failed))* {_CUFF}\b.*\b{_TOTAL}\b"
+    if re.search(rf"{leads}|{history}", text) or re.search(rf"\b{_TOTAL}\b.*\b(?:prior|previous|after) {_CUFF}\b", text):
+        return _result(original, "total_shoulder_arthroplasty", "modifier_alias", 100.0, 1.0,
+                       matched_alias="total shoulder with cuff history")
     return result
 
 
@@ -810,7 +836,7 @@ def resolve_procedure(prompt: str, openai_client: Optional[Any] = None) -> Dict[
     if split_procedure_choice(original)[1]:
         return result
     result = _ask_hip_approach(original, _revision_arthroplasty(
-        original, _reverse_for_cuff(original, _shoulder_hemi(original, result))))
+        original, _total_with_cuff_history(original, _reverse_for_cuff(original, _shoulder_hemi(original, result)))))
     if typed and typed["procedure_slug"] not in _THA_SLUGS and typed["procedure_slug"] != result.get("procedure_slug") \
             and (typed["procedure_slug"], result.get("procedure_slug")) not in _NAILED_INSTEAD:
         # "RSA using the Deltopectoral approach to the proximal humerus" is not a fracture case.
