@@ -319,7 +319,7 @@ IDENTIFY_SCHEMA = {
 
 
 def identify(cli, prompt: str) -> Dict[str, Any]:
-    from procedure_registry import ALL_SLUGS, _get_display_for_slug  # type: ignore
+    from procedure_registry import ALL_SLUGS, _get_display_for_slug, region_conflict  # type: ignore
     known = "\n".join(f"{s} | {_get_display_for_slug(s) or s}" for s in sorted(ALL_SLUGS))
     topics = "\n".join(f"{t['key']} | {t['name']} | {t['domain']}" for t in corpus.topic_listing())
     approaches = "\n".join(f"{aid} | {p.get('name') or aid}" for aid, p in sorted(corpus.approach_catalog().items()))
@@ -356,6 +356,13 @@ def identify(cli, prompt: str) -> Dict[str, Any]:
     out["topics"] = [t for t in out.get("topics") or [] if t in valid_topics][:MAX_TOPICS]
     out["approach_ids"] = [a for a in out.get("approach_ids") or [] if a in corpus.approach_catalog()][:3]
     out["existing_slug"] = out.get("existing_slug") if out.get("existing_slug") in set(ALL_SLUGS) else ""
+    if out["existing_slug"] and region_conflict(out["existing_slug"], prompt):
+        # Same guard as the resolver: never offer a KNOWN procedure from another
+        # body region ("Hand Tendon Transfer" for a peroneal transfer). The
+        # display name was written for that wrong procedure too, so building a
+        # brief under it is not safe either; build() reports the job as failed.
+        out["existing_slug"] = ""
+        out["kind"] = "region_conflict"
     slug = re.sub(r"[^a-z0-9]+", "_", str(out.get("slug") or out.get("display_name") or "").lower()).strip("_")[:60]
     out["slug"] = slug if slug not in set(ALL_SLUGS) else f"{slug}_ondemand"
     return out
@@ -507,6 +514,8 @@ def build(prompt: str, cli=None) -> Dict[str, Any]:
     ident = identify(cli, prompt)
     if ident["kind"] == "not_an_orthopaedic_operation":
         return {"state": "rejected", "reason": "not an orthopaedic operation"}
+    if ident["kind"] == "region_conflict":
+        return {"state": "failed", "reason": "identified procedure is from another body region"}
     if ident["kind"] == "existing_procedure" and ident["existing_slug"]:
         from procedure_registry import _get_display_for_slug  # type: ignore
         return {"state": "existing", "existing_slug": ident["existing_slug"],

@@ -132,16 +132,25 @@ def has_brief(slug: Optional[str]) -> bool:
 
 
 # ---------------------------------------------------------------- variant choice
-def _term_hits(prompt: str, terms: Iterable[str]) -> Tuple[int, int]:
-    hits = longest = 0
+# "non comminuted", "no flap": the word right before the term rules it out. (Prompts are
+# normalized first, so a hyphen is already a space; "nonunion" is one word and unaffected.)
+_NOT_NEGATED = r"(?<!\bnon )(?<!\bnot )(?<!\bno )(?<!\bwithout )"
+
+
+def _matching_terms(prompt: str, terms: Iterable[str]) -> List[str]:
+    found = []
     for term in terms or []:
         term = str(term).strip().lower()
         if len(term) < 2:
             continue
-        if re.search(r"(?<![a-z0-9])" + re.escape(term) + r"(?![a-z0-9])", prompt):
-            hits += 1
-            longest = max(longest, len(term))
-    return hits, longest
+        if re.search(r"(?<![a-z0-9])" + _NOT_NEGATED + re.escape(term) + r"(?![a-z0-9])", prompt):
+            found.append(term)
+    return found
+
+
+def _term_hits(prompt: str, terms: Iterable[str]) -> Tuple[int, int]:
+    found = _matching_terms(prompt, terms)
+    return len(found), max(map(len, found), default=0)
 
 
 _APPROACH_STOPWORDS = {
@@ -201,18 +210,102 @@ def _approach_variant(variants: List[Dict[str, Any]], default: Dict[str, Any],
 def pick_variant(brief: Dict[str, Any], prompt: str,
                  approach_name: Optional[str] = None) -> Tuple[Dict[str, Any], bool]:
     """(variant, matched): the variant the prompt names, else the one matching
-    the selected approach, else the default one."""
+    the selected approach, else the default one.
+
+    A tie on the number of terms is not a match: the default version wins it if it is
+    one of the tied ones, else the longest term does, and ``matched`` is False. The
+    exception, when the default is not tied: a term that contains every term of the other
+    tied versions ("pediatric trigger thumb" over "trigger thumb") is a real match.
+    """
+    if brief.get("slug") == "carpal_tunnel_release":
+        from procedure_registry import carpal_tunnel_technique
+
+        prompt = carpal_tunnel_technique(prompt)[1]  # leave out the earlier operation
     text = " " + " ".join(_words(prompt)) + " "
     variants = brief.get("variants") or []
     scored = [(_term_hits(text, _specific_terms(brief, v.get("match_terms"))), i) for i, v in enumerate(variants)]
     best = max(scored, key=lambda s: (s[0], -s[1]), default=((0, 0), 0))
-    if best[0][0] > 0:
-        return variants[best[1]], True
     default = next((v for v in variants if v.get("is_default")), variants[0])
+    if best[0][0] > 0:
+        tied = [variants[i] for (hits, _longest), i in scored if hits == best[0][0]]
+        if len(tied) > 1:
+            if any(v is default for v in tied):
+                return default, False
+            found = [_matching_terms(text, _specific_terms(brief, v.get("match_terms"))) for v in tied]
+            for i, version in enumerate(tied):
+                rivals = [t for j, terms in enumerate(found) if j != i for t in terms]
+                if any(all(t != term and f" {t} " in f" {term} " for t in rivals) for term in found[i]):
+                    return version, True
+            return variants[best[1]], False
+        return variants[best[1]], True
     by_approach = _approach_variant(variants, default, approach_name)
     if by_approach is not None:
         return by_approach, True
     return default, False
+
+
+# ---------------------------------------------------------------- requests no version covers
+_ASKED = {"revision": "a revision", "redo": "a redo", "failed": "a failed prior procedure", "flap": "a flap"}
+_ASKED_RE = re.compile(r"\b(revisions?|redo|failed|flaps?)\b")
+# "not a revision", "no prior flap".
+_NOT_ASKED = re.compile(r"\b(?:non|not|no|without)(?: (?:a|an|any|prior|previous))* (?:revisions?|redo|failed|flaps?)\b")
+# Failed nonoperative care is the usual reason for the primary operation, not a failed one.
+_FAILED_NONOP = re.compile(
+    r"\bfailed (?:to\b|(?:(?:\d+|a|an|the|of|and|all|trial|course|weeks?|months?|years?|extensive|prior|initial|maximal"
+    r"|prolonged) )*(?:conservative|nonoperative|non operative|nonop|nonsurgical|non surgical|medical|pt|physical therapy"
+    r"|therapy|splint\w*|brac\w*|inject\w*|cast\w*|steroids?|nsaids?|closed (?:reduction|treatment|management))\b)")
+
+
+def uncovered_words(brief: Dict[str, Any], variant: Dict[str, Any], prompt: str) -> List[str]:
+    """Which of revision / redo / failed / flap the prompt asks for and this version does not cover.
+
+    Covered means the procedure or version is named for it ("Revision after failed release"),
+    or the version's own matching term is in the prompt ("flap tear"). A version for
+    revisions covers "redo" and "failed" too.
+    """
+    text = " ".join(_words(prompt)).replace("re do", "redo")
+    text = _FAILED_NONOP.sub(" ", _NOT_ASKED.sub(" ", text))
+    asked = [w.removesuffix("s") for w in dict.fromkeys(_ASKED_RE.findall(text))]
+    if not asked:
+        return []
+    terms = variant.get("match_terms") or []
+    name = set(_words(f"{str(brief.get('slug') or '').replace('_', ' ')} {variant.get('label')}"))
+    hit = {w for t in terms if _term_hits(f" {text} ", [" ".join(_words(t))])[0] for w in _words(t)}
+    is_revision = bool({"revision", "redo"} & (name | {w for t in terms for w in _words(t)}))
+
+    # A flap that is part of the operation's own approach ("posterior gluteal myocutaneous
+    # flap"). Plural "full-thickness flaps" is only how the skin is raised.
+    approach = _words(((brief.get("common") or {}).get("approach") or {}).get("name"))
+    kinds = re.findall(r"(\w+) flaps?\b", text)
+    own_flap = "flap" in approach and all(k in approach or k in {"a", "the", "with", "and"} for k in kinds)
+
+    def covered(word: str) -> bool:
+        if word == "flap" and own_flap:
+            return True
+        return word in name or word in hit or (is_revision and word != "flap")
+
+    return [w for w in dict.fromkeys(asked) if not covered(w)]
+
+
+def _procedure_name(brief: Dict[str, Any]) -> str:
+    slug = str(brief.get("slug") or "")
+    from procedure_registry import get_procedure_definition
+
+    definition = get_procedure_definition(slug)
+    return (definition.display_name if definition else (brief.get("ondemand") or {}).get("display_name")) \
+        or slug.replace("_", " ").capitalize()
+
+
+def uncovered_notice(brief: Dict[str, Any], variant: Dict[str, Any], prompt: str) -> Optional[str]:
+    """What this version covers and what was asked for, when it does not cover it."""
+    words = uncovered_words(brief, variant, prompt)
+    if not words:
+        return None
+    asked = " and ".join(dict.fromkeys(_ASKED[w] for w in words))
+    if re.search(r"\bflap tears?\b", " ".join(_words(prompt))):
+        asked = asked.replace("a flap", "a flap tear")
+    return (f"Heads up: this brief covers {_procedure_name(brief)}: {variant.get('label')}. "
+            f"You asked for {asked}, which it does not cover. Confirm the plan with your attending.")
 
 
 # ---------------------------------------------------------------- item helpers
@@ -252,7 +345,12 @@ def other_variant_note(brief: Dict[str, Any], variant: Dict[str, Any], matched: 
     others = [v.get("label") for v in brief.get("variants") or [] if v is not variant and v.get("label")]
     if not others:
         return None
-    lead = f"Brief for: {variant.get('label')}." if matched else f"Showing the most common version: {variant.get('label')}."
+    if matched:
+        lead = f"Brief for: {variant.get('label')}."
+    elif variant.get("is_default"):
+        lead = f"Showing the most common version: {variant.get('label')}."
+    else:
+        lead = f"Showing the closest version: {variant.get('label')}."
     examples = [str((v.get("match_terms") or [""])[0]) for v in brief["variants"] if v is not variant]
     hint = ", ".join(f"'{t}'" for t in examples if t)
     return f"{lead} Other versions: {'; '.join(others)}." + (f" Add {hint} to your case to switch." if hint else "")
@@ -328,7 +426,8 @@ def brief_approach_sections(brief: Dict[str, Any], variant: Dict[str, Any]) -> D
     return {k: v for k, v in out.items() if v}
 
 
-def brief_essentials(brief: Dict[str, Any], variant: Dict[str, Any], matched: bool) -> Optional[Dict[str, Any]]:
+def brief_essentials(brief: Dict[str, Any], variant: Dict[str, Any], matched: bool,
+                     notice: Optional[str] = None) -> Optional[Dict[str, Any]]:
     slug = brief["slug"]
     common = brief.get("common") or {}
     postop = common.get("postop") or {}
@@ -336,7 +435,7 @@ def brief_essentials(brief: Dict[str, Any], variant: Dict[str, Any], matched: bo
     moments = variant.get("critical_moments") or []
     if not (indications or moments):
         return None
-    note = " ".join(t for t in (variant.get("your_case"), other_variant_note(brief, variant, matched)) if t)
+    note = " ".join(t for t in (notice, variant.get("your_case"), other_variant_note(brief, variant, matched)) if t)
     must = [r.get("text") for r in common.get("must_know") or [] if r.get("text")]
     priorities = [*(r.get("text") for r in variant.get("postop_notes") or []),
                   *(f"DVT: {postop['dvt']}" for _ in [0] if postop.get("dvt"))]
@@ -506,12 +605,19 @@ def _cited(node: Any, out: set) -> set:
 
 
 def brief_payload(brief: Dict[str, Any], board: Optional[Dict[str, Any]], variant: Dict[str, Any],
-                  matched: bool, *, certified: bool) -> Dict[str, Any]:
+                  matched: bool, *, certified: bool, prompt: str = "") -> Dict[str, Any]:
     """The whole brief for brief-first clients (``case_brief`` section, brief_version 1).
 
     Carries every variant so the client can switch locally, the evidence lines the brief
     cites (tap-to-source) and structured practice questions (tap-to-answer).
+
+    Web and iOS open on this view and do not show the Essentials note there, so a version
+    that does not cover the request says so at the start of its ``your_case``.
     """
+    variants = []
+    for v in brief.get("variants") or []:
+        notice = uncovered_notice(brief, v, prompt)
+        variants.append({**v, "your_case": f"{notice} {v.get('your_case') or ''}".strip()} if notice else v)
     cited = _cited([brief.get("common"), brief.get("variants")], set())
     evidence = brief.get("evidence") or {}
     return {
@@ -523,7 +629,7 @@ def brief_payload(brief: Dict[str, Any], board: Optional[Dict[str, Any]], varian
         "selected_variant_id": variant.get("id"),
         "variant_matched": matched,
         "common": brief.get("common") or {},
-        "variants": brief.get("variants") or [],
+        "variants": variants,
         "gaps": brief.get("gaps") or [],
         "evidence": {
             cid: {"text": ev.get("text"), "kind": ev.get("kind"),
