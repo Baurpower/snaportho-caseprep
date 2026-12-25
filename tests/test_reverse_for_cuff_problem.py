@@ -25,7 +25,7 @@ class ReverseForCuffTests(unittest.IsolatedAsyncioTestCase):
 
     def test_cuff_repair_stays_when_the_reverse_is_not_the_plan(self):
         for prompt in ("rotator cuff repair", "failed cuff repair", "revision rotator cuff repair", "cuff repair, not reverse",
-                       "rotator cuff repair vs RSA", "cuff repair vs reverse", "cuff repair, possible reverse",
+                       "cuff repair vs reverse", "cuff repair, possible reverse",
                        "rotator cuff repair, prior contralateral RSA", "cuff repair, left RSA 2019",
                        "rotator cuff repair, reverse L tear", "rotator cuff repair after RSA", "cuff repair avoid reverse",
                        "rotator cuff repair, RSA backup", "rotator cuff repair, history of right reverse",
@@ -34,7 +34,8 @@ class ReverseForCuffTests(unittest.IsolatedAsyncioTestCase):
                        "rotator cuff repair, reverse hill sachs"):
             with self.subTest(prompt=prompt):
                 self.assertEqual(resolve(prompt)["procedure_slug"], CUFF)
-        self.assertTrue(resolve("RCR vs rTSA")["requires_clarification"])
+        for prompt in ("RCR vs rTSA", "rotator cuff repair vs RSA"):
+            self.assertTrue(resolve(prompt)["requires_clarification"], prompt)
 
     async def test_no_false_notice_and_the_approach_picks_the_version(self):
         for approach, version in (("Deltopectoral approach to the proximal humerus", "deltopectoral"),

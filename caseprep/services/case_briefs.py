@@ -240,9 +240,10 @@ def pick_variant(brief: Dict[str, Any], prompt: str,
     exception, when the default is not tied: a term that contains every term of the other
     tied versions ("pediatric trigger thumb" over "trigger thumb") is a real match.
     """
-    if brief.get("slug") == "carpal_tunnel_release":
-        from procedure_registry import carpal_tunnel_technique
+    from procedure_registry import carpal_tunnel_technique, without_other_joints
 
+    prompt = without_other_joints(prompt or "", str(brief.get("slug") or ""))
+    if brief.get("slug") == "carpal_tunnel_release":
         prompt = carpal_tunnel_technique(prompt)[1]  # leave out the earlier operation
     text = _without_earlier_cuff(brief, " " + " ".join(_words(prompt)) + " ")
     variants = brief.get("variants") or []
@@ -290,6 +291,9 @@ def uncovered_words(brief: Dict[str, Any], variant: Dict[str, Any], prompt: str)
     or the version's own matching term is in the prompt ("flap tear"). A version for
     revisions covers "redo" and "failed" too.
     """
+    from procedure_registry import without_other_joints
+
+    prompt = without_other_joints(prompt or "", str(brief.get("slug") or ""))
     text = " ".join(_words(prompt)).replace("re do", "redo")
     text = _without_earlier_cuff(brief, _FAILED_NONOP.sub(" ", _NOT_ASKED.sub(" ", text)))
     asked = [w.removesuffix("s") for w in dict.fromkeys(_ASKED_RE.findall(text))]

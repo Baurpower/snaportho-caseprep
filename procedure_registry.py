@@ -24,6 +24,8 @@ import json
 import os
 import re
 from dataclasses import dataclass
+from contextvars import ContextVar
+from functools import lru_cache
 from pathlib import Path
 from typing import Any, Dict, Iterable, List, Optional, Sequence, Tuple
 
@@ -67,7 +69,7 @@ def _load_procedure_aliases() -> List[ProcedureDefinition]:
             if loaded:
                 return loaded
         except Exception as e:
-            print(f"⚠️ Failed to load procedure_aliases.jsonl ({e}); using fallback registry.")
+            _log(f"⚠️ Failed to load procedure_aliases.jsonl ({e}); using fallback registry.")
     # Minimal fallback (subset of common certified for safety; full data preferred)
     fallback = [
         ProcedureDefinition("distal_radius_fracture_orif", "Distal Radius Fracture ORIF", ["distal radius orif"], "trauma", "wrist"),
@@ -429,6 +431,14 @@ def _suggestions_for(ranked: Sequence[Tuple[float, str, str]], limit: int = 4) -
     ]
 
 
+_QUIET: ContextVar[bool] = ContextVar("resolver_quiet", default=False)
+
+
+def _log(*parts: Any) -> None:
+    if not _QUIET.get():  # reading one clause of a prompt is not a resolution
+        print(*parts)
+
+
 def _result(
     original: str,
     slug: Optional[str],
@@ -441,9 +451,9 @@ def _result(
     clarification_reason: Optional[str] = None,
     matched_alias: Optional[str] = None,
 ) -> Dict[str, Any]:
-    print("MATCH METHOD:", method)
-    print("MATCH SCORE:", score)
-    print("CANONICAL PROCEDURE:", slug or "unknown")
+    _log("MATCH METHOD:", method)
+    _log("MATCH SCORE:", score)
+    _log("CANONICAL PROCEDURE:", slug or "unknown")
     return {
         "raw_query": original,
         "procedure_slug": slug,
@@ -809,19 +819,116 @@ _NAILED_INSTEAD = {("femoral_shaft_fracture_orif", "femoral_shaft_im_nail"), ("h
                    ("tibial_shaft_fracture_orif", "tibial_shaft_im_nail")}
 
 
-def _typed_operation(original: str) -> Optional[Dict[str, Any]]:
-    """The certain result of the text before a tapped approach, else None."""
+_NO_LLM = object()  # resolve by the rules only
+
+
+def _typed_operation(original: str, openai_client: Optional[Any]) -> Tuple[bool, Optional[Dict[str, Any]]]:
+    """(an approach was tapped, the certain result of the text before it or None)."""
     match = _TAPPED_APPROACH.match(original)
     if not match or _OPERATION_WORD.search(match["approach"]):
-        return None
-    typed = resolve_procedure(match["typed"])
+        return False, None
+    typed = resolve_procedure(match["typed"], openai_client)
     if not typed.get("procedure_slug") or typed.get("requires_clarification"):
-        return None
+        return True, None
     # "ankle ORIF not trimalleolar" matched the operation it rules out.
     names = set(_normalize(f"{typed.get('matched_alias') or ''} {_get_display_for_slug(typed['procedure_slug'])}").split())
     if any(m[1] in names for m in re.finditer(r"\b(?:not|non|without) (?:an? )?(\w+)", _normalize(match["typed"]))):
-        return None
-    return typed
+        return True, None
+    return True, typed
+
+
+# One prompt often names two operations: "TKA, prior ACL reconstruction". Only one is the
+# case. A background clause runs from its marker to the next break.
+_BREAK = r"(?=\s*(?:[,;.()]|\bnow\b|\bhere for\b|\bpresent\w* for\b|\bto\b|\bwith\b|\bplan\w*\b|\bneeds?\b|\busing the\b|$))"
+_BACKGROUND = re.compile(
+    r"\b(?:(?:for|after|following|with|and)\s+(?:an?\s+)?)?(?:prior|previous(?:ly)?|(?:history|hx)(?: of)?|h/o|s/p|sp|status[ -]post|remote|old|p(?:ast )?s(?:urgical )?(?:hx|h|history)|without|no plans? for|underwent"
+    r"|contralateral|not|avoid(?:ing)?|instead of|rather than|(?:not )?a? ?candidate for|too young for|failed|after|following)\b"
+    rf"\s+(?P<named>\S.*?){_BREAK}", re.I | re.S)
+_PAST_CLAUSE = re.compile(
+    r"(?:^|(?<=[,;.(]))\s*(?P<named>[^,;.()]*\b(?:(?:19|20)\d\d|last (?:year|month|week)|next (?:year|month|week)|(?:years?|yrs?|months?|mos?|weeks?|wks?) ago|contralateral|other side)\b[^,;.()]*)", re.I)
+_VERSUS = re.compile(r"\s+(?:vs\.?|versus)\s+", re.I)
+
+
+def _rules_only(text: str) -> Optional[str]:
+    quiet = _QUIET.set(True)
+    try:
+        result = _resolve_with_context(text, _NO_LLM) if text.strip() else {}
+    finally:
+        _QUIET.reset(quiet)
+    return None if result.get("requires_clarification") else result.get("procedure_slug")
+
+
+_OPERATION = re.compile(_OPERATION_WORD.pattern + r"|\b(?:im nail|nailing|acdf|bunionectomy|osteotomy|arthroscopy|rcr|acl ?r)\b", re.I)
+
+
+def _first_listed(original: str, result: Dict[str, Any]) -> Dict[str, Any]:
+    """No marker word: of two operations listed in separate clauses, the first is the case.
+    A diagnosis is not one ("proximal humerus fracture, RSA")."""
+    clauses = [c for c in re.split(r"[,;.]|\((?=[^)]*\)\W*$)|\b(?:for|due to|secondary to)\b", _TAPPED_APPROACH.sub(r"\g<typed>", original)) if c.strip()]
+    if len(clauses) < 2:
+        return result
+    slugs = [_rules_only(c) if _OPERATION.search(c) else None for c in clauses]
+    listed = [slug for slug in slugs if slug]
+    if len(set(listed)) == 1 and result.get("procedure_slug") and result.get("procedure_slug") not in listed:
+        # "proximal humerus fracture, RSA": the diagnosis matched, the operation is named.
+        diagnoses = {_rules_only(c) for c in clauses if not _OPERATION.search(c)}
+        if result["procedure_slug"] in diagnoses and not region_conflict(listed[0], original):
+            return _result(original, listed[0], "planned_operation", 95.0, 0.9, matched_alias="operation listed")
+        return result
+    if len(set(listed)) < 2 or listed[0] == result.get("procedure_slug"):
+        return result
+    if result.get("procedure_slug") not in listed and not result.get("requires_clarification"):
+        return result
+    return _result(original, listed[0], "planned_operation", 95.0, 0.9, matched_alias="first operation listed")
+
+
+def _planned_operation(original: str, result: Dict[str, Any]) -> Dict[str, Any]:
+    """Drops operations named as past, ruled out or failed; asks when two are compared.
+
+    Acts only when a clause names an operation of its own, the rest of the prompt names a
+    different one with certainty, and the result so far is the background one or a question.
+    """
+    sides = _VERSUS.split(original)
+    if len(sides) == 2:
+        slugs = [_rules_only(side) for side in sides]
+        if all(slugs) and slugs[0] != slugs[1]:
+            return _result(original, None, "ambiguous", 0.0, 0.0, requires_clarification=True,
+                           suggested=_suggestions_for([(100.0, slug, "") for slug in slugs]),
+                           clarification_reason="That could be more than one procedure. Which one are you preparing for?")
+    background, planned = set(), original
+    for pattern in (_PAST_CLAUSE, _BACKGROUND):
+        for match in list(pattern.finditer(planned)):
+            named = {_rules_only(match["named"]), _rules_only(match[0])} - {None}
+            if named:
+                background |= named
+                planned = planned.replace(match[0], " ", 1)
+    if not background:
+        return _first_listed(original, result)
+    planned = re.sub(r"^[\s,;.]+|\b(?:now|here for|for|to|after|with)\s*(?=[,;.]|$)|^\s*(?:now|here for|to|for)\b", " ", planned).strip(" ,;.")
+    slug = _rules_only(planned)
+    if not slug or slug == result.get("procedure_slug"):
+        return result
+    if result.get("procedure_slug") not in background and not result.get("requires_clarification"):
+        return result
+    return _result(original, slug, "planned_operation", 100.0, 1.0, matched_alias=planned)
+
+
+@lru_cache(maxsize=512)
+def without_other_joints(prompt: str, slug: str) -> str:
+    """The prompt minus background operations on another joint, for picking a brief version:
+    "TKA, prior revision cuff repair" asks for no revision."""
+    definition, text = SLUG_TO_DEF.get(slug), prompt or ""
+    if not definition:
+        return text
+    near = {definition.body_region} | _REGION_NEIGHBOURS.get(definition.body_region, set())
+    for pattern in (_PAST_CLAUSE, _BACKGROUND):
+        for match in list(pattern.finditer(text)):
+            if re.search(r"\bhemi(?:arthroplasty)?\b", match["named"], re.I) and not re.search(r"\bhip\b", match["named"], re.I):
+                continue  # a bare "hemi" does not say which joint
+            other = SLUG_TO_DEF.get(_rules_only(match["named"]) or "")
+            if other and other.body_region in _REGION_NEIGHBOURS and other.body_region not in near:
+                text = text.replace(match[0], " ", 1)
+    return text
 
 
 def resolve_procedure(prompt: str, openai_client: Optional[Any] = None) -> Dict[str, Any]:
@@ -830,18 +937,23 @@ def resolve_procedure(prompt: str, openai_client: Optional[Any] = None) -> Dict[
     Router/playbook downstream MUST use only the returned procedure_slug (never raw prompt).
     """
     original = (prompt or "").strip()
-    typed = _typed_operation(original)
-    result = _resolve_procedure(original, None if typed else openai_client)
     # A brief picked from the question's options is not asked about again.
     if split_procedure_choice(original)[1]:
-        return result
-    result = _ask_hip_approach(original, _revision_arthroplasty(
-        original, _total_with_cuff_history(original, _reverse_for_cuff(original, _shoulder_hemi(original, result)))))
+        return _resolve_procedure(original, openai_client)
+    tapped, typed = _typed_operation(original, openai_client)
+    # The classifier already saw the typed text: do not pay for it twice.
+    result = _planned_operation(original, _resolve_with_context(original, _NO_LLM if tapped else openai_client))
     if typed and typed["procedure_slug"] not in _THA_SLUGS and typed["procedure_slug"] != result.get("procedure_slug") \
             and (typed["procedure_slug"], result.get("procedure_slug")) not in _NAILED_INSTEAD:
         # "RSA using the Deltopectoral approach to the proximal humerus" is not a fracture case.
         return {**typed, "raw_query": original}
     return result
+
+
+def _resolve_with_context(original: str, openai_client: Optional[Any]) -> Dict[str, Any]:
+    result = _resolve_procedure(original, openai_client)
+    return _ask_hip_approach(original, _revision_arthroplasty(
+        original, _total_with_cuff_history(original, _reverse_for_cuff(original, _shoulder_hemi(original, result)))))
 
 
 def _resolve_procedure(original: str, openai_client: Optional[Any]) -> Dict[str, Any]:
@@ -956,7 +1068,7 @@ def _resolve_procedure(original: str, openai_client: Optional[Any]) -> Dict[str,
     if re.search(r"\b(carpal tunnel (release|surgery)|ctr|ectr|octr)\b", norm):
         return _resolve_carpal_tunnel(original, norm)
 
-    print("ANATOMY INPUT:", original)
+    _log("ANATOMY INPUT:", original)
 
     # ---------------- Stage A: Exact Alias Match ----------------
     for definition in REGISTRY:
@@ -1018,7 +1130,7 @@ def _resolve_procedure(original: str, openai_client: Optional[Any]) -> Dict[str,
         except Exception:
             openai_client = None
 
-    if openai_client is not None:
+    if openai_client is not None and openai_client is not _NO_LLM:
         try:
             allowed_lines = [f"{p.slug} - {p.display_name}" for p in REGISTRY]
             allowed_str = "\n".join(allowed_lines)

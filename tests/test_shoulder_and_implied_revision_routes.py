@@ -45,8 +45,7 @@ class ShoulderHemiTests(unittest.IsolatedAsyncioTestCase):
 
     def test_hip_hemi_is_unchanged(self):
         for prompt in ("hemi", "hip hemi", "bipolar hemi", "failed hemi", "hemi for femoral neck fracture",
-                       "hip hemi, reverse obliquity fracture", "cemented hemi reverse trendelenburg",
-                       "failed hip hemi to THA"):
+                       "hip hemi, reverse obliquity fracture", "cemented hemi reverse trendelenburg"):
             with self.subTest(prompt=prompt):
                 self.assertEqual(resolve(prompt)["procedure_slug"], "hip_hemiarthroplasty")
 
