@@ -71,6 +71,7 @@ def test_no_arbitrary_selection_or_local_fallback():
 
 def test_ambiguous_explicit_choices():
     r=fixture(); row=deepcopy(r['candidates'][0]);row['approach_id']='other';row['packet']['approach_id']='other'
+    row['packet']['sources']=[{'url':'https://example.org/another-page'}]  # a shared page would make it a duplicate
     r['candidates'].append(row)
     assert select_graph_approach('modified Henry',r)[0]['status']=='choice_required'
 
