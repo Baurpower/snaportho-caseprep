@@ -221,6 +221,10 @@ def pick_variant(brief: Dict[str, Any], prompt: str,
         from procedure_registry import carpal_tunnel_technique
 
         prompt = carpal_tunnel_technique(prompt)[1]  # leave out the earlier operation
+    if brief.get("slug") == "reverse_shoulder_arthroplasty" and re.search(
+            r"\b(?:hemi(?:arthroplasty)?|tsa|total shoulder)\b", " ".join(_words(prompt))) and re.search(
+            r"\b(?:to|into) (?:an? )?(?:reverse|rsa|rtsa)\b|\bfailed hemi", " ".join(_words(prompt))):
+        prompt += " conversion to reverse"  # "failed hemi to rTSA": the version's own term
     text = " " + " ".join(_words(prompt)) + " "
     variants = brief.get("variants") or []
     scored = [(_term_hits(text, _specific_terms(brief, v.get("match_terms"))), i) for i, v in enumerate(variants)]

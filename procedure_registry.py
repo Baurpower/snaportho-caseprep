@@ -662,6 +662,61 @@ _FAILED_AFTER = (r"(?:failed|failing)(?: (?:due|from|because|secondary|with|usin
                  r"|components?|implants?)\b|$)")
 
 
+# Wording that only fits an implant already in place: "THA loose stem", "TKA poly exchange".
+# Like "revision", it has to belong to the replacement ("THA loose bodies", "TKA for loose UKA").
+_PART = r"(?:stem|cup|shell|liner|head|tray|baseplate|poly|polyethylene|bearing|components?|implants?)"
+_PARTS = rf"(?:(?:and|femoral|tibial|acetabular|modular|{_PART}) )*"
+_AT_FAULT = {
+    "any": rf"(?:loose(?: (?:femoral|tibial|acetabular))?(?: {_PART}\b|$)|loosening|osteolysis|trunnionosis|subsidence|malposition\w*"
+           rf"|(?:poly|polyethylene) wear|(?:broken|fractured) {_PART}|(?:implant|component) failure"
+           r"|(?:recurrent )?instability(?! (?:risk|precautions|prevention))|unstable(?! (?:knee|hip|gait|patella|spine))"
+           r"|recurrent dislocations?|dislocating)",
+    "revision_tha": r"(?!)",
+    "revision_tka": r"(?:reimplant\w*|dair)",  # the revision hip brief has no infection version
+}
+
+
+def _implant_problem(text: str, target: str, joint: str) -> bool:
+    fault = rf"(?:{_AT_FAULT['any']}|{_AT_FAULT[target]})"
+    before = (rf"(?:loose|loosened|broken|unstable|dislocating|aseptic loosening|loosening|osteolysis|(?:recurrent )?instability"
+              rf"|recurrent dislocations?|exchange) (?:of |in )?{_PARTS}{_REPLACEMENT_DETAIL}{joint}")
+    exchange = rf"{_PART} (?:exchange|swap)"
+    several = len(re.findall(rf"\b{joint}\b", text)) > 1
+    if several and re.search(r"\bleft\b", text) and re.search(r"\bright\b", text):
+        return False  # "right TKA, left TKA loose": which side is today's case is unclear
+    if re.search(r"\b(?:metasta\w*|tumou?r|imn|nail|patell\w* (?:instability|dislocation)|instability of (?:the )?patella)\b", text):
+        return False  # the osteolysis, hardware or instability is not the replacement's
+    patterns = [rf"\b{before}\b", rf"\b{joint} {_REPLACEMENT_DETAIL}{_PARTS}(?:is )?{fault}(?!\w)", rf"\b{exchange}\b"]
+    if target == "revision_tka":
+        patterns.append(rf"\b{_AT_FAULT[target]}\b")
+    for match in (m for pattern in patterns for m in re.finditer(pattern, text)):
+        lead = text[:match.start()].rstrip()
+        if re.match(r" ?(?:risk|options?|prevention|avoidance|precautions|prophylaxis|mcl|lcl|acl|pcl|ligaments?)\b", text[match.end():]):
+            continue
+        if re.search(r"\b(?:not|no|non|without|contralateral|other side)(?: (?:a|an|any|prior|previous|left|right))*$", lead):
+            continue
+        if several and re.search(r"\b(?:prior|previous|history of|hx of|s p|status post)(?: (?:left|right))*$", lead):
+            continue
+        return True
+    return False
+
+
+# A bare "hemi" means the hip here, unless it is being turned into a reverse shoulder.
+_TO_REVERSE = r"(?:to|into) (?:an? )?(?:reverse|rsa|rtsa)\b"
+
+
+def _shoulder_hemi(original: str, result: Dict[str, Any]) -> Dict[str, Any]:
+    text = " ".join(re.sub(r"[^a-z0-9]+", " ", original.lower()).split())
+    if result.get("procedure_slug") not in (None, "hip_hemiarthroplasty", "proximal_humerus_fracture_orif") or not re.search(r"\bhemi(?:arthroplasty)?\b", text):
+        return result
+    if re.search(r"\b(?:hip|femoral|femur|trochanter\w*|acetabul\w*|bipolar|obliquity)\b", text):
+        return result
+    if re.search(rf"\b{_TO_REVERSE}", text) or (re.search(r"\bglenoid\b", text) and re.search(r"\b(?:reverse|rsa|rtsa)\b", text)):
+        return _result(original, "reverse_shoulder_arthroplasty", "modifier_alias", 100.0, 1.0,
+                       matched_alias="hemiarthroplasty to reverse")
+    return result
+
+
 def _revision_arthroplasty(original: str, result: Dict[str, Any]) -> Dict[str, Any]:
     """Send a revision, redo or failed THA/TKA to the revision brief instead of the primary one."""
     slug = result.get("procedure_slug")
@@ -675,7 +730,7 @@ def _revision_arthroplasty(original: str, result: Dict[str, Any]) -> Dict[str, A
     several = len(re.findall(rf"\b{joint}\b", text)) > 1
     for match in re.finditer(
             rf"\b(?:{_REVISED} {_REPLACEMENT_DETAIL}{joint}"
-            rf"|{joint} (?:(?:direct|anterior|posterior|lateral|approach) )*"
+            rf"|{joint} (?:(?:direct|anterior|posterior|lateral|approach) )*{_PARTS}"
             rf"(?:(?:revisions?|revised|redo)(?! {_OTHER_OPERATION})|{_FAILED_AFTER}))\b", text):
         before = text[:match.start()].rstrip()
         within = match.group(0)
@@ -685,6 +740,10 @@ def _revision_arthroplasty(original: str, result: Dict[str, Any]) -> Dict[str, A
         if several and re.search(r"\b(?:prior|previous|history of|hx of|s p|status post)(?: (?:left|right))*$", before):
             continue
         return _result(original, target, "modifier_alias", 100.0, 1.0, matched_alias=within)
+    infected_hip = target == "revision_tha" and re.search(
+        r"\b(?:infect\w*|pji|septic|spacer|explant\w*|reimplant\w*)\b", text)
+    if not infected_hip and _implant_problem(text, target, joint):
+        return _result(original, target, "modifier_alias", 100.0, 1.0, matched_alias="implant problem")
     return result
 
 
@@ -698,7 +757,7 @@ def resolve_procedure(prompt: str, openai_client: Optional[Any] = None) -> Dict[
     # A brief picked from the question's options is not asked about again.
     if split_procedure_choice(original)[1]:
         return result
-    return _ask_hip_approach(original, _revision_arthroplasty(original, result))
+    return _ask_hip_approach(original, _revision_arthroplasty(original, _shoulder_hemi(original, result)))
 
 
 def _resolve_procedure(original: str, openai_client: Optional[Any]) -> Dict[str, Any]:
