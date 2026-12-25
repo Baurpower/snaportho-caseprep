@@ -283,7 +283,14 @@ def select_graph_approach(prompt, response):
         explicit = aliased if len(aliased) == 1 else []
     if len(explicit) == 1 and any(_phrase_hits(r) for r in candidates if r is not explicit[0]):
         explicit = []
-    negated = any(word in query for word in _NEGATIONS)
+    # A tapped option ends the prompt with "using the <name or alias>". It decides, whatever
+    # the typed text before it says ("... without tourniquet" must not ask again).
+    tapped = [r for r in candidates if any(
+        normalized(n) and query.endswith(f' using the {normalized(n)} ')
+        for n in [r['packet'].get('name', ''), *r['packet'].get('aliases', [])])]
+    if len(tapped) == 1:
+        explicit = tapped
+    negated = len(tapped) != 1 and any(word in query for word in _NEGATIONS)
     if negated:
         matches = []
     elif len(explicit) == 1:

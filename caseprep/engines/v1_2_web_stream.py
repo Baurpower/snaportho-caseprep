@@ -11,6 +11,7 @@ from typing import Any, AsyncIterator, Dict, Iterable, List, Optional, Tuple
 from caseprep.engines.v1_1_web_stream import stream_caseprep_packet
 from caseprep.services import ai_draft_packets, case_briefs, ondemand_briefs
 from caseprep.schemas_v1_1_packet import SECTION_IDS, sse_event
+from procedure_registry import split_procedure_choice, with_procedure_choice
 
 
 VERSION = "v1.2"
@@ -77,6 +78,11 @@ def _resolution_problem(prompt: str, case: Dict[str, Any], header: Dict[str, Any
     from caseprep.services.prompt_understanding import compatible_with_slug, extract_prompt_profile
 
     profile = extract_prompt_profile(prompt)
+    if split_procedure_choice(prompt)[1]:
+        # The resident picked this procedure from an option: words typed before that no longer
+        # make it two procedures or contradict its approach.
+        profile["compound"] = False
+        profile["modifiers"] = [m for m in profile["modifiers"] if m not in {"anterior", "posterior"}]
     canonical_slug = case.get("canonical_slug")
     has_region = bool(profile.get("regions"))
     has_procedure = bool(canonical_slug or profile.get("has_procedure_intent"))
@@ -284,7 +290,7 @@ def _ondemand_clarification(state: Dict[str, Any], prompt: str) -> Optional[Dict
     kind = state.get("state")
     if kind == "existing" and state.get("name"):
         return {"reason": f"Did you mean {state['name']}?",
-                "options": [{"label": state["name"], "prompt": state["name"]}]}
+                "options": [{"label": state["name"], "prompt": with_procedure_choice(prompt, state["name"])}]}
     if kind == "building":
         return {"reason": "Building case prep for this procedure. A new procedure takes about 3-5 minutes "
                           "the first time; ask again shortly and it will load instantly.",
@@ -436,7 +442,9 @@ async def stream_caseprep_packet_v1_2(
                 brief = case_briefs.load_brief(slug)
                 if brief:
                     selected_approach = (header.get("approach_coverage") or {}).get("approach_name")
-                    variant, variant_matched = case_briefs.pick_variant(brief, prompt, selected_approach)
+                    # A picked procedure's own name must not vote for a version of it.
+                    typed = split_procedure_choice(prompt)[0]
+                    variant, variant_matched = case_briefs.pick_variant(brief, typed, selected_approach)
                     header["case_variant"] = variant.get("label")
                     header["case_variants"] = [v.get("label") for v in brief["variants"]]
                 elif not certified:

@@ -460,6 +460,83 @@ def _result(
     }
 
 
+def _resolve_carpal_tunnel(original: str, norm: str) -> Dict[str, Any]:
+    requested_approach = None
+    entity_kind = "procedure"
+    requires_clarification = True
+    clarification_reason = (
+        "Choose open or endoscopic carpal tunnel release so approach-specific "
+        "preparation can be shown safely."
+    )
+    if "endoscopic" in norm or re.search(r"\bectr\b", norm):
+        requested_approach = "endoscopic"
+        entity_kind = "approach"
+        requires_clarification = False
+        clarification_reason = None
+    elif re.search(r"\b(open|mini open|octr)\b", norm):
+        requested_approach = "open"
+        entity_kind = "approach"
+        requires_clarification = False
+        clarification_reason = None
+
+    return {
+        "raw_query": original,
+        "procedure_slug": "carpal_tunnel_release",
+        "canonical_display_name": "Carpal Tunnel Release",
+        "entity_kind": entity_kind,
+        "requested_approach": requested_approach,
+        "match_method": "alias" if norm in {"ctr", "carpal tunnel release"} else "contains",
+        "match_score": 100.0 if norm in {"ctr", "carpal tunnel release"} else 95.0,
+        "confidence": 1.0 if norm in {"ctr", "carpal tunnel release"} else 0.95,
+        "suggested_matches": [
+            {
+                "slug": "carpal_tunnel_release",
+                "name": "Open Carpal Tunnel Release",
+                "entity_kind": "approach",
+                "approach": "open",
+                "confidence": 1.0,
+            },
+            {
+                "slug": "carpal_tunnel_release",
+                "name": "Endoscopic Carpal Tunnel Release",
+                "entity_kind": "approach",
+                "approach": "endoscopic",
+                "confidence": 1.0,
+            },
+        ] if requires_clarification else [],
+        "requires_clarification": requires_clarification,
+        "clarification_reason": clarification_reason,
+    }
+
+
+# A clarification option for a procedure sends back the typed text plus this clause, so
+# age, side and technique survive the tap. Same shape as the clients' "; planned approach: ".
+_PROCEDURE_CHOICE = re.compile(r";\s*planned procedure:\s*", re.I)
+
+
+def with_procedure_choice(prompt: str, name: str) -> str:
+    """The typed prompt plus the procedure picked from a clarification option."""
+    typed, _slug = split_procedure_choice(prompt)
+    return f"{typed}; planned procedure: {name}" if typed else name
+
+
+def split_procedure_choice(prompt: str) -> Tuple[str, Optional[str]]:
+    """(typed text, slug picked from a clarification option or None).
+
+    Only a registry display name counts as a choice; anything after it (a later
+    "using the <approach>") stays part of the text.
+    """
+    text = (prompt or "").strip()
+    marks = list(_PROCEDURE_CHOICE.finditer(text))
+    if not marks:
+        return text, None
+    before, after = text[:marks[-1].start()], text[marks[-1].end():]
+    for definition in sorted(REGISTRY, key=lambda d: -len(d.display_name)):
+        if re.match(re.escape(definition.display_name) + r"(?!\w)", after, re.I):
+            return (before + after[len(definition.display_name):]).strip(), definition.slug
+    return text, None
+
+
 def resolve_procedure(prompt: str, openai_client: Optional[Any] = None) -> Dict[str, Any]:
     """
     Multi-stage procedure resolver. Returns canonical slug + metadata.
@@ -467,6 +544,14 @@ def resolve_procedure(prompt: str, openai_client: Optional[Any] = None) -> Dict[
     """
     original = (prompt or "").strip()
     norm = _normalize(original)
+
+    # The resident already picked this procedure: nothing else in the text may override it.
+    _typed, chosen = split_procedure_choice(original)
+    if chosen == "carpal_tunnel_release":
+        return _resolve_carpal_tunnel(original, norm)  # open vs endoscopic still matters
+    if chosen:
+        return _result(original, chosen, "selected_option", 100.0, 1.0,
+                       matched_alias=_get_display_for_slug(chosen))
 
     # High-risk modifiers and high-frequency resident shorthand are routed
     # before the generic alias scorer. This prevents a broad alias such as
@@ -567,52 +652,7 @@ def resolve_procedure(prompt: str, openai_client: Optional[Any] = None) -> Dict[
     # open/endoscopic requests retain that identity without creating web-owned
     # pseudo-slugs.
     if re.search(r"\b(carpal tunnel (release|surgery)|ctr|ectr|octr)\b", norm):
-        requested_approach = None
-        entity_kind = "procedure"
-        requires_clarification = True
-        clarification_reason = (
-            "Choose open or endoscopic carpal tunnel release so approach-specific "
-            "preparation can be shown safely."
-        )
-        if "endoscopic" in norm or re.search(r"\bectr\b", norm):
-            requested_approach = "endoscopic"
-            entity_kind = "approach"
-            requires_clarification = False
-            clarification_reason = None
-        elif re.search(r"\b(open|mini open|octr)\b", norm):
-            requested_approach = "open"
-            entity_kind = "approach"
-            requires_clarification = False
-            clarification_reason = None
-
-        return {
-            "raw_query": original,
-            "procedure_slug": "carpal_tunnel_release",
-            "canonical_display_name": "Carpal Tunnel Release",
-            "entity_kind": entity_kind,
-            "requested_approach": requested_approach,
-            "match_method": "alias" if norm in {"ctr", "carpal tunnel release"} else "contains",
-            "match_score": 100.0 if norm in {"ctr", "carpal tunnel release"} else 95.0,
-            "confidence": 1.0 if norm in {"ctr", "carpal tunnel release"} else 0.95,
-            "suggested_matches": [
-                {
-                    "slug": "carpal_tunnel_release",
-                    "name": "Open Carpal Tunnel Release",
-                    "entity_kind": "approach",
-                    "approach": "open",
-                    "confidence": 1.0,
-                },
-                {
-                    "slug": "carpal_tunnel_release",
-                    "name": "Endoscopic Carpal Tunnel Release",
-                    "entity_kind": "approach",
-                    "approach": "endoscopic",
-                    "confidence": 1.0,
-                },
-            ] if requires_clarification else [],
-            "requires_clarification": requires_clarification,
-            "clarification_reason": clarification_reason,
-        }
+        return _resolve_carpal_tunnel(original, norm)
 
     print("ANATOMY INPUT:", original)
 
