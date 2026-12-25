@@ -220,6 +220,15 @@ def _revision_to_reverse(text: str) -> bool:
                           rf"|\b{_SHOULDER_ARTHROPLASTY} (?:shoulder )?(?:arthroplasty )?(?:revision|redo)\b(?! (?:cuff|rotator|rcr))", text))
 
 
+# "RSA for failed cuff repair": the cuff repair failed, so this is a primary reverse.
+_EARLIER_CUFF = re.compile(r"\b(?:failed|revision|redo)(?: (?:failed|revision|redo|prior|previous|left|right|arthroscopic|open|massive))*"
+                           r" (?:rotator cuff|cuff|rcr)\b(?: repairs?\b)?")
+
+
+def _without_earlier_cuff(brief: Dict[str, Any], text: str) -> str:
+    return _EARLIER_CUFF.sub("cuff", text) if brief.get("slug") == "reverse_shoulder_arthroplasty" else text
+
+
 def pick_variant(brief: Dict[str, Any], prompt: str,
                  approach_name: Optional[str] = None) -> Tuple[Dict[str, Any], bool]:
     """(variant, matched): the variant the prompt names, else the one matching
@@ -234,7 +243,7 @@ def pick_variant(brief: Dict[str, Any], prompt: str,
         from procedure_registry import carpal_tunnel_technique
 
         prompt = carpal_tunnel_technique(prompt)[1]  # leave out the earlier operation
-    text = " " + " ".join(_words(prompt)) + " "
+    text = _without_earlier_cuff(brief, " " + " ".join(_words(prompt)) + " ")
     variants = brief.get("variants") or []
     if brief.get("slug") == "reverse_shoulder_arthroplasty" and _revision_to_reverse(text):
         for v in variants:
@@ -281,7 +290,7 @@ def uncovered_words(brief: Dict[str, Any], variant: Dict[str, Any], prompt: str)
     revisions covers "redo" and "failed" too.
     """
     text = " ".join(_words(prompt)).replace("re do", "redo")
-    text = _FAILED_NONOP.sub(" ", _NOT_ASKED.sub(" ", text))
+    text = _without_earlier_cuff(brief, _FAILED_NONOP.sub(" ", _NOT_ASKED.sub(" ", text)))
     asked = [w.removesuffix("s") for w in dict.fromkeys(_ASKED_RE.findall(text))]
     if not asked:
         return []
