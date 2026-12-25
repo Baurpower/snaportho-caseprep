@@ -28,6 +28,21 @@ class ShoulderHemiTests(unittest.IsolatedAsyncioTestCase):
                 self.assertEqual(case_brief(events)["selected_variant_id"], "revision_to_rsa")
         self.assertEqual(resolve("hemi for proximal humerus fracture")["procedure_slug"], "proximal_humerus_fracture_orif")
 
+    async def test_a_stated_revision_outranks_the_tapped_approach(self):
+        for prompt in ("failed hemi to rTSA", "hemi to reverse conversion", "failed TSA to reverse", "revision RSA",
+                       "revision reverse shoulder", "RSA revision"):
+            for approach in ("Deltopectoral approach to the proximal humerus", "Anterolateral / superolateral deltoid split"):
+                with self.subTest(prompt=prompt, approach=approach):
+                    payload = case_brief(await stream(f"{prompt} using the {approach}", [_row("x", approach)]))
+                    self.assertEqual((payload["selected_variant_id"], payload["variant_matched"]), ("revision_to_rsa", True))
+
+    async def test_primary_reverse_still_follows_the_approach(self):
+        approach = "Anterolateral / superolateral deltoid split"
+        for prompt in ("RSA", "RSA, not a revision", "RSA, prior revision ACL"):
+            with self.subTest(prompt=prompt):
+                payload = case_brief(await stream(f"{prompt} using the {approach}", [_row("x", approach)]))
+                self.assertEqual(payload["selected_variant_id"], "superolateral")
+
     def test_hip_hemi_is_unchanged(self):
         for prompt in ("hemi", "hip hemi", "bipolar hemi", "failed hemi", "hemi for femoral neck fracture",
                        "hip hemi, reverse obliquity fracture", "cemented hemi reverse trendelenburg",

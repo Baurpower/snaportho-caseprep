@@ -207,6 +207,19 @@ def _approach_variant(variants: List[Dict[str, Any]], default: Dict[str, Any],
     return variants[ranked[0][1]]
 
 
+_SHOULDER_ARTHROPLASTY = r"(?:hemi(?:arthroplasty)?|a?tsa|r?tsa|rsa|reverse|total shoulder|shoulder arthroplasty)"
+
+
+def _revision_to_reverse(text: str) -> bool:
+    """A shoulder replacement is being revised. This decides the version ahead of the
+    approach: "failed hemi to rTSA" tied with the word "deltopectoral" once one was tapped."""
+    if re.search(r"\b(?:hemi(?:arthroplasty)?|a?tsa|total shoulder)\b.*\b(?:to|into) (?:an? )?(?:reverse|rsa|rtsa)\b"
+                 r"|\bfailed hemi", text):
+        return True
+    return bool(re.search(rf"(?<!not )(?<!not a )(?<!no )(?<!non )\b(?:revision|redo) (?:(?:left|right) )?{_SHOULDER_ARTHROPLASTY}\b"
+                          rf"|\b{_SHOULDER_ARTHROPLASTY} (?:shoulder )?(?:arthroplasty )?(?:revision|redo)\b(?! (?:cuff|rotator|rcr))", text))
+
+
 def pick_variant(brief: Dict[str, Any], prompt: str,
                  approach_name: Optional[str] = None) -> Tuple[Dict[str, Any], bool]:
     """(variant, matched): the variant the prompt names, else the one matching
@@ -221,12 +234,12 @@ def pick_variant(brief: Dict[str, Any], prompt: str,
         from procedure_registry import carpal_tunnel_technique
 
         prompt = carpal_tunnel_technique(prompt)[1]  # leave out the earlier operation
-    if brief.get("slug") == "reverse_shoulder_arthroplasty" and re.search(
-            r"\b(?:hemi(?:arthroplasty)?|tsa|total shoulder)\b", " ".join(_words(prompt))) and re.search(
-            r"\b(?:to|into) (?:an? )?(?:reverse|rsa|rtsa)\b|\bfailed hemi", " ".join(_words(prompt))):
-        prompt += " conversion to reverse"  # "failed hemi to rTSA": the version's own term
     text = " " + " ".join(_words(prompt)) + " "
     variants = brief.get("variants") or []
+    if brief.get("slug") == "reverse_shoulder_arthroplasty" and _revision_to_reverse(text):
+        for v in variants:
+            if v.get("id") == "revision_to_rsa":
+                return v, True
     scored = [(_term_hits(text, _specific_terms(brief, v.get("match_terms"))), i) for i, v in enumerate(variants)]
     best = max(scored, key=lambda s: (s[0], -s[1]), default=((0, 0), 0))
     default = next((v for v in variants if v.get("is_default")), variants[0])

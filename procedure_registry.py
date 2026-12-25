@@ -747,17 +747,48 @@ def _revision_arthroplasty(original: str, result: Dict[str, Any]) -> Dict[str, A
     return result
 
 
+# A tapped approach arrives as "<prompt> using the <approach name>".
+_TAPPED_APPROACH = re.compile(r"^(?P<typed>.+\S)\s+using the\s+(?P<approach>.+)$", re.I | re.S)
+_OPERATION_WORD = re.compile(
+    r"\b(?:orif|crpp|arthroplasty|replacement|hemi\w*|tha|tka|tsa|rsa|rtsa|uka|revision|release|repair|reconstruction"
+    r"|fusion|arthrodesis|pinning|fixation|scope)\b", re.I)
+# Tapping a nail entry on a shaft fracture does choose another brief.
+_NAILED_INSTEAD = {("femoral_shaft_fracture_orif", "femoral_shaft_im_nail"), ("humeral_shaft_fracture_orif", "humerus_im_nail"),
+                   ("tibial_shaft_fracture_orif", "tibial_shaft_im_nail")}
+
+
+def _typed_operation(original: str) -> Optional[Dict[str, Any]]:
+    """The certain result of the text before a tapped approach, else None."""
+    match = _TAPPED_APPROACH.match(original)
+    if not match or _OPERATION_WORD.search(match["approach"]):
+        return None
+    typed = resolve_procedure(match["typed"])
+    if not typed.get("procedure_slug") or typed.get("requires_clarification"):
+        return None
+    # "ankle ORIF not trimalleolar" matched the operation it rules out.
+    names = set(_normalize(f"{typed.get('matched_alias') or ''} {_get_display_for_slug(typed['procedure_slug'])}").split())
+    if any(m[1] in names for m in re.finditer(r"\b(?:not|non|without) (?:an? )?(\w+)", _normalize(match["typed"]))):
+        return None
+    return typed
+
+
 def resolve_procedure(prompt: str, openai_client: Optional[Any] = None) -> Dict[str, Any]:
     """
     Multi-stage procedure resolver. Returns canonical slug + metadata.
     Router/playbook downstream MUST use only the returned procedure_slug (never raw prompt).
     """
     original = (prompt or "").strip()
-    result = _resolve_procedure(original, openai_client)
+    typed = _typed_operation(original)
+    result = _resolve_procedure(original, None if typed else openai_client)
     # A brief picked from the question's options is not asked about again.
     if split_procedure_choice(original)[1]:
         return result
-    return _ask_hip_approach(original, _revision_arthroplasty(original, _shoulder_hemi(original, result)))
+    result = _ask_hip_approach(original, _revision_arthroplasty(original, _shoulder_hemi(original, result)))
+    if typed and typed["procedure_slug"] not in _THA_SLUGS and typed["procedure_slug"] != result.get("procedure_slug") \
+            and (typed["procedure_slug"], result.get("procedure_slug")) not in _NAILED_INSTEAD:
+        # "RSA using the Deltopectoral approach to the proximal humerus" is not a fracture case.
+        return {**typed, "raw_query": original}
+    return result
 
 
 def _resolve_procedure(original: str, openai_client: Optional[Any]) -> Dict[str, Any]:
