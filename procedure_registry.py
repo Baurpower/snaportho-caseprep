@@ -643,6 +643,51 @@ def _ask_hip_approach(original: str, result: Dict[str, Any]) -> Dict[str, Any]:
     )
 
 
+# "Total knee revision", "redo THA", "failed left TKA": the replacement itself is being
+# revised. "TKA after failed HTO" and "THA failed injections" are still primary cases, so
+# the word has to belong to the replacement, not just appear in the prompt.
+_REPLACEMENT = {
+    "revision_tka": r"(?:tka|tkr|total knee(?: arthroplasty| replacement)?|knee (?:arthroplasty|replacement))",
+    "revision_tha": r"(?:tha|thr|total hip(?: arthroplasty| replacement)?|hip (?:arthroplasty|replacement))",
+}
+_REVISED = r"(?:revisions?|revised?|redo|failed|failing)"
+_REPLACEMENT_DETAIL = (
+    r"(?:(?:of|a|an|the|his|her|left|right|l|r|lt|rt|bilateral|prior|previous|old|primary|painful|loose|stiff|unstable"
+    r"|infected|aseptic|cemented|uncemented|cementless|direct|anterior|posterior|lateral|anterolateral|posterolateral) )*"
+)
+# After the replacement, "revision" may start another operation ("TKA, revision ACL years ago").
+_OTHER_OPERATION = r"(?:acl|pcl|mcl|meniscus|orif|fixation|hto|osteotomy|uka|uni|hemi|scope|instruments?|implants? available)"
+# After it, "failed" usually introduces nonoperative care, so only these may follow.
+_FAILED_AFTER = (r"(?:failed|failing)(?: (?:due|from|because|secondary|with|using|loose|loosening|aseptic|cup|stem|liner|poly"
+                 r"|components?|implants?)\b|$)")
+
+
+def _revision_arthroplasty(original: str, result: Dict[str, Any]) -> Dict[str, Any]:
+    """Send a revision, redo or failed THA/TKA to the revision brief instead of the primary one."""
+    slug = result.get("procedure_slug")
+    target = "revision_tka" if slug == "tka" else "revision_tha" if slug in _THA_SLUGS else None
+    if target is None or target not in SLUG_TO_DEF:
+        return result
+    text = " ".join(re.sub(r"[^a-z0-9]+", " ", original.lower()).split()).replace("re do ", "redo ")
+    if re.search(r"\b(?:hip|tha|thr)\b", text) and re.search(r"\b(?:knee|tka|tkr)\b", text):
+        return result  # both joints: the word may belong to either
+    joint = _REPLACEMENT[target]
+    several = len(re.findall(rf"\b{joint}\b", text)) > 1
+    for match in re.finditer(
+            rf"\b(?:{_REVISED} {_REPLACEMENT_DETAIL}{joint}"
+            rf"|{joint} (?:(?:direct|anterior|posterior|lateral|approach) )*"
+            rf"(?:(?:revisions?|revised|redo)(?! {_OTHER_OPERATION})|{_FAILED_AFTER}))\b", text):
+        before = text[:match.start()].rstrip()
+        within = match.group(0)
+        if re.search(r"\b(?:not|no|non|never|without|possible|contralateral|other side)(?: (?:a|an|any|prior|previous|left|right))*$", before):
+            continue
+        # "left TKA, prior right revision TKA": the earlier one is history.
+        if several and re.search(r"\b(?:prior|previous|history of|hx of|s p|status post)(?: (?:left|right))*$", before):
+            continue
+        return _result(original, target, "modifier_alias", 100.0, 1.0, matched_alias=within)
+    return result
+
+
 def resolve_procedure(prompt: str, openai_client: Optional[Any] = None) -> Dict[str, Any]:
     """
     Multi-stage procedure resolver. Returns canonical slug + metadata.
@@ -651,7 +696,9 @@ def resolve_procedure(prompt: str, openai_client: Optional[Any] = None) -> Dict[
     original = (prompt or "").strip()
     result = _resolve_procedure(original, openai_client)
     # A brief picked from the question's options is not asked about again.
-    return result if split_procedure_choice(original)[1] else _ask_hip_approach(original, result)
+    if split_procedure_choice(original)[1]:
+        return result
+    return _ask_hip_approach(original, _revision_arthroplasty(original, result))
 
 
 def _resolve_procedure(original: str, openai_client: Optional[Any]) -> Dict[str, Any]:
