@@ -1,0 +1,619 @@
+{
+ "about": "Which brief versions describe each approach the picker can select. [] = none of them; ['*'] = every version. An approach that is not listed gets no mismatch notice. Reviewed pair by pair against the brief text on 2026-12-24 (by AI, not a surgeon).",
+ "procedures": {
+  "distal_radius_fracture_orif": {
+   "approach_wrist_dorsal": [
+    "dorsal_plate"
+   ],
+   "approach_wrist_volar_distal_henry": [
+    "volar_locking_plate",
+    "volar_ulnar_lunate_facet"
+   ],
+   "distal_radius_radial_styloid_direct": [
+    "radial_styloid"
+   ],
+   "distal_radius_ulnar_palmar": [
+    "volar_ulnar_lunate_facet"
+   ],
+   "distal_ulna_direct_ulnar": [],
+   "distal_radius_modified_henry": [
+    "volar_locking_plate",
+    "volar_ulnar_lunate_facet"
+   ],
+   "distal_radius_dorsal_spanning_plate": [
+    "dorsal_bridge_plate"
+   ]
+  },
+  "hip_hemiarthroplasty": {
+   "approach_lower_ext_hip_posterior_moore_southern": [
+    "posterior_approach"
+   ],
+   "lateral_hardinge_hip": [
+    "cemented",
+    "uncemented"
+   ],
+   "hip_anterior_smith_petersen": [],
+   "hip_anterolateral_watson_jones": [],
+   "hip_periprosthetic_direct_lateral_hardinge": [
+    "cemented",
+    "uncemented"
+   ]
+  },
+  "tha_anterior": {
+   "hip_periprosthetic_direct_anterior": [
+    "*"
+   ]
+  },
+  "femoral_shaft_fracture_orif": {
+   "approach_lower_ext_thigh_lateral": [
+    "open_lateral_plate"
+   ],
+   "femur_antegrade_trochanteric_entry": [],
+   "distal_femur_medial_parapatellar": [],
+   "femur_retrograde_nailing_entry": [],
+   "pediatric_femur_retrograde_esin_entries": [],
+   "pediatric_femur_lateral_entry_rigid_nail": [],
+   "pediatric_femoral_shaft_submuscular_mio": [
+    "mipo_bridge"
+   ],
+   "pediatric_femoral_shaft_external_fixator_safe_zones": [],
+   "femoral_shaft_lateral_mipo": [
+    "mipo_bridge"
+   ],
+   "pediatric_femoral_shaft_lateral_open": [
+    "open_lateral_plate"
+   ],
+   "femoral_shaft_lateral_open": [
+    "open_lateral_plate"
+   ],
+   "femoral_shaft_external_fixator_pin_locations": [],
+   "femur_antegrade_piriformis_entry": [],
+   "femur_lateral_shaft_periprosthetic": [
+    "open_lateral_plate"
+   ]
+  },
+  "humeral_shaft_fracture_orif": {
+   "approach_humerus_anterolateral_distal": [
+    "anterolateral_prox_mid"
+   ],
+   "approach_humerus_posterior_triceps_split": [
+    "posterior_triceps_split"
+   ],
+   "humeral_shaft_pediatric_anterolateral": [
+    "anterolateral_prox_mid"
+   ],
+   "humeral_shaft_lateral": [],
+   "humeral_shaft_retrograde_nailing_entry": [],
+   "humeral_shaft_posterior_triceps_sparing": [
+    "posterior_triceps_split"
+   ],
+   "humeral_shaft_limited_anterior_mio": [],
+   "humeral_shaft_pediatric_posterior": [
+    "posterior_triceps_split"
+   ],
+   "humeral_shaft_pin_safe_zones": [],
+   "humerus_percutaneous_pin_safe_zones": [],
+   "humeral_shaft_extended_deltopectoral": [
+    "anterolateral_prox_mid"
+   ],
+   "humeral_shaft_posterior_triceps_split": [
+    "posterior_triceps_split"
+   ],
+   "humeral_shaft_antegrade_transdeltoid_entry": [],
+   "humeral_shaft_mio_transdeltoid_lateral": []
+  },
+  "scfe_pinning": {
+   "proximal_femur_surgical_hip_dislocation": [
+    "modified_dunn"
+   ]
+  },
+  "tibial_shaft_fracture_orif": {
+   "tibial_shaft_posteromedial": [],
+   "tibial_shaft_lateral_parapatellar_nail": [],
+   "tibial_shaft_anteromedial": [
+    "plate_distal"
+   ],
+   "tibial_shaft_mipo_lateral": [],
+   "tibia_wire_schanz_safe_zones": [],
+   "tibia_suprapatellar_nail_entry": [
+    "nail_midshaft",
+    "open_im_nail"
+   ],
+   "tibial_shaft_mipo_medial": [],
+   "tibial_shaft_anterolateral": [
+    "anterolateral_plate"
+   ],
+   "tibial_shaft_posterolateral": [],
+   "tibial_shaft_pin_safe_zones": [],
+   "tibial_shaft_medial_parapatellar_nail": []
+  },
+  "reverse_shoulder_arthroplasty": {
+   "approach_shoulder_deltopectoral": [
+    "deltopectoral",
+    "proximal_humerus_fracture",
+    "glenoid_bone_loss",
+    "revision_to_rsa"
+   ],
+   "approach_shoulder_lateral_deltoid_split": [
+    "superolateral"
+   ],
+   "proximal_humerus_deltopectoral": [
+    "deltopectoral",
+    "proximal_humerus_fracture",
+    "glenoid_bone_loss",
+    "revision_to_rsa"
+   ]
+  },
+  "distal_femur_fracture_orif": {
+   "distal_femur_lateral_anterolateral": [
+    "extra_articular"
+   ],
+   "distal_femur_swashbuckler": [],
+   "distal_femur_medial_parapatellar": [
+    "partial_articular"
+   ],
+   "distal_femur_lateral_parapatellar": [
+    "complete_articular",
+    "partial_articular"
+   ],
+   "knee_pp_retrograde_femoral_nailing": [],
+   "femur_retrograde_nailing_entry": [],
+   "knee_pp_medial_distal_femur": [],
+   "knee_arthroscopic_distal_femur_fracture": [],
+   "knee_pp_mio_distal_femur": [
+    "extra_articular"
+   ],
+   "distal_femur_lateral_mipo": [
+    "extra_articular"
+   ],
+   "knee_pp_lateral_anterolateral_distal_femur": [
+    "extra_articular"
+   ]
+  },
+  "pelvis_ring_fracture_orif": {
+   "spine_sacrum_posterior_paramedian": [
+    "vertical_sacral"
+   ],
+   "pelvic_ring_posterior_si": [
+    "posterior_sacroiliac",
+    "lc2_crescent"
+   ],
+   "pelvic_ring_anterior_iliac_si": [
+    "posterior_sacroiliac",
+    "lc2_crescent"
+   ],
+   "spine_sacrum_posterior_midline": [
+    "vertical_sacral"
+   ],
+   "pelvic_ring_posterior_sacrum": [
+    "vertical_sacral",
+    "posterior_sacroiliac"
+   ],
+   "pelvic_ring_pubic_symphysis": [
+    "anterior_symphysis",
+    "vertical_sacral"
+   ]
+  },
+  "supracondylar_humerus_fracture_pediatric": {
+   "pediatric_distal_humerus_medial": [
+    "extension_crpp",
+    "flexion",
+    "gartland_iv"
+   ],
+   "pediatric_distal_humerus_anterior_neurovascular": [
+    "pulseless"
+   ]
+  },
+  "hallux_valgus_correction": {
+   "foot_hallux_medial": [
+    "distal_chevron",
+    "proximal_osteotomy"
+   ],
+   "metatarsal_first_dorsal": [],
+   "foot_proximal_phalanx_dorsal": [],
+   "foot_first_mtpj_dorsal": [
+    "first_mtp_arthrodesis"
+   ],
+   "metatarsal_first_medial": [
+    "distal_chevron",
+    "proximal_osteotomy"
+   ]
+  },
+  "acetabulum_fracture_orif_anterior": {
+   "approach_lower_ext_pelvis_acetabulum_anterior_ilioinguinal": [
+    "*"
+   ],
+   "hip_asis_osteotomy": [],
+   "acetabulum_anterior_intrapelvic_modified_stoppa": [
+    "acpht_quadrilateral"
+   ],
+   "acetabulum_extended_iliofemoral": [],
+   "hip_anterior_intrapelvic_acetabulum": [
+    "acpht_quadrilateral"
+   ],
+   "hip_ilioinguinal_acetabulum": [
+    "*"
+   ]
+  },
+  "acetabulum_fracture_orif_posterior": {
+   "approach_lower_ext_pelvis_acetabulum_posterior_kocher_langenbeck": [
+    "*"
+   ],
+   "hip_periprosthetic_kocher_langenbeck": [
+    "*"
+   ],
+   "acetabulum_extended_iliofemoral": [],
+   "acetabulum_trochanteric_flip_osteotomy": []
+  },
+  "monteggia_fracture_orif": {
+   "forearm_radial_shaft_dorsal_thompson": [],
+   "proximal_forearm_boyd": [],
+   "proximal_forearm_posterolateral": [
+    "posterior_fracture_dislocation"
+   ],
+   "forearm_pediatric_ulna_subcutaneous": [
+    "*"
+   ],
+   "forearm_proximal_speed_boyd": []
+  },
+  "trimalleolar_ankle_orif": {
+   "distal_tibia_posterolateral": [
+    "posterolateral_prone",
+    "complicated_diabetic"
+   ],
+   "malleolus_medial_anterior": [
+    "*"
+   ],
+   "malleolus_posteromedial": [
+    "posteromedial",
+    "complicated_diabetic"
+   ],
+   "distal_tibia_posteromedial": [
+    "posteromedial",
+    "complicated_diabetic"
+   ],
+   "malleolus_posterolateral_volkmann": [
+    "posterolateral_prone",
+    "complicated_diabetic"
+   ],
+   "malleolus_lateral_fibula": [
+    "posteromedial",
+    "supine_small_fragment",
+    "complicated_diabetic"
+   ]
+  },
+  "pilon_ankle_fracture_orif": {
+   "distal_tibia_direct_medial": [],
+   "distal_tibia_posterolateral": [
+    "posterior_pilon"
+   ],
+   "malleoli_pin_safe_zones": [],
+   "distal_tibia_anterolateral": [
+    "anterolateral"
+   ],
+   "distal_tibia_posteromedial": [
+    "posterior_pilon"
+   ],
+   "distal_tibia_schanz_screw_safe_zones": [],
+   "distal_tibia_anteromedial_anterolateral": [
+    "anterolateral",
+    "anteromedial"
+   ],
+   "pediatric_distal_tibia_fibula_pin_safe_zones": [],
+   "distal_tibia_anteromedial": [
+    "anteromedial"
+   ]
+  },
+  "calcaneus_fracture_orif": {
+   "calcaneus_mio_posterior": [
+    "tongue_type_percutaneous"
+   ],
+   "calcaneus_sinus_tarsi": [
+    "sinus_tarsi_percutaneous"
+   ],
+   "calcaneus_medial_sustentacular": [],
+   "calcaneus_mio_lateral": [],
+   "calcaneus_extensile_lateral": [
+    "sanders_ii_iii_extensile",
+    "sanders_iv_arthrodesis"
+   ]
+  },
+  "proximal_humerus_fracture_orif": {
+   "proximal_humerus_pediatric_anterolateral_mackenzie": [
+    "isolated_greater_tuberosity",
+    "valgus_impacted"
+   ],
+   "proximal_humerus_safe_zones": [],
+   "proximal_humerus_anterolateral_deltoid_split": [
+    "isolated_greater_tuberosity",
+    "valgus_impacted"
+   ],
+   "proximal_humerus_deltopectoral": [
+    "locking_plate_3_4_part",
+    "valgus_impacted",
+    "fracture_dislocation_head_split"
+   ],
+   "proximal_humerus_pediatric_deltopectoral": [
+    "locking_plate_3_4_part",
+    "valgus_impacted",
+    "fracture_dislocation_head_split"
+   ],
+   "proximal_humerus_pediatric_transdeltoid": [
+    "isolated_greater_tuberosity",
+    "valgus_impacted"
+   ]
+  },
+  "radial_head_fracture_orif": {
+   "proximal_forearm_anterior": [],
+   "forearm_lateral_proximal_radius": [
+    "*"
+   ],
+   "proximal_forearm_lateral_kocher_kaplan": [
+    "*"
+   ],
+   "forearm_pediatric_lateral_kocher": [
+    "*"
+   ]
+  },
+  "olecranon_fracture_orif": {
+   "proximal_forearm_posterior_ulna": [
+    "*"
+   ]
+  },
+  "both_bone_forearm_fracture_orif": {
+   "ulna_intramedullary_nailing_olecranon_entry": [],
+   "forearm_radius_intramedullary_nailing_entry": [],
+   "forearm_radial_shaft_dorsal_thompson": [
+    "proximal_third"
+   ],
+   "forearm_pediatric_thompson": [
+    "proximal_third"
+   ],
+   "forearm_pin_safe_zones": [],
+   "forearm_druj_posterior_anterior": [],
+   "forearm_pediatric_pin_safe_zones": [],
+   "forearm_pediatric_radius_esin_entry": [],
+   "proximal_forearm_pin_safe_zones": [],
+   "forearm_pediatric_ulna_subcutaneous": [
+    "*"
+   ],
+   "ulnar_shaft_direct_subcutaneous": [
+    "*"
+   ],
+   "forearm_combined_posterior_radius_ulna": [],
+   "radius_anterior_henry": [
+    "*"
+   ],
+   "forearm_pediatric_radius_anterior_henry": [
+    "*"
+   ],
+   "forearm_pediatric_ulna_esin_entries": []
+  },
+  "carpal_tunnel_release": {
+   "approach_wrist_carpal_tunnel": [
+    "open_elective",
+    "acute_drf"
+   ],
+   "approach_wrist_carpal_tunnel_endoscopic": [
+    "endoscopic"
+   ]
+  },
+  "patella_fracture_orif": {
+   "patella_midaxial_longitudinal": [
+    "*"
+   ]
+  },
+  "tibial_plateau_fracture_orif": {
+   "tibia_straight_lateral_proximal_fibula": []
+  },
+  "clavicle_fracture_orif": {
+   "clavicle_anterior_mipo": [
+    "midshaft_mipo"
+   ],
+   "clavicle_anterior_open": [
+    "midshaft_plate",
+    "nonunion"
+   ],
+   "clavicle_intramedullary_nailing": [],
+   "clavicle_superior_open": [
+    "midshaft_plate",
+    "nonunion",
+    "distal_clavicle"
+   ]
+  },
+  "scaphoid_fracture_orif": {
+   "scaphoid_palmar_minimally_invasive": [
+    "mini_palmar_minimal"
+   ],
+   "scaphoid_dorsal_open": [
+    "dorsal_proximal_pole"
+   ],
+   "scaphoid_palmar_open": [
+    "volar_waist_distal"
+   ]
+  },
+  "intertrochanteric_hip_fracture_orif": {
+   "approach_lower_ext_thigh_lateral": [
+    "shs"
+   ],
+   "femur_antegrade_trochanteric_entry": [
+    "short_cmn",
+    "long_cmn"
+   ],
+   "proximal_femur_limited_lateral_implant": [
+    "shs"
+   ],
+   "proximal_femur_cephalomedullary_nail_entry": [
+    "short_cmn",
+    "long_cmn"
+   ],
+   "proximal_femur_limited_lateral": [
+    "shs"
+   ],
+   "proximal_femur_nailing_entry": [
+    "short_cmn",
+    "long_cmn"
+   ]
+  },
+  "femoral_neck_fracture_orif_young": {
+   "hip_anterior_smith_petersen": [
+    "open_reduction"
+   ],
+   "hip_anterolateral_watson_jones": [],
+   "proximal_femur_lateral_trochanteric_flip": []
+  },
+  "revision_tha": {
+   "hip_periprosthetic_posterolateral": [
+    "*"
+   ],
+   "hip_trochanteric_osteotomy": [],
+   "hip_extended_trochanteric_osteotomy": [
+    "both_components_standard",
+    "bone_loss_paprosky_III_IV"
+   ]
+  },
+  "trigger_finger_release": {
+   "hand_a1_pulley_open": [
+    "*"
+   ]
+  },
+  "lisfranc_orif": {
+   "midfoot_navicular_cuneiform_dorsomedial": [
+    "*"
+   ],
+   "midfoot_cuboid_dorsolateral": [],
+   "foot_external_fixator_safe_zones": [],
+   "midfoot_navicular_cuneiform_medial_utility": [],
+   "midfoot_navicular_percutaneous": []
+  },
+  "acdf": {
+   "spine_anterior_cervical_c3_c7": [
+    "*"
+   ]
+  },
+  "perthes_disease_surgery": {
+   "proximal_femur_surgical_hip_dislocation": []
+  },
+  "metacarpal_fracture_orif": {
+   "hand_mcp_joint_volar": [],
+   "metacarpal_fifth_base_dorsoulnar": [
+    "boxers_neck",
+    "base_cmc_fx_dislocation"
+   ],
+   "metacarpal_dorsal_shaft": [
+    "shaft_oblique_unstable",
+    "transverse_shaft"
+   ],
+   "metacarpal_mcp_joint_dorsal": [],
+   "metacarpal_fifth_dorsoulnar": [
+    "boxers_neck",
+    "base_cmc_fx_dislocation"
+   ],
+   "metacarpal_second_radial": []
+  },
+  "periprosthetic_hip_fracture_orif": {
+   "approach_lower_ext_thigh_lateral": [
+    "b1",
+    "c",
+    "interprosthetic",
+    "b2_b3_revision"
+   ],
+   "hip_periprosthetic_kocher_langenbeck": [],
+   "hip_asis_osteotomy": [],
+   "hip_periprosthetic_iliofemoral_smith_petersen": [],
+   "hip_periprosthetic_posterolateral": [
+    "b2_b3_revision"
+   ],
+   "hip_periprosthetic_direct_anterior": [],
+   "hip_trochanteric_osteotomy": [],
+   "hip_periprosthetic_direct_lateral_hardinge": [],
+   "hip_anterior_intrapelvic_acetabulum": [],
+   "hip_ilioinguinal_acetabulum": [],
+   "hip_periprosthetic_anterolateral_watson_jones": [],
+   "hip_extended_trochanteric_osteotomy": [
+    "b2_b3_revision"
+   ],
+   "femur_lateral_shaft_periprosthetic": [
+    "b1",
+    "c",
+    "interprosthetic",
+    "b2_b3_revision"
+   ]
+  },
+  "wrist_arthroscopy_tfcc": {
+   "wrist_dorsal_arthroscopy_portals": [
+    "*"
+   ]
+  },
+  "boxers_fracture_orif": {
+   "metacarpal_fifth_dorsoulnar": [
+    "open_dorsoulnar",
+    "open_wound"
+   ]
+  },
+  "ankle_fracture_orif": {
+   "distal_tibia_posterolateral": [
+    "trimalleolar_pm"
+   ],
+   "malleolus_medial_anterior": [
+    "*"
+   ],
+   "malleolus_posteromedial": [],
+   "distal_tibia_posteromedial": [],
+   "malleolus_posterolateral_volkmann": [
+    "trimalleolar_pm"
+   ],
+   "malleolus_lateral_fibula": [
+    "*"
+   ]
+  },
+  "femoral_shaft_im_nail": {
+   "approach_lower_ext_thigh_lateral": [],
+   "femur_antegrade_trochanteric_entry": [
+    "antegrade"
+   ],
+   "distal_femur_medial_parapatellar": [],
+   "femur_retrograde_nailing_entry": [
+    "retrograde",
+    "neck_shaft"
+   ],
+   "pediatric_femur_retrograde_esin_entries": [],
+   "pediatric_femur_lateral_entry_rigid_nail": [
+    "antegrade"
+   ],
+   "pediatric_femoral_shaft_submuscular_mio": [],
+   "pediatric_femoral_shaft_external_fixator_safe_zones": [],
+   "femoral_shaft_lateral_mipo": [],
+   "pediatric_femoral_shaft_lateral_open": [],
+   "femoral_shaft_lateral_open": [],
+   "femoral_shaft_external_fixator_pin_locations": [],
+   "femur_antegrade_piriformis_entry": [
+    "antegrade"
+   ],
+   "femur_lateral_shaft_periprosthetic": []
+  },
+  "radial_shaft_fracture_orif": {
+   "radius_anterior_henry": [
+    "*"
+   ]
+  },
+  "ulnar_shaft_fracture_orif": {
+   "ulnar_shaft_direct_subcutaneous": [
+    "*"
+   ]
+  },
+  "distal_humerus_fracture_orif": {
+   "distal_humerus_posterior_paratricipital": [
+    "bicolumnar_no_anterior_comminution",
+    "single_column_extra_articular"
+   ],
+   "distal_humerus_posterior_triceps_split": [],
+   "distal_humerus_transolecranon": [
+    "anterior_comminution_osteotomy"
+   ],
+   "distal_humerus_posterior_triceps_elevating": [],
+   "distal_humerus_medial": [],
+   "distal_humerus_lateral_paraolecranon": []
+  }
+ }
+}

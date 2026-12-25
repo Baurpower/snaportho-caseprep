@@ -443,10 +443,11 @@ async def stream_caseprep_packet_v1_2(
                 board = case_briefs.load_board(slug)
                 brief = case_briefs.load_brief(slug)
                 if brief:
-                    selected_approach = (header.get("approach_coverage") or {}).get("approach_name")
+                    coverage = header.get("approach_coverage") or {}
+                    selected_id, selected_approach = coverage.get("approach_id"), coverage.get("approach_name")
                     variant, variant_matched = case_briefs.pick_variant(brief, typed, selected_approach)
-                    notice = case_briefs.uncovered_notice(brief, variant, typed)
-                    variant_matched = variant_matched and not notice
+                    variant_matched = variant_matched and not case_briefs.uncovered_notice(brief, variant, typed)
+                    notice = case_briefs.version_notice(brief, variant, typed, selected_id, selected_approach)
                     header["case_variant"] = variant.get("label")
                     header["case_variants"] = [v.get("label") for v in brief["variants"]]
                 elif not certified:
@@ -460,7 +461,8 @@ async def stream_caseprep_packet_v1_2(
             yield sse_event("header", {"case": data.get("case"), "header": header})
             if brief:
                 yield sse_event("section", _draft_section("case_brief", source="ai_brief", payload=case_briefs.brief_payload(
-                    brief, board, variant, variant_matched, certified=certified, prompt=typed)))
+                    brief, board, variant, variant_matched, certified=certified, prompt=typed,
+                    approach_id=selected_id, approach_name=selected_approach)))
             if brief and not certified:
                 # The brief is static: send the clinical body now instead of after live retrieval.
                 for section_id, items in case_briefs.brief_sections(brief, variant).items():

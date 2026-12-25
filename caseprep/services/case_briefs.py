@@ -308,6 +308,50 @@ def uncovered_notice(brief: Dict[str, Any], variant: Dict[str, Any], prompt: str
             f"You asked for {asked}, which it does not cover. Confirm the plan with your attending.")
 
 
+# ---------------------------------------------------------------- brief vs selected approach
+@lru_cache(maxsize=1)
+def _approach_fit() -> Dict[str, Dict[str, List[str]]]:
+    """{procedure: {approach_id: [versions that describe it]}}; see the file's "about"."""
+    try:
+        return json.loads((ROOT / "approach_fit.json").read_text(encoding="utf-8"))["procedures"]
+    except (OSError, ValueError, KeyError):
+        return {}
+
+
+def approach_notice(brief: Dict[str, Any], variant: Dict[str, Any], approach_id: Optional[str],
+                    approach_name: Optional[str]) -> Optional[str]:
+    """Says that this version describes another approach than the selected one.
+
+    Decided by the reviewed table, not by comparing names: "minimally invasive posterior"
+    and "percutaneous (Essex-Lopresti)" are one corridor, Boyd and Kocher are not. An
+    approach nobody reviewed gets no notice.
+    """
+    covering = _approach_fit().get(str(brief.get("slug")), {}).get(str(approach_id))
+    if covering is None or not approach_name or "*" in covering or variant.get("id") in covering:
+        return None
+    selected = re.sub(r"\s*\(periprosthetic[^)]*\)", "", approach_name).strip()
+    described = str(variant.get("approach_name") or ((brief.get("common") or {}).get("approach") or {}).get("name") or "")
+    # Drop editorial asides: "(default; dorsal variants use their own approach)".
+    described = re.sub(r"\s*\([^)]*(?:;|default|variant)[^)]*\)", "", described)
+    described = re.split(r"[;.] ", described)[0].strip().rstrip(".;")
+    text = f'Heads up: the selected approach is "{selected}", but this version describes a different one'
+    text += f": {described}. " if described else ". "
+    text += "Its setup, incision and exposure steps may not apply. "
+    other = next((v.get("label") for v in brief.get("variants") or [] if v.get("id") in covering), None)
+    return text + (f'Switch to the "{other}" version if it fits your case; it covers this approach.' if other
+                   else "No version of this brief covers it. Confirm the plan with your attending.")
+
+
+def version_notice(brief: Dict[str, Any], variant: Dict[str, Any], prompt: str,
+                   approach_id: Optional[str] = None, approach_name: Optional[str] = None) -> Optional[str]:
+    """Everything this version does not cover: what was asked for, then the approach."""
+    asked = uncovered_notice(brief, variant, prompt)
+    approach = approach_notice(brief, variant, approach_id, approach_name)
+    if asked and approach:
+        return f"{asked} Also, {approach.removeprefix('Heads up: ')}"
+    return asked or approach
+
+
 # ---------------------------------------------------------------- item helpers
 def _ids(slug: str, cites: Iterable[str]) -> List[str]:
     return [f"{SOURCE_PREFIX}:{slug}:{c}" for c in dict.fromkeys(cites or []) if c]
@@ -605,18 +649,20 @@ def _cited(node: Any, out: set) -> set:
 
 
 def brief_payload(brief: Dict[str, Any], board: Optional[Dict[str, Any]], variant: Dict[str, Any],
-                  matched: bool, *, certified: bool, prompt: str = "") -> Dict[str, Any]:
+                  matched: bool, *, certified: bool, prompt: str = "",
+                  approach_id: Optional[str] = None, approach_name: Optional[str] = None) -> Dict[str, Any]:
     """The whole brief for brief-first clients (``case_brief`` section, brief_version 1).
 
     Carries every variant so the client can switch locally, the evidence lines the brief
     cites (tap-to-source) and structured practice questions (tap-to-answer).
 
     Web and iOS open on this view and do not show the Essentials note there, so a version
-    that does not cover the request says so at the start of its ``your_case``.
+    that does not cover the request, or describes another approach than the selected one,
+    says so at the start of its ``your_case``.
     """
     variants = []
     for v in brief.get("variants") or []:
-        notice = uncovered_notice(brief, v, prompt)
+        notice = version_notice(brief, v, prompt, approach_id, approach_name)
         variants.append({**v, "your_case": f"{notice} {v.get('your_case') or ''}".strip()} if notice else v)
     cited = _cited([brief.get("common"), brief.get("variants")], set())
     evidence = brief.get("evidence") or {}
