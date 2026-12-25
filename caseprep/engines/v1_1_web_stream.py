@@ -309,7 +309,7 @@ async def stream_caseprep_packet(
     ):
         refine_task.cancel()
         decision = approach_prep["decision"]
-        yield protocol.clarification_event(identity, decision["message"], approach_options(
+        yield protocol.clarification_event(identity, "Which approach are you using?", approach_options(
             identity["canonical_slug"], prompt, decision["approaches"], show_all))
         warnings.append(graph_response.get("reason") or decision["selection_reason"])
         yield protocol.done_event(pipeline_status,

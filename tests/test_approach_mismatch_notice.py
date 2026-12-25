@@ -53,6 +53,15 @@ class MismatchNoticeTests(unittest.IsolatedAsyncioTestCase):
         self.assertIn("You asked for a revision", text)
         self.assertIn("selected approach is", text)
         self.assertEqual(text.count("Heads up"), 1)
+        self.assertEqual(text.count("Confirm the plan with your attending"), 1)
+
+    async def test_notice_is_also_sent_alone(self):
+        payload = case_brief(await stream("hip hemi using the Anterolateral hip approach (Watson-Jones)", HEMI))
+        stored = {v["id"]: v["your_case"] for v in case_briefs.load_brief("hip_hemiarthroplasty")["variants"]}
+        for variant in payload["variants"]:
+            self.assertEqual(variant["your_case"], f"{variant['notice']} {stored[variant['id']]}")
+        payload = case_brief(await stream("hip hemi using the Direct lateral hip approach (Hardinge/transgluteal)", HEMI))
+        self.assertNotIn("notice", next(v for v in payload["variants"] if v["id"] == "cemented"))
 
     async def test_stored_brief_is_untouched_and_no_approach_means_no_notice(self):
         await stream("hip hemi using the Anterolateral hip approach (Watson-Jones)", HEMI)
