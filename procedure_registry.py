@@ -460,13 +460,257 @@ def _result(
     }
 
 
+# "Open carpal tunnel release, prior endoscopic" names both techniques, but only one is
+# the operation being done. The resolver, approach selection and brief all use this.
+_CTR_WORDS = {"open": r"(?:mini )?open|octr", "endoscopic": r"endoscopic(?:ally)?|ectr"}
+_CTR_FILLER = r"(?: (?:a|an|the|to|for|left|right|prior|previous|failed|attempted|amenable|candidate|carpal|tunnel|release))*"
+# "endoscopic release, open palm wound": that "open" is the injury.
+_CTR_INJURY = r"(?! (?:(?!carpal|release|ctr)\w+ ){0,3}(?:fracture|fx|wound|injury)\b)"
+
+
+def _ctr_mentions(text: str, technique: str) -> List[Any]:
+    return list(re.finditer(rf"\b(?:{_CTR_WORDS[technique]})\b{_CTR_INJURY}", text))
+
+
+def _ctr_ruled_out(text: str, mention: Any) -> bool:
+    """This mention is an earlier operation, or one that is not being done."""
+    before, after = text[:mention.start()].rstrip(), text[mention.end():]
+    return bool(
+        re.search(rf"\b(?:prior|previous|previously|after|failed|status post|s p|history of|not|no|without|instead of|rather than){_CTR_FILLER}$", before)
+        or re.match(r"(?: (?:carpal|tunnel|release|was))* (?:done|failed|performed|previously|in \d{4}|\d+ (?:weeks?|months?|years?) ago)\b", after))
+
+
+def carpal_tunnel_technique(prompt: str) -> Tuple[Optional[str], str]:
+    """(technique, prompt without the other technique's words) when both are named.
+
+    The technique is None, and the prompt unchanged, when only one or neither is named,
+    or when the wording does not say which is being done.
+    """
+    text = " ".join(re.sub(r"[^a-z0-9]+", " ", (prompt or "").lower()).split())
+    if not all(re.search(rf"\b(?:{words})\b", text) for words in _CTR_WORDS.values()):
+        return None, prompt
+    technique = None
+    tapped = re.search(r" using the (open|endoscopic) carpal tunnel (?:release|approach)$", text)
+    converted = re.search(r"\b(possible |may |might )?(?:convert(?:ed)?|conversion) to (?:an? )?(open|octr|endoscopic|ectr)\b(.*)", text)
+    if tapped:
+        technique = tapped.group(1)
+    elif converted:
+        target = "open" if converted.group(2) in ("open", "octr") else "endoscopic"
+        planned = not (converted.group(1) or re.search(r"\b(?:if|prn|as needed|possible)\b", converted.group(3)))
+        technique = target if planned else ("endoscopic" if target == "open" else "open")
+    else:
+        current = [t for t in _CTR_WORDS if any(not _ctr_ruled_out(text, m) for m in _ctr_mentions(text, t))]
+        technique = current[0] if len(current) == 1 else None
+    if technique is None:
+        return None, prompt
+    other = _CTR_WORDS["endoscopic" if technique == "open" else "open"].replace("(?:mini )?", "(?:mini[ -])?")
+    return technique, re.sub(rf"\b(?:(?:not|no|without)\s+)?(?:{other})\b", " ", prompt, flags=re.I)
+
+
+def _resolve_carpal_tunnel(original: str, norm: str) -> Dict[str, Any]:
+    technique, _ = carpal_tunnel_technique(original)
+    both_named = all(re.search(rf"\b(?:{words})\b", norm) for words in _CTR_WORDS.values())
+    requested_approach = None
+    entity_kind = "procedure"
+    requires_clarification = True
+    clarification_reason = (
+        "Choose open or endoscopic carpal tunnel release so approach-specific "
+        "preparation can be shown safely."
+    )
+    if both_named and technique is None:
+        pass  # "open vs endoscopic": ask
+    elif technique == "endoscopic" or (technique is None and ("endoscopic" in norm or re.search(r"\bectr\b", norm))):
+        requested_approach = "endoscopic"
+        entity_kind = "approach"
+        requires_clarification = False
+        clarification_reason = None
+    elif technique == "open" or re.search(r"\b(open|mini open|octr)\b", norm):
+        requested_approach = "open"
+        entity_kind = "approach"
+        requires_clarification = False
+        clarification_reason = None
+
+    return {
+        "raw_query": original,
+        "procedure_slug": "carpal_tunnel_release",
+        "canonical_display_name": "Carpal Tunnel Release",
+        "entity_kind": entity_kind,
+        "requested_approach": requested_approach,
+        "match_method": "alias" if norm in {"ctr", "carpal tunnel release"} else "contains",
+        "match_score": 100.0 if norm in {"ctr", "carpal tunnel release"} else 95.0,
+        "confidence": 1.0 if norm in {"ctr", "carpal tunnel release"} else 0.95,
+        "suggested_matches": [
+            {
+                "slug": "carpal_tunnel_release",
+                "name": "Open Carpal Tunnel Release",
+                "entity_kind": "approach",
+                "approach": "open",
+                "confidence": 1.0,
+            },
+            {
+                "slug": "carpal_tunnel_release",
+                "name": "Endoscopic Carpal Tunnel Release",
+                "entity_kind": "approach",
+                "approach": "endoscopic",
+                "confidence": 1.0,
+            },
+        ] if requires_clarification else [],
+        "requires_clarification": requires_clarification,
+        "clarification_reason": clarification_reason,
+    }
+
+
+# A clarification option for a procedure sends back the typed text plus this clause, so
+# age, side and technique survive the tap. Same shape as the clients' "; planned approach: ".
+_PROCEDURE_CHOICE = re.compile(r";\s*planned procedure:\s*", re.I)
+
+
+def with_procedure_choice(prompt: str, name: str) -> str:
+    """The typed prompt plus the procedure picked from a clarification option."""
+    typed, _slug = split_procedure_choice(prompt)
+    return f"{typed}; planned procedure: {name}" if typed else name
+
+
+def split_procedure_choice(prompt: str) -> Tuple[str, Optional[str]]:
+    """(typed text, slug picked from a clarification option or None).
+
+    Only a registry display name counts as a choice; anything after it (a later
+    "using the <approach>") stays part of the text.
+    """
+    text = (prompt or "").strip()
+    marks = list(_PROCEDURE_CHOICE.finditer(text))
+    if not marks:
+        return text, None
+    before, after = text[:marks[-1].start()], text[marks[-1].end():]
+    for definition in sorted(REGISTRY, key=lambda d: -len(d.display_name)):
+        if re.match(re.escape(definition.display_name) + r"(?!\w)", after, re.I):
+            return (before + after[len(definition.display_name):]).strip(), definition.slug
+    return text, None
+
+
+# Total hip approaches we have no brief for. "tha" is an alias of the posterior packet, so
+# these used to be served posterior prep as if it fit. "able" is also an ordinary word:
+# it counts only next to a hip or approach word, or in capitals, and never as "able to".
+_NEGATED = r"(?<!\bnon )(?<!\bnot )(?<!\bno )(?<!\bwithout )"
+_HIP_WORD = r"(?:tha|total hip|hip replacement|hip arthroplasty)"
+_UNSUPPORTED_HIP_APPROACHES = (
+    ("Watson-Jones", re.compile(_NEGATED + r"\bwatson jones\b")),
+    ("anterolateral", re.compile(_NEGATED + r"\bantero ?lateral\b")),
+    ("ABLE", re.compile(
+        rf"{_NEGATED}\bable(?= (?:approach|technique|{_HIP_WORD})\b)"
+        rf"|(?:\b(?:{_HIP_WORD}|via|using|through|with|by) )able\b(?! (?:to|bodied)\b)")),
+)
+_ABLE_CAPITALS = re.compile(r"\bABLE\b(?!\s+(?i:to|bodied)\b)")
+_NAMED_HIP_APPROACH = re.compile(
+    _NEGATED + r"\b(?:posterior|posterolateral|moore|southern|direct anterior|da|smith peters[eo]n|hueter"
+    r"|hardinge|direct lateral|lateral)\b(?! (?:decubitus|position\w*|wall|column|precautions)\b)")
+_THA_SLUGS = {"tha_posterior", "tha_anterior", "tha_lateral"}
+
+
+def _unsupported_hip_approach(original: str) -> Optional[str]:
+    """The total hip approach the prompt names that has no brief, unless it also names one that does."""
+    text = _normalize(original)
+    named, rest = None, text
+    for label, pattern in _UNSUPPORTED_HIP_APPROACHES:
+        if pattern.search(text):
+            named = named or label
+        rest = pattern.sub(" ", rest)
+    if named is None and original != original.upper():
+        shouted = _ABLE_CAPITALS.search(original)
+        if shouted and not re.search(
+                r"\b(?:non|not|no|without)[\s-]+$", original[:shouted.start()], re.I):
+            named = "ABLE"
+    return None if named is None or _NAMED_HIP_APPROACH.search(rest) else named
+
+
+def _ask_hip_approach(original: str, result: Dict[str, Any]) -> Dict[str, Any]:
+    """Ask instead of serving a total hip brief for an approach we have no brief for."""
+    offered = {result.get("procedure_slug")} if result.get("procedure_slug") else {
+        m.get("slug") for m in result.get("suggested_matches") or []}
+    if not offered & _THA_SLUGS or not offered <= _THA_SLUGS:
+        return result
+    named = _unsupported_hip_approach(original)
+    if named is None:
+        return result
+    return _result(
+        original, None, "unsupported_approach", 0.0, 0.0,
+        suggested=_suggestions_for([(60.0, "tha_posterior", ""), (60.0, "tha_anterior", "")]),
+        requires_clarification=True,
+        clarification_reason=(
+            f"There is no brief for the {named} approach to total hip arthroplasty. "
+            "Which brief do you want instead: posterior or direct anterior?"
+        ),
+    )
+
+
+# "Total knee revision", "redo THA", "failed left TKA": the replacement itself is being
+# revised. "TKA after failed HTO" and "THA failed injections" are still primary cases, so
+# the word has to belong to the replacement, not just appear in the prompt.
+_REPLACEMENT = {
+    "revision_tka": r"(?:tka|tkr|total knee(?: arthroplasty| replacement)?|knee (?:arthroplasty|replacement))",
+    "revision_tha": r"(?:tha|thr|total hip(?: arthroplasty| replacement)?|hip (?:arthroplasty|replacement))",
+}
+_REVISED = r"(?:revisions?|revised?|redo|failed|failing)"
+_REPLACEMENT_DETAIL = (
+    r"(?:(?:of|a|an|the|his|her|left|right|l|r|lt|rt|bilateral|prior|previous|old|primary|painful|loose|stiff|unstable"
+    r"|infected|aseptic|cemented|uncemented|cementless|direct|anterior|posterior|lateral|anterolateral|posterolateral) )*"
+)
+# After the replacement, "revision" may start another operation ("TKA, revision ACL years ago").
+_OTHER_OPERATION = r"(?:acl|pcl|mcl|meniscus|orif|fixation|hto|osteotomy|uka|uni|hemi|scope|instruments?|implants? available)"
+# After it, "failed" usually introduces nonoperative care, so only these may follow.
+_FAILED_AFTER = (r"(?:failed|failing)(?: (?:due|from|because|secondary|with|using|loose|loosening|aseptic|cup|stem|liner|poly"
+                 r"|components?|implants?)\b|$)")
+
+
+def _revision_arthroplasty(original: str, result: Dict[str, Any]) -> Dict[str, Any]:
+    """Send a revision, redo or failed THA/TKA to the revision brief instead of the primary one."""
+    slug = result.get("procedure_slug")
+    target = "revision_tka" if slug == "tka" else "revision_tha" if slug in _THA_SLUGS else None
+    if target is None or target not in SLUG_TO_DEF:
+        return result
+    text = " ".join(re.sub(r"[^a-z0-9]+", " ", original.lower()).split()).replace("re do ", "redo ")
+    if re.search(r"\b(?:hip|tha|thr)\b", text) and re.search(r"\b(?:knee|tka|tkr)\b", text):
+        return result  # both joints: the word may belong to either
+    joint = _REPLACEMENT[target]
+    several = len(re.findall(rf"\b{joint}\b", text)) > 1
+    for match in re.finditer(
+            rf"\b(?:{_REVISED} {_REPLACEMENT_DETAIL}{joint}"
+            rf"|{joint} (?:(?:direct|anterior|posterior|lateral|approach) )*"
+            rf"(?:(?:revisions?|revised|redo)(?! {_OTHER_OPERATION})|{_FAILED_AFTER}))\b", text):
+        before = text[:match.start()].rstrip()
+        within = match.group(0)
+        if re.search(r"\b(?:not|no|non|never|without|possible|contralateral|other side)(?: (?:a|an|any|prior|previous|left|right))*$", before):
+            continue
+        # "left TKA, prior right revision TKA": the earlier one is history.
+        if several and re.search(r"\b(?:prior|previous|history of|hx of|s p|status post)(?: (?:left|right))*$", before):
+            continue
+        return _result(original, target, "modifier_alias", 100.0, 1.0, matched_alias=within)
+    return result
+
+
 def resolve_procedure(prompt: str, openai_client: Optional[Any] = None) -> Dict[str, Any]:
     """
     Multi-stage procedure resolver. Returns canonical slug + metadata.
     Router/playbook downstream MUST use only the returned procedure_slug (never raw prompt).
     """
     original = (prompt or "").strip()
+    result = _resolve_procedure(original, openai_client)
+    # A brief picked from the question's options is not asked about again.
+    if split_procedure_choice(original)[1]:
+        return result
+    return _ask_hip_approach(original, _revision_arthroplasty(original, result))
+
+
+def _resolve_procedure(original: str, openai_client: Optional[Any]) -> Dict[str, Any]:
     norm = _normalize(original)
+
+    # The resident already picked this procedure: nothing else in the text may override it.
+    _typed, chosen = split_procedure_choice(original)
+    if chosen == "carpal_tunnel_release":
+        return _resolve_carpal_tunnel(original, norm)  # open vs endoscopic still matters
+    if chosen:
+        return _result(original, chosen, "selected_option", 100.0, 1.0,
+                       matched_alias=_get_display_for_slug(chosen))
 
     # High-risk modifiers and high-frequency resident shorthand are routed
     # before the generic alias scorer. This prevents a broad alias such as
@@ -567,52 +811,7 @@ def resolve_procedure(prompt: str, openai_client: Optional[Any] = None) -> Dict[
     # open/endoscopic requests retain that identity without creating web-owned
     # pseudo-slugs.
     if re.search(r"\b(carpal tunnel (release|surgery)|ctr|ectr|octr)\b", norm):
-        requested_approach = None
-        entity_kind = "procedure"
-        requires_clarification = True
-        clarification_reason = (
-            "Choose open or endoscopic carpal tunnel release so approach-specific "
-            "preparation can be shown safely."
-        )
-        if "endoscopic" in norm or re.search(r"\bectr\b", norm):
-            requested_approach = "endoscopic"
-            entity_kind = "approach"
-            requires_clarification = False
-            clarification_reason = None
-        elif re.search(r"\b(open|mini open|octr)\b", norm):
-            requested_approach = "open"
-            entity_kind = "approach"
-            requires_clarification = False
-            clarification_reason = None
-
-        return {
-            "raw_query": original,
-            "procedure_slug": "carpal_tunnel_release",
-            "canonical_display_name": "Carpal Tunnel Release",
-            "entity_kind": entity_kind,
-            "requested_approach": requested_approach,
-            "match_method": "alias" if norm in {"ctr", "carpal tunnel release"} else "contains",
-            "match_score": 100.0 if norm in {"ctr", "carpal tunnel release"} else 95.0,
-            "confidence": 1.0 if norm in {"ctr", "carpal tunnel release"} else 0.95,
-            "suggested_matches": [
-                {
-                    "slug": "carpal_tunnel_release",
-                    "name": "Open Carpal Tunnel Release",
-                    "entity_kind": "approach",
-                    "approach": "open",
-                    "confidence": 1.0,
-                },
-                {
-                    "slug": "carpal_tunnel_release",
-                    "name": "Endoscopic Carpal Tunnel Release",
-                    "entity_kind": "approach",
-                    "approach": "endoscopic",
-                    "confidence": 1.0,
-                },
-            ] if requires_clarification else [],
-            "requires_clarification": requires_clarification,
-            "clarification_reason": clarification_reason,
-        }
+        return _resolve_carpal_tunnel(original, norm)
 
     print("ANATOMY INPUT:", original)
 

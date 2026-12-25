@@ -211,7 +211,8 @@ class StreamTests(unittest.IsolatedAsyncioTestCase):
     async def test_existing_procedure_offers_its_name(self):
         events = await self.run_stream("ECTR", [{"state": "existing", "name": "Carpal Tunnel Release"}])
         clar = next(d for n, d in events if n == "clarification")
-        self.assertEqual(clar["options"][0]["prompt"], "Carpal Tunnel Release")
+        self.assertEqual(clar["options"], [{"label": "Carpal Tunnel Release",
+                                            "prompt": "ECTR; planned procedure: Carpal Tunnel Release"}])
 
     async def test_rejected_prompt_keeps_the_old_behaviour(self):
         events = await self.run_stream("help", [{"state": "rejected"}])

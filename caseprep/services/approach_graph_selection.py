@@ -247,8 +247,11 @@ def _named_score(row, query_tokens):
 
 
 def select_graph_approach(prompt, response):
-    query = f' {normalized(prompt)} '
     procedure_slug = response.get('procedure_slug', '') or ''
+    if procedure_slug == 'carpal_tunnel_release':
+        from procedure_registry import carpal_tunnel_technique
+        prompt = carpal_tunnel_technique(prompt)[1]  # "open release, prior endoscopic" is an open case
+    query = f' {normalized(prompt)} '
     query_tokens = canonical_tokens(prompt)
     procedure_tokens = canonical_tokens(procedure_slug.replace('_', ' '))
     candidates, excluded, exclusion_reasons = [], [], {}
@@ -283,7 +286,14 @@ def select_graph_approach(prompt, response):
         explicit = aliased if len(aliased) == 1 else []
     if len(explicit) == 1 and any(_phrase_hits(r) for r in candidates if r is not explicit[0]):
         explicit = []
-    negated = any(word in query for word in _NEGATIONS)
+    # A tapped option ends the prompt with "using the <name or alias>". It decides, whatever
+    # the typed text before it says ("... without tourniquet" must not ask again).
+    tapped = [r for r in candidates if any(
+        normalized(n) and query.endswith(f' using the {normalized(n)} ')
+        for n in [r['packet'].get('name', ''), *r['packet'].get('aliases', [])])]
+    if len(tapped) == 1:
+        explicit = tapped
+    negated = len(tapped) != 1 and any(word in query for word in _NEGATIONS)
     if negated:
         matches = []
     elif len(explicit) == 1:

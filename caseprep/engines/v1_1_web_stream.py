@@ -167,6 +167,22 @@ def _merge_pimp_questions(
     return merged[:limit]
 
 
+def _option_from_match(prompt: str, match: Dict[str, Any]) -> Dict[str, Any]:
+    """A clarification option whose prompt is the typed text plus the choice."""
+    from procedure_registry import with_procedure_choice
+
+    # Resolver suggestions use "name" (e.g. "Open Carpal Tunnel Release");
+    # registry fuzzy suggestions use "display_name".
+    name = match.get("name") or match.get("display_name")
+    if not name:
+        chosen = None
+    elif match.get("entity_kind") == "approach":
+        chosen = f"{prompt} using the {name}"
+    else:
+        chosen = with_procedure_choice(prompt, name)
+    return {"label": name or match.get("slug"), "prompt": chosen}
+
+
 async def stream_caseprep_packet(
     prompt: str, *, openai_client: Any, config: Optional[CasePrepConfig] = None,
     policy_version: str = "v1.1",
@@ -239,12 +255,7 @@ async def stream_caseprep_packet(
             identity,
             identity.get("clarification_reason") or "Choose a surgical approach.",
             [
-                {
-                    # Resolver suggestions use "name" (e.g. "Open Carpal Tunnel
-                    # Release"); registry fuzzy suggestions use "display_name".
-                    "label": match.get("name") or match.get("display_name") or match.get("slug"),
-                    "prompt": match.get("name") or match.get("display_name"),
-                }
+                _option_from_match(prompt, match)
                 for match in (resolved.get("suggested_matches") or [])
                 if isinstance(match, dict)
             ],
